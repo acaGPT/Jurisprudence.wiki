@@ -1,6 +1,6 @@
 # 《法理学》课程 Wiki
 
-本 Wiki 发布《法理学》课程的教学资料，是仓库 [acaGPT/Jurisprudence](https://github.com/acaGPT/Jurisprudence) 的配套知识库。
+本 Wiki 发布《法理学》课程的教学资料，由iLINGBIN创建和维护。
 
 ## 页面导航
 
@@ -17,7 +17,7 @@
 
 # Jurisprudence Course Wiki
 
-This wiki publishes teaching materials for the Jurisprudence (法理学) course and serves as the companion knowledge base for the repository [acaGPT/Jurisprudence](https://github.com/acaGPT/Jurisprudence).
+This wiki publishes teaching materials for the Jurisprudence course.
 
 ## Pages
 
