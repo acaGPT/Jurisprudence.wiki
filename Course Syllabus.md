@@ -123,8 +123,8 @@ All components must be attempted to pass the course. Seminar participation devel
 - [The Nature of Law (SEP)](https://plato.stanford.edu/entries/lawphil-nature/)
 - [Law, Philosophy of (IEP)](https://iep.utm.edu/law-phil/)
 
-*课前综述(Pre-class overview):*
-- [2. 法理学是什么(What is Jurisprudence?)——课前综述](https://github.com/acaGPT/Jurisprudence/wiki/2.-What-is-Jurisprudence)
+*课前预览(Pre-class overview):*
+- [2. 法理学是什么(What is Jurisprudence?)——课前预览](https://github.com/acaGPT/Jurisprudence/wiki/2.-What-is-Jurisprudence)
 
 **3. 法律理论的性质与范围** —— 分析性、规范性与社会学进路；法律体系的概念；法律效力问题。
 
@@ -860,19 +860,19 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ---
 
-*「延伸阅读」中所用作者肖像分两类：多数取自 Wikimedia Commons 的自由许可作品（公有领域 / CC BY / CC BY-SA / GFDL / OGL）；少数取自作者所属院校官网的官方照片（权利由原机构保留，仅作教学引用）。逐条的作者、授权与原始文件见 [肖像图片来源](肖像图片来源)。未找到可用图片的作者不配图。*
+*「延伸阅读」中所用作者肖像分两类：多数取自 Wikimedia Commons 的自由许可作品（公有领域 / CC BY / CC BY-SA / GFDL / OGL）；少数取自作者所属院校官网的官方照片（权利由原机构保留，仅作教学引用）。逐条的作者、授权与原始文件见 [肖像图片来源](Portrait-Credits)。未找到可用图片的作者不配图。*
 
-*Portraits shown beside the Further reading entries are of two kinds: most are free-licence images from Wikimedia Commons (public domain / CC BY / CC BY-SA / GFDL / OGL); a few are official photographs from the author's home institution (all rights reserved, reproduced here for teaching purposes only). Per-image credits and licences are listed at [Portrait Credits](肖像图片来源). Authors without an available image are shown without one.*
+*Portraits shown beside the Further reading entries are of two kinds: most are free-licence images from Wikimedia Commons (public domain / CC BY / CC BY-SA / GFDL / OGL); a few are official photographs from the author's home institution (all rights reserved, reproduced here for teaching purposes only). Per-image credits and licences are listed at [Portrait Credits](Portrait-Credits). Authors without an available image are shown without one.*
 
 ---
 
 # 版权协议（Licence）
 
-本大纲由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。各讲「延伸阅读」所引作者肖像按其各自标注的许可使用（详见 [肖像图片来源](肖像图片来源)），不适用本统一协议。
+本大纲由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。各讲「延伸阅读」所引作者肖像按其各自标注的许可使用（详见 [肖像图片来源](Portrait-Credits)），不适用本统一协议。
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
-This syllabus is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence. Portraits cited in the Further reading sections are used under their respective licences (see [Portrait Credits](肖像图片来源)) and are not covered by this licence.
+This syllabus is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence. Portraits cited in the Further reading sections are used under their respective licences (see [Portrait Credits](Portrait-Credits)) and are not covered by this licence.
 
 © 2026 iLINGBIN. Moral rights of attribution reserved.
 
