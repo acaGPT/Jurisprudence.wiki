@@ -1,5 +1,4 @@
 - [Home](Home)
 - [Course Syllabus](Course-Syllabus)
-- **Pre-class overview**
-  - [2. What is Jurisprudence](2.-What-is-Jurisprudence)
+- [P2. What is Jurisprudence](P2.-What-is-Jurisprudence)
 - [Portrait Credits](Portrait-Credits)
