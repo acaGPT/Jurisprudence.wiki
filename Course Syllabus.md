@@ -117,14 +117,14 @@ All components must be attempted to pass the course. Seminar participation devel
 - Tur, R. H. S. (1978) 'What is Jurisprudence?', *The Philosophical Quarterly*, vol. 28, no. 111, pp. 149–161. [→ doi.org](https://doi.org/10.2307/2219360)
 - Posner, R. A. (1987) 'The Decline of Law as an Autonomous Discipline: 1962–1987', *Harvard Law Review*, vol. 100, no. 4, pp. 761–780. [→ doi.org](https://doi.org/10.2307/1341093)
 - Harris, J. W. (1997) *Legal Philosophies*, 2nd edn, London: Butterworths. [→ Open Library](https://openlibrary.org/works/OL3246071W)
-- 刘星 (1997)《法律是什么:二十世纪英美法理学批判阅读》, 广州: 广东旅游出版社. [→ Open Library](https://openlibrary.org/works/OL44670311W)
+- 刘星（1997）《法律是什么：二十世纪英美法理学批判阅读》，广州：广东旅游出版社。[→ Open Library](https://openlibrary.org/works/OL44670311W)
 
 *延伸阅读（Further reading）：*
 - [The Nature of Law (SEP)](https://plato.stanford.edu/entries/lawphil-nature/)
 - [Law, Philosophy of (IEP)](https://iep.utm.edu/law-phil/)
 
-*课前预览(Pre-class overview):*
-- [2. 法理学是什么(What is Jurisprudence?)——课前预览](https://github.com/acaGPT/Jurisprudence/wiki/2.-What-is-Jurisprudence)
+*课前预览（Pre-class overview）：*
+- [2. 法理学是什么（What is Jurisprudence?）——课前预览](https://github.com/acaGPT/Jurisprudence/wiki/2.-What-is-Jurisprudence)
 
 **3. 法律理论的性质与范围** —— 分析性、规范性与社会学进路；法律体系的概念；法律效力问题。
 
