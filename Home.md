@@ -1,6 +1,6 @@
 # 《法理学》课程 Wiki
 
-本 Wiki 发布《法理学》课程的教学资料，由iLINGBIN创建和维护。
+本 Wiki 发布《法理学》课程的教学资料，由 iLINGBIN 创建和维护。
 
 ## 页面导航
 
@@ -8,9 +8,7 @@
 
 ## 说明
 
-- 本 Wiki 是课程大纲的**唯一维护位置**；自 v1.1.0 起，仓库 Code 页面不再保留 `大纲/` 目录，历史副本可从 [v1.0.4 tag](https://github.com/acaGPT/Jurisprudence/tree/v1.0.4) 取回。
 - 本地编辑方式：`git clone https://github.com/acaGPT/Jurisprudence.wiki.git`，改 `.md` 页面后推送到默认分支 `master`。
-- 版式：中文在上、英文在下；行内术语中文在括号外、英文在括号内。
 - 各讲延伸阅读链接均已核验可访问（HTTP 200）。
 
 ---
