@@ -50,7 +50,7 @@ On successful completion of the course, a student should be able to:
    **Apply and extend** jurisprudential theory to concrete legal and social problems, including questions of rights, justice, adjudication, and the rule of law.
 5. **建构与论证** 在分析性法律哲学中形成清晰、论证充分且引注规范的口头与书面论述。
 
-   **Construct and argue** clear, well-reasoned, and properly referenced oral and written arguments in analytic legal philosophy.
+   **Construct and defend** clear, well-reasoned, and properly referenced oral and written arguments in analytic legal philosophy.
 6. **反思与批判** 特定法律体系所生产的那些预设，并借助既有理论评价法律在社会中的意义。
 
    **Reflect on and critique** the assumptions that particular legal systems produce, and appraise the significance of law in society by reference to established theory.
