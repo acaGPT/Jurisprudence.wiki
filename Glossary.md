@@ -153,6 +153,11 @@
 | 施特劳斯 | Leo Strauss |
 | 麦克弗森 | C. B. Macpherson |
 
+| 卡尔内阿德斯 | Carneades |
+| 沙夫茨伯里 | Shaftesbury |
+| 弗里曼 | Samuel Freeman |
+| 沃尔夫 | Christian Wolff |
+
 ## 术语
 
 | 中文 | 英文 |
