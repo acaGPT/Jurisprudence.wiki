@@ -117,7 +117,35 @@
 | 阿奎那的自然法理论 | Aquinas's Theory of Natural Law: An Analytic Reconstruction |
 | 托马斯伦理学 | Ethica Thomistica |
 | 自然法学说在科学法庭之前 | "The Natural-Law Doctrine Before the Tribunal of Science" |
+| 主权问题与国际法理论 | Das Problem der Souveränität und die Theorie des Völkerrechts |
+| 一般国家学 | Allgemeine Staatslehre |
+| 民主的本质与价值 | Vom Wesen und Wert der Demokratie |
+| 通过法律实现和平 | Peace Through Law |
+| 共产主义的法律理论 | The Communist Theory of Law |
+| 国际法原理 | Principles of International Law |
+| 规范的一般理论 | Allgemeine Theorie der Normen (General Theory of Norms) |
+| 法律逻辑 | Juristische Logik |
+| 法律体系的概念 | The Concept of a Legal System |
+| 论法律与正义 | On Law and Justice |
+| 法律与道德之性质探究 | Inquiries into the Nature of Law and Morals |
+| 法社会学奠基 | Grundlegung der Soziologie des Rechts (Fundamental Principles of the Sociology of Law) |
+| 作为如果的哲学 | Die Philosophie des Als Ob (The Philosophy of 'As If') |
+| 规范性规范 | Normativity and Norms |
+| 宪法的守护者 | Der Hüter der Verfassung (The Guardian of the Constitution) |
+| 凯尔森重访 | Kelsen Revisited |
+| 为什么要有基础规范？ | Why Grundnorm? |
+| 凯尔森的纯粹法学 | Hans Kelsen's Pure Theory of Law |
+| 凯尔森访察 | "Kelsen Visited" |
+| 纯粹法理论与分析法学 | "The Pure Theory of Law and Analytical Jurisprudence" |
+| 凯尔森纯粹法学中的新康德主义维度 | "The Neo-Kantian Dimension of Kelsen's Pure Theory of Law" |
+| 凯尔森的基础规范理论 | "Kelsen's Theory of the Basic Norm" |
+| 凯尔森法律理论中的四个阶段？ | "Four Phases in Hans Kelsen's Legal Theory?" |
+| 谁应是宪法的守护者？ | "Wer soll der Hüter der Verfassung sein?" |
+| 斯通教授与纯粹法学 | "Professor Stone and the Pure Theory of Law" |
+| 法律科学中的价值判断 | "Value Judgments in the Science of Law" |
+| 科学与政治 | "Science and Politics" |
 | 什么是正义？ | What is Justice? |
+| 国家法学说的主要问题 | Hauptprobleme der Staatsrechtslehre entwickelt aus der Lehre vom Rechtssatze |
 ## 人名
 
 | 中文 | 原文 |
@@ -128,6 +156,7 @@
 | 爱比克泰德 | Epictetus |
 | 埃伏第乌斯 | Evodius |
 | 埃弗雷特 | Charles Warren Everett |
+| 埃利希 | Eugen Ehrlich |
 | 安布罗斯 | Ambrose |
 | 安斯康姆 | G. E. M. Anscombe |
 | 安提丰 | Antiphon |
@@ -137,10 +166,12 @@
 | 奥斯丁（John） | John Austin |
 | 奥斯丁（Sarah） | Sarah Austin |
 | 鲍林 | John Bowring |
+| 保罗森 | Stanley L. Paulson |
 | 贝卡里亚 | Cesare Beccaria |
 | 贝克尔 | Gary Becker |
 | 彼得·隆巴德 | Peter Lombard |
 | 边沁 | Jeremy Bentham |
+| 宾德赖特 | Uta Bindreiter |
 | 博丹 | Jean Bodin |
 | 博登海默 | Edgar Bodenheimer |
 | 伯恩斯 | J. H. Burns |
@@ -154,6 +185,9 @@
 | 蒂尔尼 | Brian Tierney |
 | 狄克逊 | Julie Dickson |
 | 第欧根尼·拉尔修 | Diogenes Laertius |
+| 杜阿尔特·德阿尔梅达 | Luís Duarte d'Almeida |
+| 法伊欣格 | Hans Vaihinger |
+| 菲德罗斯 | Alfred Verdross |
 | 菲尔默 | Robert Filmer |
 | 菲鲁斯 | L. Furius Philus |
 | 菲尼斯 | John Finnis |
@@ -166,11 +200,13 @@
 | 格劳秀斯 | Hugo Grotius |
 | 格林 | T. H. Green |
 | 古特雷斯 | António Guterres |
+| 哈格斯特伦 | Axel Hägerström |
 | 哈特 | H. L. A. Hart |
 | 赫尔姆霍兹 | R. H. Helmholz |
 | 荷兰德 | Thomas Erskine Holland |
 | 黑格尔 | G. W. F. Hegel |
 | 霍布斯 | Thomas Hobbes |
+| 霍菲尔德 | Wesley N. Hohfeld |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
 | 卡尔内阿德斯 | Carneades |
 | 卡利克勒斯 | Callicles |
@@ -178,11 +214,14 @@
 | 坎贝尔（A. C.） | A. C. Campbell |
 | 坎贝尔（R.） | Robert Campbell |
 | 康德 | Immanuel Kant |
+| 考夫曼 | Felix Kaufmann |
 | 柯克 | Edward Coke |
 | 克勒安忒斯 | Cleanthes |
+| 克卢格 | Ulrich Klug |
 | 克罗 | Michael Bertram Crowe |
 | 克律西波斯 | Chrysippus |
 | 科斯 | Ronald Coase |
+| 孔茨 | Josef L. Kunz |
 | 孔德 | Auguste Comte |
 | 奎因 | W. V. O. Quine |
 | 拉克坦提乌斯 | Lactantius |
@@ -197,16 +236,20 @@
 | 洛克 | John Locke |
 | 罗门 | Heinrich Rommen |
 | 罗米利 | Samuel Romilly |
+| 罗斯 | Alf Ross |
 | 马可·奥勒留 | Marcus Aurelius |
 | 马西利乌斯 | Marsilius of Padua |
 | 麦金太尔 | Alasdair MacIntyre |
 | 麦考莱 | Thomas Babington Macaulay |
+| 麦考密克 | Neil MacCormick |
 | 麦克弗森 | C. B. Macpherson |
 | 梅因 | Henry Maine |
 | 蒙塔古 | F. C. Montague |
 | 密尔 | John Stuart Mill |
 | 莫尔斯 | Robert N. Moles |
+| 默克尔 | Adolf Julius Merkl |
 | 莫里森 | W. L. Morison |
+| 奈特 | Max Knight |
 | 诺齐克 | Robert Nozick |
 | 庞德 | Roscoe Pound |
 | 佩利 | William Paley |
@@ -229,6 +272,7 @@
 | 塔克 | Richard Tuck |
 | 维多利亚 | Francisco de Vitoria |
 | 维莱 | Michel Villey |
+| 温克斯 | Lars Vinx |
 | 沃尔夫 | Christian Wolff |
 | 乌尔比安 | Ulpian |
 | 西塞罗 | Marcus Tullius Cicero |
@@ -245,7 +289,7 @@
 | --- | --- |
 | 命令说 | command theory |
 | 预测论 | prediction theory |
-| 纯粹法学 | pure theory of law |
+| 纯粹法学 | Reine Rechtslehre (pure theory of law) |
 | 规则体系 | a system of rules |
 | 划界 | determining the province |
 | 实证法 | positive law |
@@ -468,7 +512,34 @@
 | 法律式的伦理观 | law conception of ethics |
 | 善 | bonum |
 | 存在 | ens |
+| 实效 | Wirksamkeit (efficacy) |
+| 法律命题 | Rechtssatz (legal proposition) |
+| 法律规范 | Rechtsnorm (legal norm) |
+| 归属 | Zurechnung (imputation) |
+| 因果 | Kausalität (causality) |
+| 法律秩序的统合性 | unity of the legal order |
+| 阶梯结构 | Stufenbau |
+| 动态体系 | dynamic system |
+| 静态体系 | static system |
+| 一元论 | monism |
+| 约定必须信守 | pacta sunt servanda |
+| 无效 | nichtig (void) |
+| 可废除的 | anfechtbar (voidable) |
+| 国家法学说 | Staatsrechtslehre |
+| 国家与法律的同一性 | Identität von Staat und Recht |
+| 奥地利联邦宪法 | Bundes-Verfassungsgesetz |
+| 宪法 | Verfassung |
+| 宪法律 | Verfassungsgesetz |
+| 宪法法院 | Verfassungsgerichtshof |
+| 维也纳法学派 | Wiener rechtstheoretische Schule (Vienna School of Legal Theory) |
+| 奥地利学派 | Austrian School of Economics |
+| 法律虚构 | legal fiction |
+| 假设 | hypothesis |
+| 假设性的基础规范 | hypothetical basic norm |
+| 预设 | vorausgesetzt (presupposed) |
+| 反射 | reflex |
 | 类似法律的东西 | aliquid legis |
+| 效力 | Geltung (validity) |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
