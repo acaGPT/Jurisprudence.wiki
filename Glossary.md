@@ -35,33 +35,86 @@
 | 代码 2.0 | Code: Version 2.0 |
 | 自然化认识论 | Epistemology Naturalized |
 | 斐德罗篇 | Phaedrus |
+| 政府片论 | A Fragment on Government |
+| 道德与立法原理导论 | An Introduction to the Principles of Morals and Legislation |
+| 论一般法律 | Of Laws in General |
+| 法理学的界定界限 | The Limits of Jurisprudence Defined |
+| 评〈释义〉 | A Comment on the Commentaries |
+| 边沁著作集 | The Collected Works of Jeremy Bentham |
+| 边沁全集 | The Works of Jeremy Bentham |
+| 无政府主义谬论 | Anarchical Fallacies |
+| 致所有持自由意见之国家的法典编纂建议书 | Codification Proposal |
+| 英国法释义 | Commentaries on the Laws of England |
+| 利维坦 | Leviathan |
+| 一位哲学家与一位普通法学者的对话 | A Dialogue between a Philosopher and a Student of the Common Laws of England |
+| 国家六论 | Six Books of the Commonwealth |
+| 论犯罪与刑罚 | On Crimes and Punishments |
+| 道德与政治哲学原理 | The Principles of Moral and Political Philosophy |
+| 法理学讲演录 | Lectures on Jurisprudence |
+| 古代法 | Ancient Law |
+| 早期制度史讲义 | Lectures on the Early History of Institutions |
+| 政治义务原理讲义 | Lectures on the Principles of Political Obligation |
+| 论说与讨论 | Dissertations and Discussions |
+| 边沁论集 | Essays on Bentham |
+| 法理学与哲学论文集 | Essays in Jurisprudence and Philosophy |
+| 边沁与普通法传统 | Bentham and the Common Law Tradition |
+| 约翰·奥斯丁的思想 | The Thought of John Austin |
+| 约翰·奥斯丁 | John Austin |
+| 功利与民主 | Utility and Democracy |
+| 法律理论中的定义与规则 | Definition and Rule in Legal Theory |
 
 ## 人名
 
 | 中文 | 英文 |
 | --- | --- |
 | 阿奎那 | Thomas Aquinas |
-| 边沁 | Jeremy Bentham |
+| 埃弗雷特 | Charles Warren Everett |
+| 奥斯丁 | John Austin |
+| 鲍林 | John Bowring |
+| 贝卡里亚 | Cesare Beccaria |
 | 贝克尔 | Gary Becker |
-| 波斯纳 | Richard A. Posner |
+| 博丹 | Jean Bodin |
 | 博登海默 | Edgar Bodenheimer |
+| 伯恩斯 | J. H. Burns |
+| 波斯纳 | Richard A. Posner |
+| 波斯特玛 | Gerald J. Postema |
+| 布莱克斯通 | William Blackstone |
 | 德沃金 | Ronald Dworkin |
 | 狄克逊 | Julie Dickson |
 | 菲尼斯 | John Finnis |
 | 富勒 | Lon Fuller |
 | 盖尤斯 | Gaius |
+| 格林 | T. H. Green |
 | 哈特 | H. L. A. Hart |
+| 荷兰德 | Thomas Erskine Holland |
 | 黑格尔 | G. W. F. Hegel |
+| 霍布斯 | Thomas Hobbes |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
 | 凯尔森 | Hans Kelsen |
+| 坎贝尔 | Robert Campbell |
+| 柯克 | Edward Coke |
 | 科斯 | Ronald Coase |
+| 孔德 | Auguste Comte |
 | 奎因 | W. V. O. Quine |
 | 拉兹 | Joseph Raz |
+| 兰布尔 | Wilfrid E. Rumble |
 | 罗尔斯 | John Rawls |
+| 罗米利 | Samuel Romilly |
+| 麦考莱 | Thomas Babington Macaulay |
+| 梅因 | Henry Maine |
+| 蒙塔古 | F. C. Montague |
+| 密尔 | John Stuart Mill |
+| 莫尔斯 | Robert N. Moles |
+| 莫里森 | W. L. Morison |
 | 诺齐克 | Robert Nozick |
 | 庞德 | Roscoe Pound |
-| 奥斯丁 | John Austin |
+| 佩利 | William Paley |
+| 普利斯特里 | Joseph Priestley |
+| 萨尔蒙德 | John Salmond |
+| 莎拉·奥斯丁 | Sarah Austin |
+| 斯科菲尔德 | Philip Schofield |
 | 夏皮罗 | Scott J. Shapiro |
+| 休谟 | David Hume |
 
 ## 术语
 
@@ -149,6 +202,22 @@
 | 自动规划 | automated planning |
 | 马克思主义法学方法论 | Marxist methodology of law |
 | 潘德克顿学派 | Pandektenwissenschaft |
+| 功利原理 | the principle of utility |
+| 最大幸福原理 | the greatest happiness principle |
+| 分离命题 | the separability thesis |
+| 主权 | sovereignty |
+| 制裁 | sanction |
+| 服从习惯 | habit of obedience |
+| 独立政治社会 | independent political society |
+| 法典编纂 | codification |
+| 万全法典 | Pannomion |
+| 分析法学 | analytical jurisprudence |
+| 解说者与审查者 | expositor and censor |
+| 禁欲主义原理 | asceticism |
+| 同情与反感原理 | sympathy and antipathy |
+| 技艺理性 | artificial reason |
+| 法律的个体化 | individuation |
+| 历史法学 | historical jurisprudence |
 
 ---
 
