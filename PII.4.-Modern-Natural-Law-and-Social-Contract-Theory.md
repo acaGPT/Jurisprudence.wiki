@@ -1,6 +1,6 @@
-# 第二单元第 4 章　自然法的世俗化与社会契约论（The Secularisation of Natural Law and Social Contract Theory）
+# 第二单元第 4 章　近代自然法与社会契约论（Modern Natural Law and Social Contract Theory）
 
-> **本页用途。** 本文是《法理学》课程第二单元第 4 章「自然法的世俗化与社会契约论」的课前预览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：自然法的世俗化（the secularisation of natural law）、自然权利（natural rights）、社会契约（social contract）、从自然法到自然权利的转变（the transition from natural law to natural rights）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本页用途。** 本文是《法理学》课程第二单元第 4 章「近代自然法与社会契约论」的课前预览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：自然法的世俗化（the secularisation of natural law）、自然权利（natural rights）、社会契约（social contract）、从自然法到自然权利的转变（the transition from natural law to natural rights）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：当自然法不再以上帝为前提
 

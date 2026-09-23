@@ -2,7 +2,7 @@
 - [Course Syllabus](Course-Syllabus)
 - [PI.2. What is Jurisprudence](PI.2.-What-is-Jurisprudence)
 - [PII.3. Classical Natural Law](PII.3.-Classical-Natural-Law)
-- [PII.4. The Secularisation of Natural Law and Social Contract Theory](PII.4.-The-Secularisation-of-Natural-Law-and-Social-Contract-Theory)
+- [PII.4. Modern Natural Law and Social Contract Theory](PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)
 - [PIV.2. Classical Positivism](PIV.2.-Classical-Positivism)
 - [Portrait Credits](Portrait-Credits)
 - [Glossary](Glossary)

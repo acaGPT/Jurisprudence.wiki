@@ -236,9 +236,9 @@ All components must be attempted to pass the course. Seminar participation devel
 *课前预览（Pre-class overview）：*
 - [PII.3. 古典自然法（Classical Natural Law）](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)
 
-**PII.4. 自然法的世俗化与社会契约论** —— 格劳秀斯；霍布斯；洛克；卢梭；从自然法到自然权利的转变。
+**PII.4. 近代自然法与社会契约论** —— 格劳秀斯；霍布斯；洛克；卢梭；从自然法到自然权利的转变。
 
-**PII.4. The Secularisation of Natural Law and Social Contract Theory** — Grotius; Hobbes; Locke; Rousseau; the transition from natural law to natural rights.
+**PII.4. Modern Natural Law and Social Contract Theory** — Grotius; Hobbes; Locke; Rousseau; the transition from natural law to natural rights.
 
 *经典文献（Classic references）：*
 - Grotius, H. (1625) *The Rights of War and Peace*, ed. R. Tuck (Indianapolis: Liberty Fund, 2005), Prolegomena and Book I. [→ archive.org](https://archive.org/details/cu31924014251288)
@@ -256,7 +256,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Contractarianism (SEP)](https://plato.stanford.edu/entries/contractarianism/)
 
 *课前预览（Pre-class overview）：*
-- [PII.4. 自然法的世俗化与社会契约论（The Secularisation of Natural Law and Social Contract Theory）](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-The-Secularisation-of-Natural-Law-and-Social-Contract-Theory)
+- [PII.4. 近代自然法与社会契约论（Modern Natural Law and Social Contract Theory）](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)
 
 **PII.5. 近代哲学：笛卡尔、休谟与康德** —— 笛卡尔理性主义与向主体的转向；休谟的经验论与“是—应当”之分；康德的批判哲学与道德法则的自律。
 
