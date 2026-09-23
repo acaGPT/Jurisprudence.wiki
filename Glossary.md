@@ -82,12 +82,56 @@
 | 近代法律思想的形成 | La formation de la pensée juridique moderne (The Formation of Modern Legal Thought) |
 | 无政府、国家与乌托邦 | Anarchy, State, and Utopia |
 | 闭海论 | Mare Clausum (The Closed Sea) |
+| 神学大全 | Summa Theologiae |
+| 论共和国 | De Re Publica (On the Commonwealth) |
+| 论法律（西塞罗） | De Legibus (On the Laws) |
+| 论法律（阿奎那） | Tractatus de legibus (Summa Theologiae, I–II, qq. 90–108) |
+| 论义务 | De Officiis (On Duties) |
+| 学说汇纂 | Digesta (The Digest of Justinian) |
+| 法学总论 | Institutiones (The Institutes of Justinian) |
+| 名哲言行录 | Lives of Eminent Philosophers |
+| 尼各马可伦理学 | Nicomachean Ethics |
+| 尼各马可伦理学评注 | Commentary on Aristotle's Nicomachean Ethics |
+| 修辞学 | Rhetoric |
+| 高尔吉亚 | Gorgias |
+| 论自由意志 | De Libero Arbitrio (On Free Choice of the Will) |
+| 上帝之城 | De Civitate Dei (The City of God) |
+| 教令集 | Decretum (Decretum Gratiani) |
+| 和平的保卫者 | Defensor Pacis |
+| 论印第安人与论战争法 | De Indis / De iure belli (Relectiones) |
+| 论法律与作为立法者的神 | Tractatus de legibus ac Deo legislatore |
+| 全集 | Opera omnia |
+| 牛津讲演录 | Ordinatio / Lectura |
+| 现代道德哲学 | "Modern Moral Philosophy" |
+| 伦理学、宗教与政治 | Ethics, Religion and Politics |
+| 自然善 | Natural Goodness |
+| 德性之后 | After Virtue |
+| 自然法（登特列夫） | Natural Law |
+| 自然法（罗门） | The Natural Law |
+| 自然法的变迁面貌 | The Changing Profile of the Natural Law |
+| 自然法与神法 | Natural and Divine Law |
+| 自然法与道德哲学 | Natural Law and Moral Philosophy |
+| 法院中的自然法 | Natural Law in Court |
+| 斯多亚的城邦观念 | The Stoic Idea of the City |
+| 希腊化哲学家 | The Hellenistic Philosophers |
+| 阿奎那的自然法理论 | Aquinas's Theory of Natural Law: An Analytic Reconstruction |
+| 托马斯伦理学 | Ethica Thomistica |
+| 自然法学说在科学法庭之前 | "The Natural-Law Doctrine Before the Tribunal of Science" |
+| 什么是正义？ | What is Justice? |
 ## 人名
 
 | 中文 | 原文 |
 | --- | --- |
 | 阿奎那 | Thomas Aquinas |
+| 阿拉里克 | Alaric |
+| 阿提库斯 | T. Pomponius Atticus |
+| 爱比克泰德 | Epictetus |
+| 埃伏第乌斯 | Evodius |
 | 埃弗雷特 | Charles Warren Everett |
+| 安布罗斯 | Ambrose |
+| 安斯康姆 | G. E. M. Anscombe |
+| 安提丰 | Antiphon |
+| 奥古斯丁 | Augustine |
 | 奥卡姆的威廉 | William of Ockham |
 | 奥斯蒂恩西斯 | Hostiensis |
 | 奥斯丁（John） | John Austin |
@@ -95,47 +139,67 @@
 | 鲍林 | John Bowring |
 | 贝卡里亚 | Cesare Beccaria |
 | 贝克尔 | Gary Becker |
+| 彼得·隆巴德 | Peter Lombard |
 | 边沁 | Jeremy Bentham |
 | 博丹 | Jean Bodin |
 | 博登海默 | Edgar Bodenheimer |
 | 伯恩斯 | J. H. Burns |
 | 波斯纳 | Richard A. Posner |
 | 波斯特玛 | Gerald J. Postema |
+| 波特 | Jean Porter |
 | 布莱克斯通 | William Blackstone |
 | 德弗林 | Patrick Devlin |
 | 德沃金 | Ronald Dworkin |
+| 登特列夫 | A. P. d'Entrèves |
 | 蒂尔尼 | Brian Tierney |
 | 狄克逊 | Julie Dickson |
+| 第欧根尼·拉尔修 | Diogenes Laertius |
 | 菲尔默 | Robert Filmer |
+| 菲鲁斯 | L. Furius Philus |
 | 菲尼斯 | John Finnis |
 | 富勒 | Lon Fuller |
 | 弗里曼 | Samuel Freeman |
+| 弗洛伦提努斯 | Florentinus |
+| 福特 | Philippa Foot |
 | 盖尤斯 | Gaius |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
 | 格林 | T. H. Green |
 | 古特雷斯 | António Guterres |
 | 哈特 | H. L. A. Hart |
+| 赫尔姆霍兹 | R. H. Helmholz |
 | 荷兰德 | Thomas Erskine Holland |
 | 黑格尔 | G. W. F. Hegel |
 | 霍布斯 | Thomas Hobbes |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
 | 卡尔内阿德斯 | Carneades |
+| 卡利克勒斯 | Callicles |
 | 凯尔森 | Hans Kelsen |
 | 坎贝尔（A. C.） | A. C. Campbell |
 | 坎贝尔（R.） | Robert Campbell |
 | 康德 | Immanuel Kant |
 | 柯克 | Edward Coke |
+| 克勒安忒斯 | Cleanthes |
+| 克罗 | Michael Bertram Crowe |
+| 克律西波斯 | Chrysippus |
 | 科斯 | Ronald Coase |
 | 孔德 | Auguste Comte |
 | 奎因 | W. V. O. Quine |
+| 拉克坦提乌斯 | Lactantius |
 | 拉兹 | Joseph Raz |
+| 莱利乌斯 | Gaius Laelius |
 | 兰布尔 | Wilfrid E. Rumble |
+| 朗 | A. A. Long |
+| 利斯卡 | Anthony J. Lisska |
 | 鲁菲努斯 | Rufinus |
 | 卢梭 | Jean-Jacques Rousseau |
 | 罗尔斯 | John Rawls |
 | 洛克 | John Locke |
+| 罗门 | Heinrich Rommen |
 | 罗米利 | Samuel Romilly |
+| 马可·奥勒留 | Marcus Aurelius |
+| 马西利乌斯 | Marsilius of Padua |
+| 麦金太尔 | Alasdair MacIntyre |
 | 麦考莱 | Thomas Babington Macaulay |
 | 麦克弗森 | C. B. Macpherson |
 | 梅因 | Henry Maine |
@@ -148,12 +212,16 @@
 | 佩利 | William Paley |
 | 普芬道夫 | Samuel Pufendorf |
 | 普利斯特里 | Joseph Priestley |
+| 普罗泰戈拉 | Protagoras |
 | 热尔松 | Jean Gerson |
 | 萨尔蒙德 | John Salmond |
+| 塞德利 | D. N. Sedley |
 | 塞尔登 | John Selden |
+| 塞涅卡 | Seneca |
 | 沙夫茨伯里 | Shaftesbury |
 | 施特劳斯 | Leo Strauss |
 | 斯宾诺莎 | Baruch de Spinoza |
+| 司各脱 | John Duns Scotus |
 | 斯科菲尔德 | Philip Schofield |
 | 斯特勒 | Jonas Gahr Støre |
 | 斯图布 | Alexander Stubb |
@@ -162,8 +230,15 @@
 | 维多利亚 | Francisco de Vitoria |
 | 维莱 | Michel Villey |
 | 沃尔夫 | Christian Wolff |
+| 乌尔比安 | Ulpian |
+| 西塞罗 | Marcus Tullius Cicero |
 | 夏皮罗 | Scott J. Shapiro |
+| 小西庇阿 | P. Cornelius Scipio Aemilianus |
 | 休谟 | David Hume |
+| 亚历山大 | Alexander the Great |
+| 亚里士多德 | Aristotle |
+| 耶罗米 | Jerome |
+| 芝诺 | Zeno of Citium |
 ## 术语
 
 | 中文 | 原文 |
@@ -175,7 +250,7 @@
 | 划界 | determining the province |
 | 实证法 | positive law |
 | 实证道德 | positive morality |
-| 神法 | divine laws |
+| 神法 | lex divina (divine law) |
 | 严格意义上的法律 | law properly so called |
 | 授予权力的规则 | power-conferring rules |
 | 坏人 | the bad man |
@@ -348,7 +423,7 @@
 | 共有物 | res communis |
 | 正当之事 | id quod iustum est |
 | 客观法与主观权利 | ius as objective law / subjective right |
-| 理性 | ratio |
+| 理性（经院义） | ratio |
 | 契约（霍布斯义） | covenant |
 | 对齐 | alignment |
 | 轻微推动 | nudge |
@@ -359,6 +434,42 @@
 | 怜悯 | pitié |
 | 支配 | dominium |
 | 自由（权利义） | liberty |
+| 永恒法 | lex aeterna |
+| 人法 | lex humana |
+| 自然正当 | ius naturale |
+| 实证正当 | ius positivum |
+| 市民法 | ius civile |
+| 自然（与约定相对） | physis |
+| 约定（与自然相对） | nomos |
+| 良知习性 | synderesis |
+| 良心 | conscientia |
+| 习性 | habitus |
+| 行动 | actus |
+| 道德感 | moral sense |
+| 不成文法 | agraphos nomos |
+| 成文法 | written law |
+| 颁布 | promulgatio (promulgation) |
+| 分有 | participatio |
+| 自然倾向的秩序 | ordo inclinationum naturalium |
+| 理性（斯多亚义） | logos |
+| 正当理性 | orthos logos |
+| 宇宙城邦 | cosmopolis |
+| 自然正义 | physikon dikaion |
+| 约定正义 | nomikon dikaion |
+| 罪之法 | lex fomitis |
+| 合宜 | honestum |
+| 强行法 | jus cogens |
+| 商人法 | lex mercatoria |
+| 绝对能力 | potentia absoluta |
+| 秩序化能力 | potentia ordinata |
+| 教皇全权 | plenitudo potestatis |
+| 人的立法者 | legislator humanus |
+| 永恒回归 | eternal return |
+| 法律式的伦理观 | law conception of ethics |
+| 善 | bonum |
+| 存在 | ens |
+| 类似法律的东西 | aliquid legis |
+| 法律（拉丁语词源） | lex |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
