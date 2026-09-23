@@ -124,7 +124,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Law, Philosophy of (IEP)](https://iep.utm.edu/law-phil/)
 
 *课前预览（Pre-class overview）：*
-- [2. 法理学是什么（What is Jurisprudence?）](https://github.com/acaGPT/Jurisprudence/wiki/P2.-What-is-Jurisprudence)
+- [2. 法理学是什么（What is Jurisprudence?）](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)
 
 **3. 法律理论的性质与范围** —— 分析性、规范性与社会学进路；法律体系的概念；法律效力问题。
 

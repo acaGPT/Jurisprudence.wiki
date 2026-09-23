@@ -1,4 +1,4 @@
 - [Home](Home)
 - [Course Syllabus](Course-Syllabus)
-- [P2. What is Jurisprudence](P2.-What-is-Jurisprudence)
+- [PI.2. What is Jurisprudence](PI.2.-What-is-Jurisprudence)
 - [Portrait Credits](Portrait-Credits)
