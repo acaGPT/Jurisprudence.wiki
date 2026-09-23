@@ -114,9 +114,41 @@
 
 ### 1. 第 90 题：法律的定义
 
+阿奎那的法律学说集中在 ***《神学大全》（[Summa Theologiae](https://www.newadvent.org/summa/2090.htm)）*** 第二集第二部（I–II）第 90 至 108 题，通称「论法律」（Tractatus de legibus）。这一部分并不从自然法开始，而是从一个更基本的问题开始：法律是什么。第 90 题只有四问——法律是否属于理性、法律是否以共同善为目的、立法是否属于全体民众或照管全体者、颁布是否为法律所必需——四问合起来给出一个定义。这一部分的写法值得先说明：阿奎那不注释文本，不作历史叙述，而是把罗马法学家、教会法学家与亚里士多德的材料收进「质疑—反之—答覆—回应」的经院格式，逐项排除错误答案后再给出自己的规定。**格式本身即有分析力**——定义中的每一项要件，都对应着一个被排除的对手。
+
+**第一问的对立面是意志论。** 质疑一方引罗马法学家之说为据：「君主所喜好的即有法律的效力」（"quod placuit principi, legis habet vigorem"），由此主张「法律不属于理性，而更多属于意志」（"lex non pertinet ad rationem, sed magis ad voluntatem"）。阿奎那的「反之」只有三句：「颁布与禁止属于法律，而下命令属于理性，故法律是理性的东西」（"Sed contra est quod ad legem pertinet praecipere et prohibere. Sed imperare est rationis, ut supra habitum est. Ergo lex est aliquid rationis."）。答覆从词源入手：「法律是行为的规则与尺度，人由此被引向行动，或被从行动中拉回；法律（lex）得名于约束（ligando），因为它使人负有义务」（"lex quaedam regula est et mensura actuum, secundum quam inducitur aliquis ad agendum, vel ab agendo retrahitur, dicitur enim lex a ligando, quia obligat ad agendum."）。规则与尺度的承担者是理性，「因为理性的职分正是安排趋向目的」（"rationis enim est ordinare ad finem"）。**这一问的结论——法律是理性的东西（lex est aliquid rationis）——是全篇的枢纽**：它把此后一切问题都锁定在理性主义的框架内，也使「法律是主权者的命令」一类主张在阿奎那的体系中从一开始就不成立。
+
+**第二、三问把「理性」限定为公共的、朝向共同善的理性。** 第 2 问的结论是「一切法律都以共同善为目的」（"omnis lex ad bonum commune ordinatur"）：实践理性的第一原理是最终目的，人的最终目的是幸福，而单个的人又是完备共同体的一部分，故法律本然地指向共同体的幸福。第 3 问处理立法者：能订立法律者，「或是全体民众，或是照管全体民众的公共人物」（"condere legem vel pertinet ad totam multitudinem, vel pertinet ad personam publicam quae totius multitudinis curam habet"）。其回应中有一句对后世法学影响极深的话：私人只能劝告，而劝告不被接受时并无强制力；「这种强制力属于民众或公共人物，因为惩罚属于他们的职权……所以只有他们才能制定法律」（"Hanc autem virtutem coactivam habet multitudo vel persona publica, ad quam pertinet poenas infligere, ut infra dicetur. Et ideo solius eius est leges facere."）。**强制力由此进入法律的定义域，但它的位置是衍生的**：强制之所以必要，是因为法律要有效地引人向善；它服务于这一目的，而不构成法律的本质。这一先后次序此后一直是争论焦点——把强制从手段提升为判准的思路（第四单元）与始终把它留在手段位置的思路（第三单元），分道正从这里开始。
+
+**第四问把颁布（promulgatio）列为构成要件。** 推理是：法律是加于人的规则，若未颁布给应当遵守它的人，就不能对该人产生约束，故「颁布是法律获得其效力的必要条件」（"Unde promulgatio necessaria est ad hoc quod lex habeat suam virtutem"）。四问至此收口：「法律不外是对于共同善的理性规定，由照管共同体的人所颁布」（"nihil est aliud quam quaedam rationis ordinatio ad bonum commune, ab eo qui curam communitatis habet, promulgata"）。
+
+**把这一定义拆开，可以看到它排除什么。** 「理性的规定」排除单纯的意志行为与暴力；「朝向共同善」排除为私利或派系利益的命令；「由照管共同体的人」排除自我授权的立法者；「颁布」排除秘密的规则。四要件缺一，阿奎那便不称之为法律，而只称之为「类似法律的东西」（aliquid legis）。也正因为它形式上只回答「法律是什么」，不直接回答「法律应当如何」，后来的实证主义法学家可以接受其中大部分；分歧集中在「理性的规定」与「朝向共同善」两处，而这两处恰恰是负担最重的两处。
+
 ### 2. 第 91 题：四种法的层级
 
+第 91 题题为「论法律的多样性」（"Deinde considerandum est de diversitate legum"），下设六问：是否有永恒法、是否有自然法、是否有人法、是否有神法、法律是一种还是多种、是否有「罪之法」（lex fomit）。前四问给出四类法，后两问处理关系与一种退化情形。**这四类不是并列的四种法律**，而是同一秩序在不同承担者那里的不同存在方式；若读成一份清单，就会漏掉它们之间的派生关系，也就无法理解自然法在其中的位置。
+
+**永恒法是神的治理理念。** 第 1 问的答覆先给出一条普遍命题：「法律不外是治理某完备共同体的君主那里的实践理性之命令」（"nihil est aliud lex quam quoddam dictamen practicae rationis in principe qui gubernat aliquam communitatem perfectam"）；由此推及宇宙：「万物之治理理念存在于神之中、如存在于宇宙之君那里，便具有法律的性质」（"ipsa ratio gubernationis rerum in Deo sicut in principe universitatis existens, legis habet rationem"）。称之为永恒，是因为神的理念不随时而发，而有一个永恒的构想。**永恒法因此不是一部写就的法典，而是神对万物的实践理性。**
+
+**自然法是理性造物对永恒法的分有。** 这是四类法中技术上最关键的一步。答覆先区分法律存在于某物之中的两种方式：作为规定者与度量者，或作为被规定者与被度量者；凡属神的天命之下者，都以某种方式分有永恒法。接着指出理性造物的特殊位置：「理性造物以某种更优越的方式服从于神的天命，因为它自己也分有天命，为自己也为他人预作安排」（"rationalis creatura excellentiori quodam modo divinae providentiae subiacet, inquantum et ipsa fit providentiae particeps, sibi ipsi et aliis providens"）。正因如此，在它之中永恒理性也被分有了：「永恒法在理性造物之中的这种分有，就称为自然法」（"Et talis participatio legis aeternae in rationali creatura lex naturalis dicitur"）。答覆收尾给出标准表述：「自然法不外是永恒法在理性造物中的分有」（"lex naturalis nihil aliud est quam participatio legis aeternae in rationali creatura"）。**分有（participatio）一词承担着全部重量**：自然法不是与永恒法并列的独立规范体系，而是同一个永恒法在人这里的存在方式。故第 2 问的一条回应说：若自然法是与永恒法不同的另一个东西，某些质疑才成立，「然而它不过是永恒法的某种分有」（"Non autem est nisi quaedam participatio eius"）。也正因法律是理性的东西（第 90 题第 1 问），在非理性造物中永恒法并非以理性的方式被分有，故「不能被称为法律，除非是依某种相似」（"non potest dici lex nisi per similitudinem"）。
+
+**人法是从自然法推出的个别安排。** 第 3 问把实践理性与理论理性并置：理论理性从自明的原理推出各门科学的结论，实践理性也须从自然法的箴规——作为「共同的、不可证明的原理」——推进到「更个别的规定」，这些依人的理性所发明的个别规定「即被称为人法」（"istae particulares dispositiones adinventae secundum rationem humanam, dicuntur leges humanae"）。阿奎那在此引西塞罗《修辞学》为佐证，说法律的起源出于自然。这一句是第 95 题（第九节）的直接前件：人法并非由自然法整体演绎而出，而是从原理推进到个别安排；推进的方式有几种，正是第 95 题要分辨的问题。
+
+**神法是为补足前两者而另加的。** 第 4 问给出四条理由：人依法律被引向最终目的，而人的最终目的是超出自然能力的至福，故需神法指引；人的判断在偶然个别之事上常不确定，故需一部不会错误的法；人法只能就外显行为立法，无法规范内在的动机；人法也不能惩罚或禁止一切恶行（此处引奥古斯丁《论自由意志》第一卷）。四条理由合起来说明：神法不是自然法的替代，而是对自然法与人法之不足的补足。**四类法由此构成一个层级而非并列**：永恒法是整体，自然法与人法是它在理性造物及其历史秩序中的分有与派生，神法是针对前两者之不足的追加指引。四类之中，自然法处在枢纽位置——它既是永恒法变得对人可及的那一点，也是人法得以从中派生的那一点。
+
 ### 3. 第 93 题：永恒法与神的理性
+
+第 93 题专论永恒法，共六问。第 91 题只把永恒法作为四类法之一引入，第 93 题则要说明它凭什么充当衡量一切法律的标准。
+
+**定义在答覆中给出。** 答覆先立一比：「正如任何工匠心中先有依技艺所造之物的理式，任何治理者心中也必先有受其治理者所当行之事的秩序理式」（"sicut in quolibet artifice praeexistit ratio eorum quae constituuntur per artem, ita etiam in quolibet gubernante oportet quod praeexistat ratio ordinis eorum quae agenda sunt"）。神的智慧就创造而言是技艺、范型或理念，就推动万物趋向应有目的而言才取得法律的性质，故「永恒法不外是神的智慧之理念，就其指导一切行为与运动而言」（"lex aeterna nihil aliud est quam ratio divinae sapientiae, secundum quod est directiva omnium actuum et motionum"）。这里须注意：永恒法不是被颁布的某物，而是神意作为治理的那一面；「永恒」一词说的是神的理念不随时而发。
+
+**第 3 问是这一节的要害：一切法律是否都由永恒法派生。** 答覆的推理是层级式的：「在一切有序的动力之中，第二动力的能力必来自第一动力的能力，因为第二动力若非受第一动力推动便不推动」；随即以政治体作类比——「城邦中当作之事的规定，由国王经下达于下级官吏的命令而派生」（"ratio eorum quae sunt agenda in civitate, derivatur a rege per praeceptum in inferiores administratores"）。由此得出结论：「一切法律，就其分有正确理性而言，皆派生自永恒法」（"omnes leges, inquantum participant de ratione recta, intantum derivantur a lege aeterna"）。他立即引奥古斯丁《论自由意志》第一卷作结：「在世俗法中，凡不是人们从永恒法为自己引出的，就没有任何公正与合法之处」（"in temporali lege nihil est iustum ac legitimum, quod non ex lege aeterna homines sibi derivaverunt"）。**这一节也是「恶法非法」的技术起点**：派生不是无条件的，它随分有的程度而定；一句在此处作为限定出现的从句——「就其分有正确理性而言」——将在第 96 题第 4 问中成为判决性的话语（第九节）。
+
+**第 6 问处理永恒法的覆盖面。** 一切人事都服从永恒法，但服从有两种方式：「一种是以认识的方式分有永恒法，另一种是以行动与承受的方式、即以推动原理的方式分有」（"uno modo, inquantum participatur lex aeterna per modum cognitionis; alio modo, per modum actionis et passionis"）。理性造物同时以两种方式服从，但「在恶人那里，两种方式都是不完善的，并且某种意义上是败坏的：自然趋向德性的倾向被恶习败坏，对善的自然认识也被情欲遮蔽」（"Uterque tamen modus imperfectus quidem est, et quodammodo corruptus, in malis"）。这一补充很重要：自然法的可知性并非不可失败的事实，而是会被败坏的能力——第 94 题第 6 问（第八节）正建立在此处。
+
+**为什么这一节对政治思想重要。** 若一切法律之所以为法律，取决于它分有正确理性，则立法者便不是法律效力的来源，而是这一秩序中的下级承担者；他受约束的理由不是某种更高的世俗权力，而是法之为法的条件本身。中世纪的宪政主义论说，以及后世「法高于主权者」的种种表述，都从这一结构取得资源。但须同时看到维系这一结构的条件：使它成立的，是神作为颁布者与治理者。一旦这一前提在第二单元第 4 章所述的世俗化过程中被移除，「法高于统治者」的论证就必须另找根据——自然法不再有颁布者，其约束力究竟落在何处，正是近代自然法理论最深的困难。
+
+> **思考：** 第 90 题第 4 问把「颁布」列为法律的构成要件，这一要件在当代至少面对两类对象。一类是所谓秘密法：未公开的内部指示、不予公布的行政规则、以保密为由不能查阅的命令。另一类是算法化的规则：决定评分、放贷、量刑建议的模型，其权重与阈值在商业或技术理由下不可检索，甚至对运营者本人也不完全可解释。请用本节的概念追问两点。**其一，阿奎那自己把这一要件放宽了。** 第 4 问的一条回应说：未被颁布于其前的人仍然受约束，「因为法律已通过他人进入他们的认知，或可以进入」（"inquantum in eorum notitiam devenit per alios, vel devenire potest, promulgatione facta"）——要件因此不是「实际知悉」而是「可知悉」。若照此读法，一项在原理上可查、在实践上无从查证的算法规则，是否已经满足颁布要件；而当「可知悉」只剩理论上的可能性时，这个要件还剩下多少内容？**其二，未公布的规则是否还属于「理性的规定」？** 第 90 题第 1 问要求法律是理性的东西，而理性的规定须能被陈述为理由。一个无法被陈述为理由、只能被描述为输入与输出之间稳定关联的东西，究竟是法律，还是一种因果规律？如果它事实上在决定人们的行为与待遇，将它排除在「法律」之外，能带来什么保护，又会失去什么？
 
 ## 八、阿奎那（中）：自然法的诸箴规
 
