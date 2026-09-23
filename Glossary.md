@@ -63,6 +63,26 @@
 | 功利与民主 | Utility and Democracy |
 | 法律理论中的定义与规则 | Definition and Rule in Legal Theory |
 
+| 战争与和平法 | The Rights of War and Peace |
+| 海洋自由论 | The Freedom of the Seas (Mare Liberum) |
+| 论捕获法 | De Iure Praedae |
+| 利维坦 | Leviathan |
+| 论公民 | On the Citizen (De Cive) |
+| 政府论两篇 | Two Treatises of Government |
+| 父权制 | Patriarcha |
+| 社会契约论 | On the Social Contract |
+| 论人类不平等的起源与基础 | A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind |
+| 神学政治论 | Theologico-Political Treatise |
+| 自然法与万民法 | Of the Law of Nature and Nations |
+| 人和公民的自然法义务 | On the Duty of Man and Citizen |
+| 自然权利理论诸起源 | Natural Rights Theories: Their Origin and Development |
+| 自然权利的观念 | The Idea of Natural Rights |
+| 自然权利与历史 | Natural Right and History |
+| 占有性个人主义的政治理论 | The Political Theory of Possessive Individualism |
+| 政治哲学史讲义 | Lectures on the History of Political Philosophy |
+| 近代法律思想的形成 | La formation de la pensee juridique moderne |
+| 无政府、国家与乌托邦 | Anarchy, State, and Utopia |
+
 ## 人名
 
 | 中文 | 英文 |
@@ -115,6 +135,25 @@
 | 斯科菲尔德 | Philip Schofield |
 | 夏皮罗 | Scott J. Shapiro |
 | 休谟 | David Hume |
+
+| 格劳秀斯 | Hugo Grotius |
+| 霍布斯 | Thomas Hobbes |
+| 洛克 | John Locke |
+| 卢梭 | Jean-Jacques Rousseau |
+| 斯宾诺莎 | Baruch de Spinoza |
+| 普芬道夫 | Samuel Pufendorf |
+| 菲尔默 | Robert Filmer |
+| 苏亚雷斯 | Francisco Suarez |
+| 塞尔登 | John Selden |
+| 格拉提安 | Gratian (Gratianus) |
+| 奥卡姆的威廉 | William of Ockham |
+| 热尔松 | Jean Gerson |
+| 维多利亚 | Francisco de Vitoria |
+| 塔克 | Richard Tuck |
+| 蒂尔尼 | Brian Tierney |
+| 维莱 | Michel Villey |
+| 施特劳斯 | Leo Strauss |
+| 麦克弗森 | C. B. Macpherson |
 
 ## 术语
 
@@ -218,6 +257,31 @@
 | 技艺理性 | artificial reason |
 | 法律的个体化 | individuation |
 | 历史法学 | historical jurisprudence |
+
+| 自然法 | natural law (lex naturalis) |
+| 自然权利 | natural right(s) (ius naturale) |
+| 自然状态 | state of nature |
+| 战争状态 | state of war |
+| 市民社会 | civil society (political society) |
+| 社会契约 | social contract |
+| 结合契约 | pact of union (pactum unionis) |
+| 统治契约 | pact of subjection (pactum subjectionis) |
+| 总意志 | general will |
+| 全体意志 | will of all |
+| 主权 | sovereignty |
+| 世俗化 | secularisation |
+| 万国法 | law of nations (ius gentium) |
+| 社会性 | sociality (appetitus societatis) |
+| 授权 | authorisation |
+| 信托 | trust |
+| 执行自然法的权力 | executive power of the law of nature |
+| 自然目的 | natural end (telos) |
+| 正当理性的命令 | dictatum rectae rationis |
+| 正义战争理论 | just war theory |
+| 占有性个人主义 | possessive individualism |
+| 原初状态 | the original position |
+| 无知之幕 | the veil of ignorance |
+| 天赋人权 | natural rights (early Chinese rendering) |
 
 ---
 
