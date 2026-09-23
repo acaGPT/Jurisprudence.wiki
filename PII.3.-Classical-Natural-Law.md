@@ -316,12 +316,71 @@
 
 ## 参考文献
 
+**百科条目（开放获取）**
+- [Aquinas' Moral, Political, and Legal Philosophy (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/aquinas-moral-political/)
+- [Thomas Aquinas (SEP)](https://plato.stanford.edu/entries/aquinas/)
+- [Cicero (SEP)](https://plato.stanford.edu/entries/cicero/)
+- [Augustine (SEP)](https://plato.stanford.edu/entries/augustine/)
+- [John Duns Scotus (SEP)](https://plato.stanford.edu/entries/duns-scotus/)
+- [Francisco Suárez (SEP)](https://plato.stanford.edu/entries/suarez/)
+- [Natural Law (Internet Encyclopedia of Philosophy)](https://iep.utm.edu/natlaw/)
+
+**原著与选段**
+- Aquinas, T. (c. 1265–1274) ***《神学大全》第二集第一部第 90–97 题「论法律」（[Summa Theologiae, I–II, qq. 90–97](https://www.newadvent.org/summa/2090.htm)）***：拉丁原文据 Corpus Thomisticum（[q. 90–92](https://www.corpusthomisticum.org/sth2090.html)、[q. 93](https://www.corpusthomisticum.org/sth2093.html)、[q. 94](https://www.corpusthomisticum.org/sth2094.html)、[q. 95–97](https://www.corpusthomisticum.org/sth2095.html)）；英译据 Fathers of the English Dominican Province。[→ New Advent](https://www.newadvent.org/summa/2090.htm)
+- Aquinas, T. (c. 1265–1274) ***《神学大全》第二集第二部第 57 题「论正当」（[Summa Theologiae, II–II, q. 57](https://www.corpusthomisticum.org/sth3057.html)）***：拉丁原文据 Corpus Thomisticum。本页第八节所引 ius naturale 与 ius gentium 之别出此。
+- Aquinas, T. (c. 1271–1272) ***《〈尼各马可伦理学〉评注》（[Commentary on Aristotle's Nicomachean Ethics](https://openlibrary.org/works/OL546453W)）***.
+- Aristotle. ***《尼各马可伦理学》第五卷第 7 章***（自然正义与约定正义）：本页仅取该章一处，全文处理见本课程第二单元第 1 章，此处不另列链接。
+- Augustine. (c. 388–395) ***《论自由意志》（[On Free Choice of the Will](https://openlibrary.org/works/OL31491557W)）*** (Latin: *De Libero Arbitrio*), Book I.
+- Augustine. (413–426) ***《上帝之城》（[The City of God](https://www.newadvent.org/fathers/1201.htm)）*** (Latin: *De Civitate Dei*), Books IV, XIV, XIX.
+- Cicero. (54–51 BCE) ***《论共和国》《论法律》（[On the Commonwealth and on the Laws](https://openlibrary.org/books/OL40784494M)）***, ed. J. E. G. Zetzel, Cambridge: Cambridge University Press, 1999.
+- Cicero. (44 BCE) ***《论义务》（[On Duties](https://openlibrary.org/works/OL3100944W)）*** (Latin: *De Officiis*), Book I.
+- Diogenes Laertius. ***《名哲言行录》第七卷（[Lives of Eminent Philosophers, Book VII](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258)）***：斯多亚派自然法定义的原始出处。
+- Duns Scotus, J. ***《全集》（[Opera omnia](https://openlibrary.org/works/OL761458W)）***：本页第十节所据为《牛津讲演录》（*Ordinatio*／*Lectura*）相关段落。
+- Justinian. (533) ***《法学总论》（[The Institutes of Justinian](https://openlibrary.org/works/OL25751359W)）*** (Latin: *Institutiones*), Book I.
+- Marsilius of Padua. (1324) ***《和平的保卫者》（[Defensor Pacis](https://openlibrary.org/works/OL1125770W)）***, Dictio I, cap. 12.
+- Suárez, F. (1612) ***《论法律与作为立法者的神》（[Tractatus de legibus ac Deo legislatore](https://openlibrary.org/works/OL24989981W)）***.
+- Vitoria, F. de. (1532) ***《论印第安人与论战争法》（[De Indis / De iure belli](https://openlibrary.org/works/OL995676W)）*** (Latin: *Relectiones*).
+- Watson, A. (ed.) (1985) ***《学说汇纂》（[The Digest of Justinian](https://openlibrary.org/works/OL16722631W)）***, Philadelphia: University of Pennsylvania Press.
+
+**研究与批评**
+- Anscombe, G. E. M. (1958) 〈现代道德哲学〉（[Modern Moral Philosophy](https://openlibrary.org/works/OL8222894W)），收入 *Ethics, Religion and Politics*（Collected Philosophical Papers, Vol. 3）。
+- Crowe, M. B. (1977) ***《自然法的变迁面貌》（[The Changing Profile of the Natural Law](https://openlibrary.org/works/OL6461909W)）***, The Hague: Nijhoff.
+- D'Entrèves, A. P. (1951) ***《自然法》（[Natural Law](https://openlibrary.org/works/OL31246583W)）***, London: Hutchinson.
+- Foot, P. (2001) ***《自然善》（[Natural Goodness](https://openlibrary.org/works/OL5957471W)）***, Oxford: Clarendon Press.
+- Haakonssen, K. (1996) ***《自然法与道德哲学》（[Natural Law and Moral Philosophy](https://openlibrary.org/works/OL3751015W)）***, Cambridge: Cambridge University Press.
+- Helmholz, R. H. (2015) ***《法院中的自然法》（[Natural Law in Court](https://openlibrary.org/works/OL21098519W)）***, Cambridge, MA: Harvard University Press.
+- Kelly, J. M. (1992) ***《西方法律理论简史》（[A Short History of Western Legal Theory](https://openlibrary.org/works/OL3402963W)）***, Oxford: Clarendon Press.
+- Kelsen, H. (1949) 〈自然法学说在科学法庭之前〉（[The Natural-Law Doctrine Before the Tribunal of Science](https://openlibrary.org/works/OL498040W)），*The Western Political Quarterly* 2(4); 重印于 *What is Justice?*, Berkeley: University of California Press, 1957.
+- Lisska, A. J. (1996) ***《阿奎那的自然法理论》（[Aquinas's Theory of Natural Law: An Analytic Reconstruction](https://openlibrary.org/works/OL2956513W)）***, Oxford: Clarendon Press.
+- Long, A. A. & Sedley, D. N. (1987) ***《希腊化哲学家》（[The Hellenistic Philosophers](https://openlibrary.org/works/OL2959440W)）***, 2 vols., Cambridge: Cambridge University Press.
+- MacIntyre, A. (1981) ***《德性之后》（[After Virtue](https://openlibrary.org/works/OL10446730W)）***, London: Duckworth.
+- McInerny, R. (1982) ***《托马斯伦理学》（[Ethica Thomistica](https://openlibrary.org/works/OL57289W)）***, Washington, DC: Catholic University of America Press.
+- Morrison, W. (1997) ***《法理学：从希腊到后现代》（[Jurisprudence: From the Greeks to Post-modernism](https://openlibrary.org/works/OL2875813W)）***, London: Cavendish.
+- Porter, J. (1999) ***《自然法与神法》（[Natural and Divine Law](https://openlibrary.org/works/OL3482381W)）***, Grand Rapids: Eerdmans.
+- Rommen, H. A. (1947) ***《自然法》（[The Natural Law](https://openlibrary.org/works/OL31719057W)）***, St Louis: Herder.
+- Schofield, M. (1991) ***《斯多亚的城邦观念》（[The Stoic Idea of the City](https://openlibrary.org/works/OL1910774W)）***, Cambridge: Cambridge University Press.
+
+**中文文献**
+- 阿奎那（1963）《阿奎那政治著作选》，马清槐译，北京：商务印书馆（收入「汉译世界学术名著丛书」；据登特列夫选编英文本转译）。
+- 阿奎那（2016）《论法律》，杨天江译，北京：商务印书馆（收入「自然法名著译丛」；《神学大全》第二集第一部第 90–108 题）。
+- 奥古斯丁（2007–2009）《上帝之城：驳异教徒》，吴飞译，上海：上海三联书店。
+- 梁治平《寻求自然秩序中的和谐：中国传统法律文化研究》，上海：上海人民出版社，1991；修订版，北京：中国政法大学出版社，1997（另有商务印书馆 2013 年重排版）。
+- 刘素民（2007）《托马斯·阿奎那自然法思想研究》，北京：人民出版社（收入「经院哲学与宗教文化研究丛书」）。
+- 西塞罗《论共和国 论法律》，王焕生译，北京：中国政法大学出版社，1997（后由上海人民出版社 2006 年分册重印）。
+- 西塞罗《论义务》，王焕生译，北京：中国政法大学出版社，1999。
+
 ---
 
-> 链接核验说明：待补。
+> 链接核验说明：Open Library、Corpus Thomisticum、New Advent、Perseus、SEP 与 IEP 链接均经 HTTP 200 实测（2026 年 9 月 23 日）。
 
 ---
 
 ## 版权协议（Licence）
 
-待补。
+本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+
+© 2026 iLINGBIN. 保留本作品的署名权。
+
+This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+
+© 2026 iLINGBIN. Moral rights of attribution reserved.
