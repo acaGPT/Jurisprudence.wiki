@@ -111,7 +111,7 @@
 | 直接评价 | direct evaluation |
 | 间接评价 | indirect evaluation |
 | 扶手椅 | armchair |
-| 自然归化的法理学 | naturalized jurisprudence |
+| 自然化法理学 | naturalized jurisprudence |
 | 规划法学 | the planning theory of law |
 | 共享规划活动 | shared planning activity |
 | 类规划规范 | plan-like norms |
@@ -133,7 +133,7 @@
 | 法律社会学 | sociology of law |
 | 调停人 | mediator |
 | 递归性议题 | recurrent issues |
-| 切中世界的真实构造 | carve nature at its joints |
+| 依乎天理、因其自然 | carve nature at its joints |
 | 法律与计算 | law and computation |
 | 大语言模型 | large language models |
 | 智能合约 | smart contracts |
