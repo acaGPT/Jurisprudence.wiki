@@ -294,12 +294,66 @@
 
 ## 参考文献
 
+**百科条目（开放获取）**
+- [The Natural Law Tradition in Ethics (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/natural-law-ethics/)
+- [Natural Law Theories (SEP)](https://plato.stanford.edu/entries/natural-law-theories/)
+- [Practical Reason (SEP)](https://plato.stanford.edu/entries/practical-reason/)
+- [Legal Positivism (SEP)](https://plato.stanford.edu/entries/legal-positivism/)
+- [The Nature of Law (SEP)](https://plato.stanford.edu/entries/lawphil-nature/)
+- [Natural Law (Internet Encyclopedia of Philosophy)](https://iep.utm.edu/natlaw/)
+
+**原著与选段**
+- Finnis, J. (2011) ***《自然法与自然权利》（[Natural Law and Natural Rights](https://openlibrary.org/works/OL15961985W)）***, 2nd edn, Oxford: Oxford University Press. [→ archive.org（开放全文）](https://archive.org/details/natural-law-and-natural-rights-john-finnis)
+- Finnis, J. (1983) *Fundamentals of Ethics*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL2752915W)
+- Finnis, J. (1991) *Moral Absolutes: Tradition, Revision, and Truth*, Washington, DC: Catholic University of America Press. [→ Open Library](https://openlibrary.org/works/OL2752911W)
+- Finnis, J. (1998) *Aquinas: Moral, Political, and Legal Theory*, Oxford: Oxford University Press.（Open Library 未收录，仅列引注）
+- Grisez, G. (1965) 'The First Principle of Practical Reason: A Commentary on the Summa Theologiae, 1-2, Question 94, Article 2', *Natural Law Forum* 10, 168-201.
+- Grisez, G. (1983) *The Way of the Lord Jesus*, vol. 1: *Christian Moral Principles*, Chicago: Franciscan Herald Press. [→ Open Library](https://openlibrary.org/works/OL4482965W)
+- Grisez, G., Boyle, J., and Finnis, J. (1987) 'Practical Principles, Moral Truth, and Ultimate Ends', *American Journal of Jurisprudence* 32, 99-151. [→ DOI](https://doi.org/10.1093/ajj/32.1.99)
+- Maritain, J. (1943) *The Rights of Man and Natural Law*, trans. D. C. Anson, New York: Charles Scribner's Sons. [→ Open Library](https://openlibrary.org/works/OL31500767W)
+- Maritain, J. (1951) *Man and the State*, Chicago: University of Chicago Press. [→ Open Library](https://openlibrary.org/works/OL1192148W)
+- Finnis, J. (1996) 'The Truth in Legal Positivism', in R. P. George (ed.), *The Autonomy of Law: Essays on Legal Positivism*, Oxford: Clarendon Press, 195-214.
+
+**研究与批评**
+- Coleman, J. L. (1982) 'Negative and Positive Positivism', *Journal of Legal Studies* 11(1), 139-164. [→ DOI](https://doi.org/10.1086/467696)
+- Coleman, J. L. (2001) *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL4114256W)
+- Finnis, J. (1989) 'Law as Co-ordination', *Ratio Juris* 2(1), 87-97. [→ DOI](https://doi.org/10.1111/j.1467-9337.1989.tb00029.x)
+- Finnis, J. (1994) 'Law, Morality, and "Sexual Orientation"', *Notre Dame Law Review* 69(5), 1049-1076.
+- Finnis, J. and Grisez, G. (1981) 'The Basic Principles of Natural Law: A Reply to Ralph McInerny', *American Journal of Jurisprudence* 26, 21-31. [→ DOI](https://doi.org/10.1093/ajj/26.1.21)
+- George, R. P. (ed.) (1992) *Natural Law Theory: Contemporary Essays*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1929012W)
+- George, R. P. (ed.) (1996) *The Autonomy of Law: Essays on Legal Positivism*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1929007W)
+- George, R. P. (1999) *In Defense of Natural Law*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1929010W)
+- Hittinger, R. (1987) *A Critique of the New Natural Law Theory*, Notre Dame: University of Notre Dame Press. [→ Open Library](https://openlibrary.org/works/OL4987050W)
+- McInerny, R. (1980) 'The Principles of Natural Law', *American Journal of Jurisprudence* 25, 1-15. [→ DOI](https://doi.org/10.1093/ajj/25.1.1)
+- McInerny, R. (1982) *Ethica Thomistica: The Moral Philosophy of Thomas Aquinas*, Washington, DC: Catholic University of America Press. [→ Open Library](https://openlibrary.org/works/OL57289W)
+- Moore, M. S. (1992) 'Law as a Functional Kind', in R. P. George (ed.), *Natural Law Theory: Contemporary Essays*, Oxford: Clarendon Press, 188-242.
+- Murphy, M. C. (2001) *Natural Law and Practical Rationality*, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL5824469W)
+- Murphy, M. C. (2006) *Natural Law in Jurisprudence and Politics*, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL5824468W)
+- Pinckaers, S. (1995) *The Sources of Christian Ethics*, trans. M. T. Noble, Washington, DC: Catholic University of America Press（法文原著 *Les Sources de la morale chrétienne*, 1985）. [→ Open Library](https://openlibrary.org/works/OL8385630W)
+- Porter, J. (2005) *Nature as Reason: A Thomistic Theory of the Natural Law*, Grand Rapids: Eerdmans. [→ Open Library](https://openlibrary.org/works/OL3482382W)
+- Raz, J. (1985) 'Authority, Law and Morality', *The Monist* 68(3), 295-324. [→ DOI](https://doi.org/10.5840/monist198568335)
+- Simmonds, N. E. (2005) 'Law as a Moral Idea', *University of Toronto Law Journal* 55, 61-92.
+- Simmonds, N. E. (2007) *Law as a Moral Idea*, Oxford: Oxford University Press.
+- Soper, P. (1992) 'Some Natural Confusions about Natural Law', *Michigan Law Review* 90(7), 2393-2423. [→ DOI](https://doi.org/10.2307/1289576)
+
+**中文文献**
+- 菲尼斯（2005）《自然法与自然权利》，董娇娇、杨奕、梁晓晖译，北京：中国政法大学出版社「美国法律文库」（据 1980 年第一版译出）。
+- 菲尼斯（2025）《自然法与自然权利》，田夫译，北京：商务印书馆（据 2011 年第二版译出，含第二版后记）。
+- 马里旦（1964）《人和国家》，霍宗彦译，北京：商务印书馆（内部发行）。
+- 麦金太尔（1995）《德性之后》，龚群、戴扬毅等译，北京：中国社会科学出版社（另有宋继杰译本《追寻美德》，南京：译林出版社，2003）。
+
 ---
 
-> 链接核验说明：待补。
+> 链接核验说明：Open Library、archive.org、SEP、IEP 与 DOI 链接均经 HTTP 200 实测（2026 年 9 月 23 日）。
 
 ---
 
 ## 版权协议（Licence）
 
-待补。
+本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+
+© 2026 iLINGBIN. 保留本作品的署名权。
+
+This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+
+© 2026 iLINGBIN. Moral rights of attribution reserved.
