@@ -22,7 +22,7 @@
 
 **2. 命令、制裁与主权（command / sanction / sovereign）。** 命令说的三个部件：命令是有权者表达的要求他人行为或不行为的意愿；制裁是违抗时将要遭受的恶害（evil）；主权则是被普遍服从且自身不服从他人的那个人或那个团体。三个概念互为支撑：无制裁不成命令，无主权者则命令无所附着。这套装置由边沁发明雏形（第四至六节），奥斯丁给出教科书式的标准表述（第七、八节），霍布斯是先驱（第三节）。适用范围：刑法是它最合身的样本，授予权力的规则（订立合同、遗嘱、婚姻的规则）是它最难合身的部分——后一个缺口后来被哈特击穿（本课程第 15、19 讲）。
 
-**3. 功利原理与最大幸福原理（the principle of utility / the greatest happiness principle）。** 功利原理主张：任何行为与制度的对错，唯以其增进或减损相关者幸福总量的倾向来衡量。这一原理的意大利文表述「最大多数人的最大幸福」见于贝卡里亚 1764 年的 ***《论犯罪与刑罚》（[On Crimes and Punishments](https://openlibrary.org/works/OL8323299W)）***，边沁自称从普利斯特里（Joseph Priestley）1768 年的小册子中拾得这个公式，并把它锻造成立法科学的公理（第五节）。佩利 1785 年的 ***《道德与政治哲学原理》（[The Principles of Moral and Political Philosophy](https://openlibrary.org/works/OL38724107W)）*** 则代表其神学变体：服从上帝命令即增进幸福。适用范围：在古典实证主义内部，功利原理是评价法律的标准，而非法律的定义——「法律是什么」由命令说回答，「法律好不好」由功利原理回答，二者分工正是分离命题的骨架。
+**3. 功利原理与最大幸福原理（the principle of utility / the greatest happiness principle）。** 功利原理主张：任何行为与制度的对错，唯以其增进或减损相关者幸福总量的倾向来衡量。这一原理的传播史有一段常被弄错的细节：「最大多数人的最大幸福」这一英语公式最早见于贝卡里亚 1764 年 ***《论犯罪与刑罚》（[On Crimes and Punishments](https://openlibrary.org/works/OL8323299W)）*** 的英译本，其意大利原文「la massima felicità divisa nel maggior numero」直译应为「最大多数人所共享的最大幸福」；边沁晚年把这一公式的出处归于普利斯特里（Joseph Priestley）1768 年的小册子，而学界通行的判断是他在贝卡里亚的英译本中先遇见了它。无论出处如何，是边沁把它锻造成了立法科学的公理（第五节）。佩利 1785 年的 ***《道德与政治哲学原理》（[The Principles of Moral and Political Philosophy](https://openlibrary.org/works/OL38724107W)）*** 则代表其神学变体：服从上帝命令即增进幸福。适用范围：在古典实证主义内部，功利原理是评价法律的标准，而非法律的定义——「法律是什么」由命令说回答，「法律好不好」由功利原理回答，二者分工正是分离命题的骨架。
 
 **4. 分离命题（the separability thesis）。** 法律的存在与法律的道德优点是两个独立的问题。古典表述即奥斯丁的名言（见第一节）；二十世纪的重述由哈特（H. L. A. Hart）在 1958 年〈实证主义与法律和道德的分离〉中给出（该文收于其 ***《法理学与哲学论文集》（[Essays in Jurisprudence and Philosophy](https://openlibrary.org/works/OL1420741W)）***，本课程第 15 讲列入）。注意分离命题有两层常被混淆的含义：概念上可分离（弱版，边沁与奥斯丁所持），与法律效力绝无道德判准（强版，即拉兹的排他性实证主义，本课程第 20 讲）。差异的实质是：弱版允许「事实上法律常受道德影响」，只否认必然联系；强版连偶然纳入都不允许。适用范围：分离命题是全部实证主义家族的入场券，也是与自然法论战的第一战线（本课程第三部分）。
 
@@ -42,9 +42,9 @@
 
 ## 四、边沁（上）：《政府片论》（1776）
 
-1776 年，二十八岁的边沁匿名出版 ***《政府片论》（[A Fragment on Government](https://openlibrary.org/works/OL738259W)）***——这个谦逊的书名掩盖了一场伏击：他选取布莱克斯通《英国法释义》导论中关于社会契约的寥寥数段，逐句加注清算，写成了比所评原文长出数倍的专著。现代标准本为伯恩斯（J. H. Burns）与哈特所编、1977 年收入 ***《边沁著作集》（The Collected Works of Jeremy Bentham）*** 的校勘本，与更长篇的同时期残稿***《评〈释义〉》（A Comment on the Commentaries）***合刊。边沁攻击的靶心不是布莱克斯通的某个具体观点，而是他的修辞本身：把英国法打扮成完美理性之化身，从而免除一切改革的必要。
+1776 年 4 月，二十八岁的边沁匿名出版 ***《政府片论》（[A Fragment on Government](https://openlibrary.org/works/OL738259W)）***——这个谦逊的书名掩盖了一场伏击：他选取布莱克斯通《英国法释义》导论中关于社会与政府之起源的五六页文字，逐句加注清算，写成了比所评原文长出数倍的专著。现代标准本为伯恩斯（J. H. Burns）与哈特所编、1977 年收入 ***《边沁著作集》（The Collected Works of Jeremy Bentham）*** 的校勘本，与更长篇的同时期残稿***《评〈释义〉》（A Comment on the Commentaries）***合刊。边沁攻击的靶心不是布莱克斯通的某个具体观点，而是他的修辞本身：把英国法打扮成完美理性之化身，从而免除一切改革的必要。
 
-《政府片论》的序言里藏着古典实证主义的方法论宣言——解说者（expositor）与审查者（censor）的区分：解说者的任务是「指明法律是什么」（"to shew what the Law is"），审查者的任务是「指出他认为法律应当是什么」（"to observe what he thinks it ought to be"）。布莱克斯通的罪状正是把两种身份混为一谈，用描述的语言偷运赞美的结论。正文的核心学说则是以服从习惯（habit of obedience）取代社会契约：当一群人习惯于向某个共同的上位者服从，这个群体便处于政治社会之中——服从的理由不是祖先的许诺（许诺之说纯属虚构），而是功利计算：不服从的害处大于服从的害处。主权者由此获得定义：被普遍服从而自身不受法律限制者。
+《政府片论》的序言里藏着古典实证主义的方法论宣言——解说者（expositor）与审查者（censor）的区分。任何就法律发言的人，「都可谓采取了两种身份之一」：解说者「属于向我们说明，据他所设想的，法律是什么」（"to explain to us what, as he supposes, the Law is"），审查者「属于向我们指出，他认为法律应当是什么」（"to observe to us what he thinks it ought to be"）；前者处理事实，后者讨论理由。布莱克斯通的罪状正是把两种身份混为一谈，用描述的语言偷运赞美的结论。正文的核心学说则是以服从习惯（habit of obedience）取代社会契约：当一群人习惯于向某个共同的上位者服从，这个群体便处于政治社会之中——服从的理由不是祖先的许诺（许诺之说纯属虚构），而是功利计算：不服从的害处大于服从的害处。主权者由此获得定义：被普遍服从而自身不受法律限制者。
 
 这部小册子确立了此后六十年英国法理学的议程，也暴露了纲领的代价。边沁正确地拆穿了契约论的虚构性，却留下了两个难题：服从习惯如何产生与断裂（革命时刻服从谁）？「不受法律限制的主权者」如何与正在成形的宪政实践相容？奥斯丁将在更精细的技术框架里继承这两个难题（第八节），而二十世纪的批评者会指出，服从习惯本身无法解释权威——奴隶也习惯于服从（第九节）。
 
@@ -54,7 +54,7 @@
 
 1789 年——法国大革命之年——边沁出版了 ***《道德与立法原理导论》（[An Introduction to the Principles of Morals and Legislation](https://openlibrary.org/works/OL738290W)）***（本讲用伯恩斯与哈特 1970 年《著作集》校勘本）。书名即纲领：道德与立法受同一套原理支配。第 1 章的开篇是英语政治哲学中最著名的句子之一：「自然把人类置于两位主权主人的统治之下，这就是痛苦与快乐」（"Nature has placed mankind under the governance of two sovereign masters, pain and pleasure."）。注意这里的修辞倒置：边沁借用了主权学说的词汇来描述人性本身——苦乐才是最终的主权者，人为的法律主权者只是它们不完美的代理。功利原理由此登场：凡是依据增减当事人幸福之倾向来赞成或非难任何行为的原理，即为功利原理；与之对立的禁欲主义原理（asceticism）与同情与反感原理（sympathy and antipathy）被逐一驳回。
 
-第 17 章「论刑法部门之界限」表面上是刑法学，实际藏着边沁的法律定义：法律是「主权者就特定情形下特定之人所应遵守的行为，而宣示其意志的一组符号的集合」（"an assemblage of signs declarative of a volition conceived or adopted by the sovereign in a state"）。这个定义的全部要素——意志、宣示、主权者、符号——都将在《论一般法律》中被展开为一部完整的法律逻辑学（第六节）。而本章更直接的议题是刑罚的功利界限：有四类情形不应施加刑罚（无益的、无效的、得不偿失的、无必要的，cases unmeet for punishment）——惩罚本身是恶，只有在能排除更大的恶时才被允许。这是功利主义刑法学的出生证，也是边沁全部立法改革的方法论缩影。
+第 17 章「论刑法部门之界限」表面上是刑法学，实际藏着边沁的法律定义：法律是「主权者就特定情形下特定之人所应遵守的行为，而宣示其意志的一组符号的集合」（"an assemblage of signs declarative of a volition conceived or adopted by the sovereign in a state"）。这个定义的全部要素——意志、宣示、主权者、符号——都将在《论一般法律》中被展开为一部完整的法律逻辑学（第六节）；同一个定义也出现于哈特编《论一般法律》的开篇，因为该书手稿正是本章的续篇，两处文字重叠。而本章更直接的议题是刑罚的功利界限：有四类情形不应施加刑罚（无益的、无效的、得不偿失的、无必要的，cases unmeet for punishment）——惩罚本身是恶，只有在能排除更大的恶时才被允许。这是功利主义刑法学的出生证，也是边沁全部立法改革的方法论缩影。
 
 读这两章时值得注意一个结构事实：《导论》本是边沁设想的刑法典序言，最终却独自成书——立法工程流产了，法理学经典却留了下来。法律定义服务于刑罚改革，概念分析服务于立法科学，这一「工具性的概念分析」是古典实证主义区别于后世纯概念研究的气质所在。
 
@@ -66,17 +66,17 @@
 
 《论一般法律》的核心是一部「法律的逻辑学」。边沁主张：每一项法律都表达主权者意志的一个「方面」（aspect）——命令、禁止、许可或不干预，四者在逻辑上穷尽；自由不过是无法律的领域，因此每一项许可性法律都是对某项命令性法律的限缩，而非独立的规范类型；每一项命令性法律都创设一种「罪」（offence），义务与权利皆由此派生。最具野心的是法律的个体化问题（individuation）：「一部法律」（a law）作为完整规范的最小单位如何界定——这个问题的提出本身就服务于法典编纂：只有当法律可以被穷尽地切分与编号，一部逻辑上完整的法典才可设想。
 
-晚年的边沁把这套逻辑学兑换为政治行动：他的万全法典（Pannomion）方案以 1822 年***《致所有持自由意见之国家的法典编纂建议书》（Codification Proposal, Addressed ... to All Nations Professing Liberal Opinions）***为代表，向欧美各国政府逐一兜售。与之配套的是对自然权利的总清算——收于鲍林（John Bowring）版 ***《边沁全集》（The Works of Jeremy Bentham）*** 第二卷（1843 年）的 ***《无政府主义谬论》（[Anarchical Fallacies](https://archive.org/details/worksofjeremyben0002unse)）*** 针对法国《人权宣言》写下了法学史上最刻薄的名句之一：「自然权利纯粹是胡说；自然的、不可让渡的权利，是修辞上的胡说——踩着高跷的胡说」（"Natural rights is simple nonsense: natural and imprescriptible rights, rhetorical nonsense, — nonsense upon stilts."）。其正面主张同样干脆：权利是法律之子（"Right is ... the child of law"）——在法律出现之前，谈论权利只是谈论「应当有法律」的理由。这条「权利由法律创设」的命题是古典实证主义对自然法传统最决绝的决裂，也为二十世纪的法律权利分析（本课程第 22 讲霍菲尔德）铺平了道路。
+晚年的边沁把这套逻辑学兑换为政治行动：他的万全法典（Pannomion）方案以 1822 年***《致所有持自由意见之国家的法典编纂建议书》（Codification Proposal, Addressed ... to All Nations Professing Liberal Opinions）***为代表，向欧美各国政府逐一兜售。与之配套的是对自然权利的总清算——收于鲍林（John Bowring）版 ***《边沁全集》（The Works of Jeremy Bentham）*** 第二卷（1843 年）的 ***《无政府主义谬论》（[Anarchical Fallacies](https://archive.org/details/worksofjeremyben0002unse)）*** 针对法国《人权宣言》写下了法学史上最刻薄的名句之一：「自然权利纯粹是胡说；自然的、不可让渡的权利，是修辞上的胡说——踩着高跷的胡说」（"Natural rights is simple nonsense: natural and imprescriptible rights, rhetorical nonsense, — nonsense upon stilts."）。其正面主张同样干脆：权利是法律之子（"Right is ... the child of law"）——在法律出现之前，谈论权利只是谈论「应当有法律」的理由。这条「权利由法律创设」的命题是古典实证主义对自然法传统最决绝的决裂，也为二十世纪的法律权利分析（本课程第 35 讲霍菲尔德）铺平了道路。
 
-法典编纂理想的现实后果比边沁生前看到的更多：罗米利（Samuel Romilly）的刑法改革、1832 年议会改革，以及 1860 年生效的《印度刑法典》（由麦考莱（Thomas Babington Macaulay）主持起草）——后者常被视为功利主义法典编纂最成功的实际样本。边沁的改革谱系提示我们：古典实证主义从来不只是书斋学说，它是十九世纪法律现代化的意识形态引擎。
+法典编纂理想的现实后果比边沁生前看到的更多：罗米利（Samuel Romilly）的刑法改革、1832 年议会改革，以及 1860 年通过的《印度刑法典》（由麦考莱（Thomas Babington Macaulay）主持起草，1862 年 1 月 1 日施行）——后者常被视为功利主义法典编纂最成功的实际样本。边沁的改革谱系提示我们：古典实证主义从来不只是书斋学说，它是十九世纪法律现代化的意识形态引擎。
 
 > **思考：** 「权利是法律之子」在 AI 权利讨论中是一记冷静的提醒：追问「AI 是否应当有权利」之前，先问「哪一部实证法创造了这种权利」。边沁会如何看待今天以「AI 的内在价值」为名的论证——恐怕仍是那句「踩着高跷的胡说」？
 
 ## 七、奥斯丁（上）：法理学的划界（第 I 讲）
 
-奥斯丁（John Austin，1790–1859）的学术生涯是一场著名的失败，其身后名声却构成十九世纪英美法理学的正统。1826 年他受命出任新成立的伦敦大学学院法理学教席，赴海德堡研习德国法学后于 1828 年开课；听众逐年流失（早年听众中包括密尔（John Stuart Mill）），1835 年黯然辞职。1832 年，他把课程的开篇部分单独出版，即 ***《法理学的范围》（[The Province of Jurisprudence Determined](https://archive.org/details/dli.ministry.19306)）***——在线可得的版本为 1861 年 Murray 第二版（遗孀莎拉·奥斯丁（Sarah Austin）编校），现代标准编校本为兰布尔（Wilfrid E. Rumble）所编（剑桥大学出版社 1995）；课程全稿身后整理为 ***《法理学讲演录》（[Lectures on Jurisprudence](https://openlibrary.org/works/OL463941W)）*** 出版。生前滞销的《范围》在 1860 年代后成为法学院的标准读物，奥斯丁由此成为「英国分析法学派」的名义创始人。
+奥斯丁（John Austin，1790–1859）的学术生涯是一场著名的失败，其身后名声却构成十九世纪英美法理学的正统。1826 年他受命出任新成立的伦敦大学学院法理学教席，为此赴波恩（Bonn）研习德国法学后于 1828 年开课；听众逐年流失（早年听众中包括密尔（John Stuart Mill）），1835 年黯然辞职。1832 年，他把课程的开篇部分单独出版，即 ***《法理学的范围》（[The Province of Jurisprudence Determined](https://archive.org/details/dli.ministry.19306)）***——在线可得的版本为 1861 年 Murray 第二版（遗孀莎拉·奥斯丁（Sarah Austin）编校），现代标准编校本为兰布尔（Wilfrid E. Rumble）所编（剑桥大学出版社 1995）；课程全稿身后整理为 ***《法理学讲演录》（[Lectures on Jurisprudence](https://openlibrary.org/works/OL463941W)）*** 出版。生前滞销的《范围》在 1860 年代后成为法学院的标准读物，奥斯丁由此成为「英国分析法学派」的名义创始人。
 
-第 I 讲的全部分析从一个分类开始。奥斯丁把「法」（laws）分为四类：神法（divine laws）、实证法（positive law）、实证道德（positive morality）、隐喻或类比意义上的法。只有第二类——由主权者对臣民设定者——才是「严格意义上的法律」（law properly so called）。随之而来的是命令的分析：命令包含三个要素——表达的愿望、违背时施加恶害的权力、以及该愿望的宣示；「每一项法律或规则……都是一个命令」（"Every law or rule ... is a command."）；义务（duty）即承受制裁的或然状态，制裁不必严厉也不必频繁，只需存在。这个定义的排他性锋芒随即显露：习惯法在经法院适用转化为实在规则之前只是实证道德，国际法因缺乏共同主权者同样只是实证道德——两个结论都将在第九节引来批评。
+第 I 讲的全部分析从一个分类开始。奥斯丁把「法」（laws）分为四类：神法（divine laws）、实证法（positive law）、实证道德（positive morality）、隐喻或类比意义上的法。只有第二类——由主权者对臣民设定者——才是「严格意义上的法律」（law properly so called）。随之而来的是命令的分析：命令包含三个要素——表达的愿望、违背时施加恶害的权力、以及该愿望的宣示；「每一项法律或规则（在赋予该词以最宽泛的恰当含义时）都是一个命令」，奥斯丁随即自己收紧一步：严格说来，只有「严格意义上的法律或规则」才是命令的一个子类（"Every law or rule (taken with the largest signification which can be given to the term properly) is a command. Or, rather, laws or rules, properly so called, are a species of commands."）；义务（duty）即承受制裁的或然状态，制裁不必严厉也不必频繁，只需存在。这个定义的排他性锋芒随即显露：习惯法在经法院适用转化为实在规则之前只是实证道德，国际法因缺乏共同主权者同样只是实证道德——两个结论都将在第九节引来批评。
 
 容易被忽略的是：奥斯丁在伦理学上是彻底的功利主义者。神法不可直接探知，其内容只能以功利原理为「索引」（index）来解读；评价实证法的标准同样是功利。于是他的体系是一个双层结构：法律科学问「法律是什么」（命令说），伦理学问「法律应当是什么」（功利主义）——分离命题在这个双层结构中获得其制度形式：两门学科，两种问题，互不越界。
 
@@ -86,7 +86,7 @@
 
 第 VI 讲给出了命令说的完整装配图。独立政治社会（independent political society）的判别标准有二：其成员的大部分习惯于服从一个确定的（determinate）共同上位者，而该上位者不习惯于服从任何其他人间上位者。由此得出实证法的最终定义：「每一项实证法……都由一个主权者个人或主权者团体，设定给该个人或团体在其中居于主权的独立政治社会的一名或若干成员」（"Every positive law ... is set by a sovereign person, or a sovereign body of persons, to a member or members of the independent political society wherein that person or body is sovereign or supreme."）。与边沁相比，奥斯丁的推进在于「确定性」要求：主权者必须是可识别的人或人的团体——这使得主权从形而上学概念变成了可以经验查验的社会事实。
 
-第 V 讲则包含分离命题的古典表述。奥斯丁痛斥将法律与道德混为一谈是「纠缠着法律科学的巨大而主要的谬误」，随即写下那句名言：「法律的存在是一回事，它的优点与缺点是另一回事。它存在与否，是一个问题；它是否符合某个假定的标准，是另一个问题」（"The existence of law is one thing; its merit or demerit is another. Whether it be or be not is one enquiry; whether it be or be not conformable to an assumed standard, is a different enquiry."）。注意这不是道德冷漠的宣言：奥斯丁反复强调，对实证法的道德批评不仅是允许的，而且是必要的——他反对的只是把「恶法」说成「不是法律」所带来的概念混乱与实践风险（这种混乱要么是无政府主义的通行证，要么是奴性服从的遮羞布）。
+第 V 讲则包含分离命题的古典表述。奥斯丁先指出，「是」与「不是」、「应当」与「不应当」被论法律与论道德的作者「常常搅在一起、互相混淆」（"frequently blended and confounded by writers upon law and morality"），随即写下那句名言：「法律的存在是一回事，它的优点与缺点是另一回事。它存在与否，是一个问题；它是否符合某个假定的标准，是另一个问题」（"The existence of law is one thing; its merit or demerit is another. Whether it be or be not is one enquiry; whether it be or be not conformable to an assumed standard, is a different enquiry."；引文据 Rumble 编校本，1861 年莎拉·奥斯丁重印本此处文字略有出入）。注意这不是道德冷漠的宣言：奥斯丁反复强调，对实证法的道德批评不仅是允许的，而且是必要的——他反对的只是把「恶法」说成「不是法律」所带来的概念混乱与实践风险（这种混乱要么是无政府主义的通行证，要么是奴性服从的遮羞布）。
 
 但主权学说埋着三处断裂，第九节的批评者将逐一踩上去。其一，宪政适配困难：英国的议会主权尚可嵌入，美国联邦宪法则没有奥斯丁意义上的确定主权者——他本人被迫把主权归于各州选举人的奇怪集合。其二，宪法的地位尴尬：既然主权者不受法律限制，约束主权者的宪法性规则在奥斯丁框架中只能归入「实证道德」——这个结论连他的同情者都感到刺目。其三，连续性困难：服从习惯解释不了主权者更替时法律效力的延续，先王之法约束今之臣民的难题，留给了哈特用承认之规则（rule of recognition）来重新回答（本课程第 15、19 讲）。
 
@@ -127,7 +127,7 @@
 **英文文献**
 
 - Austin, J. (1832) *The Province of Jurisprudence Determined*, London: John Murray; 2nd edn, ed. S. Austin, 1861; 现代编校本 ed. W. E. Rumble, Cambridge: Cambridge University Press, 1995. [→ archive.org](https://archive.org/details/dli.ministry.19306)
-- Austin, J. (1869) *Lectures on Jurisprudence, or, The Philosophy of Positive Law*, 3rd edn, ed. R. Campbell, London: John Murray. [→ Open Library](https://openlibrary.org/works/OL463941W)
+- Austin, J. (1885) *Lectures on Jurisprudence, or, The Philosophy of Positive Law*, 5th edn, ed. R. Campbell, London: John Murray. [→ Open Library](https://openlibrary.org/works/OL463941W)
 - Beccaria, C. (1995) *On Crimes and Punishments and Other Writings*, ed. R. Bellamy, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL8323299W)
 - Bentham, J. (1776) *A Fragment on Government*; 现代编校本 in *A Comment on the Commentaries and A Fragment on Government*, ed. J. H. Burns and H. L. A. Hart, London: Athlone Press, 1977. [→ Open Library](https://openlibrary.org/works/OL738259W)
 - Bentham, J. (1789) *An Introduction to the Principles of Morals and Legislation*; 现代编校本 ed. J. H. Burns and H. L. A. Hart, London: Athlone Press, 1970. [→ Open Library](https://openlibrary.org/works/OL738290W)
@@ -145,7 +145,7 @@
 - Maine, H. S. (1875) *Lectures on the Early History of Institutions*, London: John Murray. [→ Open Library](https://openlibrary.org/works/OL2026870W)
 - Mill, J. S. (1859) *Dissertations and Discussions*, vol. 1, London: John W. Parker and Son. [→ Open Library](https://openlibrary.org/works/OL1068094W)
 - Moles, R. N. (1987) *Definition and Rule in Legal Theory: A Reassessment of H. L. A. Hart and the Positivist Tradition*, Oxford: Blackwell. [→ Open Library](https://openlibrary.org/works/OL4966232W)
-- Morison, W. L. (1982) *John Austin*, London: Edward Arnold. [→ Open Library](https://openlibrary.org/works/OL4053554W)
+- Morison, W. L. (1982) *John Austin*, London: Edward Arnold; Stanford, CA: Stanford University Press. [→ Open Library](https://openlibrary.org/works/OL4053554W)
 - Paley, W. (1785) *The Principles of Moral and Political Philosophy*, London. [→ Open Library](https://openlibrary.org/works/OL38724107W)
 - Postema, G. J. (1986) *Bentham and the Common Law Tradition*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL5258829W)
 - Rumble, W. E. (1985) *The Thought of John Austin: Jurisprudence, Colonial Reform, and the British Constitution*, London: Athlone Press. [→ Open Library](https://openlibrary.org/works/OL19383131W)
