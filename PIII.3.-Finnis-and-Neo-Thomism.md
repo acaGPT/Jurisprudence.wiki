@@ -142,13 +142,45 @@
 
 ## 六、菲尼斯（下）：从自然法到自然权利
 
+第五节给出的是伦理学：基本善与九项要求如何合成道德标准。第 6 至第 12 章把这一伦理学翻译成法理论，翻译的路径是确定的：共同体与共同善（第 6 章）、正义（第 7 章）、权利（第 8 章）、权威（第 9 章）、法律（第 10 章）、义务（第 11 章）、不义之法（第 12 章）。本节沿此路径展开，但只取与法理论直接相关的四处接口；其中第 8 章是标题「从自然法到自然权利」的出处，也是与本课程第二单元第 4 章、第七单元第 5 章的两处对接点。
+
 ### 1. 共同体、正义与共同善
+
+「完整共同体」的概念在第六节已作法的核心情形的界标（第四节），此处须交代它的来路。菲尼斯在第 6 章逐个考察更小的联合：家庭「是不完整且不充分的」，经济、文化与体育社团各有所专，完整意义上的友谊也不足以构成充裕福祉的全部基础。由此「产生了对一个『完整共同体』、一个全面的联合的可欲性——个人、家庭以及庞大的中间社团网络的种种主动性与活动，将在其中得到协调」（"there emerges the desirability of a 'complete community', an all-round association in which would be co-ordinated the initiatives and activities of individuals, of families, and of the vast network of intermediate associations"）。
+
+共同善的定义是本章的枢纽。菲尼斯在第 6 章第 8 节分三个义项，全书的用法是第三个：「一套条件，它使一个共同体的成员能够为自己达成合理的目标，或者为自己合理地实现那些价值——正是为了那些价值，他们才有理由在共同体中（以积极的和/或消极的方式）彼此协作」（"a set of conditions which enables the members of a community to attain for themselves reasonable objectives, or to realize reasonably for themselves the value(s), for the sake of which they have reason to collaborate with each other (positively and/or negatively) in a community."）。这个定义的两点须读准。其一，共同善**不是**个人善的总和，而是使各人得以追求各自善的条件；其二，它「并不断言、也不蕴含共同体的成员必须全都具有相同的（或同一组）价值或目标」，它只蕴含「必须存在某一套（或某些套）条件」。这两点合起来，使共同善成为连接第五节的「诸人之间不作任意偏好」与后文「权威」「法律」的中介概念。
+
+正义在第 7 章被置于共同善之后。菲尼斯分一般正义与特殊正义（分配正义与交换正义）；重要的是次序——权利不是在正义之前被列出的独立范畴，而是在正义之中被重新安顿。这正是本页标题「从自然法到自然权利」的确切含义，也是与本课程第二单元第 4 章「从自然法到自然权利」的接续关系：菲尼斯把权利重新嵌回正义之中。
 
 ### 2. 权利：对「权利话语」的分析
 
+第 8 章第 2 节先做一次技术工作：用霍菲尔德的分析整理「权利话语」（rights-talk）。菲尼斯交代了霍菲尔德体系的两个基本预设：其一，一切权利断言都可无剩余地化约为四种「霍菲尔德式权利」的某一个或其组合——请求权（claim-right）、自由（liberty）、权力（power）、豁免（immunity）；其二，断言一项霍菲尔德式权利，就是断言一个人、一个行为描述与另一个人之间的三端关系。他随即补上一个限定：这一分析「令人满意地容纳了法律人对『一项权利』及其同源词的广泛用法——尽管不是全部用法」。这一限定常被忽略，它是菲尼斯与霍菲尔德之间的全部距离（本课程第七单元第 5 章）。
+
+第 3 节处理「义务是否先于权利」。菲尼斯的回答是否定的，但方式值得注意。他先承认哈特对「选择/意志论」所作的让步——哈特承认该理论不足以解释人们在评估法律的正义性或合宪性时对权利的用法，此时「权利概念的核心既不是个人的选择，也不是个人的利益，而是基本的或根本的个人需要」；换成菲尼斯的术语，就是「人类繁荣的基本方面」。据此他给出本章的关键表述：「现代的权利用语与语法，是一种多面的工具，用以从受益者的角度，报告与断言正义关系的各项要求或其他含义」（"the modern vocabulary and grammar of rights is a many-faceted instrument for reporting and asserting the requirements or other implications of a relationship of justice from the point of view of the person(s) who benefit(s) from that relationship."）。这一定义即义项括注「自然权利（菲尼斯义）」的全部内容：权利从正义关系派生，而正义关系又从自然法（基本善与九项要求）派生——因此权利既不是先于法律的自由域，也不是与自然法并立的另一套规范，而是**从自然法所要求的诸关系中派生的**。
+
+第 7 节讨论绝对人权。菲尼斯承认存在绝对人权，并举出不受酷刑的权利：《世界人权宣言》及其后续文件把它与大多数其他权利区别开来，规定它不受任何例外限制。他随即对功利主义与当代政府的实践作同一段批评：没有任何一个一贯的功利主义者能说「无论后果如何，任何人都永远不得被如此对待」；而「无论现代世界通常如何宣称，没有哪个当代政府或精英在其实践中表现出对绝对人权的信念」（"no contemporary government or elite manifests in its practice any belief in absolute human rights"）。这一节是第 5 章第七项要求（在每一行为中尊重每一基本善）在权利语言中的译出。
+
 ### 3. 权威与法律
 
+第 9 章第 1 节的论证次序很要紧，不能按通行的顺序读。通行的顺序是：人有弱点，故需权威。菲尼斯却先回答一个更强的问题：在一个免于愚蠢、无能、自私与恶意的共同体里，权威是否仍然必要？他的答案是肯定的，而且理由反直觉：「群体的成员越是有理智、有技巧，其对共同目的与共同善的承诺与投入越大，为使该群体实现其共同目的、共同善，所需的权威与规制反而可能越多」（"the greater the intelligence and skill of a group's members, and the greater their commitment and dedication to common purposes and common good, the more authority and regulation may be required"）——因为投入者总在寻找新的、更好的协调方式，而理智者会找到不止一种合理的方案，「理智、投入、技巧与承诺反而增加了协调问题的数量」（"Intelligence, dedication, skill, and commitment thus multiply the problems of co-ordination"）。由此他给出本章的形式化结论：「归根结底，在诸种为任何群体的共同目的或共同善协调行动的可供选择的方案之间作选择，只有两种方式：或者一致同意，或者权威。别无他种可能」（"There are, in the final analysis, only two ways of making a choice between alternative ways of co-ordinating action to the common purpose or common good of any group. There must be either unanimity, or authority. There are no other possibilities."）。交换诺言不是第三种方式，而是第一种（一致同意）的一个形态；而一致同意在政治共同体中在实践上不可能达到。权威因此不是对人性弱点的补救，而是协调问题的结构性解法。这一论证是第八节与拉兹交锋的前沿。
+
+第 10 章给出全书法理论的核心。第 6 节的标题就是「法的焦点意义」：菲尼斯给出了一个多要素的法概念（被制作的、确定的、有效的、共同体的、以制裁支持的、受规则指引的、合理的、非歧视的、互惠的），并说明「这一多面的法概念，是通过在给定某些基本价值与人及其共同体的某些经验特征之下、追索实践理性的某些要求的含义，反思地建构起来的」（"This multi-faceted conception of law has been reflectively constructed by tracing the implications of certain requirements of practical reason, given certain basic values and certain empirical features of persons and their communities."）。它的意义被构造为焦点意义，而不是单一意义——「在焦点意义上，法只有在这些构成性语词每一个都被完全例示时才被完全例示」（"Law, in the focal sense of the term, is fully instantiated only when each of these component terms is fully instantiated."）。菲尼斯随即在对该节的注释中把它与阿奎那《神学大全》第一集第一部第 90 题第 4 问的法律定义对读——「理性之某种定立，指向共同善，由对共同体负有责任之人颁布」（"a certain ordinance of reason, directed to the common good, promulgated by the person or body that has responsibility for the community"）——并给出本节最重要的一句：「在合理性上有缺陷的法，只是在打了折扣的意义上是法」（"Law that is defective in rationality is law only in a watered-down sense."）。这一命题不供法庭立即适用，也不意味着法庭或公民不应遵守这样的法。
+
+第 4 节的法治（Rule of Law）给出八项欲求事项：规则须前溯而不溯及既往、并非不可能被遵守、经颁布、清晰、彼此融贯、足够稳定、下位命令受上位规则指引，以及拥有制定、管理与适用规则之权力者对其自身遵守规则负责并依法施政。菲尼斯强调这八项里「没有一项仅仅是意义内容的特征；全都涉及制度与过程的性质」（"None of the eight desiderata is merely a characteristic of a meaning-content... all involve qualities of institutions and processes."）——颁布要求存在一个法律人职业阶层，融贯要求一个被授权且愿意超越冲突规则之语词的司法机构。这一强调决定了他与富勒的关系（第八节）。
+
+第 7 节处理「实证法从自然法的派生」。菲尼斯用两个例子区分两种方式。第一种以谋杀法为例：它的要求与「不得故意杀害无辜」这一实践理性要求几乎重合，阿奎那称之为以一种类似于从一般原理推演出可证明结论的方式从自然法派生——这就是**结论式派生**。第二种以交通规则为例：「在『靠左行驶，时速低于 70 英里』以某一方式被确定下来之前，不存在交通规则的法律规则；立法者选择『左』而不选择『右』、选择『70』而不选择『65』，本来也无需理由」（"Until the stipulation 'drive on the left, and at less than 70 miles per hour' was posited by one of these means, there was no legal rule of the road; moreover, there was no need for the legislator to have a reason for choosing 'left' rather than 'right' or '70' rather than '65'."）。但交通规则同时又「终究从实践理性的恒久原则（它要求我们尊重自己与他人的身体安全）获得其全部规范力」——这就是**规定式派生**（*determinatio*，规定）：内容由制定者选定，一经选定即具约束力，却不是被一般要求所蕴含的。这一区分回指本课程第二单元第 3 章「结论式派生／规定式派生」，也是理解第 12 章的前提。
+
 ### 4. 义务与不义之法
+
+第 11 章区分「法律上的义务」与「道德意义上的义务」。菲尼斯先作一个分析工作：把施加义务的法律规则整理为「若情形 p、q、r, 则 X 应当做行为 φ」的图式，其中「应当」是一个道义模态算子。据此他提出两个问题：施加义务的法律如何提供一个离开该法律便不存在的行动理由；以及这样的法律的义务为何具有法律思想所特有的「全有或全无」性质。他的答复是把守法者的实践推理正确地辨识出来——法律上的义务是把一项已有的道德义务翻译成一个由法律体系本身提供的、确定的行动理由。
+
+第 12 章第 1 节给出全章的前提，也是常被引错的一段：「自然法理论不必以『不义之法不是法』这一断言为其主要的、理论的或教学的关注。实际上，我不知道有任何一种自然法理论，在其中那一断言或任何类似断言，超过了一条从属定理」（"a theory of natural law need not have as its principal concern, either theoretical or pedagogical, the affirmation that 'unjust laws are not law'. Indeed, I know of no theory of natural law in which that affirmation, or anything like it, is more than a subordinate theorem."）。自然法理论的主要关注，是探索实践合理性相对于共同生活中的人的善所提出的要求；其在法理学上的主要关注，是识别法治的原则与限度，并追索健全的法律如何从其全部实证性与可变性中、从不变的原则中派生出来（而非通常地推演出来）。「不义之法不是法」因此只是一个从属定理，而且是必须放在第 10 章焦点意义框架内才能读准的从属定理。
+
+第 4 节处理那句标语。菲尼斯先摆古典文本：奥古斯丁早期对话里一个人物说「不公正的法似乎不像是法」；阿奎那引用了这句话，但给出自己的更审慎的表述——不义之法「与其说是法，不如说是暴行」（"more outrages than laws"），「不是法而是法的腐坏」（"not law but a corruption of law"），更精确地说「不是单纯的法（*simpliciter*，即直截了当或焦点意义上的法），而是法的一种变态」，但它在一个重要方面仍具法的性质：它是上者对下者的命令。菲尼斯的结论分两层。第一层：「因此，阿奎那小心地避免径直说『不义之法不是法』。但在末了，他即使说了那句话也无妨」（"Thus, Aquinas carefully avoids saying flatly that 'an unjust law is not a law: lex injusta non est lex'. But in the end it would have mattered little had he said just that."）。第二层说明为何无妨：「因为那个陈述要么是纯粹的胡说、径直的自相矛盾，要么就是以戏剧化方式说出阿奎那更字面上所说的那个要点——不义之法在『法』一词的焦点意义上（即 *simpliciter*）不是法，尽管它在该词的派生意义上（即 *secundum quid*）是法」（"the statement either is pure nonsense, flatly self-contradictory, or else is a dramatization of the point more literally made by Aquinas when he says that an unjust law is not law in the focal sense of the term 'law' (i.e. simpliciter) notwithstanding that it is law in a secondary sense of that term (i.e. secundum quid)."）。
+
+这一处理须与本课程第三单元第 1、2 章的哈特—富勒之争对读。菲尼斯在此既不同于富勒——富勒以「内在道德」与「外在道德」之二分立论，菲尼斯只承认一组实践合理性要求；也不同于拉德布鲁赫式的立场——他不把极端不义之法径直排除在「法」之外，而是说它在焦点意义上不是完全的法。问题因此从「它还是不是法」被移到「它是不是完全意义上的法」——这一移动是本节也是全页的关键，因为它同时是第四单元（实证主义）与第五单元（解释主义）的共同前件：前者须回答为何「打了折扣的法」仍是法，后者须回答「完全意义上的法」由什么构成。
+
+> **思考：** 把「打了折扣意义上的法」置于自动化治理的场景：一个由系统零折扣地执行的不义规则，其规范资格的减损究竟表现在哪里——是表现在规则的文本效力上，表现在官员服从的义务上，还是表现在公民遵守的理由上？请追问两点。其一，若执行不再需要官员的判断，「官员受约束」这一法治要求是否失去了对象，而这也正是自动化治理区别于人治的地方？其二，菲尼斯说「打了折扣意义上的法」这一命题不供法庭立即适用；那么当法庭面对一个由系统执行的不义规则时，它所能援引的究竟是焦点意义的命题，还是仍需第 12 章第 3 节关于服从义务的分疏？
 
 ## 七、前史与同代人：马里旦与新托马斯主义的第一波
 
