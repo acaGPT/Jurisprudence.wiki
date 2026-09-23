@@ -84,9 +84,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第一部分 · 基础（Part I — Foundations）
 
-**1. 安提戈涅：法律的源初冲突** —— 索福克勒斯的《安提戈涅》作为本课程全部论争的起点：诸神的不成文法与君主敕令之间的碰撞，家庭与国家、良知与权威之间的碰撞。代表性解读：黑格尔论伦理冲突的悲剧与伦理实体（*Sittlichkeit*）；自然法与实证主义关于不成文法与主权命令的对立；努斯鲍姆论悲剧、审议与善的脆弱性；巴特勒论亲属关系、性别与国家；拉康论欲望与象征秩序；斯坦纳论该剧的接受史；批判性与女性主义解读（杜齐纳斯与沃林顿；卡瓦雷罗；霍尼格）；以及关于克瑞翁主权例外的政治神学解读。
+**PI.1. 安提戈涅：法律的源初冲突** —— 索福克勒斯的《安提戈涅》作为本课程全部论争的起点：诸神的不成文法与君主敕令之间的碰撞，家庭与国家、良知与权威之间的碰撞。代表性解读：黑格尔论伦理冲突的悲剧与伦理实体（*Sittlichkeit*）；自然法与实证主义关于不成文法与主权命令的对立；努斯鲍姆论悲剧、审议与善的脆弱性；巴特勒论亲属关系、性别与国家；拉康论欲望与象征秩序；斯坦纳论该剧的接受史；批判性与女性主义解读（杜齐纳斯与沃林顿；卡瓦雷罗；霍尼格）；以及关于克瑞翁主权例外的政治神学解读。
 
-**1. Antigone: The Founding Conflict of Law** — Sophocles' *Antigone* as the origin of the course's debates: the collision between the gods' unwritten law and the sovereign decree, between family and state, conscience and authority. Representative readings: Hegel on the tragedy of ethical collision and *Sittlichkeit*; the natural-law and positivist opposition of unwritten law to sovereign command; Nussbaum on tragedy, deliberation and the fragility of goodness; Butler on kinship, gender and the state; Lacan on desire and the symbolic order; Steiner on the play's reception; critical and feminist readings (Douzinas and Warrington; Cavarero; Honig); and political-theological readings of Creon's sovereign exception.
+**PI.1. Antigone: The Founding Conflict of Law** — Sophocles' *Antigone* as the origin of the course's debates: the collision between the gods' unwritten law and the sovereign decree, between family and state, conscience and authority. Representative readings: Hegel on the tragedy of ethical collision and *Sittlichkeit*; the natural-law and positivist opposition of unwritten law to sovereign command; Nussbaum on tragedy, deliberation and the fragility of goodness; Butler on kinship, gender and the state; Lacan on desire and the symbolic order; Steiner on the play's reception; critical and feminist readings (Douzinas and Warrington; Cavarero; Honig); and political-theological readings of Creon's sovereign exception.
 
 *经典文献（Classic references）：*
 - Sophocles, *Antigone*, in *Plays of Sophocles: Oedipus the King; Oedipus at Colonus; Antigone*, trans. F. Storr, London: William Heinemann, 1912. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/31)
@@ -104,9 +104,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/nussbaum.png" alt="玛莎·努斯鲍姆" width="48" height="48"> [Martha C. Nussbaum (University of Chicago Law School)](https://www.law.uchicago.edu/faculty/nussbaum)
 - <img src="images/butler.png" alt="朱迪斯·巴特勒" width="48" height="48"> [Judith Butler (University of California, Berkeley)](https://vcresearch.berkeley.edu/faculty/judith-butler)
 
-**2. 导论：什么是法理学？** —— “法律是什么”这一问题；法理学与法律理论；法律哲学的方法；法理学与其他学科的关系。
+**PI.2. 导论：什么是法理学？** —— “法律是什么”这一问题；法理学与法律理论；法律哲学的方法；法理学与其他学科的关系。
 
-**2. Introduction: What is Jurisprudence?** — The question "What is law?"; jurisprudence and legal theory; method in legal philosophy; the relationship between jurisprudence and other disciplines.
+**PI.2. Introduction: What is Jurisprudence?** — The question "What is law?"; jurisprudence and legal theory; method in legal philosophy; the relationship between jurisprudence and other disciplines.
 
 *经典文献（Classic references）：*
 - Hart, H. L. A. (1954) 'Definition and Theory in Jurisprudence', *Law Quarterly Review*, vol. 70, pp. 37–60. [→ HeinOnline](https://heinonline.org/HOL/Page?handle=hein.journals/lqr70&start_page=37&collection=journals)
@@ -124,11 +124,11 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Law, Philosophy of (IEP)](https://iep.utm.edu/law-phil/)
 
 *课前预览（Pre-class overview）：*
-- [2. 法理学是什么（What is Jurisprudence?）](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)
+- [PI.2. 法理学是什么（What is Jurisprudence?）](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)
 
-**3. 法律理论的性质与范围** —— 分析性、规范性与社会学进路；法律体系的概念；法律效力问题。
+**PI.3. 法律理论的性质与范围** —— 分析性、规范性与社会学进路；法律体系的概念；法律效力问题。
 
-**3. The Nature and Scope of Legal Theory** — Analytical, normative, and sociological approaches; the concept of a legal system; the problem of legal validity.
+**PI.3. The Nature and Scope of Legal Theory** — Analytical, normative, and sociological approaches; the concept of a legal system; the problem of legal validity.
 
 *经典文献（Classic references）：*
 - Dickson, J. (2001) *Evaluation and Legal Theory*, Oxford: Hart Publishing. [→ Open Library](https://openlibrary.org/works/OL9010826W)
@@ -136,9 +136,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 *延伸阅读（Further reading）：*
 
-**4. 法律的渊源与分类** —— 法律的主要渊源：立法与法典编纂、习惯与先例；判决理由（*ratio decidendi*）、附带意见（*obiter dicta*）与遵循先例（*stare decisis*）；法律的分类（民事与刑事、实体与程序、国内与国际、公法与私法）。
+**PI.4. 法律的渊源与分类** —— 法律的主要渊源：立法与法典编纂、习惯与先例；判决理由（*ratio decidendi*）、附带意见（*obiter dicta*）与遵循先例（*stare decisis*）；法律的分类（民事与刑事、实体与程序、国内与国际、公法与私法）。
 
-**4. Sources and Classification of Law** — The principal sources of law: legislation and codification, custom, and precedent; *ratio decidendi*, *obiter dicta*, and *stare decisis*; the classification of law (civil and criminal, substantive and procedural, municipal and international, public and private).
+**PI.4. Sources and Classification of Law** — The principal sources of law: legislation and codification, custom, and precedent; *ratio decidendi*, *obiter dicta*, and *stare decisis*; the classification of law (civil and criminal, substantive and procedural, municipal and international, public and private).
 
 *经典文献（Classic references）：*
 - Salmond, J. W. (1957) *Salmond on Jurisprudence*, 11th edn, London: Sweet & Maxwell. [→ Open Library](https://openlibrary.org/works/OL4959822W)
@@ -150,9 +150,9 @@ All components must be attempted to pass the course. Seminar participation devel
 *延伸阅读（Further reading）：*
 - [Common Law (Wex, Cornell LII)](https://www.law.cornell.edu/wex/common_law)
 
-**5. 法律人格、财产与占有** —— 法律人格的概念，自然人与法人；胎儿、未成年人与死者的地位；占有与所有；财产与产权。
+**PI.5. 法律人格、财产与占有** —— 法律人格的概念，自然人与法人；胎儿、未成年人与死者的地位；占有与所有；财产与产权。
 
-**5. Legal Personality, Property and Possession** — The concept of legal personality, natural and corporate; the status of the unborn, the minor, and the deceased; possession and ownership; property and title.
+**PI.5. Legal Personality, Property and Possession** — The concept of legal personality, natural and corporate; the status of the unborn, the minor, and the deceased; possession and ownership; property and title.
 
 *经典文献（Classic references）：*
 - Dias, R. W. M. (1957) *Jurisprudence*, London: Butterworths. [→ Open Library](https://openlibrary.org/works/OL4777851W)
@@ -166,9 +166,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Legal Person (Wex, Cornell LII)](https://www.law.cornell.edu/wex/legal_person)
 - [Possession (Wex, Cornell LII)](https://www.law.cornell.edu/wex/possession)
 
-**6. 责任与法律责任** —— 施加责任的条件；犯罪意图（*mens rea*）、故意与过失；因果关系；严格责任与替代责任；法律义务与道德责任的关系。
+**PI.6. 责任与法律责任** —— 施加责任的条件；犯罪意图（*mens rea*）、故意与过失；因果关系；严格责任与替代责任；法律义务与道德责任的关系。
 
-**6. Liability and Legal Responsibility** — The conditions for imposing liability; *mens rea*, intention, and negligence; causation; strict and vicarious liability; the relation between legal and moral responsibility.
+**PI.6. Liability and Legal Responsibility** — The conditions for imposing liability; *mens rea*, intention, and negligence; causation; strict and vicarious liability; the relation between legal and moral responsibility.
 
 *经典文献（Classic references）：*
 - Hart, H. L. A. (1968) *Punishment and Responsibility: Essays in the Philosophy of Law*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1420754W)
@@ -186,9 +186,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第二部分 · 古典传统（Part II — Classical Traditions）
 
-**7. 亚里士多德论矫正正义与分配正义** —— 《尼各马可伦理学》第五卷中的分配正义（几何比例）与矫正正义或恢复正义（算术比例）；亚里士多德二元正义理论的架构。
+**PII.1. 亚里士多德论矫正正义与分配正义** —— 《尼各马可伦理学》第五卷中的分配正义（几何比例）与矫正正义或恢复正义（算术比例）；亚里士多德二元正义理论的架构。
 
-**7. Aristotle on Corrective and Distributive Justice** — Distributive justice (geometric proportion) versus corrective or rectificatory justice (arithmetic proportion) in the *Nicomachean Ethics*, Book V; the architecture of Aristotle's twofold theory of justice.
+**PII.1. Aristotle on Corrective and Distributive Justice** — Distributive justice (geometric proportion) versus corrective or rectificatory justice (arithmetic proportion) in the *Nicomachean Ethics*, Book V; the architecture of Aristotle's twofold theory of justice.
 
 *经典文献（Classic references）：*
 - Aristotle (1999) *Nicomachean Ethics*, trans. T. Irwin, 2nd edn, Indianapolis: Hackett. [→ Open Library](https://openlibrary.org/works/OL39169425W)
@@ -204,9 +204,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Justice (SEP)](https://plato.stanford.edu/entries/justice/)
 - [Aristotle's Political Theory (SEP)](https://plato.stanford.edu/entries/aristotle-politics/)
 
-**8. 古代法** —— 柏拉图与苏格拉底论法律与国家；亚里士多德论社会、伦理以及矫正正义与分配正义。
+**PII.2. 古代法** —— 柏拉图与苏格拉底论法律与国家；亚里士多德论社会、伦理以及矫正正义与分配正义。
 
-**8. Law in Antiquity** — Plato and Socrates on law and the state; Aristotle on society, ethics, and corrective and distributive justice.
+**PII.2. Law in Antiquity** — Plato and Socrates on law and the state; Aristotle on society, ethics, and corrective and distributive justice.
 
 *经典文献（Classic references）：*
 - Plato, *The Republic*, trans. G. M. A. Grube, rev. C. D. C. Reeve (Indianapolis: Hackett, 1992), Books II and IV. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/1497)
@@ -218,9 +218,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Ancient Political Philosophy (SEP)](https://plato.stanford.edu/entries/ancient-political/)
 - <img src="images/plato.png" alt="柏拉图" width="48" height="48"> [Plato's Ethics and Politics in The Republic (SEP)](https://plato.stanford.edu/entries/plato-ethics-politics/)
 
-**9. 古典自然法** —— 西塞罗论自然法；圣奥古斯丁；圣托马斯·阿奎那与经院哲学；自然法（*lex naturalis*）传统。
+**PII.3. 古典自然法** —— 西塞罗论自然法；圣奥古斯丁；圣托马斯·阿奎那与经院哲学；自然法（*lex naturalis*）传统。
 
-**9. Classical Natural Law** — Cicero on natural law; St Augustine; St Thomas Aquinas and Scholasticism; the *lex naturalis* tradition.
+**PII.3. Classical Natural Law** — Cicero on natural law; St Augustine; St Thomas Aquinas and Scholasticism; the *lex naturalis* tradition.
 
 *经典文献（Classic references）：*
 - Aquinas, T. *Summa Theologiae*, I–II, qq. 90–97 ('Treatise on Law'), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920). [→ New Advent](https://www.newadvent.org/summa/2090.htm)
@@ -233,9 +233,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/augustine.png" alt="圣奥古斯丁" width="48" height="48"> [Augustine of Hippo (SEP)](https://plato.stanford.edu/entries/augustine/)
 - [Natural Law (IEP)](https://iep.utm.edu/natlaw/)
 
-**10. 自然法的世俗化与社会契约论** —— 格劳秀斯；霍布斯；洛克；卢梭；从自然法到自然权利的转变。
+**PII.4. 自然法的世俗化与社会契约论** —— 格劳秀斯；霍布斯；洛克；卢梭；从自然法到自然权利的转变。
 
-**10. The Secularisation of Natural Law and Social Contract Theory** — Grotius; Hobbes; Locke; Rousseau; the transition from natural law to natural rights.
+**PII.4. The Secularisation of Natural Law and Social Contract Theory** — Grotius; Hobbes; Locke; Rousseau; the transition from natural law to natural rights.
 
 *经典文献（Classic references）：*
 - Grotius, H. (1625) *The Rights of War and Peace*, ed. R. Tuck (Indianapolis: Liberty Fund, 2005), Prolegomena and Book I. [→ archive.org](https://archive.org/details/cu31924014251288)
@@ -252,9 +252,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/rousseau.png" alt="让-雅克·卢梭" width="48" height="48"> [Jean Jacques Rousseau (SEP)](https://plato.stanford.edu/entries/rousseau/)
 - [Contractarianism (SEP)](https://plato.stanford.edu/entries/contractarianism/)
 
-**11. 近代哲学：笛卡尔、休谟与康德** —— 笛卡尔理性主义与向主体的转向；休谟的经验论与“是—应当”之分；康德的批判哲学与道德法则的自律。
+**PII.5. 近代哲学：笛卡尔、休谟与康德** —— 笛卡尔理性主义与向主体的转向；休谟的经验论与“是—应当”之分；康德的批判哲学与道德法则的自律。
 
-**11. Modern Philosophy: Descartes, Hume and Kant** — Cartesian rationalism and the turn to the subject; Hume's empiricism and the is–ought distinction; Kant's critical philosophy and the autonomy of the moral law.
+**PII.5. Modern Philosophy: Descartes, Hume and Kant** — Cartesian rationalism and the turn to the subject; Hume's empiricism and the is–ought distinction; Kant's critical philosophy and the autonomy of the moral law.
 
 *经典文献（Classic references）：*
 - Descartes, R. (1999) *Discourse on Method and Meditations on First Philosophy*, 4th edn, trans. D. A. Cress, Indianapolis: Hackett. [→ Open Library](https://openlibrary.org/works/OL15320185W)
@@ -271,9 +271,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第三部分 · 自然法的复兴（Part III — Natural Law Revival）
 
-**12. 哈特与富勒之争** —— 法律实证主义对自然法：法律与道德的分离（哈特 1958）对法律的内在道德（富勒 1958、1964）；纽伦堡审判，以及“不正义的法律是否根本不是法律”这一问题。
+**PIII.1. 哈特与富勒之争** —— 法律实证主义对自然法：法律与道德的分离（哈特 1958）对法律的内在道德（富勒 1958、1964）；纽伦堡审判，以及“不正义的法律是否根本不是法律”这一问题。
 
-**12. The Hart-Fuller Debate** — Legal positivism versus natural law: the separation of law and morals (Hart 1958) against the inner morality of law (Fuller 1958 and 1964); Nuremberg and the question whether an unjust law is no law at all.
+**PIII.1. The Hart-Fuller Debate** — Legal positivism versus natural law: the separation of law and morals (Hart 1958) against the inner morality of law (Fuller 1958 and 1964); Nuremberg and the question whether an unjust law is no law at all.
 
 *经典文献（Classic references）：*
 - Hart, H. L. A. (1958) 'Positivism and the Separation of Law and Morals', *Harvard Law Review*, vol. 71, pp. 593-629. [→ doi.org](https://doi.org/10.2307/1338225)
@@ -282,9 +282,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 *延伸阅读（Further reading）：*
 
-**13. 富勒与法律的道德性** —— “法律的内在道德”；八项要件；哈特与富勒之争。
+**PIII.2. 富勒与法律的道德性** —— “法律的内在道德”；八项要件；哈特与富勒之争。
 
-**13. Fuller and the Morality of Law** — The "inner morality of law"; the eight desiderata; the Hart–Fuller debate.
+**PIII.2. Fuller and the Morality of Law** — The "inner morality of law"; the eight desiderata; the Hart–Fuller debate.
 
 *经典文献（Classic references）：*
 - Fuller, L. L. (1969) *The Morality of Law*, rev. edn, New Haven: Yale University Press. [→ Open Library](https://openlibrary.org/works/OL3246181W)
@@ -295,9 +295,9 @@ All components must be attempted to pass the course. Seminar participation devel
 *延伸阅读（Further reading）：*
 - <img src="images/fuller.png" alt="朗·富勒" width="48" height="48"> [Lon L. Fuller (Harvard Law School)](https://hls.harvard.edu/historical-faculty/lon-luvois-fuller-1902-1978/)
 
-**14. 菲尼斯与新托马斯主义** —— 基本善；实践理性；自然法与自然权利。
+**PIII.3. 菲尼斯与新托马斯主义** —— 基本善；实践理性；自然法与自然权利。
 
-**14. Finnis and Neo-Thomism** — Basic goods; practical reasonableness; natural law and natural rights.
+**PIII.3. Finnis and Neo-Thomism** — Basic goods; practical reasonableness; natural law and natural rights.
 
 *经典文献（Classic references）：*
 - Finnis, J. (2011) *Natural Law and Natural Rights*, 2nd edn, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL12054832W)
@@ -315,9 +315,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第四部分 · 法律实证主义（Part IV — Legal Positivism）
 
-**15. 奥斯丁的命令理论与哈特的法律概念** —— 命令—主权理论对初级规则与次级规则理论；承认规则取代主权者；奥斯丁模型的遗产。
+**PIV.1. 奥斯丁的命令理论与哈特的法律概念** —— 命令—主权理论对初级规则与次级规则理论；承认规则取代主权者；奥斯丁模型的遗产。
 
-**15. Austin's Command Theory versus Hart's Concept of Law** — The command-and-sovereignty theory against the theory of primary and secondary rules; the rule of recognition as a replacement for the sovereign; the legacy of the Austinian model.
+**PIV.1. Austin's Command Theory versus Hart's Concept of Law** — The command-and-sovereignty theory against the theory of primary and secondary rules; the rule of recognition as a replacement for the sovereign; the legacy of the Austinian model.
 
 *经典文献（Classic references）：*
 - Austin, J. (1832) *The Province of Jurisprudence Determined*, London: John Murray. [→ Open Library](https://openlibrary.org/works/OL463940W)
@@ -329,9 +329,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/austin.png" alt="约翰·奥斯丁" width="48" height="48"> [John Austin (SEP)](https://plato.stanford.edu/entries/austin-john/)
 - [Legal Positivism (IEP)](https://iep.utm.edu/legalpos/)
 
-**16. 古典实证主义** —— 边沁与奥斯丁；命令理论；主权；法律与道德的分离。
+**PIV.2. 古典实证主义** —— 边沁与奥斯丁；命令理论；主权；法律与道德的分离。
 
-**16. Classical Positivism** — Bentham and Austin; the command theory; sovereignty; the separation of law and morals.
+**PIV.2. Classical Positivism** — Bentham and Austin; the command theory; sovereignty; the separation of law and morals.
 
 *经典文献（Classic references）：*
 - Bentham, J. (1789) *An Introduction to the Principles of Morals and Legislation*, ed. J. H. Burns and H. L. A. Hart (London: Athlone Press, 1970), chs 1 and 17. [→ Open Library](https://openlibrary.org/works/OL738290W)
@@ -342,9 +342,9 @@ All components must be attempted to pass the course. Seminar participation devel
 *延伸阅读（Further reading）：*
 - <img src="images/bentham.png" alt="杰里米·边沁" width="48" height="48"> [Jeremy Bentham (SEP)](https://plato.stanford.edu/entries/bentham/)
 
-**17. 凯尔森与纯粹法理论** —— 规范与效力；基础规范（*Grundnorm*）；法律秩序的统合性。
+**PIV.3. 凯尔森与纯粹法理论** —— 规范与效力；基础规范（*Grundnorm*）；法律秩序的统合性。
 
-**17. Kelsen and the Pure Theory of Law** — Norms and validity; the *Grundnorm*; the unity of the legal order.
+**PIV.3. Kelsen and the Pure Theory of Law** — Norms and validity; the *Grundnorm*; the unity of the legal order.
 
 *经典文献（Classic references）：*
 - Kelsen, H. (1941) 'The Pure Theory of Law and Analytical Jurisprudence', *Harvard Law Review*, vol. 55, pp. 44–70. [→ doi.org](https://doi.org/10.2307/1334739)
@@ -358,9 +358,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [The Pure Theory of Law (SEP)](https://plato.stanford.edu/entries/lawphil-theory/)
 - <img src="images/kelsen.png" alt="汉斯·凯尔森" width="48" height="48"> [Hans Kelsen (University of Vienna)](https://geschichte.univie.ac.at/en/persons/hans-kelsen)
 
-**18. 主权、例外状态与阿伦特** —— 从博丹到施米特的主权概念；阿甘本论例外状态与赤裸生命；阿伦特论权力、权威与极权主义。
+**PIV.4. 主权、例外状态与阿伦特** —— 从博丹到施米特的主权概念；阿甘本论例外状态与赤裸生命；阿伦特论权力、权威与极权主义。
 
-**18. Sovereignty, the State of Exception and Arendt** — The concept of sovereignty from Bodin to Schmitt; Agamben on the state of exception and bare life; Arendt on power, authority, and totalitarianism.
+**PIV.4. Sovereignty, the State of Exception and Arendt** — The concept of sovereignty from Bodin to Schmitt; Agamben on the state of exception and bare life; Arendt on power, authority, and totalitarianism.
 
 *经典文献（Classic references）：*
 - Bodin, J. (1955) *Six Books of the Commonwealth*, abridged and trans. M. J. Tooley, Oxford: Basil Blackwell. [→ Open Library](https://openlibrary.org/works/OL1210113W)
@@ -377,9 +377,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/arendt.png" alt="汉娜·阿伦特" width="48" height="48"> [Hannah Arendt (SEP)](https://plato.stanford.edu/entries/arendt/)
 - <img src="images/agamben.png" alt="吉奥乔·阿甘本" width="48" height="48"> [Giorgio Agamben (IEP)](https://iep.utm.edu/agamben/)
 
-**19. 哈特的《法律的概念》** —— 初级规则与次级规则；承认规则；内在观点；法律的开放结构。
+**PIV.5. 哈特的《法律的概念》** —— 初级规则与次级规则；承认规则；内在观点；法律的开放结构。
 
-**19. Hart's *The Concept of Law*** — Primary and secondary rules; the rule of recognition; the internal point of view; the open texture of law.
+**PIV.5. Hart's *The Concept of Law*** — Primary and secondary rules; the rule of recognition; the internal point of view; the open texture of law.
 
 *经典文献（Classic references）：*
 - Hart, H. L. A. (2012) *The Concept of Law*, 3rd edn, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL1420755W)
@@ -390,9 +390,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Legal Positivism (SEP)](https://plato.stanford.edu/entries/legal-positivism/)
 - <img src="images/hart.png" alt="H. L. A. 哈特" width="48" height="48"> [H. L. A. Hart (University of Oxford, Bodleian Law Library)](https://libguides.bodleian.ox.ac.uk/c.php?g=423072&p=2888888)
 
-**20. 哈特之后的实证主义** —— 拉兹论权威与排他性理由；包容性实证主义与排他性实证主义；渊源命题。
+**PIV.6. 哈特之后的实证主义** —— 拉兹论权威与排他性理由；包容性实证主义与排他性实证主义；渊源命题。
 
-**20. Post-Hart Positivism** — Raz on authority and exclusionary reasons; inclusive versus exclusive positivism; the sources thesis.
+**PIV.6. Post-Hart Positivism** — Raz on authority and exclusionary reasons; inclusive versus exclusive positivism; the sources thesis.
 
 *经典文献（Classic references）：*
 - Raz, J. (2009) *The Authority of Law: Essays on Law and Morality*, 2nd edn, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL3953957W)
@@ -407,9 +407,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Legal Obligation and Authority (SEP)](https://plato.stanford.edu/entries/legal-obligation/)
 - <img src="images/raz.png" alt="约瑟夫·拉兹" width="48" height="48"> [Joseph Raz (Columbia Law School)](https://www.law.columbia.edu/faculty/joseph-raz)
 
-**21. 凯尔森对哈特：基础规范与承认规则** —— 凯尔森的基础规范对哈特的承认规则；纯粹法理论对分析性实证主义；围绕法律效力判准的争论。
+**PIV.7. 凯尔森对哈特：基础规范与承认规则** —— 凯尔森的基础规范对哈特的承认规则；纯粹法理论对分析性实证主义；围绕法律效力判准的争论。
 
-**21. Kelsen versus Hart: Grundnorm and Rule of Recognition** — Kelsen's Grundnorm against Hart's rule of recognition; the pure theory of law versus analytical positivism; the contest over the criterion of legal validity.
+**PIV.7. Kelsen versus Hart: Grundnorm and Rule of Recognition** — Kelsen's Grundnorm against Hart's rule of recognition; the pure theory of law versus analytical positivism; the contest over the criterion of legal validity.
 
 *经典文献（Classic references）：*
 - Kelsen, H. (1967) *Pure Theory of Law*, trans. M. Knight, Berkeley: University of California Press. [→ Open Library](https://openlibrary.org/works/OL498029W)
@@ -419,9 +419,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第五部分 · 解释主义与裁判（Part V — Interpretivism and Adjudication）
 
-**22. 解释法律：德沃金与费什对伽达默尔与利科** —— 德沃金与费什把法律理解为解释的主张，对伽达默尔与利科的哲学诠释学；客观正确的答案对法律解释中的视域融合与文本—行动辩证法。
+**PV.1. 解释法律：德沃金与费什对伽达默尔与利科** —— 德沃金与费什把法律理解为解释的主张，对伽达默尔与利科的哲学诠释学；客观正确的答案对法律解释中的视域融合与文本—行动辩证法。
 
-**22. Interpreting Law: Dworkin and Fish against Gadamer and Ricoeur** — Dworkin's and Fish's account of law as interpretation versus Gadamer's and Ricoeur's philosophical hermeneutics; objectively correct answers against the fusion of horizons and the text-action dialectic in legal interpretation.
+**PV.1. Interpreting Law: Dworkin and Fish against Gadamer and Ricoeur** — Dworkin's and Fish's account of law as interpretation versus Gadamer's and Ricoeur's philosophical hermeneutics; objectively correct answers against the fusion of horizons and the text-action dialectic in legal interpretation.
 
 *经典文献（Classic references）：*
 - Dworkin, R. (1986) *Law's Empire*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL2734971W)
@@ -435,9 +435,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Paul Ricoeur (IEP)](https://iep.utm.edu/ricoeur/)
 - <img src="images/fish.png" alt="斯坦利·费什" width="48" height="48"> [Stanley Fish (Florida International University College of Law)](https://law.fiu.edu/directory/stanley-fish/)
 
-**23. 德沃金的解释主义** —— 规则、原则与政策；作为整全性的法律；权利命题；唯一正确答案命题。
+**PV.2. 德沃金的解释主义** —— 规则、原则与政策；作为整全性的法律；权利命题；唯一正确答案命题。
 
-**23. Dworkin's Interpretivism** — Rules, principles, and policies; law as integrity; the rights thesis; the one-right-answer thesis.
+**PV.2. Dworkin's Interpretivism** — Rules, principles, and policies; law as integrity; the rights thesis; the one-right-answer thesis.
 
 *经典文献（Classic references）：*
 - Dworkin, R. (1967) 'The Model of Rules', *University of Chicago Law Review*, vol. 35, pp. 14–46. [→ doi.org](https://doi.org/10.2307/1598947)
@@ -451,9 +451,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Interpretation and Coherence in Legal Reasoning (SEP)](https://plato.stanford.edu/entries/legal-reas-interpret/)
 - <img src="images/dworkin.png" alt="罗纳德·德沃金" width="48" height="48"> [Ronald Dworkin (NYU School of Law)](https://www.law.nyu.edu/news/RONALD_DWORKIN_MEMORIAM)
 
-**24. 哲学诠释学与法律解释** —— 伽达默尔论理解、前见与视域融合；利科论文本与行动；诠释学与法律解释。
+**PV.3. 哲学诠释学与法律解释** —— 伽达默尔论理解、前见与视域融合；利科论文本与行动；诠释学与法律解释。
 
-**24. Philosophical Hermeneutics and Legal Interpretation** — Gadamer on understanding, prejudice, and the fusion of horizons; Ricoeur on text and action; hermeneutics and the interpretation of law.
+**PV.3. Philosophical Hermeneutics and Legal Interpretation** — Gadamer on understanding, prejudice, and the fusion of horizons; Ricoeur on text and action; hermeneutics and the interpretation of law.
 
 *经典文献（Classic references）：*
 - Gadamer, H.-G. (2004) *Truth and Method*, 2nd rev. edn, trans. J. Weinsheimer and D. G. Marshall, London: Continuum. [→ Open Library](https://openlibrary.org/works/OL36015839W)
@@ -470,9 +470,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第六部分 · 现实主义与社会学进路（Part VI — Realism and Sociological Approaches）
 
-**25. 法律形式主义对法律现实主义** —— 二十世纪美国法学的主轴论战：形式主义主张法律为自足的逻辑体系，裁判可由规则与先例演绎而出（兰代尔的法律科学与判例教学法）；现实主义反击规则并不能决定案件——“书本上的法律”对“行动中的法律”，法官实则在造法（霍姆斯、庞德、卢埃林、弗兰克）；论战的后续重估：格雷重构兰代尔正统，肖尔为形式主义辩护。
+**PVI.1. 法律形式主义对法律现实主义** —— 二十世纪美国法学的主轴论战：形式主义主张法律为自足的逻辑体系，裁判可由规则与先例演绎而出（兰代尔的法律科学与判例教学法）；现实主义反击规则并不能决定案件——“书本上的法律”对“行动中的法律”，法官实则在造法（霍姆斯、庞德、卢埃林、弗兰克）；论战的后续重估：格雷重构兰代尔正统，肖尔为形式主义辩护。
 
-**25. Legal Formalism vs. Legal Realism** — The defining debate of twentieth-century American jurisprudence: formalism's claim that law is an autonomous logical system in which adjudication proceeds deductively from rules and precedent (Langdell's legal science and the case method); the realist counter-attack that rules do not decide cases — law in books versus law in action, with judges as lawmakers in fact (Holmes, Pound, Llewellyn, Frank); later reassessments of the debate: Grey's reconstruction of the Langdellian orthodoxy and Schauer's defence of formalism.
+**PVI.1. Legal Formalism vs. Legal Realism** — The defining debate of twentieth-century American jurisprudence: formalism's claim that law is an autonomous logical system in which adjudication proceeds deductively from rules and precedent (Langdell's legal science and the case method); the realist counter-attack that rules do not decide cases — law in books versus law in action, with judges as lawmakers in fact (Holmes, Pound, Llewellyn, Frank); later reassessments of the debate: Grey's reconstruction of the Langdellian orthodoxy and Schauer's defence of formalism.
 
 *经典文献（Classic references）：*
 - Langdell, C. C. (1879) *A Selection of Cases on the Law of Contracts*, 2nd edn, Boston: Little, Brown. [→ Internet Archive](https://archive.org/details/cu31924018826721)
@@ -485,9 +485,9 @@ All components must be attempted to pass the course. Seminar participation devel
 *延伸阅读（Further reading）：*
 - <img src="images/langdell.png" alt="克里斯托弗·兰代尔" width="48" height="48"> [Christopher Columbus Langdell (Wikipedia)](https://en.wikipedia.org/wiki/Christopher_Columbus_Langdell)
 
-**26. 法律现实主义** —— 美国法律现实主义（霍姆斯、卢埃林、弗兰克）；斯堪的纳维亚现实主义（海格斯特伦、奥利维克罗纳、罗斯）；行动中的法律与书本上的法律。
+**PVI.2. 法律现实主义** —— 美国法律现实主义（霍姆斯、卢埃林、弗兰克）；斯堪的纳维亚现实主义（海格斯特伦、奥利维克罗纳、罗斯）；行动中的法律与书本上的法律。
 
-**26. Legal Realism** — American Legal Realism (Holmes, Llewellyn, Frank); the Scandinavian realists (Hägerström, Olivecrona, Ross); law in action versus law in books.
+**PVI.2. Legal Realism** — American Legal Realism (Holmes, Llewellyn, Frank); the Scandinavian realists (Hägerström, Olivecrona, Ross); law in action versus law in books.
 
 *经典文献（Classic references）：*
 - Holmes, O. W. (1897) 'The Path of the Law', *Harvard Law Review*, vol. 10, pp. 457–478. [→ doi.org](https://doi.org/10.2307/1322028)
@@ -505,9 +505,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Naturalism in Legal Philosophy (SEP)](https://plato.stanford.edu/entries/lawphil-naturalism/)
 - [Legal Realism (Wex, Cornell LII)](https://www.law.cornell.edu/wex/legal_realism)
 
-**27. 社会学法理学** —— 韦伯论法律理性；涂尔干论法律与社会连带；埃利希与庞德论法律与社会工程。
+**PVI.3. 社会学法理学** —— 韦伯论法律理性；涂尔干论法律与社会连带；埃利希与庞德论法律与社会工程。
 
-**27. Sociological Jurisprudence** — Weber on legal rationality; Durkheim on law and social solidarity; Ehrlich and Pound on law and social engineering.
+**PVI.3. Sociological Jurisprudence** — Weber on legal rationality; Durkheim on law and social solidarity; Ehrlich and Pound on law and social engineering.
 
 *经典文献（Classic references）：*
 - Weber, M. (1978) *Economy and Society: An Outline of Interpretive Sociology*, ed. G. Roth and C. Wittich, Berkeley: University of California Press, ch. VIII. [→ Open Library](https://openlibrary.org/works/OL20157300W)
@@ -523,9 +523,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Solidarity in Social and Political Philosophy (SEP)](https://plato.stanford.edu/entries/solidarity/)
 - <img src="images/durkheim.png" alt="埃米尔·涂尔干" width="48" height="48"> [Durkheim, Emile (IEP)](https://iep.utm.edu/durkheim/)
 
-**28. 卢埃林与庞德：形式主义对现实主义** —— 卢埃林的现实主义对庞德的社会学法条主义；“书本上的法律与行动中的法律”；规则怀疑论与对法院实际作为的关注。
+**PVI.4. 卢埃林与庞德：形式主义对现实主义** —— 卢埃林的现实主义对庞德的社会学法条主义；“书本上的法律与行动中的法律”；规则怀疑论与对法院实际作为的关注。
 
-**28. Llewellyn and Pound: Formalism versus Realism** — Llewellyn's realism against Pound's socio-legal formalism; 'law in books and law in action'; rule-scepticism and the focus on what courts actually do.
+**PVI.4. Llewellyn and Pound: Formalism versus Realism** — Llewellyn's realism against Pound's socio-legal formalism; 'law in books and law in action'; rule-scepticism and the focus on what courts actually do.
 
 *经典文献（Classic references）：*
 - Llewellyn, K. N. (1931) 'Some Realism about Realism: Responding to Dean Pound', *Harvard Law Review*, vol. 44, pp. 1222-1264. [→ doi.org](https://doi.org/10.2307/1334702)
@@ -545,9 +545,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第七部分 · 正义、权利与价值（Part VII — Justice, Rights, and Values）
 
-**29. 罗尔斯对诺齐克：分配正义** —— 罗尔斯的作为公平的正义与差别原则对诺齐克的应得理论、自然权利与最弱国家；再分配正义的限度。
+**PVII.1. 罗尔斯对诺齐克：分配正义** —— 罗尔斯的作为公平的正义与差别原则对诺齐克的应得理论、自然权利与最弱国家；再分配正义的限度。
 
-**29. Rawls versus Nozick: Distributive Justice** — Rawls's justice as fairness and the difference principle against Nozick's entitlement theory, natural rights and the minimal state; the limits of redistributive justice.
+**PVII.1. Rawls versus Nozick: Distributive Justice** — Rawls's justice as fairness and the difference principle against Nozick's entitlement theory, natural rights and the minimal state; the limits of redistributive justice.
 
 *经典文献（Classic references）：*
 - Rawls, J. (1971) *A Theory of Justice*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL30310W)
@@ -559,9 +559,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/rawls.png" alt="约翰·罗尔斯" width="48" height="48"> [John Rawls (SEP)](https://plato.stanford.edu/entries/rawls/)
 - <img src="images/nozick.png" alt="罗伯特·诺齐克" width="48" height="48"> [Robert Nozick's Political Philosophy (SEP)](https://plato.stanford.edu/entries/nozick-political/)
 
-**30. 正义理论** —— 功利主义；罗尔斯的作为公平的正义；诺齐克的应得理论；森的能力进路。
+**PVII.2. 正义理论** —— 功利主义；罗尔斯的作为公平的正义；诺齐克的应得理论；森的能力进路。
 
-**30. Theories of Justice** — Utilitarianism; Rawls's justice as fairness; Nozick's entitlement theory; Sen's capability approach.
+**PVII.2. Theories of Justice** — Utilitarianism; Rawls's justice as fairness; Nozick's entitlement theory; Sen's capability approach.
 
 *经典文献（Classic references）：*
 - Rawls, J. (1958) 'Justice as Fairness', *Philosophical Review*, vol. 67, pp. 164–194. [→ doi.org](https://doi.org/10.2307/2182612)
@@ -574,9 +574,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [The Capability Approach (SEP)](https://plato.stanford.edu/entries/capability-approach/)
 - [Consequentialism (SEP)](https://plato.stanford.edu/entries/consequentialism/)
 
-**31. 自由、无政府主义与最弱国家** —— 亚当·斯密与古典自由主义秩序；哲学无政府主义（沃尔夫）；自由至上主义与最弱国家；政治义务的根据与限度。
+**PVII.3. 自由、无政府主义与最弱国家** —— 亚当·斯密与古典自由主义秩序；哲学无政府主义（沃尔夫）；自由至上主义与最弱国家；政治义务的根据与限度。
 
-**31. Freedom, Anarchism and the Minimal State** — Adam Smith and the classical liberal order; philosophical anarchism (Wolff); libertarianism and the minimal state; the justification and limits of political obligation.
+**PVII.3. Freedom, Anarchism and the Minimal State** — Adam Smith and the classical liberal order; philosophical anarchism (Wolff); libertarianism and the minimal state; the justification and limits of political obligation.
 
 *经典文献（Classic references）：*
 - Smith, A. (1776) *An Inquiry into the Nature and Causes of the Wealth of Nations*. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/3300)
@@ -591,9 +591,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Anarchism (SEP)](https://plato.stanford.edu/entries/anarchism/)
 - <img src="images/smith-adam.png" alt="亚当·斯密" width="48" height="48"> [Adam Smith's Moral and Political Philosophy (SEP)](https://plato.stanford.edu/entries/smith-moral-political/)
 
-**32. 平等主义正义：科恩对罗尔斯的批判** —— G. A. 科恩对罗尔斯式正义的批判；平等主义正义的“通货”；运气平等主义；社会主义与正义的精神气质。
+**PVII.4. 平等主义正义：科恩对罗尔斯的批判** —— G. A. 科恩对罗尔斯式正义的批判；平等主义正义的“通货”；运气平等主义；社会主义与正义的精神气质。
 
-**32. Egalitarian Justice: Cohen and the Critique of Rawls** — G. A. Cohen's critique of Rawlsian justice; the currency of egalitarian justice; luck egalitarianism; socialism and the ethos of justice.
+**PVII.4. Egalitarian Justice: Cohen and the Critique of Rawls** — G. A. Cohen's critique of Rawlsian justice; the currency of egalitarian justice; luck egalitarianism; socialism and the ethos of justice.
 
 *经典文献（Classic references）：*
 - Cohen, G. A. (2008) *Rescuing Justice and Equality*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL21738454W)
@@ -607,9 +607,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Equality (SEP)](https://plato.stanford.edu/entries/equality/)
 - <img src="images/cohen-ga.png" alt="G. A. 科恩" width="48" height="48"> [G. A. Cohen (McGill University)](https://reporter.mcgill.ca/gerald-allan-cohen-1941-2009/)
 
-**33. 权利理论** —— 权利的概念与分类；霍菲尔德的法律关系；自然权利与基本权利；权利的代际。
+**PVII.5. 权利理论** —— 权利的概念与分类；霍菲尔德的法律关系；自然权利与基本权利；权利的代际。
 
-**33. Rights Theory** — The concept and classification of rights; Hohfeld's jural relations; natural rights and fundamental rights; generations of rights.
+**PVII.5. Rights Theory** — The concept and classification of rights; Hohfeld's jural relations; natural rights and fundamental rights; generations of rights.
 
 *经典文献（Classic references）：*
 - Hohfeld, W. N. (1913) 'Some Fundamental Legal Conceptions as Applied in Judicial Reasoning', *Yale Law Journal*, vol. 23, pp. 16–59. [→ doi.org](https://doi.org/10.2307/785533)
@@ -626,9 +626,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Human Rights (SEP)](https://plato.stanford.edu/entries/rights-human/)
 - <img src="images/hohfeld.png" alt="韦斯利·霍菲尔德" width="48" height="48"> [Wesley N. Hohfeld (Yale Law School)](https://ccl.yale.edu/the-history-of-business-law-at-yale-archives/hohfeld-wesley-n-early-years)
 
-**34. 法律与道德主义** —— 法律道德主义与伤害原则；道德的强制执行；哈特与德弗林之争。
+**PVII.6. 法律与道德主义** —— 法律道德主义与伤害原则；道德的强制执行；哈特与德弗林之争。
 
-**34. Law and Moralism** — Legal moralism and the harm principle; the enforcement of morals; the Hart–Devlin debate.
+**PVII.6. Law and Moralism** — Legal moralism and the harm principle; the enforcement of morals; the Hart–Devlin debate.
 
 *经典文献（Classic references）：*
 - Mill, J. S. (1859) *On Liberty*, London: John W. Parker and Son. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/34901)
@@ -640,9 +640,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/mill.png" alt="约翰·斯图尔特·密尔" width="48" height="48"> [Mill's Moral and Political Philosophy (SEP)](https://plato.stanford.edu/entries/mill-moral-political/)
 - [Paternalism (SEP)](https://plato.stanford.edu/entries/paternalism/)
 
-**35. 正义的通货：科恩对罗尔斯的批判** —— G. A. 科恩对差别原则的批判；正义的通货问题；运气平等主义；正义的个人维度与制度维度，以及社会主义的平等主义精神气质。
+**PVII.7. 正义的通货：科恩对罗尔斯的批判** —— G. A. 科恩对差别原则的批判；正义的通货问题；运气平等主义；正义的个人维度与制度维度，以及社会主义的平等主义精神气质。
 
-**35. The Currency of Justice: Cohen's Critique of Rawls** — G. A. Cohen's critique of the difference principle; the question of the currency of justice; luck egalitarianism; the personal and institutional dimensions of justice and the socialist egalitarian ethos.
+**PVII.7. The Currency of Justice: Cohen's Critique of Rawls** — G. A. Cohen's critique of the difference principle; the question of the currency of justice; luck egalitarianism; the personal and institutional dimensions of justice and the socialist egalitarian ethos.
 
 *经典文献（Classic references）：*
 - Cohen, G. A. (1989) 'On the Currency of Egalitarian Justice', *Ethics*, vol. 99, pp. 906-944. [→ doi.org](https://doi.org/10.1086/293126)
@@ -654,9 +654,9 @@ All components must be attempted to pass the course. Seminar participation devel
 *延伸阅读（Further reading）：*
 
 
-**36. 哈特与德弗林之争** —— 关于以法律强制执行道德的争论：哈特的伤害原则与自由主义对德弗林为强制执行共同公共道德所作的辩护，其导火索为《沃尔芬登报告》。
+**PVII.8. 哈特与德弗林之争** —— 关于以法律强制执行道德的争论：哈特的伤害原则与自由主义对德弗林为强制执行共同公共道德所作的辩护，其导火索为《沃尔芬登报告》。
 
-**36. The Hart-Devlin Debate** — The debate over the legal enforcement of morality: Hart's harm principle and liberalism against Devlin's defence of enforcing a shared public morality, prompted by the Wolfenden Report.
+**PVII.8. The Hart-Devlin Debate** — The debate over the legal enforcement of morality: Hart's harm principle and liberalism against Devlin's defence of enforcing a shared public morality, prompted by the Wolfenden Report.
 
 *经典文献（Classic references）：*
 - Devlin, P. (1965) *The Enforcement of Morals*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL744327W)
@@ -674,9 +674,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第八部分 · 批判性与跨学科进路（Part VIII — Critical and Interdisciplinary Approaches）
 
-**37. 黑格尔对马克思：法律的社会理论** —— 黑格尔的法哲学、伦理生活与辩证法对马克思的历史唯物主义与法律的阶级性格；从理性国家到对法律与国家的批判。
+**PVIII.1. 黑格尔对马克思：法律的社会理论** —— 黑格尔的法哲学、伦理生活与辩证法对马克思的历史唯物主义与法律的阶级性格；从理性国家到对法律与国家的批判。
 
-**37. Hegel versus Marx: The Social Theory of Law** — Hegel's philosophy of right, ethical life and the dialectical method against Marx's historical materialism and the class character of law; from the rational state to the critique of law and the state.
+**PVIII.1. Hegel versus Marx: The Social Theory of Law** — Hegel's philosophy of right, ethical life and the dialectical method against Marx's historical materialism and the class character of law; from the rational state to the critique of law and the state.
 
 *经典文献（Classic references）：*
 - Marx, K. and Engels, F. (1848) *The Communist Manifesto*, London. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/61)
@@ -689,9 +689,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/marx.png" alt="卡尔·马克思" width="48" height="48"> [Karl Marx (SEP)](https://plato.stanford.edu/entries/marx/)
 - [Hegel, Philosophy of Right (1896 edition, Internet Archive)](https://archive.org/details/cihm_50473)
 
-**38. 黑格尔与辩证社会理论** —— 黑格尔的《法哲学原理》；伦理生活（*Sittlichkeit*）；辩证法；从黑格尔到马克思。
+**PVIII.2. 黑格尔与辩证社会理论** —— 黑格尔的《法哲学原理》；伦理生活（*Sittlichkeit*）；辩证法；从黑格尔到马克思。
 
-**38. Hegel and Dialectical Social Theory** — Hegel's *Philosophy of Right*; ethical life (*Sittlichkeit*); the dialectical method; from Hegel to Marx.
+**PVIII.2. Hegel and Dialectical Social Theory** — Hegel's *Philosophy of Right*; ethical life (*Sittlichkeit*); the dialectical method; from Hegel to Marx.
 
 *经典文献（Classic references）：*
 - Hegel, G. W. F. (1991) *Elements of the Philosophy of Right*, ed. A. W. Wood, trans. H. B. Nisbet, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL678481W)
@@ -707,9 +707,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Hegel's Dialectics (SEP)](https://plato.stanford.edu/entries/hegel-dialectics/)
 - [Hegel: Social and Political Thought (IEP)](https://iep.utm.edu/hegelsoc/)
 
-**39. 批判法学进路** —— 马克思主义法律理论；批判法学运动；女性主义法理学；批判种族理论。
+**PVIII.3. 批判法学进路** —— 马克思主义法律理论；批判法学运动；女性主义法理学；批判种族理论。
 
-**39. Critical Approaches to Law** — Marxist legal theory; the Critical Legal Studies movement; feminist jurisprudence; critical race theory.
+**PVIII.3. Critical Approaches to Law** — Marxist legal theory; the Critical Legal Studies movement; feminist jurisprudence; critical race theory.
 
 *经典文献（Classic references）：*
 - Pashukanis, E. B. (1978) *Law and Marxism: A General Theory*, trans. B. Einhorn, London: Ink Links. [→ Open Library](https://openlibrary.org/works/OL8655645W)
@@ -728,9 +728,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Critical Theory (SEP)](https://plato.stanford.edu/entries/critical-theory/)
 - [Feminist Jurisprudence (Wex, Cornell LII)](https://www.law.cornell.edu/wex/feminist_jurisprudence)
 
-**40. 后现代与解构主义法律理论** —— 德里达论解构与法律的暴力；福柯论权力与规训；利奥塔与后现代状况；对法律教义的后现代批判。
+**PVIII.4. 后现代与解构主义法律理论** —— 德里达论解构与法律的暴力；福柯论权力与规训；利奥塔与后现代状况；对法律教义的后现代批判。
 
-**40. Postmodern and Deconstructionist Legal Theory** — Derrida on deconstruction and the force of law; Foucault on power and discipline; Lyotard and the postmodern condition; postmodern critiques of legal doctrine.
+**PVIII.4. Postmodern and Deconstructionist Legal Theory** — Derrida on deconstruction and the force of law; Foucault on power and discipline; Lyotard and the postmodern condition; postmodern critiques of legal doctrine.
 
 *经典文献（Classic references）：*
 - Derrida, J. (1992) 'Force of Law: The "Mystical Foundation of Authority"', trans. M. Quaintance, in D. Cornell, M. Rosenfeld and D. G. Carlson (eds), *Deconstruction and the Possibility of Justice*, New York: Routledge, pp. 13–77. [→ doi.org](https://doi.org/10.4324/9781315539744-8)
@@ -746,9 +746,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/lyotard.png" alt="让-弗朗索瓦·利奥塔" width="48" height="48"> [Jean François Lyotard (SEP)](https://plato.stanford.edu/entries/lyotard/)
 - [Postmodernism (IEP)](https://iep.utm.edu/postmode/)
 
-**41. 法律与经济学** —— 效率与财富最大化；科斯、波斯纳与法律的经济分析。
+**PVIII.5. 法律与经济学** —— 效率与财富最大化；科斯、波斯纳与法律的经济分析。
 
-**41. Law and Economics** — Efficiency and wealth maximisation; Coase, Posner, and the economic analysis of law.
+**PVIII.5. Law and Economics** — Efficiency and wealth maximisation; Coase, Posner, and the economic analysis of law.
 
 *经典文献（Classic references）：*
 - Coase, R. H. (1960) 'The Problem of Social Cost', *Journal of Law and Economics*, vol. 3, pp. 1–44. [→ doi.org](https://doi.org/10.1086/466560)
@@ -760,9 +760,9 @@ All components must be attempted to pass the course. Seminar participation devel
 *延伸阅读（Further reading）：*
 - [The Economic Analysis of Law (SEP)](https://plato.stanford.edu/entries/legal-econanalysis/)
 
-**42. 波斯纳对德沃金：效率与权利** —— 波斯纳的财富最大化与法律的经济分析对德沃金以权利为基础的理论；作为法律与经济学枢纽的科斯定理，以及价值问题。
+**PVIII.6. 波斯纳对德沃金：效率与权利** —— 波斯纳的财富最大化与法律的经济分析对德沃金以权利为基础的理论；作为法律与经济学枢纽的科斯定理，以及价值问题。
 
-**42. Posner versus Dworkin: Efficiency and Rights** — Posner's wealth maximisation and the economic analysis of law against Dworkin's rights-based theory; the Coase theorem as the pivot of law and economics and the value question.
+**PVIII.6. Posner versus Dworkin: Efficiency and Rights** — Posner's wealth maximisation and the economic analysis of law against Dworkin's rights-based theory; the Coase theorem as the pivot of law and economics and the value question.
 
 *经典文献（Classic references）：*
 - Posner, R. A. (1981) *The Economics of Justice*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL1924320W)
@@ -775,9 +775,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第九部分 · 法制的理念（Part IX — The Ideal of Legality）
 
-**43. 法治** —— 形式性构想与实质性构想；戴雪、富勒与宾汉；当代宪制秩序中的法治。
+**PIX.1. 法治** —— 形式性构想与实质性构想；戴雪、富勒与宾汉；当代宪制秩序中的法治。
 
-**43. The Rule of Law** — Formal and substantive conceptions; Dicey, Fuller, and Bingham; the rule of law in contemporary constitutional orders.
+**PIX.1. The Rule of Law** — Formal and substantive conceptions; Dicey, Fuller, and Bingham; the rule of law in contemporary constitutional orders.
 
 *经典文献（Classic references）：*
 - Dicey, A. V. (1915) *Introduction to the Study of the Law of the Constitution*, 8th edn, London: Macmillan, Part II. [→ archive.org](https://archive.org/details/dli.bengal.10689.15364)
@@ -788,9 +788,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [The Rule of Law (SEP)](https://plato.stanford.edu/entries/rule-of-law/)
 - <img src="images/dicey.png" alt="A. V. 戴雪" width="48" height="48"> [A. V. Dicey (University of Oxford, Faculty of Law)](https://www.law.ox.ac.uk/events/dicey-100)
 
-**44. 法治的形式性构想与实质性构想** —— 形式性法治（戴雪、拉兹）对实质性法治（富勒、德沃金、宾汉）；宪制秩序中合法性理想的内容与限度。
+**PIX.2. 法治的形式性构想与实质性构想** —— 形式性法治（戴雪、拉兹）对实质性法治（富勒、德沃金、宾汉）；宪制秩序中合法性理想的内容与限度。
 
-**44. Formal and Substantive Conceptions of the Rule of Law** — The formal rule of law (Dicey, Raz) against the substantive rule of law (Fuller, Dworkin, Bingham); the content and limits of the ideal of legality in constitutional orders.
+**PIX.2. Formal and Substantive Conceptions of the Rule of Law** — The formal rule of law (Dicey, Raz) against the substantive rule of law (Fuller, Dworkin, Bingham); the content and limits of the ideal of legality in constitutional orders.
 
 *经典文献（Classic references）：*
 - Dicey, A. V. (1885) *An Introduction to the Study of the Law of the Constitution*, London: Macmillan. [→ Open Library](https://openlibrary.org/works/OL2980860W)
@@ -803,9 +803,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Radbruch's Rechtsstaat and Schmitt's Legal Order (Critical Analysis of Law, 2015)](https://doi.org/10.33137/cal.v2i1.22514)
 - <img src="images/bingham.png" alt="宾汉勋爵" width="48" height="48"> [Lord Bingham of Cornhill (Balliol College, Oxford)](https://www.balliol.ox.ac.uk/node/4889)
 
-**45. 结语：当代论争** —— 法律多元主义；全球法与跨国法；法理学中的方法论多元主义。
+**PIX.3. 结语：当代论争** —— 法律多元主义；全球法与跨国法；法理学中的方法论多元主义。
 
-**45. Conclusion: Contemporary Debates** — Legal pluralism; global and transnational law; methodological pluralism in jurisprudence.
+**PIX.3. Conclusion: Contemporary Debates** — Legal pluralism; global and transnational law; methodological pluralism in jurisprudence.
 
 *经典文献（Classic references）：*
 - Griffiths, J. (1986) 'What is Legal Pluralism?', *Journal of Legal Pluralism and Unofficial Law*, vol. 18, no. 24, pp. 1–55. [→ doi.org](https://doi.org/10.1080/07329113.1986.10756387)
@@ -820,9 +820,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Normative and Legal Pluralism: A Global Perspective (UCL Discovery)](https://discovery.ucl.ac.uk/10070051/1/Twining_Normative%20and%20Legal%20Pluralism_%20A%20Global%20Perspective.pdf)
 - <img src="images/twining.png" alt="威廉·特温宁" width="48" height="48"> [William Twining (University of Warwick)](https://warwick.ac.uk/fac/soc/law/people/memoriam/william-twining)
 
-**46. 法律多元主义与全球法** —— 法律多元主义与非国家规范秩序对国家中心主义一元论；跨国法与全球法；当代法理学中的方法论多元主义。
+**PIX.4. 法律多元主义与全球法** —— 法律多元主义与非国家规范秩序对国家中心主义一元论；跨国法与全球法；当代法理学中的方法论多元主义。
 
-**46. Legal Pluralism and Global Law** — Legal pluralism and non-state normative orders against state-centred monism; transnational and global law; methodological pluralism in contemporary jurisprudence.
+**PIX.4. Legal Pluralism and Global Law** — Legal pluralism and non-state normative orders against state-centred monism; transnational and global law; methodological pluralism in contemporary jurisprudence.
 
 *经典文献（Classic references）：*
 - Berman, P. S. (2012) *Global Legal Pluralism: A Jurisprudence of Law Beyond Borders*, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL16576719W)
