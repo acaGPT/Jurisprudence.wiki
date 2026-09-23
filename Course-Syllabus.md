@@ -1,7 +1,7 @@
 # 法理学 — 课程大纲（Jurisprudence — Syllabus）
 _持续更新中... updating..._
 
-> **阅读材料说明。** 以下每一讲之后均附两个板块。*经典文献*（Classic references）列出 5—7 部权威学术成果——期刊论文、专著与教科书——并附完整引注信息；*延伸阅读*（Further reading）列出开放获取的阅读文章，所有链接均已核验为可访问（HTTP 200），并于 2026 年 9 月 12—14 日完成内容比对。课程内容和阅读材料会随着学术与实践发展的需求而不断更新。
+> **阅读材料说明。** 以下每一章之后均附两个板块。*经典文献*（Classic references）列出 5—7 部权威学术成果——期刊论文、专著与教科书——并附完整引注信息；*延伸阅读*（Further reading）列出开放获取的阅读文章，所有链接均已核验为可访问（HTTP 200），并于 2026 年 9 月 12—14 日完成内容比对。课程内容和阅读材料会随着学术与实践发展的需求而不断更新。
 >
 > **Readings.** Each lecture below is followed by two blocks. *Classic references* lists 5–7 works of established scholarship — journal articles, monographs, and textbooks — with full citation details; *Further reading* lists open-access reading articles, every link was verified as accessible (HTTP 200) and content-checked on 12–14 September 2026. Course content and readings will be updated continually as scholarship and practice evolve.
 
@@ -82,7 +82,7 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ## 6. 教学内容（Module Outline）
 
-### 第一部分 · 基础（Part I — Foundations）
+### 第一单元 · 基础（Part I — Foundations）
 
 **PI.1. 安提戈涅：法律的源初冲突** —— 索福克勒斯的《安提戈涅》作为本课程全部论争的起点：诸神的不成文法与君主敕令之间的碰撞，家庭与国家、良知与权威之间的碰撞。代表性解读：黑格尔论伦理冲突的悲剧与伦理实体（*Sittlichkeit*）；自然法与实证主义关于不成文法与主权命令的对立；努斯鲍姆论悲剧、审议与善的脆弱性；巴特勒论亲属关系、性别与国家；拉康论欲望与象征秩序；斯坦纳论该剧的接受史；批判性与女性主义解读（杜齐纳斯与沃林顿；卡瓦雷罗；霍尼格）；以及关于克瑞翁主权例外的政治神学解读。
 
@@ -184,7 +184,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Moral Responsibility (SEP)](https://plato.stanford.edu/entries/moral-responsibility/)
 - [Mens Rea (Wex, Cornell LII)](https://www.law.cornell.edu/wex/mens_rea)
 
-### 第二部分 · 古典传统（Part II — Classical Traditions）
+### 第二单元 · 古典传统（Part II — Classical Traditions）
 
 **PII.1. 亚里士多德论矫正正义与分配正义** —— 《尼各马可伦理学》第五卷中的分配正义（几何比例）与矫正正义或恢复正义（算术比例）；亚里士多德二元正义理论的架构。
 
@@ -272,7 +272,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/hume.png" alt="大卫·休谟" width="48" height="48"> [David Hume (SEP)](https://plato.stanford.edu/entries/hume/)
 - <img src="images/kant.png" alt="伊曼努尔·康德" width="48" height="48"> [Immanuel Kant (SEP)](https://plato.stanford.edu/entries/kant/)
 
-### 第三部分 · 自然法的复兴（Part III — Natural Law Revival）
+### 第三单元 · 自然法的复兴（Part III — Natural Law Revival）
 
 **PIII.1. 哈特与富勒之争** —— 法律实证主义对自然法：法律与道德的分离（哈特 1958）对法律的内在道德（富勒 1958、1964）；纽伦堡审判，以及“不正义的法律是否根本不是法律”这一问题。
 
@@ -316,7 +316,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Practical Reason (SEP)](https://plato.stanford.edu/entries/practical-reason/)
 - <img src="images/finnis.png" alt="约翰·菲尼斯" width="48" height="48"> [John Finnis (Notre Dame Law School)](https://law.nd.edu/directory/john-finnis/)
 
-### 第四部分 · 法律实证主义（Part IV — Legal Positivism）
+### 第四单元 · 法律实证主义（Part IV — Legal Positivism）
 
 **PIV.1. 奥斯丁的命令理论与哈特的法律概念** —— 命令—主权理论对初级规则与次级规则理论；承认规则取代主权者；奥斯丁模型的遗产。
 
@@ -423,7 +423,7 @@ All components must be attempted to pass the course. Seminar participation devel
 
 *延伸阅读（Further reading）：*
 
-### 第五部分 · 解释主义与裁判（Part V — Interpretivism and Adjudication）
+### 第五单元 · 解释主义与裁判（Part V — Interpretivism and Adjudication）
 
 **PV.1. 解释法律：德沃金与费什对伽达默尔与利科** —— 德沃金与费什把法律理解为解释的主张，对伽达默尔与利科的哲学诠释学；客观正确的答案对法律解释中的视域融合与文本—行动辩证法。
 
@@ -474,7 +474,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/gadamer.png" alt="汉斯-格奥尔格·伽达默尔" width="48" height="48"> [Hans-Georg Gadamer (SEP)](https://plato.stanford.edu/entries/gadamer/)
 - <img src="images/ricoeur.png" alt="保罗·利科" width="48" height="48"> [Paul Ricoeur (SEP)](https://plato.stanford.edu/entries/ricoeur/)
 
-### 第六部分 · 现实主义与社会学进路（Part VI — Realism and Sociological Approaches）
+### 第六单元 · 现实主义与社会学进路（Part VI — Realism and Sociological Approaches）
 
 **PVI.1. 法律形式主义对法律现实主义** —— 二十世纪美国法学的主轴论战：形式主义主张法律为自足的逻辑体系，裁判可由规则与先例演绎而出（兰代尔的法律科学与判例教学法）；现实主义反击规则并不能决定案件——“书本上的法律”对“行动中的法律”，法官实则在造法（霍姆斯、庞德、卢埃林、弗兰克）；论战的后续重估：格雷重构兰代尔正统，肖尔为形式主义辩护。
 
@@ -549,7 +549,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/pound.png" alt="罗斯科·庞德" width="48" height="48"> [Roscoe Pound (University of Nebraska-Lincoln)](https://plainshumanities.unl.edu/encyclopedia/doc/source/egp.law.043.xml)
 - <img src="images/llewellyn.png" alt="卡尔·卢埃林" width="48" height="48"> [Karl N. Llewellyn (University of Chicago)](https://www.lib.uchicago.edu/ead/rlg/ICU.SPCL.LLEWELLYNK.pdf)
 
-### 第七部分 · 正义、权利与价值（Part VII — Justice, Rights, and Values）
+### 第七单元 · 正义、权利与价值（Part VII — Justice, Rights, and Values）
 
 **PVII.1. 罗尔斯对诺齐克：分配正义** —— 罗尔斯的作为公平的正义与差别原则对诺齐克的应得理论、自然权利与最弱国家；再分配正义的限度。
 
@@ -678,7 +678,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [The Wolfenden Report (British Medical Journal, 1959)](https://www.ncbi.nlm.nih.gov/pmc/articles/1991459/)
 - [Patrick Devlin, Baron Devlin (Wikipedia; no institutional page available)](https://en.wikipedia.org/wiki/Patrick_Devlin,_Baron_Devlin)
 
-### 第八部分 · 批判性与跨学科进路（Part VIII — Critical and Interdisciplinary Approaches）
+### 第八单元 · 批判性与跨学科进路（Part VIII — Critical and Interdisciplinary Approaches）
 
 **PVIII.1. 黑格尔对马克思：法律的社会理论** —— 黑格尔的法哲学、伦理生活与辩证法对马克思的历史唯物主义与法律的阶级性格；从理性国家到对法律与国家的批判。
 
@@ -779,7 +779,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Law and Economics (IEP)](https://iep.utm.edu/law-and-economics/)
 - <img src="images/posner.png" alt="理查德·波斯纳" width="48" height="48"> [Richard A. Posner (University of Chicago Law School)](https://www.law.uchicago.edu/faculty/posner-r)
 
-### 第九部分 · 法制的理念（Part IX — The Ideal of Legality）
+### 第九单元 · 法制的理念（Part IX — The Ideal of Legality）
 
 **PIX.1. 法治** —— 形式性构想与实质性构想；戴雪、富勒与宾汉；当代宪制秩序中的法治。
 
@@ -874,7 +874,7 @@ All components must be attempted to pass the course. Seminar participation devel
 
 # 版权协议（Licence）
 
-本大纲由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。各讲「延伸阅读」所引作者肖像按其各自标注的许可使用（详见 [肖像图片来源](Portrait-Credits)），不适用本统一协议。
+本大纲由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。各章「延伸阅读」所引作者肖像按其各自标注的许可使用（详见 [肖像图片来源](Portrait-Credits)），不适用本统一协议。
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
