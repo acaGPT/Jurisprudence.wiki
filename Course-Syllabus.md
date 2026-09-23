@@ -123,7 +123,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [The Nature of Law (SEP)](https://plato.stanford.edu/entries/lawphil-nature/)
 - [Law, Philosophy of (IEP)](https://iep.utm.edu/law-phil/)
 
-*课前预览（Pre-class overview）：*
+*课前概览（Pre-class overview）：*
 - [PI.2. 法理学是什么（What is Jurisprudence?）](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)
 
 **PI.3. 法律理论的性质与范围** —— 分析性、规范性与社会学进路；法律体系的概念；法律效力问题。
@@ -233,7 +233,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/augustine.png" alt="圣奥古斯丁" width="48" height="48"> [Augustine of Hippo (SEP)](https://plato.stanford.edu/entries/augustine/)
 - [Natural Law (IEP)](https://iep.utm.edu/natlaw/)
 
-*课前预览（Pre-class overview）：*
+*课前概览（Pre-class overview）：*
 - [PII.3. 古典自然法（Classical Natural Law）](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)
 
 **PII.4. 近代自然法与社会契约论** —— 格劳秀斯；霍布斯；洛克；卢梭；从自然法到自然权利的转变。
@@ -255,7 +255,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/rousseau.png" alt="让-雅克·卢梭" width="48" height="48"> [Jean Jacques Rousseau (SEP)](https://plato.stanford.edu/entries/rousseau/)
 - [Contractarianism (SEP)](https://plato.stanford.edu/entries/contractarianism/)
 
-*课前预览（Pre-class overview）：*
+*课前概览（Pre-class overview）：*
 - [PII.4. 近代自然法与社会契约论（Modern Natural Law and Social Contract Theory）](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)
 
 **PII.5. 近代哲学：笛卡尔、休谟与康德** —— 笛卡尔理性主义与向主体的转向；休谟的经验论与“是—应当”之分；康德的批判哲学与道德法则的自律。
@@ -348,7 +348,7 @@ All components must be attempted to pass the course. Seminar participation devel
 *延伸阅读（Further reading）：*
 - <img src="images/bentham.png" alt="杰里米·边沁" width="48" height="48"> [Jeremy Bentham (SEP)](https://plato.stanford.edu/entries/bentham/)
 
-*课前预览（Pre-class overview）：*
+*课前概览（Pre-class overview）：*
 - [PIV.2. 古典实证主义（Classical Positivism）](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)
 
 **PIV.3. 凯尔森与纯粹法学** —— 规范与效力；基础规范（*Grundnorm*）；法律秩序的统合性。

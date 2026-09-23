@@ -1,6 +1,6 @@
 # 第四单元第 2 章　古典实证主义（Classical Positivism）
 
-> **本页用途。** 本文是《法理学》课程第四单元第 2 章「古典实证主义」的课前预览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：边沁与奥斯丁的法律定义、命令说（command theory）、主权（sovereignty）、法律与道德的分离（the separation of law and morals）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本页用途。** 本文是《法理学》课程第四单元第 2 章「古典实证主义」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：边沁与奥斯丁的法律定义、命令说（command theory）、主权（sovereignty）、法律与道德的分离（the separation of law and morals）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：把法律「洗净」的十九世纪纲领
 

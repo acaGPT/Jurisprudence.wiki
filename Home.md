@@ -5,10 +5,10 @@
 ## 页面导航
 
 - [Course Syllabus](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus) —— 中英双语完整大纲，含课程说明、学习成果、授课与考核方式，以及各章核心议题、延伸阅读与经典文献。
-- [PI.2. What is Jurisprudence](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence) —— 第一单元第 2 章课前预览：「法律是什么」的经典答案、学科界定、法律哲学的方法、法理学与其他学科的关系。（课前预览各页按大纲章次顺序排列）
-- [PII.3. Classical Natural Law](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law) —— 第二单元第 3 章课前预览：希腊与斯多亚的渊源、西塞罗与罗马法、奥古斯丁的两座城、阿奎那的四种法与「不义之法」、经院之后的裂变、近代批评与复兴，以及自然法在中文语境的译介与争论。
-- [PII.4. Modern Natural Law and Social Contract Theory](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory) —— 第二单元第 4 章课前预览：自然法的世俗化、四位契约论者（格劳秀斯、霍布斯、洛克、卢梭）、自然权利的谱系之争，以及中文语境的译介。
-- [PIV.2. Classical Positivism](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism) —— 第四单元第 2 章课前预览：边沁与奥斯丁的法律定义、命令说、主权、法律与道德的分离，以及十九世纪与二十世纪的批评与重估。
+- [PI.2. What is Jurisprudence](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence) —— 第一单元第 2 章课前概览：「法律是什么」的经典答案、学科界定、法律哲学的方法、法理学与其他学科的关系。（课前概览各页按大纲章次顺序排列）
+- [PII.3. Classical Natural Law](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law) —— 第二单元第 3 章课前概览：希腊与斯多亚的渊源、西塞罗与罗马法、奥古斯丁的两座城、阿奎那的四种法与「不义之法」、经院之后的裂变、近代批评与复兴，以及自然法在中文语境的译介与争论。
+- [PII.4. Modern Natural Law and Social Contract Theory](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory) —— 第二单元第 4 章课前概览：自然法的世俗化、四位契约论者（格劳秀斯、霍布斯、洛克、卢梭）、自然权利的谱系之争，以及中文语境的译介。
+- [PIV.2. Classical Positivism](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism) —— 第四单元第 2 章课前概览：边沁与奥斯丁的法律定义、命令说、主权、法律与道德的分离，以及十九世纪与二十世纪的批评与重估。
 - [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits) —— 各章「延伸阅读」所用作者肖像的来源与授权说明。
 - [Glossary](https://github.com/acaGPT/Jurisprudence/wiki/Glossary) —— 译名词典：书名、人名与术语的中英对照，各页写作与核校的对照基准。
 
