@@ -78,6 +78,14 @@
 
 ## 五、罗马法中的自然法：盖尤斯与乌尔比安的三分
 
+罗马的法学家没有为自然法写过哲学论证，他们做的是分类。***《学说汇纂》（[The Digest of Justinian](https://openlibrary.org/works/OL16722631W)）*** 第一卷第一章把私法分为三支：「私法分为三部分：由自然的规定、万国法的规定与市民法的规定汇集而成」（"privatum ius tripertitum est: collectum etenim est ex naturalibus praeceptis aut gentium aut civilibus"）。三支之中最值得追问的是第一支的定义。乌尔比安（Ulpian）在 D. 1.1.1.3 给出的定义是：「自然法是自然教给一切动物的法——因为这种法并非人类所专有，而是地上、海中乃至空中一切动物所共有」（"Ius naturale est, quod natura omnia animalia docuit: nam ius istud non humani generis proprium, sed omnium animalium, quae in terra, quae in mari nascuntur, avium quoque commune est."）。这一定义把自然法从规范秩序变成了生物秩序：它涵盖雌雄结合、生育与养育，与人的理性无关；按此读法，自然法并不特别地约束人，而只是描述一切生物共有的倾向。
+
+盖尤斯（Gaius）的做法不同。D. 1.1.9 只作两分：「一切由法律与习俗治理的民族，一部分使用自己固有的法，一部分使用全人类共有的法」（"Omnes populi, qui legibus et moribus reguntur, partim suo proprio, partim communi omnium hominum iure utuntur."）。前者是市民法（ius civile），后者是万国法（ius gentium）；而万国法的根据是「一切人之间的自然理性」（"naturalis ratio inter omnes homines"）。**这里的分歧不是术语之争**：乌尔比安的自然法包纳兽类，因而无法充当人类特有的义务根据；盖尤斯的万国法以人的自然理性为据，因而可以。优士丁尼 ***《法学总论》（[The Institutes of Justinian](https://openlibrary.org/works/OL25751359W)）*** 的 I. 2 把两支合为三支，于是这一张力被写进了传世的法源文本，成为中世纪注释法学与近代自然法学反复处理的难题。
+
+罗马法学家留给后世的还有一份更实用的遗产：把自然法的观念压缩为几条可以记诵的箴规。D. 1.1.10.1 载乌尔比安之说——「法的箴规是：正直地生活，不损害他人，各得其所」（"Iuris praecepta sunt haec: honeste vivere, alterum non laedere, suum cuique tribuere"）。这一组三句在近代自然法学中被直接继承，成为自然法内容的清单式表述（本课程第二单元第 4 章）。同时，三分结构的内在矛盾在罗马法内部就已暴露：D. 1.5.4.1 载弗洛伦提努斯（Florentinus）的定义——「奴隶制是万国法上的一种制度，借此某人违背自然地被置于他人的支配之下」（"Servitus est constitutio iuris gentium, qua quis dominio alieno contra naturam subicitur"）。**奴隶制既属万国法，又「违背自然」**：若万国法即自然法（概念辨析第 2 组），这一条文便自相矛盾；而罗马法学家并未试图消解它，因为他们的关切不是体系的融贯，而是裁判的可操作。这一「实用化的自然法」正是奥古斯丁与阿奎那得以接手罗马文明的具体渠道——他们继承的不只是西塞罗的理论，更是这套已经进入契约与法庭的范畴体系（参 Helmholz 对自然法在法院中之实际运用的考察，第十一节）。
+
+> **思考：** 罗马法的「万国法」依据的是「一切民族的共同实践」，这在当代跨国商法与国际商事仲裁中有直接的对应物：所谓商人法（lex mercatoria）、国际习惯法，以及仲裁庭援引的「一般法律原则」都以「各国普遍实践」为其效力外观。请用本节的概念追问：「各国事实上都这么做」与「这么做是正当的」之间隔着什么？当罗马人说万国法即自然法时，他们是在用一个规范性命题掩护一个事实性断言；当代论证中的同一步骤——把统计上的普遍性当作规范上的有效性——是否也在发生？
+
 ## 六、奥古斯丁：《上帝之城》与两座城
 
 ### 1. 《论自由意志》第一卷：永恒法与世俗法
