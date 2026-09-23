@@ -63,7 +63,6 @@
 | 功利与民主 | Utility and Democracy |
 | 法律理论中的定义与规则 | Definition and Rule in Legal Theory |
 | 呼吁管控前沿人工智能模型 | A Call for Control of Frontier AI Models |
-
 | 战争与和平法 | The Rights of War and Peace |
 | 海洋自由论 | The Freedom of the Seas (Mare Liberum) |
 | 论捕获法 | De Iure Praedae |
@@ -82,13 +81,13 @@
 | 政治哲学史讲义 | Lectures on the History of Political Philosophy |
 | 近代法律思想的形成 | La formation de la pensee juridique moderne |
 | 无政府、国家与乌托邦 | Anarchy, State, and Utopia |
-
 ## 人名
 
 | 中文 | 英文 |
 | --- | --- |
 | 阿奎那 | Thomas Aquinas |
 | 埃弗雷特 | Charles Warren Everett |
+| 奥卡姆的威廉 | William of Ockham |
 | 奥斯丁 | John Austin |
 | 鲍林 | John Bowring |
 | 贝卡里亚 | Cesare Beccaria |
@@ -102,10 +101,15 @@
 | 布莱克斯通 | William Blackstone |
 | 德弗林 | Patrick Devlin |
 | 德沃金 | Ronald Dworkin |
+| 蒂尔尼 | Brian Tierney |
 | 狄克逊 | Julie Dickson |
+| 菲尔默 | Robert Filmer |
 | 菲尼斯 | John Finnis |
 | 富勒 | Lon Fuller |
+| 弗里曼 | Samuel Freeman |
 | 盖尤斯 | Gaius |
+| 格拉提安 | Gratian (Gratianus) |
+| 格劳秀斯 | Hugo Grotius |
 | 格林 | T. H. Green |
 | 古特雷斯 | António Guterres |
 | 哈特 | H. L. A. Hart |
@@ -113,6 +117,7 @@
 | 黑格尔 | G. W. F. Hegel |
 | 霍布斯 | Thomas Hobbes |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
+| 卡尔内阿德斯 | Carneades |
 | 凯尔森 | Hans Kelsen |
 | 坎贝尔 | Robert Campbell |
 | 康德 | Immanuel Kant |
@@ -122,9 +127,12 @@
 | 奎因 | W. V. O. Quine |
 | 拉兹 | Joseph Raz |
 | 兰布尔 | Wilfrid E. Rumble |
+| 卢梭 | Jean-Jacques Rousseau |
 | 罗尔斯 | John Rawls |
+| 洛克 | John Locke |
 | 罗米利 | Samuel Romilly |
 | 麦考莱 | Thomas Babington Macaulay |
+| 麦克弗森 | C. B. Macpherson |
 | 梅因 | Henry Maine |
 | 蒙塔古 | F. C. Montague |
 | 密尔 | John Stuart Mill |
@@ -133,38 +141,25 @@
 | 诺齐克 | Robert Nozick |
 | 庞德 | Roscoe Pound |
 | 佩利 | William Paley |
+| 普芬道夫 | Samuel Pufendorf |
 | 普利斯特里 | Joseph Priestley |
+| 热尔松 | Jean Gerson |
 | 萨尔蒙德 | John Salmond |
+| 塞尔登 | John Selden |
+| 沙夫茨伯里 | Shaftesbury |
 | 莎拉·奥斯丁 | Sarah Austin |
+| 施特劳斯 | Leo Strauss |
+| 斯宾诺莎 | Baruch de Spinoza |
 | 斯科菲尔德 | Philip Schofield |
 | 斯特勒 | Jonas Gahr Støre |
 | 斯图布 | Alexander Stubb |
+| 苏亚雷斯 | Francisco Suarez |
+| 塔克 | Richard Tuck |
+| 维多利亚 | Francisco de Vitoria |
+| 维莱 | Michel Villey |
+| 沃尔夫 | Christian Wolff |
 | 夏皮罗 | Scott J. Shapiro |
 | 休谟 | David Hume |
-
-| 格劳秀斯 | Hugo Grotius |
-| 洛克 | John Locke |
-| 卢梭 | Jean-Jacques Rousseau |
-| 斯宾诺莎 | Baruch de Spinoza |
-| 普芬道夫 | Samuel Pufendorf |
-| 菲尔默 | Robert Filmer |
-| 苏亚雷斯 | Francisco Suarez |
-| 塞尔登 | John Selden |
-| 格拉提安 | Gratian (Gratianus) |
-| 奥卡姆的威廉 | William of Ockham |
-| 热尔松 | Jean Gerson |
-| 维多利亚 | Francisco de Vitoria |
-| 塔克 | Richard Tuck |
-| 蒂尔尼 | Brian Tierney |
-| 维莱 | Michel Villey |
-| 施特劳斯 | Leo Strauss |
-| 麦克弗森 | C. B. Macpherson |
-
-| 卡尔内阿德斯 | Carneades |
-| 沙夫茨伯里 | Shaftesbury |
-| 弗里曼 | Samuel Freeman |
-| 沃尔夫 | Christian Wolff |
-
 ## 术语
 
 | 中文 | 英文 |
@@ -290,7 +285,7 @@
 | 权利本位 | rights-orientation |
 | 法治法理 | rule-of-law jurisprudence |
 | 自然法的世俗化 | the secularisation of natural law |
-| 自然权利 | natural rights |
+| 自然权利 | natural right(s) (ius naturale) |
 | 社会契约 | social contract |
 | 定义性传统 | definitional approach |
 | 实证研究 | empirical research |
@@ -306,7 +301,6 @@
 | 附带意见 | obiter dicta |
 | 遵循先例 | stare decisis |
 | 犯罪意图 | mens rea |
-| 自然法（经院哲学用法） | lex naturalis |
 | 公有领域 | public domain |
 | 法理学 | jurisprudence |
 | 法律理论 | legal theory |
@@ -316,13 +310,10 @@
 | 索引 | index |
 | 系统提示词 | system prompt |
 | 功利主义 | utilitarianism |
-
 | 自然法 | natural law (lex naturalis) |
-| 自然权利 | natural right(s) (ius naturale) |
 | 自然状态 | state of nature |
 | 战争状态 | state of war |
 | 市民社会 | civil society (political society) |
-| 社会契约 | social contract |
 | 结合契约 | pact of union (pactum unionis) |
 | 统治契约 | pact of subjection (pactum subjectionis) |
 | 总意志 | general will |
@@ -340,9 +331,12 @@
 | 原初状态 | the original position |
 | 无知之幕 | the veil of ignorance |
 | 天赋人权 | natural rights (early Chinese rendering) |
-
----
-
+| 分析装置 | thought experiment |
+| 诸多不便 | inconveniences |
+| 受托的权力 | fiduciary power |
+| 有死的上帝 | mortal god |
+| 许可性的权力 | permissive faculty |
+| 相互转让权利 | mutual transferring of right |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
