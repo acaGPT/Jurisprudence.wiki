@@ -52,7 +52,7 @@
 
 ## 五、边沁（中）：《道德与立法原理导论》第 1、17 章
 
-1789 年——法国大革命之年——边沁出版了 ***《道德与立法原理导论》（[An Introduction to the Principles of Morals and Legislation](https://openlibrary.org/works/OL738290W)）***（本讲用伯恩斯与哈特 1970 年《著作集》校勘本）。书名即纲领：道德与立法受同一套原理支配。第 1 章的开篇是英语政治哲学中最著名的句子之一：「自然把人类置于两位主权主人的统治之下，这就是痛苦与快乐」（"Nature has placed mankind under the governance of two sovereign masters, pain and pleasure."）。注意这里的修辞倒置：边沁借用了主权学说的词汇来描述人性本身——苦乐才是最终的主权者，人为的法律主权者只是它们不完美的代理。功利原理由此登场：凡是依据增减当事人幸福之倾向来赞成或非难任何行为的原理，即为功利原理；与之对立的禁欲主义原理（asceticism）与同情与反感原理（sympathy and antipathy）被逐一驳回。
+1789 年——法国大革命之年——边沁出版了 ***《道德与立法原理导论》（[An Introduction to the Principles of Morals and Legislation](https://openlibrary.org/works/OL738290W)）***（本讲用伯恩斯与哈特所编 1970 年《边沁著作集》校勘本）。书名即纲领：道德与立法受同一套原理支配。第 1 章的开篇是英语政治哲学中最著名的句子之一：「自然把人类置于两位主权主人的统治之下，这就是痛苦与快乐」（"Nature has placed mankind under the governance of two sovereign masters, pain and pleasure."）。注意这里的修辞倒置：边沁借用了主权学说的词汇来描述人性本身——苦乐才是最终的主权者，人为的法律主权者只是它们不完美的代理。功利原理由此登场：凡是依据增减当事人幸福之倾向来赞成或非难任何行为的原理，即为功利原理；与之对立的禁欲主义原理（asceticism）与同情与反感原理（sympathy and antipathy）被逐一驳回。
 
 第 17 章「论刑法部门之界限」表面上是刑法学，实际藏着边沁的法律定义：法律是「主权者就特定情形下特定之人所应遵守的行为，而宣示其意志的一组符号的集合」（"an assemblage of signs declarative of a volition conceived or adopted by the sovereign in a state"）。这个定义的全部要素——意志、宣示、主权者、符号——都将在《论一般法律》中被展开为一部完整的法律逻辑学（第六节）；同一个定义也出现于哈特编《论一般法律》的开篇，因为该书手稿正是本章的续篇，两处文字重叠。而本章更直接的议题是刑罚的功利界限：有四类情形不应施加刑罚（无益的、无效的、得不偿失的、无必要的，cases unmeet for punishment）——惩罚本身是恶，只有在能排除更大的恶时才被允许。这是功利主义刑法学的出生证，也是边沁全部立法改革的方法论缩影。
 
