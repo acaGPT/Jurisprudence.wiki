@@ -146,6 +146,19 @@
 | 科学与政治 | "Science and Politics" |
 | 什么是正义？ | What is Justice? |
 | 国家法学说的主要问题 | Hauptprobleme der Staatsrechtslehre entwickelt aus der Lehre vom Rechtssatze |
+| 如何以言行事 | How to Do Things with Words |
+| 哲学研究 | Philosophical Investigations |
+| 可验证性 | Verifiability |
+| 法律、自由与道德 | Law, Liberty, and Morality |
+| 实证主义与法律和道德的分离 | Positivism and the Separation of Law and Morals |
+| 规则模式 | The Model of Rules |
+| 法律中的模糊性 | Vagueness in Law |
+| 论法律的开放结构 | On the Open Texture of Law |
+| 哈特〈附文〉 | Hart's Postscript |
+| 哈特的一生：噩梦与美梦 | A Life of H. L. A. Hart: The Nightmare and the Noble Dream |
+| 分析性法理学与描述性社会学再探 | Analytical Jurisprudence versus Descriptive Sociology Revisited |
+| 法律中的因果关系 | Causation in the Law |
+| H. L. A. 哈特 | H. L. A. Hart |
 ## 人名
 
 | 中文 | 原文 |
@@ -163,6 +176,7 @@
 | 奥古斯丁 | Augustine |
 | 奥卡姆的威廉 | William of Ockham |
 | 奥斯蒂恩西斯 | Hostiensis |
+| 奥斯丁（J. L.） | J. L. Austin |
 | 奥斯丁（John） | John Austin |
 | 奥斯丁（Sarah） | Sarah Austin |
 | 鲍林 | John Bowring |
@@ -179,6 +193,7 @@
 | 波斯特玛 | Gerald J. Postema |
 | 波特 | Jean Porter |
 | 布莱克斯通 | William Blackstone |
+| 布洛克 | Penelope A. Bulloch |
 | 德弗林 | Patrick Devlin |
 | 德沃金 | Ronald Dworkin |
 | 登特列夫 | A. P. d'Entrèves |
@@ -186,6 +201,7 @@
 | 狄克逊 | Julie Dickson |
 | 第欧根尼·拉尔修 | Diogenes Laertius |
 | 杜阿尔特·德阿尔梅达 | Luís Duarte d'Almeida |
+| 恩迪科特 | T. A. O. Endicott |
 | 法伊欣格 | Hans Vaihinger |
 | 菲德罗斯 | Alfred Verdross |
 | 菲尔默 | Robert Filmer |
@@ -198,7 +214,8 @@
 | 盖尤斯 | Gaius |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
-| 格林 | T. H. Green |
+| 格林（Leslie） | Leslie Green |
+| 格林（T. H.） | T. H. Green |
 | 古特雷斯 | António Guterres |
 | 哈格斯特伦 | Axel Hägerström |
 | 哈特 | H. L. A. Hart |
@@ -215,6 +232,7 @@
 | 坎贝尔（R.） | Robert Campbell |
 | 康德 | Immanuel Kant |
 | 考夫曼 | Felix Kaufmann |
+| 科尔曼 | Jules L. Coleman |
 | 柯克 | Edward Coke |
 | 克勒安忒斯 | Cleanthes |
 | 克卢格 | Ulrich Klug |
@@ -227,6 +245,7 @@
 | 拉克坦提乌斯 | Lactantius |
 | 拉兹 | Joseph Raz |
 | 莱利乌斯 | Gaius Laelius |
+| 莱西 | Nicola Lacey |
 | 兰布尔 | Wilfrid E. Rumble |
 | 朗 | A. A. Long |
 | 利斯卡 | Anthony J. Lisska |
@@ -250,9 +269,11 @@
 | 默克尔 | Adolf Julius Merkl |
 | 莫里森 | W. L. Morison |
 | 奈特 | Max Knight |
+| 涅尔 | W. B. Kneale |
 | 诺齐克 | Robert Nozick |
 | 庞德 | Roscoe Pound |
 | 佩利 | William Paley |
+| 佩里 | Stephen R. Perry |
 | 普芬道夫 | Samuel Pufendorf |
 | 普利斯特里 | Joseph Priestley |
 | 普罗泰戈拉 | Protagoras |
@@ -270,13 +291,18 @@
 | 斯图布 | Alexander Stubb |
 | 苏亚雷斯 | Francisco Suarez |
 | 塔克 | Richard Tuck |
+| 瓦卢乔 | W. J. Waluchow |
 | 维多利亚 | Francisco de Vitoria |
 | 维莱 | Michel Villey |
+| 韦斯曼 | Friedrich Waismann |
+| 维特根斯坦 | Ludwig Wittgenstein |
 | 温克斯 | Lars Vinx |
+| 沃尔德伦 | Jeremy Waldron |
 | 沃尔夫 | Christian Wolff |
 | 乌尔比安 | Ulpian |
 | 西塞罗 | Marcus Tullius Cicero |
 | 夏皮罗 | Scott J. Shapiro |
+| 肖尔 | Frederick Schauer |
 | 小西庇阿 | P. Cornelius Scipio Aemilianus |
 | 休谟 | David Hume |
 | 亚历山大 | Alexander the Great |
@@ -540,6 +566,37 @@
 | 反射 | reflex |
 | 类似法律的东西 | aliquid legis |
 | 效力 | Geltung (validity) |
+| 初级规则与次级规则 | primary and secondary rules |
+| 初级规则与次级规则的结合 | the union of primary and secondary rules |
+| 描述性法理学 | descriptive jurisprudence |
+| 日常语言哲学 | ordinary language philosophy |
+| 开放结构 | open texture |
+| 法律的开放结构 | the open texture of law |
+| 概念的孔隙 | die Porosität der Begriffe |
+| 附文 | Postscript |
+| 存在（与效力相对） | existence |
+| 议会所立之法为法 | what the Queen in Parliament enacts is law |
+| 法理学的关键 | the key to the science of jurisprudence |
+| 外在观点 | external point of view |
+| 极端外在观点 | extreme external point of view |
+| 被迫 | being obliged |
+| 有义务 | having an obligation |
+| 习惯 | habit |
+| 社会规则 | social rule |
+| 形式主义 | formalism |
+| 规则怀疑论 | rule-scepticism |
+| 核心 | core |
+| 边缘 | penumbra |
+| 目的的相对不确定性 | relative indeterminacy of aim |
+| 裁量 | discretion |
+| 造法 | legislation |
+| 模糊性 | vagueness |
+| 偶然事实 | contingent facts |
+| 包容性实证主义 | inclusive legal positivism |
+| 排他性实证主义 | exclusive legal positivism |
+| 语义学之刺 | the semantic sting |
+| 原则 | principles |
+| 渊源命题 | the sources thesis |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
