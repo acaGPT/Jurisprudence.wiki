@@ -152,11 +152,31 @@
 
 ## 八、阿奎那（中）：自然法的诸箴规
 
-### 1. 第 94 题第 2 问：第一箴规
+### 1. 第 94 题第 1、2 问：自然法是什么与第一箴规
+
+第 94 题专论自然法，六问依次为：自然法是什么、自然法的箴规有哪些、德行的行为是否都属于自然法、自然法在所有人那里是否相同、自然法是否可变、自然法能否从人心上被抹去。第 91 题已把自然法定义为「永恒法在理性造物中的分有」；**第 94 题处理的是这一定义的后果**：若自然法是分有而非一部法典，它的内容以什么方式存在、以什么方式被人认识、在什么意义上可以有分歧、可以改变、可以丧失。这六问合起来，才构成通常所说的「阿奎那的自然法理论」。
+
+**自然法不是「习性」，而是由习性所把握的内容。** 第 1 问的质疑方主张自然法是一种习性（habitus），理由是据以行善的总是某种内在的稳定状态。阿奎那的区分很细：「做某事者」与「据以做某事者」不是一回事——正如「语法习惯」与「合乎语法的语句」不是一回事；而自然法是「依理性所确立的东西」（"lex naturalis est aliquid per rationem constitutum"），故在本然与本质的意义上不是习性。但若把「习性」理解为「由习性所把握的内容」（quod habitu tenetur），则可以说自然法以习性的方式存在于人心。术语在回应中给出：**「synderesis 被称为我们理智的法律，因为它是包含着自然法诸箴规的习性，而这些箴规是人类行为的第一原理」**（"synderesis dicitur lex intellectus nostri, inquantum est habitus continens praecepta legis naturalis, quae sunt prima principia operum humanorum"）。末一条回应补了一个重要限制：习性可以因障碍而无法使用，「正如儿童因年龄的不足，不能使用理智第一原理的习性，也不能使用那以习性方式存在于他身上的自然法」。**这一限制看似枝节，却是第 6 问的伏笔**：可知性是一种可被阻碍的能力，而不是一件不可失败的事实。
 
 ### 2. 首要箴规与次级箴规的秩序
 
-### 3. 可变性与不可磨灭性
+**第一箴规是实践理性的自明原理。** 第 2 问的答覆从理论理性入手：自然法的箴规之于实践理性，如同论证的第一原理之于理论理性，「因为两者都是某些自明的原理」（"utraque enim sunt quaedam principia per se nota"）。阿奎那接着区分两种自明——「就自身而言」与「对我们而言」——并指出在被所有人把握的事物中存在次序：**首先落入把握的是「存在」（ens），相应地，理论理性的第一原理是「不得同时肯定与否定」；而首先落入实践理性把握的是「善」（bonum）**，因为一切行动者都为着目的而行动，目的具有善的性质。于是：「实践理性的第一原理建立在对善的理解之上，即『善是一切所欲求者』。**故法律的第一条箴规是：善应被行、应被追求，恶应被避免**」（"Hoc est ergo primum praeceptum legis, quod bonum est faciendum et prosequendum, et malum vitandum"）。其余一切自然法箴规都建立在这一条之上：凡实践理性自然地把握为人之善者，都属自然法的箴规。
+
+**次级箴规按自然倾向的次序展开。** 展开的原则随即给出：「既然善具有目的的性质，恶具有相反者的性质，则凡人有自然倾向者，理性都自然地把握为善，因而把握为应以行动追求者。」（"omnia illa ad quae homo habet naturalem inclinationem, ratio naturaliter apprehendit ut bona"）故「**自然法诸箴规的次序依循自然倾向的次序**」（"Secundum igitur ordinem inclinationum naturalium, est ordo praeceptorum legis naturae"）。倾向分三层。**第一层**，人与一切实体共有，即每个实体都欲求保存自己的存在，由此属于自然法者，是保全人的生命、排除其反面。**第二层**，人与其他动物共有，即「自然教给一切动物的」，如男女结合、子女养育。**第三层**，人所特有，即依理性之本性：「人有自然倾向去认识关于神的真理，也有自然倾向去过社会生活」（"homo habet naturalem inclinationem ad hoc quod veritatem cognoscat de Deo, et ad hoc quod in societate vivat"），由此属于自然法者，如避免无知、不冒犯需要与之共处的人。
+
+**这一展开的关键在统一性。** 一条回应说，这些箴规「就其都指向第一条箴规而言，具有同一个自然法的性质」（"omnia ista praecepta legis naturae, inquantum referuntur ad unum primum praeceptum, habent rationem unius legis naturalis"）；另一条说，它们「在自身中是许多箴规，却共同存在于同一个根上」（"sunt multa praecepta legis naturae in seipsis, quae tamen communicant in una radice"）。**第 3 问把范围推到极致**：若就德行的行为「作为德行」而言，则「一切德行行为都属于自然法」（"omnes actus virtuosi pertinent ad legem naturae"）——因为人依其自然形式（理性灵魂）而有依理性行动的倾向，而依理性行动就是依德行行动。
+
+**附：ius naturale 与 ius positivum。** 第 94 题谈的是 lex naturalis；阿奎那在别处还使用罗马法的词汇 ius naturale（自然正当）。II-II 第 57 题第 2 问给出对应：「一物可以两种方式与某人相称。一种方式出于事物本身的性质……**这被称为自然正当**（ius naturale）。另一种方式是出于约定或共同意见……**这被称为实证正当**（ius positivum）」（"Et hoc vocatur ius naturale... Et hoc dicitur ius positivum."）。**这一对区分就是后世「自然法与实证法」二分的中世纪原型。** 同题第 3 问更进一步，直接接手了本页第五节所述的罗马法张力：阿奎那引用盖尤斯——「凡自然理性在一切人之间所确立者，在一切民族那里都被遵守，被称为万国法」（"naturalis ratio inter omnes homines constituit, id apud omnes gentes custoditur, vocaturque ius gentium"）——并据此把两分法归位：「万国法区别于如此称谓的自然法，因为后者为一切动物所共有，前者仅为人类彼此之间所共有」（"A iure autem naturali sic dicto recedit ius gentium... quia illud omnibus animalibus, hoc solum hominibus inter se commune est"）。**乌尔比安把自然法扩及兽类、盖尤斯把它收归人的自然理性，这一矛盾在阿奎那手中以「自然正当的两种含义」被化解**：奴隶制正是检验的例子——它「就绝对的考虑而言」不合自然，只依「随后的某种效用」而合自然，故「属于万国法的奴隶制是第二种意义上的自然，而非第一种意义上的自然」（"servitus pertinens ad ius gentium est naturalis secundo modo, sed non primo"）。第五节留下的矛盾至此有了一个技术性的解决。
+
+### 3. 第 94 题第 4 至 6 问：一致性、可变性与不可磨灭性
+
+**第 4 问：自然法是否在所有人那里相同。** 答案分两层。就**共同原理**而言，「无论理论理性还是实践理性，真理或正确性在所有人那里相同，并且同等为人所知」（"est eadem veritas seu rectitudo apud omnes, et aequaliter nota"）。但就实践理性的**固有结论**而言，「并非在所有人那里有相同的真理或正确性；而且即使在确实相同的人那里，也不是同等为人所知」。阿奎那给出一组对照：理论理性中「三角形三内角等于两直角」在所有人那里为真，只是并非人人知道；实践理性中「依理性行动」是所有人公认的正确，但由它推出的个别结论即出现分歧。原因是实践理性所处理的是偶然的、个别的人类事务，「**越是下降到个别，就越会发现缺陷**」（"quanto magis ad propria descenditur, tanto magis invenitur defectus"）。这一问交代了古典自然法的一个结构性特征：它的普遍性只稳固地落在原理层，下落越深，共识越薄。
+
+**第 5 问：自然法是否可变。** 答案取决于「可变」的两种含义。就**增加**而言，自然法可以变：「在自然法之上被追加了许多有益于人类生活者，既通过神法，也通过人法」。就**减除**而言，须分两层：「就自然法的第一原理而言，自然法是全然不可变的」（"quantum ad prima principia legis naturae, lex naturae est omnino immutabilis"）；而「就次级箴规——我们说它们如同紧邻第一原理的固有结论——而言，自然法并非不可变，只是它在多数情形下始终是正确者；然而在某个个别情形中、在较少的情形下，它可以改变，其原因是某些阻碍这些箴规被遵守的特殊情况」（"Potest tamen immutari in aliquo particulari, et in paucioribus, propter aliquas speciales causas impedientes observantiam talium praeceptorum"）。**注意「在较少的情形下」这一限定**：可变性被压缩到边缘，而不是被承认为常态。
+
+**第 6 问：自然法能否从人心上被抹去。** 答案同样分两层。「就那些共同的原理而言，自然法无论如何不能从人心上被普遍地抹去」；但它「在个别的可操作之事上被抹去，其方式是理性因情欲或其他情感而受阻，不能把共同的原理应用于个别的可操作之事」（"propter concupiscentiam vel aliquam aliam passionem"）。至于次级箴规，则可以整个被抹去，「或是由于错误的劝说……或是由于败坏的习惯与习俗；例如在某些人那里，盗窃不被视为罪，甚至违反自然之事亦然」。**这一问在结构上很重要**：它把「自然法的可知性」与「自然法事实上的被知」分开，既保住第一原理的普遍性，又解释了道德分歧与道德败坏的现实。也正因如此，阿奎那的自然法理论并不是「人人天然知道全部道德真理」的主张——把它读成这样，是后世批评中最常见的误置（第十一节）。
+
+> **思考：** 「善应被行、应被追求，恶应被避免」是一条形式原理，还是已经包含内容？这一文本疑难直接决定古典自然法能否为具体争议提供答案。**一种读法**（可称为形式读法）强调：第一箴规只说出实践理性的形式条件——凡被把握为善者应当追求；其全部内容来自「自然倾向」这一前提，故具体箴规是从对人的倾向的观察中得出的。按此读法，自然法在争议中只能提供一份「人之为人的基本善」的清单，而不能直接裁决争议。**另一种读法**（可称为实质读法）强调：阿奎那明确说第一箴规「建立在对善的理解之上，即『善是一切所欲求者』」，而「凡人有自然倾向者，理性都自然地把握为善」——因此第一箴规并非空的，它已把「人的成全」设为标准，凡阻碍人之成全者即为恶。请用本节的概念追问：这两种读法的差别，究竟落在文本的哪一句上？若采形式读法，自然法在当代公共论证中还能承担什么功能；若采实质读法，又如何回应「从事实性的倾向推出规范性的应当」这一批评？第十一节将从当代批评一侧回到这一问题。
 
 ## 九、阿奎那（下）：人法的派生与「恶法非法」
 
