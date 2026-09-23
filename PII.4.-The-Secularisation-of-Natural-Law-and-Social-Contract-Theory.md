@@ -38,6 +38,14 @@
 
 ## 四、霍布斯：《利维坦》第 13–18 章
 
+霍布斯（Thomas Hobbes，1588–1679）的 ***《利维坦》（[Leviathan](https://www.gutenberg.org/ebooks/3207)）*** 出版于 1651 年，正是英国内战与共和政体之间最动荡的年份。他要回答的问题与格劳秀斯相同——政治秩序如何可能——答案却把老师辈的前提整个拆掉：格劳秀斯说人天然具有社会性（appetitus societatis），霍布斯则说，人在自然状态中的天然激情是恐惧与竞争。本讲选读的第 13 至 18 章构成一条完整论证链：自然状态（第 13 章） → 自然权利与自然法（第 14–15 章） → 国家的生成（第 17 章） → 主权的权利（第 18 章）。第 13 章的起点是「能力的平等」：体力的差异不足以阻止最弱者杀死最强者，由此产生欲望的平等——人人都有权谋求自己所想要的一切。三种致争的原因（竞争、猜疑、荣誉）使没有共同权力的处境成为「一切人反对一切人的战争」（"such a war, as is of every man, against every man"）：在此状态下没有产业、没有艺术、没有社会，而「人的生活孤独、贫困、污秽、野蛮而短暂」（"solitary, poor, nasty, brutish, and short"）。要紧的是这一状态的规范含义：「没有共同权力，就没有法律；没有法律，就没有不义」（"where there is no common Power, there is no Law: where no Law, no Injustice"）——正义与不义在此尚无立足之地，因为二者都是共同权力的产物。
+
+第 14 至 15 章转出理论的枢纽，即自然权利与自然法的对置。自然权利（right of nature）是「每个人依自己的意志运用自己的力量保全自己的本性、也就是保全自己的生命」的自由；自然法（law of nature）则是「理性所发现的禁令或一般规则，禁止人做毁灭自己生命之事」。霍布斯在此给出了一句被后世法理学反复引用的话：「谈论此问题的人习惯于把 ius 与 lex、权利与法律混为一谈，但二者应当区分：因为权利在于做或不做的自由，法律则决定并约束人择其一——故法律与权利之别，正如义务与自由之别」（"RIGHT, consisteth in liberty to do, or to forbear; whereas LAW, determineth, and bindeth to one of them: so that Law, and Right, differ as much, as Obligation, and Liberty"）。这一区分是第二节第 3 组概念在文本中的原始出处，也是本讲副标题的枢轴：自然法成了自由的外框，自然权利才是理论的原点。两条主要自然法由此推出：第一，竭力寻求和平（只要尚有获得的希望）；若不可得，则可寻求并利用战争的一切助力。第二，为和平与自保，在他人同等履行的限度内放弃对一切事物的权利——「对自己保留的自由，以你允许他人对你拥有的自由为限」（"be contented with so much liberty against other men, as he would allow other men against himselfe"）。放弃权利的方式是相互转让（mutual transferring of right），其产物即契约（covenant）；第三条自然法要求履行契约，而「不义」的定义正是违反契约。
+
+第 17 至 18 章解决全书的困难：自然法虽有约束力，但它约束的是「内在的法庭」，若无使人恐惧的权力，则「契约不过是空言」（"Covenants, without the Sword, are but Words"）。解法是全体相互立约、共同授权（authorisation）一个人格或会议：「我授权并放弃我治理自己的权利，交给这个人或这个集体，条件是你也同样把你的权利交给他并授权他的一切行为」（"I Authorise and give up my Right of Governing my selfe, to this Man, or to this Assembly of men, on this condition, that thou give up thy Right to him, and Authorise all his Actions in like manner."）。这一行为的产物是国家，霍布斯称之为「有死的上帝」（mortal god）——利维坦。第 18 章随即列举主权者的权利：臣民不得更换政体形式、不得控告主权者、不得对其决定表示异议，主权不可分割。理解这一段的关键是「授权」与「代表」的结构：主权者的行为被理解为臣民自己的行为，因此不义发生在臣民而非主权者身上。霍布斯的理论代价也在这里显形：他把结合契约与统治契约压缩为一次授权（第二节第 5 组概念），抵抗权因此失去了理论位置；而他的自然状态设定——人是恐惧与自利的计算者，而非天然的城邦动物——被洛克与卢梭分别以不同方式拒绝（第五、六节）。
+
+> **思考：** 霍布斯的自然状态是一种「无共同权力」的结构性描述，它最现代的对应物或许不是内战，而是国家之间的技术竞争：霍布斯本人也承认，「君主与拥有主权权威者，由于相互独立而处在持续的猜疑之中……如同竞技场上的角斗士」。若前沿 AI 的开发竞赛处在这样的处境中，那么「对齐」（alignment） 所需要的是一个技术问题，还是一个霍布斯式的政治问题——需要何种意义上的「共同权力」，才可能让「契约」不至于只是空言？
+
 ## 五、洛克：《政府论》下篇与菲尔默的靶子
 
 ## 六、卢梭：《社会契约论》第一、二卷
