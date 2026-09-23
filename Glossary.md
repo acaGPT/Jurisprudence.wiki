@@ -159,12 +159,45 @@
 | 分析性法理学与描述性社会学再探 | Analytical Jurisprudence versus Descriptive Sociology Revisited |
 | 法律中的因果关系 | Causation in the Law |
 | H. L. A. 哈特 | H. L. A. Hart |
+| 实践理性与规范 | Practical Reason and Norms |
+| 法律的权威 | The Authority of Law |
+| 自由的道德 | The Morality of Freedom |
+| 认真对待权利 | Taking Rights Seriously |
+| 包容性法律实证主义 | Inclusive Legal Positivism |
+| 普通法司法审查理论 | A Common Law Theory of Judicial Review |
+| 为实证主义辩护 | In Defense of Legal Positivism |
+| 法律与道德在何处相遇 | Where Law and Morality Meet |
+| 实证法与客观价值 | Positive Law and Objective Values |
+| 法律作为信仰的一跃 | Law as a Leap of Faith |
+| 原则的实践 | The Practice of Principle |
+| 不正义的论证 | Begriff und Geltung des Rechts (The Argument from Injustice) |
+| 法袍中的正义 | Justice in Robes |
+| 法律诸制度 | Institutions of Law |
+| 二十世纪的法律哲学：普通法世界 | Legal Philosophy in the Twentieth Century: The Common Law World |
+| 牛津法理学与法哲学手册 | The Oxford Handbook of Jurisprudence and Philosophy of Law |
+| 劳特里奇法哲学指南 | The Routledge Companion to Philosophy of Law |
+| 法哲学与法律理论指南 | A Companion to Philosophy of Law and Legal Theory |
+| 权威、法律与道德 | Authority, Law and Morality |
+| 权威问题：重访服务性权威观 | The Problem of Authority: Revisiting the Service Conception |
+| 三十年之后 | Thirty Years On |
+| 否定性与肯定性实证主义 | Negative and Positive Positivism |
+| 确定性、客观性与权威 | Determinacy, Objectivity, and Authority |
+| 安置论、惯习性与实践差异命题 | Incorporationism, Conventionality, and the Practical Difference Thesis |
+| 法律基础处的协调与惯习 | Coordination and Convention at the Foundations of Law |
+| 法律惯习论 | Legal Conventionalism |
+| 法律理论与法官的义务：哈特／德沃金之争 | Legal Theory and the Obligation of a Judge: The Hart/Dworkin Dispute |
+| 原则、实证主义与法律理论 | Principles, Positivism, and Legal Theory |
+| 哈特如何出局 | On Hart's Way Out |
+| 法律实证主义：五个半迷思 | Legal Positivism: 5½ Myths |
+| 制定法的不法与超制定法之法 | Statutory Lawlessness and Supra-Statutory Law |
+| 德沃金的谬误，或语言哲学不能教给我们什么 | Dworkin's Fallacy, or What the Philosophy of Language Can't Teach Us about the Law |
 ## 人名
 
 | 中文 | 原文 |
 | --- | --- |
 | 阿奎那 | Thomas Aquinas |
 | 阿拉里克 | Alaric |
+| 阿列克西 | Robert Alexy |
 | 阿提库斯 | T. Pomponius Atticus |
 | 爱比克泰德 | Epictetus |
 | 埃伏第乌斯 | Evodius |
@@ -192,6 +225,7 @@
 | 波斯纳 | Richard A. Posner |
 | 波斯特玛 | Gerald J. Postema |
 | 波特 | Jean Porter |
+| 布拉特曼 | Michael Bratman |
 | 布莱克斯通 | William Blackstone |
 | 布洛克 | Penelope A. Bulloch |
 | 德弗林 | Patrick Devlin |
@@ -225,6 +259,7 @@
 | 霍布斯 | Thomas Hobbes |
 | 霍菲尔德 | Wesley N. Hohfeld |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
+| 加德纳 | John Gardner |
 | 卡尔内阿德斯 | Carneades |
 | 卡利克勒斯 | Callicles |
 | 凯尔森 | Hans Kelsen |
@@ -234,6 +269,7 @@
 | 考夫曼 | Felix Kaufmann |
 | 科尔曼 | Jules L. Coleman |
 | 柯克 | Edward Coke |
+| 克莱默 | Matthew H. Kramer |
 | 克勒安忒斯 | Cleanthes |
 | 克卢格 | Ulrich Klug |
 | 克罗 | Michael Bertram Crowe |
@@ -242,13 +278,17 @@
 | 孔茨 | Josef L. Kunz |
 | 孔德 | Auguste Comte |
 | 奎因 | W. V. O. Quine |
+| 拉德布鲁赫 | Gustav Radbruch |
 | 拉克坦提乌斯 | Lactantius |
 | 拉兹 | Joseph Raz |
+| 莱昂斯 | David Lyons |
 | 莱利乌斯 | Gaius Laelius |
+| 莱特 | Brian Leiter |
 | 莱西 | Nicola Lacey |
 | 兰布尔 | Wilfrid E. Rumble |
 | 朗 | A. A. Long |
 | 利斯卡 | Anthony J. Lisska |
+| 刘易斯 | David Lewis |
 | 鲁菲努斯 | Rufinus |
 | 卢梭 | Jean-Jacques Rousseau |
 | 罗尔斯 | John Rawls |
@@ -257,6 +297,7 @@
 | 罗米利 | Samuel Romilly |
 | 罗斯 | Alf Ross |
 | 马可·奥勒留 | Marcus Aurelius |
+| 马默 | Andrei Marmor |
 | 马西利乌斯 | Marsilius of Padua |
 | 麦金太尔 | Alasdair MacIntyre |
 | 麦考莱 | Thomas Babington Macaulay |
@@ -271,6 +312,7 @@
 | 奈特 | Max Knight |
 | 涅尔 | W. B. Kneale |
 | 诺齐克 | Robert Nozick |
+| 帕特森 | Dennis Patterson |
 | 庞德 | Roscoe Pound |
 | 佩利 | William Paley |
 | 佩里 | Stephen R. Perry |
@@ -290,8 +332,10 @@
 | 斯特勒 | Jonas Gahr Støre |
 | 斯图布 | Alexander Stubb |
 | 苏亚雷斯 | Francisco Suarez |
+| 索珀 | Philip Soper |
 | 塔克 | Richard Tuck |
-| 瓦卢乔 | W. J. Waluchow |
+| 瓦卢乔 | Wilfrid J. Waluchow |
+| 韦伯 | Max Weber |
 | 维多利亚 | Francisco de Vitoria |
 | 维莱 | Michel Villey |
 | 韦斯曼 | Friedrich Waismann |
@@ -300,6 +344,7 @@
 | 沃尔德伦 | Jeremy Waldron |
 | 沃尔夫 | Christian Wolff |
 | 乌尔比安 | Ulpian |
+| 希玛 | Kenneth Einar Himma |
 | 西塞罗 | Marcus Tullius Cicero |
 | 夏皮罗 | Scott J. Shapiro |
 | 肖尔 | Frederick Schauer |
@@ -597,6 +642,45 @@
 | 语义学之刺 | the semantic sting |
 | 原则 | principles |
 | 渊源命题 | the sources thesis |
+| 权威 | authority |
+| 权力 | power |
+| 正当权威 | legitimate authority |
+| 事实权威 | de facto authority |
+| 法律权威 | legal authority |
+| 强制 | coercion |
+| 一阶理由 | first-order reason |
+| 二阶理由 | second-order reason |
+| 排他性理由 | exclusionary reason |
+| 依赖性命题 | the dependence thesis |
+| 通常证立命题 | the normal justification thesis |
+| 优先性命题 | the pre-emption thesis |
+| 服务性权威观 | the service conception of authority |
+| 内容无关的理由 | content-independent reason |
+| 权威声称 | the claim to authority |
+| 社会事实命题 | the social fact thesis |
+| 惯习性命题 | the conventionality thesis |
+| 惯习 | convention |
+| 构成性惯习 | constitutive convention |
+| 协调问题 | coordination problem |
+| 安置命题 | the incorporation thesis |
+| 安置论 | incorporationism |
+| 可纳入性 | incorporability |
+| 实践差异命题 | the practical difference thesis |
+| 安置之争 | the incorporation debate |
+| 柔性实证主义 | soft positivism |
+| 刚性实证主义 | hard positivism |
+| 非实证主义 | non-positivism |
+| 原则论 | the model of rules |
+| 融贯命题 | the coherence thesis |
+| 正确性声称 | claim to correctness |
+| 拉德布鲁赫公式 | the Radbruch formula |
+| 单系统图景 | one-system view |
+| 制度性事实 | institutional fact |
+| 合法性境况 | circumstances of legality |
+| 确定性 | determinacy |
+| 最高性 | supremacy |
+| 全面性 | comprehensiveness |
+| 开放性 | openness |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
