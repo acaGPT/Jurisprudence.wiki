@@ -32,7 +32,13 @@
 
 ## 三、前史与靶子：霍布斯、博丹与布莱克斯通
 
-核心文献：霍布斯《利维坦》第 26 章与《一位哲学家与一位普通法学者的对话》（1681）；博丹《国家六论》（1576，仅引述，本课程第 18 讲专论主权）；布莱克斯通《英国法释义》导论第 2 节（边沁的批判靶子）；贝卡里亚《论犯罪与刑罚》（1764）与佩利《道德与政治哲学原理》（1785）作功利主义背景。
+命令说并非边沁凭空发明。它最清晰的先声在霍布斯（Thomas Hobbes）的 ***《利维坦》（[Leviathan](https://www.gutenberg.org/ebooks/3207)）***（1651，本课程第 10 讲列入）第 26 章：「法律一般而言不是劝告，而是命令；也不是任何人对任何人的命令，而只是这样一个人的命令——其命令所针对的对象，先前即有义务服从他」（"Law in generall, is not Counsell, but Command... but only of him, whose Command is addressed to one formerly obliged to obey him."）。霍布斯晚年未刊的对话录 ***《一位哲学家与一位普通法学者的对话》（[A Dialogue between a Philosopher and a Student of the Common Laws of England](https://openlibrary.org/works/OL654068W)）***（1681 年身后刊行）则把矛头直接对准柯克（Edward Coke）所代表的普通法「技艺理性」（artificial reason）：理性不为法官所专有，立法者的理性才是法律的理性。奥斯丁著作里那种「法律=主权者命令」的句式，几乎可以从霍布斯逐字移入；边沁与奥斯丁补充的，是功利主义的检验标准和一套可教学的体系化技术。
+
+主权概念的更老源头在博丹（Jean Bodin）。 ***《国家六论》（[Six Books of the Commonwealth](https://openlibrary.org/works/OL1210113W)）***（1576，本课程第 18 讲专论主权，此处仅引述）把主权界定为「共和国绝对的、永久的权力」（la puissance absolue et perpétuelle d'une république）——不受法律约束，否则即不成其为主权。这个「不受约束」的内核被霍布斯、边沁、奥斯丁一路继承，也正是它与现代宪政之间无法调和的张力所在（第九节将回到这一困难）。
+
+靶子则由布莱克斯通提供。 ***《英国法释义》*** 导论第 2 节「论一般法律之性质」给出了十八世纪最优雅的折中：法律是「由国家最高权力规定的市民行为规则，命令正当之事，禁止错误之事」（"a rule of civil conduct prescribed by the supreme power in a state, commanding what is right and prohibiting what is wrong"）——定义里已经藏着命令说的骨架，但布莱克斯通随即为其覆上自然法的外壳：自然法「在拘束力上高于任何其他法律……人类法律若与之相悖，一概无效」（"no human laws are of any validity, if contrary to this"）。正是这层外壳激怒了边沁：如果违抗自然法的法律一概无效，服从的义务何在？批评的权利与革命的借口之间的界线何在？对布莱克斯通的逐段清算构成了边沁的处女作（第四节）。同时代的功利主义背景——贝卡里亚 1764 年对刑法的后果论改造、佩利 1785 年的神学功利主义教科书、欧洲大陆的法典化浪潮（1794 年普鲁士《一般邦法》、1804 年法国《民法典》）——则提供了方法论弹药与制度样板。
+
+> **思考：** 博丹的主权定义预设了一个可识别的、统一的最高权力中心。在平台、算法与国家三方分享事实上之立法权的今天，「谁是主权者」这个问题的答案还收敛吗——还是说，主权概念本身正在被分布式权力结构架空？
 
 ## 四、边沁（上）：《政府片论》（1776）
 
