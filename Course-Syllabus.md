@@ -233,6 +233,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/augustine.png" alt="圣奥古斯丁" width="48" height="48"> [Augustine of Hippo (SEP)](https://plato.stanford.edu/entries/augustine/)
 - [Natural Law (IEP)](https://iep.utm.edu/natlaw/)
 
+*课前预览（Pre-class overview）：*
+- [PII.3. 古典自然法（Classical Natural Law）](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)
+
 **PII.4. 自然法的世俗化与社会契约论** —— 格劳秀斯；霍布斯；洛克；卢梭；从自然法到自然权利的转变。
 
 **PII.4. The Secularisation of Natural Law and Social Contract Theory** — Grotius; Hobbes; Locke; Rousseau; the transition from natural law to natural rights.

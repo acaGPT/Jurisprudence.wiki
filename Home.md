@@ -6,6 +6,7 @@
 
 - [Course Syllabus](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus) —— 中英双语完整大纲，含课程说明、学习成果、授课与考核方式，以及各章核心议题、延伸阅读与经典文献。
 - [PI.2. What is Jurisprudence](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence) —— 第一单元第 2 章课前预览：「法律是什么」的经典答案、学科界定、法律哲学的方法、法理学与其他学科的关系。（课前预览各页按大纲章次顺序排列）
+- [PII.3. Classical Natural Law](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law) —— 第二单元第 3 章课前预览：希腊与斯多亚的渊源、西塞罗与罗马法、奥古斯丁的两座城、阿奎那的四种法与「不义之法」、经院之后的裂变、近代批评与复兴，以及自然法在中文语境的译介与争论。
 - [PII.4. The Secularisation of Natural Law and Social Contract Theory](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-The-Secularisation-of-Natural-Law-and-Social-Contract-Theory) —— 第二单元第 4 章课前预览：自然法的世俗化、四位契约论者（格劳秀斯、霍布斯、洛克、卢梭）、自然权利的谱系之争，以及中文语境的译介。
 - [PIV.2. Classical Positivism](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism) —— 第四单元第 2 章课前预览：边沁与奥斯丁的法律定义、命令说、主权、法律与道德的分离，以及十九世纪与二十世纪的批评与重估。
 - [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits) —— 各章「延伸阅读」所用作者肖像的来源与授权说明。
@@ -27,6 +28,7 @@ This wiki publishes teaching materials for the Jurisprudence course.
 
 - [Course Syllabus](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus) — The complete bilingual syllabus: course description, learning outcomes, teaching and assessment arrangements, together with each lecture's core issues, further reading and classic references.
 - [PI.2. What is Jurisprudence](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence) — Pre-class overview for Lecture 2 (in Chinese): classic answers to "What is law?", the identity of the discipline, method in legal philosophy, and jurisprudence's relations to other disciplines. (Pre-class overview pages are listed in syllabus lecture order.)
+- [PII.3. Classical Natural Law](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law) — Pre-class overview for Lecture 9 (in Chinese): the Greek and Stoic background, Cicero and Roman law, Augustine's two cities, Aquinas's four kinds of law and his treatment of unjust law, the fissures in the tradition after the Schoolmen, modern criticism and revival, and the Chinese reception of natural law.
 - [PII.4. The Secularisation of Natural Law and Social Contract Theory](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-The-Secularisation-of-Natural-Law-and-Social-Contract-Theory) — Pre-class overview for Lecture 10 (in Chinese): the secularisation of natural law, the four contractarians (Grotius, Hobbes, Locke, Rousseau), the genealogy of natural rights, and the Chinese reception.
 - [PIV.2. Classical Positivism](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism) — Pre-class overview for Lecture 16 (in Chinese): Bentham's and Austin's definitions of law, the command theory, sovereignty, and the separation of law and morals, together with nineteenth- and twentieth-century criticism and reassessment.
 - [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits) — Sources and licences of the author portraits used in the Further reading sections.
