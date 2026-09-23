@@ -114,8 +114,59 @@
 
 ## 十一、阅读路径
 
-要点：分层次的阅读顺序建议（入门—正文—延伸），标注必读章节。
+**第一层（课前必读，约两小时）：** 奥斯丁《法理学的范围》第 I、V–VI 讲（刘星译本可读，对照 1861 年 Murray 版原文更佳）——这是本讲的轴心文本；配合本页第二节的概念辨析使用。
+
+**第二层（主读文献）：** 边沁《道德与立法原理导论》第 1、17 章（时殷弘译本）——理解功利原理与法律定义的分工；边沁《政府片论》（沈叔平等译本）——篇幅短小，观察命令说的最初形态与批判风格。
+
+**第三层（延伸阅读）：** 边沁《论一般法律》（选读关于法律的逻辑结构各章）——命令说的成熟形态，适合想深究「哈特批判是否公允」的读者；Moles《法律理论中的定义与规则》——二十世纪对古典传统的系统辩护；百科条目 [Jeremy Bentham (SEP)](https://plato.stanford.edu/entries/bentham/)、[John Austin (SEP)](https://plato.stanford.edu/entries/austin-john/)、[Legal Positivism (SEP)](https://plato.stanford.edu/entries/legal-positivism/)。
+
+**第四层（研究导向）：** 哈特《边沁论集》（1982）、波斯特玛《边沁与普通法传统》（1986）、斯科菲尔德《功利与民主》（2006）、兰布尔《约翰·奥斯丁的思想》（1985）、莫里森《约翰·奥斯丁》（1982）——二十世纪后半叶「边沁文艺复兴」与奥斯丁重估的代表作。梅因《古代法》与格林《政治义务原理讲义》则提供十九世纪批评者的原始文本。
 
 ## 参考文献
 
-待正文完成后汇总，引注体例与课程大纲一致。
+**英文文献**
+
+- Austin, J. (1832) *The Province of Jurisprudence Determined*, London: John Murray; 2nd edn, ed. S. Austin, 1861; 现代编校本 ed. W. E. Rumble, Cambridge: Cambridge University Press, 1995. [→ archive.org](https://archive.org/details/dli.ministry.19306)
+- Austin, J. (1869) *Lectures on Jurisprudence, or, The Philosophy of Positive Law*, 3rd edn, ed. R. Campbell, London: John Murray. [→ Open Library](https://openlibrary.org/works/OL463941W)
+- Beccaria, C. (1995) *On Crimes and Punishments and Other Writings*, ed. R. Bellamy, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL8323299W)
+- Bentham, J. (1776) *A Fragment on Government*; 现代编校本 in *A Comment on the Commentaries and A Fragment on Government*, ed. J. H. Burns and H. L. A. Hart, London: Athlone Press, 1977. [→ Open Library](https://openlibrary.org/works/OL738259W)
+- Bentham, J. (1789) *An Introduction to the Principles of Morals and Legislation*; 现代编校本 ed. J. H. Burns and H. L. A. Hart, London: Athlone Press, 1970. [→ Open Library](https://openlibrary.org/works/OL738290W)
+- Bentham, J. (1945) *The Limits of Jurisprudence Defined*, ed. C. W. Everett, New York: Columbia University Press. [→ Open Library](https://openlibrary.org/works/OL738266W)
+- Bentham, J. (1970) *Of Laws in General*, ed. H. L. A. Hart, London: Athlone Press. [→ Open Library](https://openlibrary.org/works/OL738277W)
+- Bentham, J. (1843) 'Anarchical Fallacies', in J. Bowring (ed.), *The Works of Jeremy Bentham*, vol. 2, Edinburgh: William Tait. [→ archive.org](https://archive.org/details/worksofjeremyben0002unse)
+- Blackstone, W. (1765–1769) *Commentaries on the Laws of England*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL2417578W)
+- Bodin, J. (1955) *Six Books of the Commonwealth*, abridged and trans. M. J. Tooley, Oxford: Basil Blackwell. [→ Open Library](https://openlibrary.org/works/OL1210113W)
+- Green, T. H. (1895) *Lectures on the Principles of Political Obligation*, London: Longmans, Green. [→ Open Library](https://openlibrary.org/works/OL5477946W)
+- Hart, H. L. A. (1982) *Essays on Bentham: Studies in Jurisprudence and Political Theory*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1420742W)
+- Hart, H. L. A. (1983) *Essays in Jurisprudence and Philosophy*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1420741W)
+- Hobbes, T. (1651) *Leviathan*, ed. R. Tuck, Cambridge: Cambridge University Press, 1996. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
+- Hobbes, T. (1971) *A Dialogue between a Philosopher and a Student of the Common Laws of England*, ed. J. Cropsey, Chicago: University of Chicago Press. [→ Open Library](https://openlibrary.org/works/OL654068W)
+- Maine, H. S. (1861) *Ancient Law*, London: John Murray. [→ Open Library](https://openlibrary.org/works/OL2026854W)
+- Maine, H. S. (1875) *Lectures on the Early History of Institutions*, London: John Murray. [→ Open Library](https://openlibrary.org/works/OL2026870W)
+- Mill, J. S. (1859) *Dissertations and Discussions*, vol. 1, London: John W. Parker and Son. [→ Open Library](https://openlibrary.org/works/OL1068094W)
+- Moles, R. N. (1987) *Definition and Rule in Legal Theory: A Reassessment of H. L. A. Hart and the Positivist Tradition*, Oxford: Blackwell. [→ Open Library](https://openlibrary.org/works/OL4966232W)
+- Morison, W. L. (1982) *John Austin*, London: Edward Arnold. [→ Open Library](https://openlibrary.org/works/OL4053554W)
+- Paley, W. (1785) *The Principles of Moral and Political Philosophy*, London. [→ Open Library](https://openlibrary.org/works/OL38724107W)
+- Postema, G. J. (1986) *Bentham and the Common Law Tradition*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL5258829W)
+- Rumble, W. E. (1985) *The Thought of John Austin: Jurisprudence, Colonial Reform, and the British Constitution*, London: Athlone Press. [→ Open Library](https://openlibrary.org/works/OL19383131W)
+- Schofield, P. (2006) *Utility and Democracy: The Political Thought of Jeremy Bentham*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL5676732W)
+
+**中文文献**
+
+- 奥斯丁：《法理学的范围》，刘星译，北京：中国法制出版社，2002 年（西方法哲学文库）。
+- 边沁：《道德与立法原理导论》，时殷弘译，北京：商务印书馆，2000 年（汉译世界学术名著丛书）。
+- 边沁：《政府片论》，沈叔平等译，北京：商务印书馆，1995 年（汉译世界学术名著丛书）。
+- 沈宗灵：《现代西方法理学》，北京：北京大学出版社，1992 年。
+- 张文显：《二十世纪西方法哲学思潮研究》，北京：法律出版社，1996 年。
+
+---
+
+## 版权协议（Licence）
+
+本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+
+© 2026 iLINGBIN. 保留本作品的署名权。
+
+This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+
+© 2026 iLINGBIN. Moral rights of attribution reserved.
