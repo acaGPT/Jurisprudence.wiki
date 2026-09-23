@@ -268,7 +268,66 @@
 
 **英文文献**
 
+- Alexy, R. (2002) *The Argument from Injustice: A Reply to Legal Positivism*, trans. B. L. Paulson and S. L. Paulson, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL3998525W)
+- Bratman, M. E. (1987) *Intention, Plans, and Practical Reason*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL55014W)
+- Coleman, J. L. (1982) 'Negative and Positive Positivism', *The Journal of Legal Studies*, vol. 11, pp. 139–164. [→ doi.org](https://doi.org/10.1086/467696)
+- Coleman, J. L. (1998) 'Incorporationism, Conventionality, and the Practical Difference Thesis', *Legal Theory*, vol. 4, pp. 381–425. [→ doi.org](https://doi.org/10.1017/S1352325200001099)
+- Coleman, J. L. (2001) *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL4114256W)
+- Coleman, J. L. (ed.) (2001) *Hart's Postscript: Essays on the Postscript to The Concept of Law*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL8011809W)
+- Coleman, J. L. and Leiter, B. (1993) 'Determinacy, Objectivity, and Authority', *University of Pennsylvania Law Review*, vol. 142, pp. 549–637. [→ doi.org](https://doi.org/10.2307/3312546)
+- Coleman, J. L. and Shapiro, S. J. (eds.) (2002) *The Oxford Handbook of Jurisprudence and Philosophy of Law*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL18288468W)
+- Dworkin, R. (1977) *Taking Rights Seriously*, London: Duckworth. [→ Open Library](https://openlibrary.org/works/OL8011690W)
+- Dworkin, R. (2002) 'Thirty Years On', *Harvard Law Review*, vol. 115, pp. 1655–1688. [→ doi.org](https://doi.org/10.2307/1342563)
+- Dworkin, R. (2006) *Justice in Robes*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL2734967W)
+- Gardner, J. (2001) 'Legal Positivism: 5½ Myths', *The American Journal of Jurisprudence*, vol. 46, pp. 199–227. [→ doi.org](https://doi.org/10.1093/ajj/46.1.199)
+- Gardner, J. (2012) *Law as a Leap of Faith: Essays on Law in General*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL17477721W)
+- Green, L. (2003) 'Dworkin's Fallacy, or What the Philosophy of Language Can't Teach Us about the Law', *Virginia Law Review*, vol. 89, pp. 1897–1952. [→ doi.org](https://doi.org/10.2307/3202369)
+- Hart, H. L. A. (1958) 'Positivism and the Separation of Law and Morals', *Harvard Law Review*, vol. 71, pp. 593–629. [→ doi.org](https://doi.org/10.2307/1338225)
+- Hart, H. L. A. (1961) *The Concept of Law*, Oxford: Clarendon Press; 2nd edn, ed. P. A. Bulloch and J. Raz, with a Postscript by the author, Oxford: Clarendon Press, 1994. [→ Open Library](https://openlibrary.org/works/OL1420755W)
+- Hart, H. L. A. (1982) *Essays on Bentham: Studies in Jurisprudence and Political Theory*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1420742W)
+- Kramer, M. H. (1999) *In Defense of Legal Positivism: Law without Trimmings*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL19448W)
+- Kramer, M. H. (2004) *Where Law and Morality Meet*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL15046772W)
+- Lewis, D. K. (1969) *Convention: A Philosophical Study*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL18346787W)
+- Lyons, D. (1977) 'Principles, Positivism, and Legal Theory', *The Yale Law Journal*, vol. 87, pp. 415–435. [→ doi.org](https://doi.org/10.2307/795657)
+- MacCormick, N. (2007) *Institutions of Law: An Essay in Legal Theory*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL4871888W)
+- Marmor, A. (1998) 'Legal Conventionalism', *Legal Theory*, vol. 4, pp. 509–531. [→ doi.org](https://doi.org/10.1017/S1352325200001129)
+- Marmor, A. (2001) *Positive Law and Objective Values*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL4122767W)
+- Marmor, A. (ed.) (2011) *The Routledge Companion to Philosophy of Law*, New York: Routledge. [→ Open Library](https://openlibrary.org/works/OL16168010W)
+- Patterson, D. (ed.) (1999) *A Companion to Philosophy of Law and Legal Theory*, Oxford: Blackwell. [→ Open Library](https://openlibrary.org/works/OL8003363W)
+- Postema, G. J. (1982) 'Coordination and Convention at the Foundations of Law', *The Journal of Legal Studies*, vol. 11, pp. 165–203. [→ doi.org](https://doi.org/10.1086/467697)
+- Postema, G. J. (2011) *Legal Philosophy in the Twentieth Century: The Common Law World*, A Treatise of Legal Philosophy and General Jurisprudence, vol. 11, Dordrecht: Springer. [→ doi.org](https://doi.org/10.1007/978-90-481-8960-1)
+- Radbruch, G. (2006) 'Statutory Lawlessness and Supra-Statutory Law (1946)', trans. B. L. Paulson and S. L. Paulson, *Oxford Journal of Legal Studies*, vol. 26, pp. 1–11. [→ doi.org](https://doi.org/10.1093/ojls/gqi041)
+- Raz, J. (1970) *The Concept of a Legal System: An Introduction to the Theory of Legal System*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL3953956W)
+- Raz, J. (1975) *Practical Reason and Norms*, London: Hutchinson. [→ Open Library](https://openlibrary.org/works/OL3953955W)
+- Raz, J. (1979) *The Authority of Law: Essays on Law and Morality*, Oxford: Clarendon Press; 2nd edn, Oxford: Oxford University Press, 2009. [→ Open Library](https://openlibrary.org/works/OL3953957W)
+- Raz, J. (1985) 'Authority, Law and Morality', *The Monist*, vol. 68, pp. 295–324. [→ doi.org](https://doi.org/10.5840/monist198568335)
+- Raz, J. (1986) *The Morality of Freedom*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL3953952W)
+- Raz, J. (2006) 'The Problem of Authority: Revisiting the Service Conception', *Minnesota Law Review*, vol. 90, pp. 1003–1044. [→ doi.org](https://doi.org/10.24926/265535.919)
+- Shapiro, S. J. (1998) 'On Hart's Way Out', *Legal Theory*, vol. 4, pp. 469–507. [→ doi.org](https://doi.org/10.1017/S1352325200001117)
+- Shapiro, S. J. (2002) 'Law, Plans, and Practical Reason', *Legal Theory*, vol. 8, pp. 387–441. [→ doi.org](https://doi.org/10.1017/s135232520208401xh)
+- Shapiro, S. J. (2011) *Legality*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL19364379W)
+- Soper, P. (1977) 'Legal Theory and the Obligation of a Judge: The Hart/Dworkin Dispute', *Michigan Law Review*, vol. 75, pp. 473–519. [→ doi.org](https://doi.org/10.2307/1287980)
+- Waluchow, W. J. (1994) *Inclusive Legal Positivism*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL3931698W)
+- Waluchow, W. J. (2007) *A Common Law Theory of Judicial Review: The Living Tree*, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL3931697W)
+
 **中文文献**
+
+- 哈特：《法律的概念》，张文显、郑成良、杜景义、宋金娜译，北京：中国大百科全书出版社，1996 年（据 1961 年英文初版，不含附文）。
+- 哈特：《法律的概念》，第 2 版，许家馨、李冠宜译，北京：法律出版社，2011 年（博观译丛；据 1994 年英文第二版，含附文；初版 2006 年）。
+- 拉兹：《法律的权威：关于法律与道德论文集》，朱峰译，北京：法律出版社，2005 年（博观译丛；据 1979 年英文初版；据英文第二版译出的新版，2021 年）。
+- 拉兹：《实践理性与规范》，朱学平译，北京：中国法制出版社，2011 年（西方法哲学文库；修订译本增附〈论排他性理由〉，2023 年）。
+- 拉兹：《自由的道德》，孙晓春、曹海军、郑维东、王欧译，长春：吉林人民出版社，2006 年（人文译丛；第 2 版，2011 年）。
+- 科尔曼：《原则的实践》，丁海俊译，北京：法律出版社，2006 年（博观译丛）。
+- 阿列克西：《法概念与法效力》，王鹏翔译，北京：商务印书馆，2015 年（自然法名著译丛；据 2013 年德文第五版）。
+- 马默：〈排他性法律实证主义〉，朱振译，载《法哲学与法社会学论丛》第 21 期，北京：法律出版社，2016 年。
+- 陈景辉：《法律的界限：实证主义命题群之展开》，北京：中国政法大学出版社，2007 年。
+- 朱振：《法律的权威性：基于实践哲学的研究》，上海：上海三联书店，2016 年。
+- 颜厥安：〈再访法实证主义〉，载氏著《法与实践理性》，台北：允晨文化，1998 年，第 235–338 页。
+- 庄世同：〈Ronald Dworkin 与柔性法实证主义〉，《月旦法学杂志》第 64 期，2000 年，第 73–109 页。
+- 沈宗灵：《现代西方法理学》，北京：北京大学出版社，1992 年。
+- 张文显：《二十世纪西方法哲学思潮研究》，北京：法律出版社，1996 年。
+
+> 链接核验说明：doi.org 链接以首跳 302 为准（出版商页面返回 403 不等于失效）；Open Library、Springer 与 SEP 链接均经 HTTP 200 实测（2026 年 9 月 23 日）。Raz（2006）一文的 doi.org 跳转目标即明尼苏达大学法学院的开放机构库。两条引注经多源核定：Coleman and Leiter（1993）为二人合著，末页 637；Dworkin（2002）末页各库著录有异（JSTOR 作 1687），本页据同刊同期下一篇的起页（1689）作 1655–1688。
 
 ---
 
