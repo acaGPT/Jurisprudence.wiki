@@ -2,3 +2,4 @@
 - [Course Syllabus](Course-Syllabus)
 - [PI.2. What is Jurisprudence](PI.2.-What-is-Jurisprudence)
 - [Portrait Credits](Portrait-Credits)
+- [Glossary](Glossary)

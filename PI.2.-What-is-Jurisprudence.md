@@ -36,7 +36,7 @@
 
 ### 2. 霍姆斯的预测论
 
-**预测论**（prediction theory）。 霍姆斯（Oliver Wendell Holmes Jr.）在 ***《法律之路》（[The Path of the Law](https://doi.org/10.2307/1322028)）***（1897）中换了一个视角：如果你想真正理解法律，请站在「坏人」（the bad man）的立场——他不在乎道德义务，只在乎法院实际会怎么判、自己会不会被强制。「法律就是对法院将做什么的预言」（"The prophecies of what the courts will do in fact, and nothing more pretentious, are what I mean by the law."）。这篇不足二十页的演讲把关注点从规则文本移向官方行动，开了美国法律现实主义（American legal realism）的先河（本课程第六部分将详述），其「坏蛋视角」（the bad man's point of view）至今仍是法律人思维训练的基本功。
+**预测论**（prediction theory）。 霍姆斯（Oliver Wendell Holmes Jr.）在 ***《法律之道》（[The Path of the Law](https://doi.org/10.2307/1322028)）***（1897）中换了一个视角：如果你想真正理解法律，请站在「坏人」（the bad man）的立场——他不在乎道德义务，只在乎法院实际会怎么判、自己会不会被强制。「法律就是对法院将做什么的预言」（"The prophecies of what the courts will do in fact, and nothing more pretentious, are what I mean by the law."）。这篇不足二十页的演讲把关注点从规则文本移向官方行动，开了美国法律现实主义（American legal realism）的先河（本课程第六部分将详述），其「坏蛋视角」（the bad man's point of view）至今仍是法律人思维训练的基本功。
 
 这篇 1897 年在波士顿大学法学院新楼落成典礼上的演讲，几乎每一段都成了格言。霍姆斯开篇即区分法律与道德：研究法律要从「坏人」的视角出发，因为他只关心行为的物质后果；由此得出著名定义——「法律就是对法院将做什么的预言」。同样的反逻辑主义立场，他在更早的 ***《普通法》（[The Common Law](https://openlibrary.org/works/OL500108W)）***（1881）开篇表达得更为彻底：「法律的生命不在于逻辑，而在于经验」（The life of the law has not been logic: it has been experience.）——法律的内容来自时代感受到的需要、流行的道德与政治理论，甚至法官的偏见，而不是三段论的推演。在方法论上，霍姆斯主张把法律「用犬儒的酸液洗净」（wash with cynical acid），清除其中的道德词汇，这与二十世纪的法律实证主义和后来的法律现实主义都接得上头；本课程第六部分将回到这一谱系。
 
@@ -204,7 +204,7 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 - Austin, J. (1832/1995) ***《法理学的范围》（[The Province of Jurisprudence Determined](https://openlibrary.org/works/OL463940W)）***, ed. W. E. Rumble, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL463940W)
 - Hart, H. L. A. (1954) ***《法理学中的定义与理论》（[Definition and Theory in Jurisprudence](https://heinonline.org/HOL/Page?handle=hein.journals/lqr70&start_page=37&collection=journals)）***, *Law Quarterly Review*, vol. 70, pp. 37–60. [→ HeinOnline](https://heinonline.org/HOL/Page?handle=hein.journals/lqr70&start_page=37&collection=journals)
 - Hart, H. L. A. (2012) ***《法律的概念》（[The Concept of Law](https://openlibrary.org/works/OL1420755W)）***, 3rd edn, Oxford: Oxford University Press, ch. 1. [→ Open Library](https://openlibrary.org/works/OL1420755W)
-- Holmes, O. W. (1897) ***《法律之路》（[The Path of the Law](https://doi.org/10.2307/1322028)）***, *Harvard Law Review*, vol. 10, pp. 457–478. [→ doi.org](https://doi.org/10.2307/1322028)
+- Holmes, O. W. (1897) ***《法律之道》（[The Path of the Law](https://doi.org/10.2307/1322028)）***, *Harvard Law Review*, vol. 10, pp. 457–478. [→ doi.org](https://doi.org/10.2307/1322028)
 - Holmes, O. W. (1881) ***《普通法》（[The Common Law](https://openlibrary.org/works/OL500108W)）***, Boston: Little, Brown. [→ Open Library](https://openlibrary.org/works/OL500108W)
 - Kelsen, H. (1945) ***《法与国家的一般理论》（[General Theory of Law and State](https://openlibrary.org/works/OL17994851W)）***, Cambridge, MA: Harvard University Press, ch. 1. [→ Open Library](https://openlibrary.org/works/OL17994851W)
 - Fuller, L. L. (1969) ***《法律的道德性》（[The Morality of Law](https://openlibrary.org/works/OL10680107W)）***, rev. edn, New Haven: Yale University Press. [→ Open Library](https://openlibrary.org/works/OL10680107W)
