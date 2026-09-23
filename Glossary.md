@@ -33,6 +33,8 @@
 | 法理学：从希腊到后现代 | Jurisprudence: From the Greeks to Post-Modernism |
 | 法理学：法律哲学与法律方法 | Jurisprudence: The Philosophy and Method of the Law |
 | 代码 2.0 | Code: Version 2.0 |
+| 自然化认识论 | Epistemology Naturalized |
+| 斐德罗篇 | Phaedrus |
 
 ## 人名
 
