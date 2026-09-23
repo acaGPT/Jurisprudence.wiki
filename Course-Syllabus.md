@@ -367,6 +367,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [The Pure Theory of Law (SEP)](https://plato.stanford.edu/entries/lawphil-theory/)
 - <img src="images/kelsen.png" alt="汉斯·凯尔森" width="48" height="48"> [Hans Kelsen (University of Vienna)](https://geschichte.univie.ac.at/en/persons/hans-kelsen)
 
+*课前概览（Pre-class overview）：*
+- [PIV.3. 凯尔森与纯粹法学（Kelsen and the Pure Theory of Law）](https://github.com/acaGPT/Jurisprudence/wiki/PIV.3.-Kelsen-and-the-Pure-Theory-of-Law)
+
 **PIV.4. 主权、例外状态与阿伦特** —— 从博丹到施米特的主权概念；阿甘本论例外状态与赤裸生命；阿伦特论权力、权威与极权主义。
 
 **PIV.4. Sovereignty, the State of Exception and Arendt** — The concept of sovereignty from Bodin to Schmitt; Agamben on the state of exception and bare life; Arendt on power, authority, and totalitarianism.

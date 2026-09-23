@@ -4,6 +4,7 @@
 - [PII.3. Classical Natural Law](PII.3.-Classical-Natural-Law)
 - [PII.4. Modern Natural Law and Social Contract Theory](PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)
 - [PIV.2. Classical Positivism](PIV.2.-Classical-Positivism)
+- [PIV.3. Kelsen and the Pure Theory of Law](PIV.3.-Kelsen-and-the-Pure-Theory-of-Law)
 - [PIV.5. Hart's The Concept of Law](PIV.5.-Hart-and-The-Concept-of-Law)
 - [Portrait Credits](Portrait-Credits)
 - [Glossary](Glossary)
