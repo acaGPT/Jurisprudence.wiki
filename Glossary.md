@@ -1,6 +1,6 @@
 # 译名词典（Glossary）
 
-> **凡例。** 本表统一《法理学》课程 wiki 各页使用的译名，供写作与核校对照：新增页面引入新译名时须追加本表；逐段核校时将「与词典一致」列为检查项。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **凡例。** 本表统一《法理学》课程 wiki 各页使用的译名，供写作与核校对照：新增页面引入新译名时须追加本表；逐段核校时将「与词典一致」列为检查项。**收录范围：凡各页正文括注英文原文者一律入表**——术语与概念、人名、书名与篇名、外语法律用语（拉丁语、德语等），思考块亦在其中；不列者五类：大纲与页面自身的表格标签、板块与页面标题、整句引文、句中动词或形容词的对译；机构与地名亦不列。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 ## 书名与篇名
 
@@ -62,6 +62,7 @@
 | 约翰·奥斯丁 | John Austin |
 | 功利与民主 | Utility and Democracy |
 | 法律理论中的定义与规则 | Definition and Rule in Legal Theory |
+| 呼吁管控前沿人工智能模型 | A Call for Control of Frontier AI Models |
 
 | 战争与和平法 | The Rights of War and Peace |
 | 海洋自由论 | The Freedom of the Seas (Mare Liberum) |
@@ -92,18 +93,21 @@
 | 鲍林 | John Bowring |
 | 贝卡里亚 | Cesare Beccaria |
 | 贝克尔 | Gary Becker |
+| 边沁 | Jeremy Bentham |
 | 博丹 | Jean Bodin |
 | 博登海默 | Edgar Bodenheimer |
 | 伯恩斯 | J. H. Burns |
 | 波斯纳 | Richard A. Posner |
 | 波斯特玛 | Gerald J. Postema |
 | 布莱克斯通 | William Blackstone |
+| 德弗林 | Patrick Devlin |
 | 德沃金 | Ronald Dworkin |
 | 狄克逊 | Julie Dickson |
 | 菲尼斯 | John Finnis |
 | 富勒 | Lon Fuller |
 | 盖尤斯 | Gaius |
 | 格林 | T. H. Green |
+| 古特雷斯 | António Guterres |
 | 哈特 | H. L. A. Hart |
 | 荷兰德 | Thomas Erskine Holland |
 | 黑格尔 | G. W. F. Hegel |
@@ -111,6 +115,7 @@
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
 | 凯尔森 | Hans Kelsen |
 | 坎贝尔 | Robert Campbell |
+| 康德 | Immanuel Kant |
 | 柯克 | Edward Coke |
 | 科斯 | Ronald Coase |
 | 孔德 | Auguste Comte |
@@ -132,6 +137,8 @@
 | 萨尔蒙德 | John Salmond |
 | 莎拉·奥斯丁 | Sarah Austin |
 | 斯科菲尔德 | Philip Schofield |
+| 斯特勒 | Jonas Gahr Støre |
+| 斯图布 | Alexander Stubb |
 | 夏皮罗 | Scott J. Shapiro |
 | 休谟 | David Hume |
 
@@ -260,6 +267,55 @@
 | 技艺理性 | artificial reason |
 | 法律的个体化 | individuation |
 | 历史法学 | historical jurisprudence |
+| 法律 | law |
+| 国家 | state |
+| 权利 | right |
+| 命令 | command |
+| 主权者 | sovereign |
+| 以威胁为后盾的命令 | orders backed by threats |
+| 解释主义 | interpretivism |
+| 描述与评价 | description and evaluation |
+| 自然主义 | naturalism |
+| 自然化 | naturalized |
+| 自然科学 | natural science |
+| 哈特—富勒论战 | Hart–Fuller debate |
+| 荷兰育儿津贴丑闻 | toeslagenaffaire |
+| 欺诈识别系统 | SyRI |
+| 一般性 | generality |
+| 计算法学 | computational law |
+| 法律科技 | legal tech |
+| 算法治理 | algorithmic governance |
+| 代码即法律 | "code is law" |
+| 国家意志论 | the state-will theory |
+| 权利本位 | rights-orientation |
+| 法治法理 | rule-of-law jurisprudence |
+| 自然法的世俗化 | the secularisation of natural law |
+| 自然权利 | natural rights |
+| 社会契约 | social contract |
+| 定义性传统 | definitional approach |
+| 实证研究 | empirical research |
+| 实证的 | positive |
+| 恶害 | evil |
+| 罪 | offence |
+| 方面 | aspect |
+| 一部法律 | a law |
+| 哲学实证主义 | positivism as a philosophy |
+| 法律与道德的分离 | the separation of law and morals |
+| 伦理实体 | Sittlichkeit |
+| 判决理由 | ratio decidendi |
+| 附带意见 | obiter dicta |
+| 遵循先例 | stare decisis |
+| 犯罪意图 | mens rea |
+| 自然法（经院哲学用法） | lex naturalis |
+| 公有领域 | public domain |
+| 法理学 | jurisprudence |
+| 法律理论 | legal theory |
+| 法哲学 | legal philosophy |
+| 法 | laws |
+| 义务 | duty |
+| 索引 | index |
+| 系统提示词 | system prompt |
+| 功利主义 | utilitarianism |
 
 | 自然法 | natural law (lex naturalis) |
 | 自然权利 | natural right(s) (ius naturale) |
