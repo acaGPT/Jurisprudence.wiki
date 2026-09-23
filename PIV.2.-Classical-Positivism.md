@@ -72,21 +72,21 @@
 
 > **思考：** 「权利是法律之子」在 AI 权利讨论中是一记冷静的提醒：追问「AI 是否应当有权利」之前，先问「哪一部实证法创造了这种权利」。边沁会如何看待今天以「AI 的内在价值」为名的论证——恐怕仍是那句「踩着高跷的胡说」？
 
-## 七、奥斯丁（上）：法理学的划界（第 I 讲）
+## 七、奥斯丁（上）：法理学的划界（第 I 讲，系奥斯丁原著讲次）
 
 奥斯丁（John Austin，1790–1859）的学术生涯是一场著名的失败，其身后名声却构成十九世纪英美法理学的正统。1826 年他受命出任新成立的伦敦大学学院法理学教席，为此赴波恩（Bonn）研习德国法学后于 1828 年开课；听众逐年流失（早年听众中包括密尔（John Stuart Mill）），1835 年黯然辞职。1832 年，他把课程的开篇部分单独出版，即 ***《法理学的范围》（[The Province of Jurisprudence Determined](https://archive.org/details/dli.ministry.19306)）***——在线可得的版本为 1861 年 Murray 第二版（遗孀莎拉·奥斯丁（Sarah Austin）编校），现代标准编校本为兰布尔（Wilfrid E. Rumble）所编（剑桥大学出版社 1995）；课程全稿身后整理为 ***《法理学讲演录》（[Lectures on Jurisprudence](https://openlibrary.org/works/OL463941W)）*** 出版。生前滞销的《范围》在 1860 年代后成为法学院的标准读物，奥斯丁由此成为「英国分析法学派」的名义创始人。
 
-第 I 讲的全部分析从一个分类开始。奥斯丁把「法」（laws）分为四类：神法（divine laws）、实证法（positive law）、实证道德（positive morality）、隐喻或类比意义上的法。只有第二类——由主权者对臣民设定者——才是「严格意义上的法律」（law properly so called）。随之而来的是命令的分析：命令包含三个要素——表达的愿望、违背时施加恶害的权力、以及该愿望的宣示；「每一项法律或规则（在赋予该词以最宽泛的恰当含义时）都是一个命令」，奥斯丁随即自己收紧一步：严格说来，只有「严格意义上的法律或规则」才是命令的一个子类（"Every law or rule (taken with the largest signification which can be given to the term properly) is a command. Or, rather, laws or rules, properly so called, are a species of commands."）；义务（duty）即承受制裁的或然状态，制裁不必严厉也不必频繁，只需存在。这个定义的排他性锋芒随即显露：习惯法在经法院适用转化为实在规则之前只是实证道德，国际法因缺乏共同主权者同样只是实证道德——两个结论都将在第九节引来批评。
+第 I 讲（奥斯丁原著）的全部分析从一个分类开始。奥斯丁把「法」（laws）分为四类：神法（divine laws）、实证法（positive law）、实证道德（positive morality）、隐喻或类比意义上的法。只有第二类——由主权者对臣民设定者——才是「严格意义上的法律」（law properly so called）。随之而来的是命令的分析：命令包含三个要素——表达的愿望、违背时施加恶害的权力、以及该愿望的宣示；「每一项法律或规则（在赋予该词以最宽泛的恰当含义时）都是一个命令」，奥斯丁随即自己收紧一步：严格说来，只有「严格意义上的法律或规则」才是命令的一个子类（"Every law or rule (taken with the largest signification which can be given to the term properly) is a command. Or, rather, laws or rules, properly so called, are a species of commands."）；义务（duty）即承受制裁的或然状态，制裁不必严厉也不必频繁，只需存在。这个定义的排他性锋芒随即显露：习惯法在经法院适用转化为实在规则之前只是实证道德，国际法因缺乏共同主权者同样只是实证道德——两个结论都将在第九节引来批评。
 
 容易被忽略的是：奥斯丁在伦理学上是彻底的功利主义者。神法不可直接探知，其内容只能以功利原理为「索引」（index）来解读；评价实证法的标准同样是功利。于是他的体系是一个双层结构：法律科学问「法律是什么」（命令说），伦理学问「法律应当是什么」（功利主义）——分离命题在这个双层结构中获得其制度形式：两门学科，两种问题，互不越界。
 
 > **思考：** 奥斯丁的命令三要素——愿望、恶害、宣示——预设了命令者与受命者之间的意志沟通。大语言模型的系统提示词（system prompt）在结构上酷似命令：有表达的要求、有「不服从则无输出」的执行机制。但这个链条里没有承受恶害的主体——没有痛苦的「命令」，还是奥斯丁意义上的命令吗？
 
-## 八、奥斯丁（下）：主权与实证道德（第 V–VI 讲）
+## 八、奥斯丁（下）：主权与实证道德（第 V–VI 讲，系奥斯丁原著讲次）
 
-第 VI 讲给出了命令说的完整装配图。独立政治社会（independent political society）的判别标准有二：其成员的大部分习惯于服从一个确定的（determinate）共同上位者，而该上位者不习惯于服从任何其他人间上位者。由此得出实证法的最终定义：「每一项实证法……都由一个主权者个人或主权者团体，设定给该个人或团体在其中居于主权的独立政治社会的一名或若干成员」（"Every positive law ... is set by a sovereign person, or a sovereign body of persons, to a member or members of the independent political society wherein that person or body is sovereign or supreme."）。与边沁相比，奥斯丁的推进在于「确定性」要求：主权者必须是可识别的人或人的团体——这使得主权从形而上学概念变成了可以经验查验的社会事实。
+第 VI 讲（奥斯丁原著）给出了命令说的完整装配图。独立政治社会（independent political society）的判别标准有二：其成员的大部分习惯于服从一个确定的（determinate）共同上位者，而该上位者不习惯于服从任何其他人间上位者。由此得出实证法的最终定义：「每一项实证法……都由一个主权者个人或主权者团体，设定给该个人或团体在其中居于主权的独立政治社会的一名或若干成员」（"Every positive law ... is set by a sovereign person, or a sovereign body of persons, to a member or members of the independent political society wherein that person or body is sovereign or supreme."）。与边沁相比，奥斯丁的推进在于「确定性」要求：主权者必须是可识别的人或人的团体——这使得主权从形而上学概念变成了可以经验查验的社会事实。
 
-第 V 讲则包含分离命题的古典表述。奥斯丁先指出，「是」与「不是」、「应当」与「不应当」被论法律与论道德的作者「常常搅在一起、互相混淆」（"frequently blended and confounded by writers upon law and morality"），随即写下那句名言：「法律的存在是一回事，它的优点与缺点是另一回事。它存在与否，是一个问题；它是否符合某个假定的标准，是另一个问题」（"The existence of law is one thing; its merit or demerit is another. Whether it be or be not is one enquiry; whether it be or be not conformable to an assumed standard, is a different enquiry."；引文据 Rumble 编校本，1861 年莎拉·奥斯丁重印本此处文字略有出入）。注意这不是道德冷漠的宣言：奥斯丁反复强调，对实证法的道德批评不仅是允许的，而且是必要的——他反对的只是把「恶法」说成「不是法律」所带来的概念混乱与实践风险（这种混乱要么是无政府主义的通行证，要么是奴性服从的遮羞布）。
+第 V 讲（奥斯丁原著）则包含分离命题的古典表述。奥斯丁先指出，「是」与「不是」、「应当」与「不应当」被论法律与论道德的作者「常常搅在一起、互相混淆」（"frequently blended and confounded by writers upon law and morality"），随即写下那句名言：「法律的存在是一回事，它的优点与缺点是另一回事。它存在与否，是一个问题；它是否符合某个假定的标准，是另一个问题」（"The existence of law is one thing; its merit or demerit is another. Whether it be or be not is one enquiry; whether it be or be not conformable to an assumed standard, is a different enquiry."；引文据 Rumble 编校本，1861 年莎拉·奥斯丁重印本此处文字略有出入）。注意这不是道德冷漠的宣言：奥斯丁反复强调，对实证法的道德批评不仅是允许的，而且是必要的——他反对的只是把「恶法」说成「不是法律」所带来的概念混乱与实践风险（这种混乱要么是无政府主义的通行证，要么是奴性服从的遮羞布）。
 
 但主权学说埋着三处断裂，第九节的批评者将逐一踩上去。其一，宪政适配困难：英国的议会主权尚可嵌入，美国联邦宪法则没有奥斯丁意义上的确定主权者——他本人被迫把主权归于各州选举人的奇怪集合。其二，宪法的地位尴尬：既然主权者不受法律限制，约束主权者的宪法性规则在奥斯丁框架中只能归入「实证道德」——这个结论连他的同情者都感到刺目。其三，连续性困难：服从习惯解释不了主权者更替时法律效力的延续，先王之法约束今之臣民的难题，留给了哈特用承认之规则（rule of recognition）来重新回答（本课程第四单元第 1 章、第 5 章）。
 
@@ -114,7 +114,7 @@
 
 ## 十一、阅读路径
 
-**第一层（课前必读，约两小时）：** 奥斯丁《法理学的范围》第 I、V–VI 讲（刘星译本可读，对照 1861 年 Murray 版原文更佳）——这是本章的轴心文本；配合本页第二节的概念辨析使用。
+**第一层（课前必读，约两小时）：** 奥斯丁《法理学的范围》第 I、V–VI 讲（原著讲次）（刘星译本可读，对照 1861 年 Murray 版原文更佳）——这是本章的轴心文本；配合本页第二节的概念辨析使用。
 
 **第二层（主读文献）：** 边沁《道德与立法原理导论》第 1、17 章（时殷弘译本）——理解功利原理与法律定义的分工；边沁《政府片论》（沈叔平等译本）——篇幅短小，观察命令说的最初形态与批判风格。
 
