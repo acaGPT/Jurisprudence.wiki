@@ -150,7 +150,47 @@
 
 <!--NEXT-->
 
-<!--REFS-->
+## 参考文献
+
+**英文文献**
+
+- Austin, J. (1832) *The Province of Jurisprudence Determined*; 现代编校本 ed. W. E. Rumble, Cambridge: Cambridge University Press, 1995. [→ archive.org](https://archive.org/details/dli.ministry.19306)
+- Austin, J. L. (1962) *How to Do Things with Words*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL6408872W)
+- Coleman, J. L. (ed.) (2001) *Hart's Postscript: Essays on the Postscript to The Concept of Law*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL8011809W)
+- Dickson, J. (2001) *Evaluation and Legal Theory*, Oxford: Hart Publishing. [→ Open Library](https://openlibrary.org/works/OL9010826W)
+- Dworkin, R. (1967) 'The Model of Rules', *The University of Chicago Law Review*, vol. 35, pp. 14–46. [→ doi.org](https://doi.org/10.2307/1598947)
+- Dworkin, R. (1986) *Law's Empire*, London: Fontana. [→ Open Library](https://openlibrary.org/works/OL19364786W)
+- Endicott, T. A. O. (2000) *Vagueness in Law*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL12284110W)
+- Green, L. (2012) 'Introduction', in H. L. A. Hart, *The Concept of Law*, 3rd edn, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL1420755W)
+- Hart, H. L. A. (1954) 'Definition and Theory in Jurisprudence', *Law Quarterly Review*, vol. 70, pp. 37–60. [→ HeinOnline](https://heinonline.org/HOL/Page?handle=hein.journals/lqr70&start_page=37&collection=journals)
+- Hart, H. L. A. (1958) 'Positivism and the Separation of Law and Morals', *Harvard Law Review*, vol. 71, pp. 593–629. [→ doi.org](https://doi.org/10.2307/1338225)
+- Hart, H. L. A. (1961) *The Concept of Law*, Oxford: Clarendon Press; 2nd edn, ed. P. A. Bulloch and J. Raz, with a Postscript by the author, Oxford: Clarendon Press, 1994; 3rd edn, with an Introduction by L. Green, Oxford: Oxford University Press, 2012. [→ Open Library](https://openlibrary.org/works/OL1420755W)
+- Hart, H. L. A. (1963) *Law, Liberty, and Morality*, Stanford, CA: Stanford University Press. [→ Open Library](https://openlibrary.org/works/OL1420753W)
+- Hart, H. L. A. (1983) *Essays in Jurisprudence and Philosophy*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1420741W)
+- Holmes, O. W. (1897) 'The Path of the Law', *Harvard Law Review*, vol. 10, pp. 457–478. [→ doi.org](https://doi.org/10.2307/1322028)
+- Lacey, N. (2004) *A Life of H. L. A. Hart: The Nightmare and the Noble Dream*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL2240096W)
+- Lacey, N. (2006) 'Analytical Jurisprudence versus Descriptive Sociology Revisited', *Texas Law Review*, vol. 84, pp. 945–982. [→ doi.org（2017 年重印本）](https://doi.org/10.4324/9781315091891-5)
+- MacCormick, N. (1981) *H. L. A. Hart*, Stanford, CA: Stanford University Press. [→ Open Library](https://openlibrary.org/works/OL4871894W)
+- Raz, J. (1985) 'Authority, Law and Morality', *The Monist*, vol. 68, pp. 295–324. [→ doi.org](https://doi.org/10.5840/monist198568335)
+- Schauer, F. (2013) 'On the Open Texture of Law', *Grazer Philosophische Studien*, vol. 87, pp. 197–215. [→ doi.org](https://doi.org/10.1163/9789401210119_013)
+- Shapiro, S. J. (2011) *Legality*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL19364379W)
+- Waismann, F. (1945) 'Verifiability', *Proceedings of the Aristotelian Society, Supplementary Volumes*, vol. 19, pp. 119–150. [→ doi.org](https://doi.org/10.1093/aristoteliansupp/19.1.101)
+- Waluchow, W. J. (1994) *Inclusive Legal Positivism*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL3931698W)
+- Wittgenstein, L. (1953) *Philosophical Investigations*, trans. G. E. M. Anscombe, Oxford: Basil Blackwell. [→ Open Library](https://openlibrary.org/works/OL20944636W)
+
+**中文文献**
+
+- 哈特：《法律的概念》，张文显、郑成良、杜景义、宋金娜译，北京：中国大百科全书出版社，1996 年（据 1961 年英文初版）。
+- 哈特：《法律的概念》，第 2 版，许家馨、李冠宜译，北京：法律出版社，2011 年（博观译丛；据 1994 年英文第二版，含附文；初版 2006 年）。
+- 哈特：《法理学与哲学论文集》，支振锋译，北京：法律出版社，2005 年（博观译丛）。
+- 哈特、奥诺尔：《法律中的因果关系》，第 2 版，张绍谦、孙战国译，北京：中国政法大学出版社，2005 年。
+- 莱西：《哈特的一生：噩梦与美梦》，谌洪果译，北京：法律出版社，2006 年。
+- 陈景辉：《法律的界限：实证主义命题群之展开》，北京：中国政法大学出版社，2007 年（法学方法论丛书）。
+- 陈景辉：〈什么是内在观点？〉，《法制与社会发展》，2007 年第 5 期。
+- 沈宗灵：《现代西方法理学》，北京：北京大学出版社，1992 年。
+- 张文显：《二十世纪西方法哲学思潮研究》，北京：法律出版社，1996 年。
+
+> 链接核验说明：doi.org 链接以 302 跳转为准，出版商页面返回 403 不等于失效；Open Library、HeinOnline 与 SEP 链接均经 HTTP 200 实测（2026 年 9 月 23 日）。
 
 ---
 
