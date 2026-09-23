@@ -252,6 +252,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/rousseau.png" alt="让-雅克·卢梭" width="48" height="48"> [Jean Jacques Rousseau (SEP)](https://plato.stanford.edu/entries/rousseau/)
 - [Contractarianism (SEP)](https://plato.stanford.edu/entries/contractarianism/)
 
+*课前预览（Pre-class overview）：*
+- [PII.4. 自然法的世俗化与社会契约论（The Secularisation of Natural Law and Social Contract Theory）](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-The-Secularisation-of-Natural-Law-and-Social-Contract-Theory)
+
 **PII.5. 近代哲学：笛卡尔、休谟与康德** —— 笛卡尔理性主义与向主体的转向；休谟的经验论与“是—应当”之分；康德的批判哲学与道德法则的自律。
 
 **PII.5. Modern Philosophy: Descartes, Hume and Kant** — Cartesian rationalism and the turn to the subject; Hume's empiricism and the is–ought distinction; Kant's critical philosophy and the autonomy of the moral law.

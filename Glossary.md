@@ -66,7 +66,6 @@
 | 战争与和平法 | The Rights of War and Peace |
 | 海洋自由论 | The Freedom of the Seas (Mare Liberum) |
 | 论捕获法 | De Iure Praedae |
-| 利维坦 | Leviathan |
 | 论公民 | On the Citizen (De Cive) |
 | 政府论两篇 | Two Treatises of Government |
 | 父权制 | Patriarcha |
@@ -137,7 +136,6 @@
 | 休谟 | David Hume |
 
 | 格劳秀斯 | Hugo Grotius |
-| 霍布斯 | Thomas Hobbes |
 | 洛克 | John Locke |
 | 卢梭 | Jean-Jacques Rousseau |
 | 斯宾诺莎 | Baruch de Spinoza |
@@ -268,7 +266,6 @@
 | 统治契约 | pact of subjection (pactum subjectionis) |
 | 总意志 | general will |
 | 全体意志 | will of all |
-| 主权 | sovereignty |
 | 世俗化 | secularisation |
 | 万国法 | law of nations (ius gentium) |
 | 社会性 | sociality (appetitus societatis) |
