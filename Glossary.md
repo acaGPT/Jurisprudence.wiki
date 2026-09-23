@@ -14,24 +14,24 @@
 | 法与国家的一般理论 | General Theory of Law and State |
 | 法律的道德性 | The Morality of Law |
 | 自然法与自然权利 | Natural Law and Natural Rights |
-| 什么是法理学? | What is Jurisprudence? |
+| 什么是法理学？ | What is Jurisprudence? |
 | 法律哲学 | Legal Philosophies |
 | 法理学的政治学 | The Politics of Jurisprudence |
-| 法律理论何以可能? | Can There Be a Theory of Law? |
+| 法律理论何以可能？ | Can There Be a Theory of Law? |
 | 权威与解释之间 | Between Authority and Interpretation |
 | 评价与法律理论 | Evaluation and Legal Theory |
 | 自然化法理学 | Naturalizing Jurisprudence |
 | 合法性 | Legality |
 | 法律帝国 | Law's Empire |
-| 法律作为一门自主学科的衰落:1962–1987 | The Decline of Law as an Autonomous Discipline: 1962–1987 |
+| 法律作为一门自主学科的衰落：1962–1987 | The Decline of Law as an Autonomous Discipline: 1962–1987 |
 | 书本中的法律与行动中的法律 | Law in Books and Law in Action |
 | 西方法律理论简史 | A Short History of Western Legal Theory |
 | 劳埃德法理学导论 | Lloyd's Introduction to Jurisprudence |
 | 法理学的核心问题 | Central Issues in Jurisprudence: Justice, Law and Rights |
-| 法理学:理论与语境 | Jurisprudence: Theory and Context |
+| 法理学：理论与语境 | Jurisprudence: Theory and Context |
 | 理解法理学 | Understanding Jurisprudence: An Introduction to Legal Theory |
-| 法理学:从希腊到后现代 | Jurisprudence: From the Greeks to Post-Modernism |
-| 法理学:法律哲学与法律方法 | Jurisprudence: The Philosophy and Method of the Law |
+| 法理学：从希腊到后现代 | Jurisprudence: From the Greeks to Post-Modernism |
+| 法理学：法律哲学与法律方法 | Jurisprudence: The Philosophy and Method of the Law |
 | 代码 2.0 | Code: Version 2.0 |
 
 ## 人名
