@@ -1,10 +1,10 @@
 # 译名词典（Glossary）
 
-> **凡例。** 本表统一《法理学》课程 wiki 各页使用的译名，供写作与核校对照：新增页面引入新译名时须追加本表；逐段核校时将「与词典一致」列为检查项。**收录范围：凡各页正文括注英文原文者一律入表**——术语与概念、人名、书名与篇名、外语法律用语（拉丁语、德语等），思考块亦在其中；不列者五类：大纲与页面自身的表格标签、板块与页面标题、整句引文、句中动词或形容词的对译；机构与地名亦不列。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **凡例。** 本表统一《法理学》课程 wiki 各页使用的译名，供写作与核校对照：新增页面引入新译名时须追加本表；逐段核校时将「与词典一致」列为检查项。**第二栏列原文**——非英语原著的书名、篇名与术语以原文（拉丁语、法语、意大利语、希腊语、德语、荷兰语等）居首，通行的英语译名以圆括号附后；英语原著径列英文，故本栏已不再是「英文」栏。**收录范围**：凡各页正文括注原文者一律入表——术语与概念、人名、书名与篇名、外语法律用语（拉丁语、法语等），思考块亦在其中；不列者五类：大纲与页面自身的表格标签、板块与页面标题、整句引文、句中动词或形容词的对译；机构与地名亦不列。**一词一义**：同一原文术语恒以同一中文对译，一中文词条恒指同一概念；同一概念在不同作者处义项有别时，以括注标出义项（如「自然权利（霍布斯义）」），而不另造同词异译（right of nature 的字面对译「自然之权利」即因此不另立条目，以免同一原文出现两种译法）。**同姓异人**：同一姓氏的两位学者并存时，词典以「姓（名或名缩写）」并列，如「坎贝尔（A. C.）」与「坎贝尔（R.）」、「奥斯丁（John）」与「奥斯丁（Sarah）」；正文首现处仍括注英文全名以资分辨。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 ## 书名与篇名
 
-| 中文 | 英文 |
+| 中文 | 原文 |
 | --- | --- |
 | 法律之道 | The Path of the Law |
 | 法理学中的定义与理论 | Definition and Theory in Jurisprudence |
@@ -34,7 +34,7 @@
 | 法理学：法律哲学与法律方法 | Jurisprudence: The Philosophy and Method of the Law |
 | 代码 2.0 | Code: Version 2.0 |
 | 自然化认识论 | Epistemology Naturalized |
-| 斐德罗篇 | Phaedrus |
+| 斐德罗篇 | Φαῖδρος (Phaedrus) |
 | 政府片论 | A Fragment on Government |
 | 道德与立法原理导论 | An Introduction to the Principles of Morals and Legislation |
 | 论一般法律 | Of Laws in General |
@@ -47,8 +47,8 @@
 | 英国法释义 | Commentaries on the Laws of England |
 | 利维坦 | Leviathan |
 | 一位哲学家与一位普通法学者的对话 | A Dialogue between a Philosopher and a Student of the Common Laws of England |
-| 国家六论 | Six Books of the Commonwealth |
-| 论犯罪与刑罚 | On Crimes and Punishments |
+| 国家六论 | Les Six livres de la République (Six Books of the Commonwealth) |
+| 论犯罪与刑罚 | Dei delitti e delle pene (On Crimes and Punishments) |
 | 道德与政治哲学原理 | The Principles of Moral and Political Philosophy |
 | 法理学讲演录 | Lectures on Jurisprudence |
 | 古代法 | Ancient Law |
@@ -63,32 +63,35 @@
 | 功利与民主 | Utility and Democracy |
 | 法律理论中的定义与规则 | Definition and Rule in Legal Theory |
 | 呼吁管控前沿人工智能模型 | A Call for Control of Frontier AI Models |
-| 战争与和平法 | The Rights of War and Peace |
-| 海洋自由论 | The Freedom of the Seas (Mare Liberum) |
-| 论捕获法 | De Iure Praedae |
-| 论公民 | On the Citizen (De Cive) |
+| 战争与和平法 | De Iure Belli ac Pacis (The Rights of War and Peace) |
+| 海洋自由论 | Mare Liberum (The Freedom of the Seas) |
+| 论捕获法 | De Iure Praedae (Commentary on the Law of Prize and Booty) |
+| 论公民 | De Cive (On the Citizen) |
 | 政府论两篇 | Two Treatises of Government |
 | 父权制 | Patriarcha |
-| 社会契约论 | On the Social Contract |
-| 论人类不平等的起源与基础 | A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind |
-| 神学政治论 | Theologico-Political Treatise |
-| 自然法与万民法 | Of the Law of Nature and Nations |
-| 人和公民的自然法义务 | On the Duty of Man and Citizen |
+| 社会契约论 | Du contrat social (On the Social Contract) |
+| 论人类不平等的起源与基础 | Discours sur l'origine et les fondements de l'inégalité parmi les hommes (A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind) |
+| 神学政治论 | Tractatus Theologico-Politicus (Theologico-Political Treatise) |
+| 自然法与万民法 | De Iure Naturae et Gentium (Of the Law of Nature and Nations) |
+| 人和公民的自然法义务 | De Officio Hominis et Civis (On the Duty of Man and Citizen) |
 | 自然权利理论诸起源 | Natural Rights Theories: Their Origin and Development |
 | 自然权利的观念 | The Idea of Natural Rights |
 | 自然权利与历史 | Natural Right and History |
 | 占有性个人主义的政治理论 | The Political Theory of Possessive Individualism |
 | 政治哲学史讲义 | Lectures on the History of Political Philosophy |
-| 近代法律思想的形成 | La formation de la pensee juridique moderne |
+| 近代法律思想的形成 | La formation de la pensée juridique moderne (The Formation of Modern Legal Thought) |
 | 无政府、国家与乌托邦 | Anarchy, State, and Utopia |
+| 闭海论 | Mare Clausum (The Closed Sea) |
 ## 人名
 
-| 中文 | 英文 |
+| 中文 | 原文 |
 | --- | --- |
 | 阿奎那 | Thomas Aquinas |
 | 埃弗雷特 | Charles Warren Everett |
 | 奥卡姆的威廉 | William of Ockham |
-| 奥斯丁 | John Austin |
+| 奥斯蒂恩西斯 | Hostiensis |
+| 奥斯丁（John） | John Austin |
+| 奥斯丁（Sarah） | Sarah Austin |
 | 鲍林 | John Bowring |
 | 贝卡里亚 | Cesare Beccaria |
 | 贝克尔 | Gary Becker |
@@ -119,7 +122,8 @@
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
 | 卡尔内阿德斯 | Carneades |
 | 凯尔森 | Hans Kelsen |
-| 坎贝尔 | Robert Campbell |
+| 坎贝尔（A. C.） | A. C. Campbell |
+| 坎贝尔（R.） | Robert Campbell |
 | 康德 | Immanuel Kant |
 | 柯克 | Edward Coke |
 | 科斯 | Ronald Coase |
@@ -127,6 +131,7 @@
 | 奎因 | W. V. O. Quine |
 | 拉兹 | Joseph Raz |
 | 兰布尔 | Wilfrid E. Rumble |
+| 鲁菲努斯 | Rufinus |
 | 卢梭 | Jean-Jacques Rousseau |
 | 罗尔斯 | John Rawls |
 | 洛克 | John Locke |
@@ -147,7 +152,6 @@
 | 萨尔蒙德 | John Salmond |
 | 塞尔登 | John Selden |
 | 沙夫茨伯里 | Shaftesbury |
-| 莎拉·奥斯丁 | Sarah Austin |
 | 施特劳斯 | Leo Strauss |
 | 斯宾诺莎 | Baruch de Spinoza |
 | 斯科菲尔德 | Philip Schofield |
@@ -162,7 +166,7 @@
 | 休谟 | David Hume |
 ## 术语
 
-| 中文 | 英文 |
+| 中文 | 原文 |
 | --- | --- |
 | 命令说 | command theory |
 | 预测论 | prediction theory |
@@ -180,7 +184,7 @@
 | 应然 | ought |
 | 规范 | norm |
 | 强制规范秩序 | coercive norm order |
-| 基础规范 | basic norm (Grundnorm) |
+| 基础规范 | Grundnorm (basic norm) |
 | 麻匪情形的放大 | the gunman situation writ large |
 | 初级规则 | primary rules |
 | 次级规则 | secondary rules |
@@ -285,7 +289,7 @@
 | 权利本位 | rights-orientation |
 | 法治法理 | rule-of-law jurisprudence |
 | 自然法的世俗化 | the secularisation of natural law |
-| 自然权利 | natural right(s) (ius naturale) |
+| 自然权利 | natural right(s) |
 | 社会契约 | social contract |
 | 定义性传统 | definitional approach |
 | 实证研究 | empirical research |
@@ -310,23 +314,23 @@
 | 索引 | index |
 | 系统提示词 | system prompt |
 | 功利主义 | utilitarianism |
-| 自然法 | natural law (lex naturalis) |
+| 自然法 | lex naturalis (natural law) |
 | 自然状态 | state of nature |
 | 战争状态 | state of war |
 | 市民社会 | civil society (political society) |
-| 结合契约 | pact of union (pactum unionis) |
-| 统治契约 | pact of subjection (pactum subjectionis) |
-| 总意志 | general will |
-| 全体意志 | will of all |
+| 结合契约 | pactum unionis (pact of union) |
+| 统治契约 | pactum subjectionis (pact of subjection) |
+| 总意志 | volonté générale (general will) |
+| 全体意志 | volonté de tous (will of all) |
 | 世俗化 | secularisation |
-| 万国法 | law of nations (ius gentium) |
-| 社会性 | sociality (appetitus societatis) |
+| 万国法 | ius gentium (law of nations) |
+| 社会性（格劳秀斯义） | appetitus societatis (sociality) |
 | 授权 | authorisation |
 | 信托 | trust |
 | 执行自然法的权力 | executive power of the law of nature |
-| 自然目的 | natural end (telos) |
+| 自然目的 | telos (natural end) |
 | 正当理性的命令 | dictatum rectae rationis |
-| 正义战争理论 | just war theory |
+| 正义战争理论 | jus ad bellum (just war theory) |
 | 占有性个人主义 | possessive individualism |
 | 原初状态 | the original position |
 | 无知之幕 | the veil of ignorance |
@@ -337,6 +341,24 @@
 | 有死的上帝 | mortal god |
 | 许可性的权力 | permissive faculty |
 | 相互转让权利 | mutual transferring of right |
+| 自然权利（霍布斯义） | ius naturale (right of nature) |
+| 自然权利（格劳秀斯义） | ius as qualitas moralis (subjective right) |
+| 社会性（普芬道夫义） | socialitas |
+| 道德品质 | qualitas moralis |
+| 共有物 | res communis |
+| 正当之事 | id quod iustum est |
+| 客观法与主观权利 | ius as objective law / subjective right |
+| 理性 | ratio |
+| 契约（霍布斯义） | covenant |
+| 对齐 | alignment |
+| 轻微推动 | nudge |
+| 道德的与集体的共同体 | corps moral et collectif |
+| 立法者 | législateur |
+| 自爱 | amour de soi |
+| 自尊 | amour-propre |
+| 怜悯 | pitié |
+| 支配 | dominium |
+| 自由（权利义） | liberty |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
