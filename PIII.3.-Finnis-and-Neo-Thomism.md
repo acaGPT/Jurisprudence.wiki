@@ -68,13 +68,77 @@
 
 ## 五、菲尼斯（中）：基本善与实践合理性的诸要求
 
+本节读菲尼斯伦理学的两个部件。第 4 章列出七种基本善，回答「人追求什么」；第 5 章列出实践合理性的九项要求，回答「追求时须遵守什么」。两者相乘，才产出第一节所引第三层的东西——一般的道德标准。这两章合起来约占全书的六分之一，却是全页最需要放慢阅读的部分：其中任何一处读错，后面的法理论都会跟着错。
+
 ### 1. 从倾向到价值的把握
+
+第 3 章以「知识」为样本，说明基本善是如何被把握到的。起点是一个普通得几乎不值得注意的经验：好奇心的升起。菲尼斯所描述的转变是，追问一旦开始，就不再受最初激起它的那些问题的限制——「如此自然，以至于人只有在反思中才注意到这一转变：知识是值得拥有的好东西（而不只是为了它的用处），并不限于迄今引起自己好奇的那些题目」（"So readily that one notices the transition only by an effort of reflection, it becomes clear that knowledge is a good thing to have (and not merely for its utility), without restriction to the subject-matters that up to now have aroused one's curiosity."）。于是人「开始把见闻广博、头脑清楚的人看作在这一限度上是过得好的人，而不只是看作可资利用的聪明人」（"One begins to consider the well-informed and clear-headed person as, to that extent, well-off (and not only for the profitable use he can make of his knowledge)."）。
+
+这一转变的产物就是一条**实践原则**。「「知识是值得拥有的好东西」「见闻广博、头脑清楚是一种好的存在方式」「糊涂与无知应被避免」——这些是一个实践原则的若干表述」（"'Knowledge is something good to have'. 'Being well-informed and clear-headed is a good way to be'. 'Muddle and ignorance are to be avoided'. These are formulations of a practical principle."）。菲尼斯用「原则」一词取其本义 *principium*，即起点：实践原则不是被推出来的结论，而是推论开始的地方。他的三层例子可以说明这一点。其一，弄清那些号称的自然法原则的真相会是好事；其二，批判地读这本书大概有助于弄清这件事；其三，因此，尽管枯燥，还是把它读完并把主要论证想过一遍。第一条前提表述的是一条实践原则——它把「想要」的对象接到一个可理解的一般善形式上，因而使想要不再只是盲目的冲动。
+
+关键的一步在此：这一「从倾向到价值」的说明**不是**一条从欲望推出价值的论证。菲尼斯的用词是「一次非推论性的理解行动」——「人不是先判断『我有（或人人都有）弄清事情的倾向』，然后推论出『所以知识是应予追求的善』；而是通过一次单纯的、非推论的理解行动，把握到所体验到的倾向之对象乃是某一一般善形式的一个实例，对自己（以及对与自己相似的人）而言」（"One does not judge that 'I have [or everybody has] an inclination to find out about things' and then infer that therefore 'knowledge is a good to be pursued'. Rather, by a simple act of non-inferential understanding one grasps that the object of the inclination which one experiences is an instance of a general form of good, for oneself (and others like one)."）。他并且明确否认自己企图「通过从任何一组倾向中推导、甚至通过指出任何一组倾向，来证成我们对基本善的承认与追求」。就「知识」这一项而言，其自明性的原话是：「知识的善是自明的、显而易见的。它不能被证明，但同样也不需要证明」（"The good of knowledge is self-evident, obvious. It cannot be demonstrated, but equally it needs no demonstration."）；而它并非生而铭刻于心：「真理（与知识）值得追求这一原则并非某种天赋之物，不是出生时铭刻于心上的」（"The principle that truth (and knowledge) is worth pursuing is not somehow innate, inscribed on the mind at birth."）——它只对有过追问之冲动、把握了问题与答案之关联的人变得显然。因此这一段议论的正式形式不是论证，而是提问：「……本身是善的，你不这样看吗？」（"'...is a good, in itself, don't you think?'"）。
+
+这里必须补上第三节所留的限定，否则极易读成一种人本主义的人类学。首先，菲尼斯说得很清楚：此时此地的「善」「基本善」「价值」「福祉」都还**不是**「道德善」的意思。其次，人性并未因此被排除，只是换了位置——「阿奎那认为，实践推理不是从外部、凭借界定人性的心理学、人类学或形而上学观察与判断来理解这一本性，而是可以说从内部、以自身诸倾向的形式来体验自己的本性」（"Aquinas considers that practical reasoning begins not by understanding this nature from the outside, as it were, by way of psychological, anthropological, or metaphysical observations and judgments defining human nature, but by experiencing one's nature, so to speak, from the inside, in the form of one's inclinations."）。人性因此是实践理解的**境况**，而不是推论中的**前提**。这正是第三节「无桥可搭」那句断言的伦理学版本：既不搭桥，也就不必担心桥搭得对不对。
 
 ### 2. 七种基本善
 
+第 4 章第 2 节以「一次关于人类善的实践反思」为题，依原书次第列出清单：**生命、知识、游戏、审美经验、社会性（友谊）、实践合理性、「宗教」**。逐项说明如下。
+
+**生命**（life）。菲尼斯取的是宽义：「此处的『生命』一词，指使一个人处于良好状态、足以自我决定的那个活力的每一方面」（"The term 'life' here signifies every aspect of the vitality (vita, life) which puts a human being in good shape for self-determination."），因而包括身体健康与免于疼痛。这一项的实现方式极其多样，从落水者挣扎求生到外科手术团队、道路安全立法、饥荒救济都算在内。菲尼斯在此作了一段常被引用的辨析：繁衍后代是否构成另一项独立的基本善？他的结论是把它并入生命，称之为「处于传递之中的生命」（life-in-its-transmission）。理由是从「倾向」的层面看确可区分，但从「被理智把握的善形式」的层面看则不能——性交这一人类行为同时可能是游戏、是爱与友谊的表达，也可能是繁衍的努力。
+
+**知识**（knowledge）。第二项，即为自身而被欲求的知识，而非仅作为工具的知识。
+
+**游戏**（play）。第三项。菲尼斯说：「某种道德主义者分析人类善时可能忽略这一基本价值，但人类学家不会看不见人类文化中这一巨大而不可化约的成分」（"A certain sort of moralist analysing human goods may overlook this basic value, but an anthropologist will not fail to observe this large and irreducible element in human culture."）。游戏的要点是「为表演自身而享受的表演」——它可以是个人的或社会的、智力的或体力的，并可以进入任何人类活动，但始终与它的「严肃」语境分析地可辨。
+
+**审美经验**（aesthetic experience）。第四项。菲尼斯在此处作了本节最须留意的一处分疏：游戏常是审美经验的场合（舞蹈、歌唱、足球），但「美并不是游戏的不可或缺的要素」；而且「美的形式可以在自然中被发现和享受」——「审美经验与游戏不同，不必涉及自己的行动」（"Aesthetic experience, unlike play, need not involve an action of one's own."）。被追求和被珍视的，可以只是「外在」于己的美的形式，以及欣赏其美的「内在」经验。
+
+**社会性（友谊）**（sociability （friendship））。第五项，也是范围最广的一项：其最弱的形式是「人与人之间最低限度的和平与和谐」，最强则是「完整友谊的绽放」。菲尼斯指出，人与人之间的合作有不少只是工具性的；友谊则不同，「友谊在于为朋友的诸目的、为朋友的福祉而行动」（"But friendship involves acting for the sake of one's friend's purposes, one's friend's well-being."），因而「与至少另一个人处于友谊关系之中，是一种根本的善形式」，并非手段。
+
+**实践合理性**（practical reasonableness）。第六项，即「能够有效运用自己的理智（在见诸行动的实践推理中）来处理选择行动与生活方式、塑造自己性格这些问题」这一基本善。其内容是复杂的：消极方面是「有一定程度的有效自由」，积极方面是「力求把一种有理智且合理的秩序带进自己的行动、习惯与实践态度之中」；这一秩序又有内在面（情绪与性情的和谐、不靠药物或灌输而得的内心安宁）与外在面（行动的真诚，即「自己自由地作出的评价、偏好、希望与自我决定的真正实现」）。菲尼斯承认它「是复杂的，涉及自由与理性、完整性与真诚」，但「它具有足够的统一性，可以被当作一个来对待」，并名之为「实践合理性」。
+
+**「宗教」**（'religion'）。第七项，也是清单中最容易被误读的一项。菲尼斯自己交代了这个词的来路：「自从西塞罗以来，我们便以『宗教』这一名目笼统而蹩脚地称呼它」（"there is the value of what, since Cicero, we summarily and lamely call 'religion'"）。引号标示这是一种宽泛用法，所指不是某一教派或某种敬拜制度，而是由诸善的秩序所引出的两组问题：其一，这些「其直接起源在人的主动性之中、并在死亡中消逝」的秩序，与整个宇宙的持久秩序及其可能的起源有何关联；其二，人的自由与理智本身，是否「从属于某种使这种自由、理智与支配成为可能（不只是『原初地』而是时刻不停地）的东西」（"is itself somehow subordinate to something which makes that human freedom, human intelligence, and human mastery possible (not just 'originally' but from moment to moment)"）。菲尼斯承认，把「与自己（以及自己所能创造和维持的诸秩序）同神圣者之间的恰当关系之建立与维持」列为基本人类善之一，会引起疑虑，因为总有人否认宇宙秩序有任何超出自然科学所知「起源」的起源；但他主张，即便对这些问题只能给出不可知论甚至否定的答案，也「很难合理地说，理智地、并且在可能时正确地思考宇宙秩序与人的自由和理性的起源问题，无论如何不具有特殊的重要性」（"is it reasonable to deny that it is, at any rate, peculiarly important to have thought reasonably and (where possible) correctly about these questions of the origins of cosmic order and of human freedom and reason—whatever the answer to those questions turns out to be, and even if the answers have to be agnostic or negative?"）。
+
+清单是否穷尽？菲尼斯的态度是自制的：「七这个数目没有魔力，其他思考过这些问题的人列出了略有不同的清单，通常略长一些」（"There is no magic in the number seven, and others who have reflected on these matters have produced slightly different lists, usually slightly longer."）；读者不必照原样接受这份清单，更不必接受它的命名。他仍主张这七项「是人行动的全部基本目的」，其他任何目的「到头来都会表现为其中的某些方面，或由其中的某些方面构成」。他并且把「勇敢、慷慨、节制、温和等等」排除在基本善之外：这些**不是**基本价值，而是追求基本价值的**方式**。同理，自私、残忍一类的冲动与任何基本价值都不对应。这一区分——德性是追求方式而非基本价值——是理解第九节内部批评的一把钥匙。
+
 ### 3. 同等基本与不可通约性
 
+第 4 章第 4 节把问题从「有几项」转到「每一项在何种意义上是基本的」。菲尼斯给出三项主张：「第一，每一项都是一个善形式，而且同等自明。第二，任何一项都不能被分析地化约为其他任何一项的一个方面，也不能被化约为追求其他任何一项的纯粹工具。第三，任何一项，当我们聚焦于它时，都可以被合理地视为最重要的」（"First, each is equally self-evidently a form of good. Secondly, none can be analytically reduced to being merely an aspect of any of the others, or to being merely instrumental in the pursuit of any of the others. Thirdly, each one, when we focus on it, can reasonably be regarded as the most important."）。由此得出的结论是：「因此，它们之间不存在客观的层级」（"Hence, there is no objective hierarchy amongst them."）。
+
+第三项——可称之为**轮转聚焦**论证——最需放慢读。菲尼斯自己演示了三次聚焦。聚焦于思辨真理时，「知识可以被看作最值得获取的东西；生命可以被看作仅仅是前提，只有较少或没有内在价值；游戏可以被看作轻浮；对『宗教』问题的关切可以显得只是与错误、迷信和无知作斗争的一个方面；友谊可以显得值得放弃」。但焦点可以移转：溺水时，或想到早夭的孩子时，焦点会移到生命本身——此时游戏、知识、宗教「会显得次要，甚至是相当可有可无的额外之物」。也可以聚焦于游戏，回想我们大部分工作时间只是为付得起闲暇，游戏于是显得是一切的意义所在。菲尼斯说，这样「一个一个地绕基本价值的圆圈转过去」，每一次聚焦都会使该项合理地主张价值上的优先，因而「没有任何一项比其余各项更根本」。
+
+须注意这一论证的范围：它并不是主张这些善同等重要（那会与第三项自相矛盾），而是主张不存在**单一的**客观层级。菲尼斯在第二版后记里订正了第一版的表述：原来的「它们之间不存在客观的层级」，「最好改成：它们之间不存在单一的、客观的价值层级。层级有各种」。他随即给出两例：生命是一切其他善的前提，因而在「必需」这一意义上最高；而实践合理性这一项，其可理解性就在于它「统辖」、并在这个意义上「高于」对其他一切基本人类善的追求与实现。这一订正是一处伏笔：九项要求之所以能够约束对其他善的追求，正依赖于此。
+
+不可通约性是第 5 章第 6 节提出来的，其语境正是对后果论的批评。既然每一个基本善同样基本、没有任何一项在客观上比其余各项更重要，「就没有任何一项能够提供共同的分母或单一的标尺，用以评估一切计划的效用：它们是不可通约的，任何假装把它们通约的后果计算都是不合理的」（"none can provide a common denominator or single yardstick for assessing the utility of all projects: they are incommensurable, and any calculus of consequences that pretends to commensurate them is irrational."）。菲尼斯随后的话说得更重：「作为道德推理的一般策略，功利主义或后果主义是不合理的」（"As a general strategy of moral reasoning, utilitarianism or consequentialism is irrational."）。
+
+须同第二节的提示对读：不可通约性说的是不能换算，不是不能比较。菲尼斯在同一节里就承认，在一个人或一个社会已通过合理选择作出承诺、确立了规范层级之后，「在许多情形下可以合理地衡量各种替代方案的利弊」；有市场的地方，市场提供了共同分母；有明确目标的地方，成本—收益分析能作出一定范围的合理比较。被否定的只是把这些局部技术当作道德的终极标尺。这一层区分是第六节讨论法律时的关键。
+
 ### 4. 实践合理性的九项要求
+
+如果七种基本善是内容，九项要求就是方法。这里有一个自我指涉的结构，第二节已作提示，此处须说清：**实践合理性本身既是七种基本善之一，又是诸要求的来源**。菲尼斯的解释是，这一项善的内容就是「把自己的理智有效地用到选择行动与生活方式、塑造自己性格这些问题上」；而诸要求「关涉的是：如果一个人要分有实践合理性这一基本价值，他必须做什么、想什么、成为什么」。正是这一自我指涉，使实践合理性「既是人类福祉的一个基本方面，又关涉人对所有（其他）基本方面的分有」。用我们的话说：它是一种善，所以追求它不只是方法问题；它是要求，所以它约束对其他善的追求。菲尼斯也据此说明九项要求的性质——「每一项都是基本的、不可推导的、不可化约的」，因而每一项在被聚焦时都能显得最重要，与第 3 节的轮转聚焦论证同构。
+
+九项要求依第 5 章第 2 至第 9 节的次序如下。
+
+一、**有连贯的人生规划**（a coherent plan of life）。菲尼斯借用罗尔斯的说法，称之为「合理的人生规划」：一个人必须（明示地或默示地）有一套和谐的目的与取向。这一项排在最前，是因为诸基本善「只有对那些思考自己的机会的人才是可辨识的，因而只有在一个人的诸冲动、倾向与欲望受到理智的指导、聚焦与控制时才是可实现的」。
+
+二、**诸价值之间不作任意偏好**（no arbitrary preferences amongst values）。「任何一项基本人类价值都不得被遗漏、被任意贬低或被任意夸大」。有连贯的人生规划必然意味着对某些善的偏重，但「只有当这一承诺建立在自己对自身能力、境况乃至趣味的评估之上时，它才是合理的」；若它建立在贬低任何一项基本善、或夸大任何仅仅是派生之事物的基础上，它就不合理。
+
+三、**诸人之间不作任意偏好**（no arbitrary preferences amongst persons）。诸基本善是**人的**善，原则上可被任何人类个体追求与实现。我自己的福祉「合理地是对我的关切、关怀与努力的第一项主张」，但理由不是它比别人的福祉更有价值，而只是它是我的。
+
+四与五、**超然**（detachment）与**投入**（commitment）。这两项合在同一个节次（第 5 节），菲尼斯自称它们是「第四与第五项要求」，理由是二者互补。为了在一生的变化境况中、在与他人常常不可预见的关系中保持对一切基本善的足够开放，「人必须对一切具体的、有限的项目保持某种超然」；反过来说，「一旦作出一般性的承诺，就不得轻率放弃」，否则在极端情形下人将「从未真正分有过任何基本价值」。超然针对的是狂热，投入针对的是冷漠与退出；二者之间的平衡即是这一节的要点。菲尼斯并指出投入还有积极的一面：应当「创造性地寻找执行自己承诺的新的、更好的方式」，而不是把视野与努力限制在熟悉的做法上。
+
+六、**对后果的（有限）相关性——合理限度内的效率**（the （limited） relevance of consequences: efficiency, within reason）。在已被合理确立的规范层级之内，在追求明确目标的技术性事务上，在存在市场的地方，衡量利弊、追求效率都是合理的；「在广泛的偏好与欲望范围内，个人或社会力求使这些偏好与欲望的满足最大化，是合理的」。这一项的限度在于：「这第六项要求只是若干项要求中的一项」，它必须被第一、第三、第七、第八各项要求圈在一个框架之内。
+
+七、**在每一行为中尊重每一种基本善**（respect for every basic value in every act）。其第一表述是：「一个人不应当选择去做任何一个行为，如果该行为就其自身而言，除了损害或妨碍任何一个或多个基本人类善形式的实现或分有之外什么也不做」（"one should not choose to do any act which of itself does nothing but damage or impede a realization or participation of any one or more of the basic forms of human good."）。这一项是九项中最直接触及具体道德结论的一项。菲尼斯指出，罗马天主教会在「生命（包括生命的生育性传递）、真理（包括真理的传达）与宗教」这三项基本价值上，把这一项要求的含义制定为严格的否定性箴规，例如宣告杀害无辜、反生育的性行为、说谎与亵渎为不正当；他随即强调，「自然法」一词在他书中与在教会训导中的用法一样，凡依本章任何一项要求而被要求的行为都是被自然法要求的行为，因而第七项「不多不少」是一条「自然法原则」。把第七项读成「道德绝对」的做法即出此处，第六节与第九节将回到这一点。
+
+八、**共同善的要求**（the requirements of the common good）。「我们数量众多的、或许甚至是大多数的具体道德责任、义务与职责，其根据都在第八项要求」，其内容可概括为「优待并促进自己所属各共同体的共同善」。
+
+九、**遵从自己的良心**（following one's conscience）。「人不应当去做他经过判断、思考或『觉得』总体上不应当做的事」——即必须「依照自己的良心」行动。菲尼斯指出，这一项也可被看作第七项的一个特殊方面，甚至被看作全部要求的综述，但它有自己的位置：一个人若倾向良善、或所在环境已确立合理的风俗，则他不需繁文缛节即可作出理性所要求的判断；「若一个人的倾向或教养不那么幸运，那么他的良心就会误导他，除非他力求合理、并且有幸具备一种不屈不挠地警觉于人类善诸形式、不为诡辩所偏转的理智」。
+
+第 5 章第 10 节的标题就是「诸要求的产物：道德」。菲尼斯在此说明这些要求如何合成道德语言。他先解释为何伦理学史上有那么多互不相同的「道德本质」学说——有人把它放在减少损害，有人放在增加福祉，有人放在社会和谐，有人放在实践判断的可普遍化，有人放在个人的全面繁荣，有人放在自由与个人真诚的保存；答案是每一项要求都在合理的承诺、计划与具体行为的选择中有一席之地，都为「道德的」「（道德上）应当」「正当」这些词的意义、分量与效力作出贡献，而且「并非九项要求在每一个道德判断中都有直接作用，但有些道德判断确实综括了全部九项的作用，而每一个道德判断都综括了其中一项或多项的作用」。他由此给出这些要求产生道德论证的一般形式：其一，目的之和谐 / 对诸善的承认 / 诸人之间不任意偏好 / 对特定善之实现保持超然 / 对承诺的忠实 / 技术领域中的效率 / 在行为中对每一基本善的尊重 / 共同体 / 依自己理性而行的真诚，这些都是自由与理性这一真实基本善的各个方面；其二，这一和谐或其中某一项，在此种境况下只能（或最好、或更恰当地）通过（不）做行为 X 而达成；其三，因此，（不）应当做行为 X。
+
+这一最后一层是本章通向法理论的门。第八节将看到菲尼斯如何用它回应「法律是否必然具有道德效力」；第六节则先处理另一个问题：这些要求与诸善如何生出权利。
+
+> **思考：** 不可通约性论证有双重用途：它既是对成本—收益分析与功利主义法学的批判，也可能被读作行动瘫痪的理由。请追问两点。其一，一个必须在不可通约的价值之间作决定的公权力——例如在卫生资源分配中决定谁先获得稀缺的器官或床位——若不能使用单一标量，它还能使用什么？它实际所用的那套标准（排队、抽签、临床指征、支付能力）各自预设了哪一项基本善，又是否构成对第二、第三项要求的违反？其二，「有连贯的人生规划」与「诸价值之间不作任意偏好」这两项要求是为个人写的；它们能否、以及以何种方式被移用于集体决定？如果不能，这是否意味着九项要求本身不足以构成一套政治哲学，而只构成一套个人伦理学？
 
 ## 六、菲尼斯（下）：从自然法到自然权利
 
