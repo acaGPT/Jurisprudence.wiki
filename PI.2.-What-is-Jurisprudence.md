@@ -256,6 +256,6 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
-This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT)； do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
 
 © 2026 iLINGBIN. Moral rights of attribution reserved.

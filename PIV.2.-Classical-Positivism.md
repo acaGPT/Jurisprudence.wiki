@@ -22,7 +22,7 @@
 
 **2. 命令、制裁与主权（command / sanction / sovereign）。** 命令说的三个部件：命令是有权者表达的要求他人行为或不行为的意愿；制裁是违抗时将要遭受的恶害（evil）；主权则是被普遍服从且自身不服从他人的那个人或那个团体。三个概念互为支撑：无制裁不成命令，无主权者则命令无所附着。这套装置由边沁发明雏形（第四至六节），奥斯丁给出教科书式的标准表述（第七、八节），霍布斯是先驱（第三节）。适用范围：刑法是它最合身的样本，授予权力的规则（订立合同、遗嘱、婚姻的规则）是它最难合身的部分——后一个缺口后来被哈特击穿（本课程第 15、19 讲）。
 
-**3. 功利原理与最大幸福原理（the principle of utility / the greatest happiness principle）。** 功利原理主张：任何行为与制度的对错，唯以其增进或减损相关者幸福总量的倾向来衡量。这一原理的传播史有一段常被弄错的细节：「最大多数人的最大幸福」这一英语公式最早见于贝卡里亚 1764 年 ***《论犯罪与刑罚》（[On Crimes and Punishments](https://openlibrary.org/works/OL8323299W)）*** 的英译本，其意大利原文「la massima felicità divisa nel maggior numero」直译应为「最大多数人所共享的最大幸福」；边沁晚年把这一公式的出处归于普利斯特里（Joseph Priestley）1768 年的小册子，而学界通行的判断是他在贝卡里亚的英译本中先遇见了它。无论出处如何，是边沁把它锻造成了立法科学的公理（第五节）。佩利 1785 年的 ***《道德与政治哲学原理》（[The Principles of Moral and Political Philosophy](https://openlibrary.org/works/OL38724107W)）*** 则代表其神学变体：服从上帝命令即增进幸福。适用范围：在古典实证主义内部，功利原理是评价法律的标准，而非法律的定义——「法律是什么」由命令说回答，「法律好不好」由功利原理回答，二者分工正是分离命题的骨架。
+**3. 功利原理与最大幸福原理（the principle of utility / the greatest happiness principle）。** 功利原理主张：任何行为与制度的对错，唯以其增进或减损相关者幸福总量的倾向来衡量。这一原理的传播史有一段常被弄错的细节：「最大多数人的最大幸福」这一英语公式最早见于贝卡里亚 1764 年 ***《论犯罪与刑罚》（[On Crimes and Punishments](https://openlibrary.org/works/OL8323299W)；意大利文 *Dei delitti e delle pene*）*** 的英译本，其意大利原文「la massima felicità divisa nel maggior numero」直译应为「最大多数人所共享的最大幸福」；边沁晚年把这一公式的出处归于普利斯特里（Joseph Priestley）1768 年的小册子，而学界通行的判断是他在贝卡里亚的英译本中先遇见了它。无论出处如何，是边沁把它锻造成了立法科学的公理（第五节）。佩利 1785 年的 ***《道德与政治哲学原理》（[The Principles of Moral and Political Philosophy](https://openlibrary.org/works/OL38724107W)）*** 则代表其神学变体：服从上帝命令即增进幸福。适用范围：在古典实证主义内部，功利原理是评价法律的标准，而非法律的定义——「法律是什么」由命令说回答，「法律好不好」由功利原理回答，二者分工正是分离命题的骨架。
 
 **4. 分离命题（the separability thesis）。** 法律的存在与法律的道德优点是两个独立的问题。古典表述即奥斯丁的名言（见第一节）；二十世纪的重述由哈特（H. L. A. Hart）在 1958 年〈实证主义与法律和道德的分离〉中给出（该文收于其 ***《法理学与哲学论文集》（[Essays in Jurisprudence and Philosophy](https://openlibrary.org/works/OL1420741W)）***，本课程第 15 讲列入）。注意分离命题有两层常被混淆的含义：概念上可分离（弱版，边沁与奥斯丁所持），与法律效力绝无道德判准（强版，即拉兹的排他性实证主义，本课程第 20 讲）。差异的实质是：弱版允许「事实上法律常受道德影响」，只否认必然联系；强版连偶然纳入都不允许。适用范围：分离命题是全部实证主义家族的入场券，也是与自然法论战的第一战线（本课程第三部分）。
 
@@ -34,9 +34,9 @@
 
 命令说并非边沁凭空发明。它最清晰的先声在霍布斯（Thomas Hobbes）的 ***《利维坦》（[Leviathan](https://www.gutenberg.org/ebooks/3207)）***（1651，本课程第 10 讲列入）第 26 章：「法律一般而言不是劝告，而是命令；也不是任何人对任何人的命令，而只是这样一个人的命令——其命令所针对的对象，先前即有义务服从他」（"Law in generall, is not Counsell, but Command... but only of him, whose Command is addressed to one formerly obliged to obey him."）。霍布斯晚年未刊的对话录 ***《一位哲学家与一位普通法学者的对话》（[A Dialogue between a Philosopher and a Student of the Common Laws of England](https://openlibrary.org/works/OL654068W)）***（1681 年身后刊行）则把矛头直接对准柯克（Edward Coke）所代表的普通法「技艺理性」（artificial reason）：理性不为法官所专有，立法者的理性才是法律的理性。奥斯丁著作里那种「法律=主权者命令」的句式，几乎可以从霍布斯逐字移入；边沁与奥斯丁补充的，是功利主义的检验标准和一套可教学的体系化技术。
 
-主权概念的更老源头在博丹（Jean Bodin）。 ***《国家六论》（[Six Books of the Commonwealth](https://openlibrary.org/works/OL1210113W)）***（1576，本课程第 18 讲专论主权，此处仅引述）把主权界定为「共和国绝对的、永久的权力」（la puissance absolue et perpétuelle d'une république）——不受法律约束，否则即不成其为主权。这个「不受约束」的内核被霍布斯、边沁、奥斯丁一路继承，也正是它与现代宪政之间无法调和的张力所在（第九节将回到这一困难）。
+主权概念的更老源头在博丹（Jean Bodin）。***《国家六论》（[Six Books of the Commonwealth](https://openlibrary.org/works/OL1210113W)）***（1576，法文 *Les Six livres de la République*；本课程第 18 讲专论主权，此处仅引述）把主权界定为「共和国绝对的、永久的权力」（la puissance absolue et perpétuelle d'une république）——不受法律约束，否则即不成其为主权。这个「不受约束」的内核被霍布斯、边沁、奥斯丁一路继承，也正是它与现代宪政之间无法调和的张力所在（第九节将回到这一困难）。
 
-靶子则由布莱克斯通提供。 ***《英国法释义》*** 导论第 2 节「论一般法律之性质」给出了十八世纪最优雅的折中：法律是「由国家最高权力规定的市民行为规则，命令正当之事，禁止错误之事」（"a rule of civil conduct prescribed by the supreme power in a state, commanding what is right and prohibiting what is wrong"）——定义里已经藏着命令说的骨架，但布莱克斯通随即为其覆上自然法的外壳：自然法「在拘束力上高于任何其他法律……人类法律若与之相悖，一概无效」（"no human laws are of any validity, if contrary to this"）。正是这层外壳激怒了边沁：如果违抗自然法的法律一概无效，服从的义务何在？批评的权利与革命的借口之间的界线何在？对布莱克斯通的逐段清算构成了边沁的处女作（第四节）。同时代的功利主义背景——贝卡里亚 1764 年对刑法的后果论改造、佩利 1785 年的神学功利主义教科书、欧洲大陆的法典化浪潮（1794 年普鲁士《一般邦法》、1804 年法国《民法典》）——则提供了方法论弹药与制度样板。
+靶子则由布莱克斯通提供。***《英国法释义》*** 导论第 2 节「论一般法律之性质」给出了十八世纪最优雅的折中：法律是「由国家最高权力规定的市民行为规则，命令正当之事，禁止错误之事」（"a rule of civil conduct prescribed by the supreme power in a state, commanding what is right and prohibiting what is wrong"）——定义里已经藏着命令说的骨架，但布莱克斯通随即为其覆上自然法的外壳：自然法「在拘束力上高于任何其他法律……人类法律若与之相悖，一概无效」（"no human laws are of any validity, if contrary to this"）。正是这层外壳激怒了边沁：如果违抗自然法的法律一概无效，服从的义务何在？批评的权利与革命的借口之间的界线何在？对布莱克斯通的逐段清算构成了边沁的处女作（第四节）。同时代的功利主义背景——贝卡里亚 1764 年对刑法的后果论改造、佩利 1785 年的神学功利主义教科书、欧洲大陆的法典化浪潮（1794 年普鲁士《一般邦法》、1804 年法国《民法典》）——则提供了方法论弹药与制度样板。
 
 > **思考：** 博丹的主权定义预设了一个可识别的、统一的最高权力中心。在平台、算法与国家三方分享事实上之立法权的今天，「谁是主权者」这个问题的答案还收敛吗——还是说，主权概念本身正在被分布式权力结构架空？
 
@@ -128,14 +128,14 @@
 
 - Austin, J. (1832) *The Province of Jurisprudence Determined*, London: John Murray; 2nd edn, ed. S. Austin, 1861; 现代编校本 ed. W. E. Rumble, Cambridge: Cambridge University Press, 1995. [→ archive.org](https://archive.org/details/dli.ministry.19306)
 - Austin, J. (1885) *Lectures on Jurisprudence, or, The Philosophy of Positive Law*, 5th edn, ed. R. Campbell, London: John Murray. [→ Open Library](https://openlibrary.org/works/OL463941W)
-- Beccaria, C. (1995) *On Crimes and Punishments and Other Writings*, ed. R. Bellamy, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL8323299W)
+- Beccaria, C. (1995) *On Crimes and Punishments and Other Writings* (Italian original: *Dei delitti e delle pene*, 1764), ed. R. Bellamy, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL8323299W)
 - Bentham, J. (1776) *A Fragment on Government*; 现代编校本 in *A Comment on the Commentaries and A Fragment on Government*, ed. J. H. Burns and H. L. A. Hart, London: Athlone Press, 1977. [→ Open Library](https://openlibrary.org/works/OL738259W)
 - Bentham, J. (1789) *An Introduction to the Principles of Morals and Legislation*; 现代编校本 ed. J. H. Burns and H. L. A. Hart, London: Athlone Press, 1970. [→ Open Library](https://openlibrary.org/works/OL738290W)
 - Bentham, J. (1945) *The Limits of Jurisprudence Defined*, ed. C. W. Everett, New York: Columbia University Press. [→ Open Library](https://openlibrary.org/works/OL738266W)
 - Bentham, J. (1970) *Of Laws in General*, ed. H. L. A. Hart, London: Athlone Press. [→ Open Library](https://openlibrary.org/works/OL738277W)
 - Bentham, J. (1843) 'Anarchical Fallacies', in J. Bowring (ed.), *The Works of Jeremy Bentham*, vol. 2, Edinburgh: William Tait. [→ archive.org](https://archive.org/details/worksofjeremyben0002unse)
 - Blackstone, W. (1765–1769) *Commentaries on the Laws of England*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL2417578W)
-- Bodin, J. (1955) *Six Books of the Commonwealth*, abridged and trans. M. J. Tooley, Oxford: Basil Blackwell. [→ Open Library](https://openlibrary.org/works/OL1210113W)
+- Bodin, J. (1955) *Six Books of the Commonwealth* (French original: *Les Six livres de la République*, 1576), abridged and trans. M. J. Tooley, Oxford: Basil Blackwell. [→ Open Library](https://openlibrary.org/works/OL1210113W)
 - Green, T. H. (1895) *Lectures on the Principles of Political Obligation*, London: Longmans, Green. [→ Open Library](https://openlibrary.org/works/OL5477946W)
 - Hart, H. L. A. (1982) *Essays on Bentham: Studies in Jurisprudence and Political Theory*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1420742W)
 - Hart, H. L. A. (1983) *Essays in Jurisprudence and Philosophy*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1420741W)
