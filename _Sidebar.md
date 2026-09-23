@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Course Syllabus](Course-Syllabus)
 - [PI.2. What is Jurisprudence](PI.2.-What-is-Jurisprudence)
+- [PIV.2. Classical Positivism](PIV.2.-Classical-Positivism)
 - [Portrait Credits](Portrait-Credits)
 - [Glossary](Glossary)

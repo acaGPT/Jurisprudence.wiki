@@ -6,6 +6,7 @@
 
 - [Course Syllabus](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus) —— 中英双语完整大纲，含课程说明、学习成果、授课与考核方式，以及各讲核心议题、延伸阅读与经典文献。
 - [PI.2. What is Jurisprudence](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence) —— 第 2 讲课前预览：「法律是什么」的经典答案、学科界定、法律哲学的方法、法理学与其他学科的关系。（课前预览各页按大纲讲次顺序排列）
+- [PIV.2. Classical Positivism](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism) —— 第 16 讲课前预览：边沁与奥斯丁的法律定义、命令说、主权、法律与道德的分离，以及十九世纪与二十世纪的批评与重估。
 - [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits) —— 各讲「延伸阅读」所用作者肖像的来源与授权说明。
 - [Glossary](https://github.com/acaGPT/Jurisprudence/wiki/Glossary) —— 译名词典：书名、人名与术语的中英对照，各页写作与核校的对照基准。
 
@@ -25,6 +26,7 @@ This wiki publishes teaching materials for the Jurisprudence course.
 
 - [Course Syllabus](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus) — The complete bilingual syllabus: course description, learning outcomes, teaching and assessment arrangements, together with each lecture's core issues, further reading and classic references.
 - [PI.2. What is Jurisprudence](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence) — Pre-class overview for Lecture 2 (in Chinese): classic answers to "What is law?", the identity of the discipline, method in legal philosophy, and jurisprudence's relations to other disciplines. (Pre-class overview pages are listed in syllabus lecture order.)
+- [PIV.2. Classical Positivism](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism) — Pre-class overview for Lecture 16 (in Chinese): Bentham's and Austin's definitions of law, the command theory, sovereignty, and the separation of law and morals, together with nineteenth- and twentieth-century criticism and reassessment.
 - [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits) — Sources and licences of the author portraits used in the Further reading sections.
 - [Glossary](https://github.com/acaGPT/Jurisprudence/wiki/Glossary) — Chinese-English glossary of titles, names and terms; the reference baseline for writing and review.
 - Licence: Site content is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); portraits cited in Further Reading are used under their respective licences (see [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits)). © 2026 acaGPT.

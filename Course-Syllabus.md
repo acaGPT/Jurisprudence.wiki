@@ -342,6 +342,9 @@ All components must be attempted to pass the course. Seminar participation devel
 *延伸阅读（Further reading）：*
 - <img src="images/bentham.png" alt="杰里米·边沁" width="48" height="48"> [Jeremy Bentham (SEP)](https://plato.stanford.edu/entries/bentham/)
 
+*课前预览（Pre-class overview）：*
+- [PIV.2. 古典实证主义（Classical Positivism）](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)
+
 **PIV.3. 凯尔森与纯粹法理论** —— 规范与效力；基础规范（*Grundnorm*）；法律秩序的统合性。
 
 **PIV.3. Kelsen and the Pure Theory of Law** — Norms and validity; the *Grundnorm*; the unity of the legal order.
