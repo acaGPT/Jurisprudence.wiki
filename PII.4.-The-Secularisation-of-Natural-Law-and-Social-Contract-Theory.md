@@ -111,7 +111,67 @@
 
 ## 十一、阅读路径
 
+**以参与课堂研讨为目标的读者**：先读 SEP 的 Contractarianism 条目与 Grotius、Hobbes、Locke、Rousseau 四条，建立全景（合计约两小时）；再精读《利维坦》第 13 至 15 章与《社会契约论》第一、二卷——这两处合起来约一百页，却足以支撑一场有内容的讨论。格劳秀斯与洛克按本讲的选段查阅即可，不必通读。
+
+> **思考：** 用 AI 概括这几章，极易得到一份「看起来正确」的清单；而本讲的争点恰在细节的因果顺序——霍布斯为何必须先取消「自然的社会性」，才能推出授权与主权？请逐条用原文核对 AI 给出的每一步。
+
+**以准备期末论文为目标的读者**：在研讨路径之上，加两组对读。其一，塔克（1979）与蒂尔尼（1997）关于自然权利谱系的对读，训练概念史的论证纪律（第八节）；其二，施特劳斯与麦克弗森的对读，一为价值批判、一为社会解释，训练方法论的自觉（第九节）。罗尔斯的《政治哲学史讲义》可作为收束——看一位当代建构主义者如何把这段历史转化为自己的问题。
+
+> **思考：** 论文写作中最容易得出的结论是「某位作者前后矛盾」。在以矛盾作结之前，请先检验：那是文本自身的矛盾，还是你的解释框架造成的矛盾？
+
+**需要系统教科书的读者**：本讲的通史位置可参凯利 ***《西方法律理论简史》*** 与莫里森 ***《法理学：从希腊到后现代》*** 的相关章节；中文读者常以博登海默 ***《法理学：法律哲学与法律方法》*** 中关于自然法的部分作为入口（该书有邓正来中译，见本课程第 2 讲书目）。若只读一本，建议读凯利：他把自然法的世俗化放在法律思想的连续叙事中，便于看清本课程各部分之间的接续关系。
+
+> **思考：** 教科书给你的是地图，不是地形。请任选其中的一处概括，用本讲的原始文献检验它是否过度简化——这是最经济的学术训练。
+
+**对中文语境与译名问题有兴趣的读者**：从施特劳斯与麦克弗森两本中译入手，再回到第十节提示的译名问题：「天赋人权」与「自然权利」两种译法各自携带何种理论预设；若进一步追问，则可延伸到汉语学界关于「儒家与自然法」的长期争论。
+
+> **思考：** 译名不是标签，而是论证的容器。请取本讲任意一个核心术语，比较两三种中译，观察哪一种译法使哪个论证更容易、哪一个更难。
+
 ## 参考文献
+
+**百科条目（开放获取）**
+- [Contractarianism (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/contractarianism/)
+- [Hugo Grotius (SEP)](https://plato.stanford.edu/entries/grotius/)
+- [Hobbes's Moral and Political Philosophy (SEP)](https://plato.stanford.edu/entries/hobbes-moral/)
+- [Locke's Political Philosophy (SEP)](https://plato.stanford.edu/entries/locke-political/)
+- [Jean Jacques Rousseau (SEP)](https://plato.stanford.edu/entries/rousseau/)
+- [Natural Law (Internet Encyclopedia of Philosophy)](https://iep.utm.edu/natlaw/)
+
+**原著与选段**
+- Filmer, R. (1680) ***《父权制》（[Patriarcha](https://openlibrary.org/works/OL4809894W)）***, in *Patriarcha and Other Writings*, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL4809894W)
+- Grotius, H. (1625) ***《战争与和平法》（[The Rights of War and Peace](https://archive.org/details/cu31924014251288)）***, ed. R. Tuck, Indianapolis: Liberty Fund, 2005, Prolegomena and Book I. [→ archive.org](https://archive.org/details/cu31924014251288)
+- Grotius, H. (1609) ***《海洋自由论》（[The Freedom of the Seas](https://openlibrary.org/works/OL1296073W)）*** (Latin: *Mare Liberum*), New York: Oxford University Press, 1916. [→ Open Library](https://openlibrary.org/works/OL1296073W)
+- Hobbes, T. (1642) ***《论公民》（[On the Citizen](https://openlibrary.org/works/OL654010W)）***, ed. R. Tuck and M. Silverthorne, Cambridge: Cambridge University Press, 1998.
+- Hobbes, T. (1651) ***《利维坦》（[Leviathan](https://www.gutenberg.org/ebooks/3207)）***, ed. R. Tuck, Cambridge: Cambridge University Press, 1996, chs. 13-18. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
+- Locke, J. (1690) ***《政府论两篇》（[Two Treatises of Government](https://openlibrary.org/works/OL31805824W)）***, ed. P. Laslett, Cambridge: Cambridge University Press, 1988, Second Treatise, chs. 2, 8-9. [→ Open Library](https://openlibrary.org/works/OL31805824W)
+- Pufendorf, S. (1672) ***《自然法与万民法》（[Of the Law of Nature and Nations](https://openlibrary.org/works/OL43560985W)）***, London, 1710. [→ Open Library](https://openlibrary.org/works/OL43560985W)
+- Pufendorf, S. (1673) ***《人和公民的自然法义务》（[On the Duty of Man and Citizen](https://openlibrary.org/works/OL3003721W)）***, ed. J. Tully, Cambridge: Cambridge University Press, 1991. [→ Open Library](https://openlibrary.org/works/OL3003721W)
+- Rousseau, J.-J. (1755) ***《论人类不平等的起源与基础》（[A Discourse Upon the Origin and the Foundation of the Inequality Among Mankind](https://www.gutenberg.org/ebooks/11136)）***. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/11136)
+- Rousseau, J.-J. (1762) ***《社会契约论》（[On the Social Contract](https://www.gutenberg.org/ebooks/46333)）***, ed. V. Gourevitch, Cambridge: Cambridge University Press, 1997, Books I-II. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/46333)
+- Spinoza, B. de (1670) ***《神学政治论》（[Theologico-Political Treatise](https://openlibrary.org/works/OL42469135W)）***.
+
+**谱系与重估**
+- Macpherson, C. B. (1962) ***《占有性个人主义的政治理论：从霍布斯到洛克》（[The Political Theory of Possessive Individualism: Hobbes to Locke](https://openlibrary.org/works/OL677844W)）***, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL677844W)
+- Nozick, R. (1974) ***《无政府、国家与乌托邦》（[Anarchy, State, and Utopia](https://openlibrary.org/works/OL3336954W)）***, New York: Basic Books. [→ Open Library](https://openlibrary.org/works/OL3336954W)
+- Rawls, J. (2007) ***《政治哲学史讲义》（[Lectures on the History of Political Philosophy](https://openlibrary.org/works/OL18412183W)）***, ed. S. Freeman, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL18412183W)
+- Strauss, L. (1953) ***《自然权利与历史》（[Natural Right and History](https://openlibrary.org/works/OL10436727W)）***, Chicago: University of Chicago Press. [→ Open Library](https://openlibrary.org/works/OL10436727W)
+- Tierney, B. (1997) ***《自然权利的观念》（[The Idea of Natural Rights](https://openlibrary.org/works/OL1359863W)）***, Atlanta: Scholars Press. [→ Open Library](https://openlibrary.org/works/OL1359863W)
+- Tuck, R. (1979) ***《自然权利理论诸起源》（[Natural Rights Theories: Their Origin and Development](https://openlibrary.org/works/OL2011485W)）***, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL2011485W)
+- Villey, M. (1968) ***《近代法律思想的形成》（[La formation de la pensée juridique moderne](https://openlibrary.org/works/OL3145424W)）***, Paris: Montchrestien. [→ Open Library](https://openlibrary.org/works/OL3145424W)
+
+**中文文献**
+- 格劳秀斯（2017）《战争与和平法》，何勤华等译，第 2 版，上海：上海人民出版社（据 A. C. Campbell 1901 年英译本转译；初版 2005 年；另有岑德彰文言节译本《国际法典》，上海：商务印书馆，1930）。
+- 霍布斯（1985）《利维坦》，黎思复、黎廷弼译，杨昌裕校，北京：商务印书馆。
+- 洛克（1964）《政府论》下篇，叶启芳、瞿菊农译，北京：商务印书馆（上篇 1982 年出版）。
+- 卢梭（1980）《社会契约论》，何兆武译，第 2 版，北京：商务印书馆。
+- 麦克弗森（2018）《占有性个人主义的政治理论：从霍布斯到洛克》，张传玺译，王涛校，杭州：浙江大学出版社。
+- 普芬道夫（2009）《人和公民的自然法义务》，鞠成伟译，北京：商务印书馆。
+- 施特劳斯（2003）《自然权利与历史》，彭刚译，北京：生活·读书·新知三联书店。
+- 斯宾诺莎（1963）《神学政治论》，温锡增译，北京：商务印书馆。
+
+---
+
+> 链接核验说明：Open Library、archive.org、Project Gutenberg、SEP 与 IEP 链接均经 HTTP 200 实测（2026 年 9 月 23 日）。
 
 
 ---
