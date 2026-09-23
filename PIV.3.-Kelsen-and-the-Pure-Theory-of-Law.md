@@ -22,7 +22,7 @@
 
 **1. 纯粹法学与纯粹法理论（Reine Rechtslehre / pure theory of law）。** 这是凯尔森为他自己那一套学说所取的名目，直译德语的 reine Rechtslehre。它的含义包含两层：作为方法，指把法律科学从心理学、社会学与伦理学中分离出来的自我限定；作为体系，指用这一方法得到的规范理论。该名目约在 1910 年代前期出现于凯尔森的著作，1934 年的第一版与 1960 年的第二版构成它定型的两个刻度。中文文献对这个名目有至少三种译法：教科书传统（沈宗灵以来的汉语法理学教材）作「纯粹法学」；张书友所译 1934 年版以《纯粹法理论》为书名；雷磊所译 1960 年版则作《纯粹法学说》。三种译法所指同一，本课程统一采用「纯粹法学」，并在需要指称书名时按各译本原名标注。适用范围上须注意它与两个邻近名目的分别：用作方法名时，它对立于法社会学与法哲学；用作学派名时，它指维也纳法学派（见下条）；而与「分析法学」相比，它强调的不是分析技术，而是研究对象的边界。
 
-**2. 维也纳法学派（Wiener rechtstheoretische Schule / Vienna School of Legal Theory）。** 指 1911 年至 1930 年代以维也纳为中心形成的一个法律理论与国际法理论群体。它的成员除凯尔森外，主要包括默克尔（Adolf Julius Merkl）、菲德罗斯（Alfred Verdross）、考夫曼（Felix Kaufmann）与孔茨（Josef L. Kunz）。时段上，它以 1911 年凯尔森取得教授资格为起点，1930 年代成员因政治局势相继流散而告一段落。差异在于关注对象：凯尔森与默克尔处理规范结构与层级，菲德罗斯与孔茨则把方法带入国际法。适用范围上须特别提醒一处同名的误会：经济学上的「奥地利学派」（Austrian School of Economics）指门格尔、庞巴维克、米塞斯与哈耶克一系的价格与资本理论，与本派只有城市与年代的重叠，别无关系。详见第十节。
+**2. 维也纳法学派（Wiener rechtstheoretische Schule / Vienna School of Legal Theory）。** 指 1911 年至 1930 年代以维也纳为中心形成的一个法律理论与国际法理论群体。它的成员除凯尔森外，主要包括默克尔（Adolf Julius Merkl）、菲德罗斯（Alfred Verdross）、考夫曼（Felix Kaufmann）与孔茨（Josef L. Kunz）。时段上，它以 1911 年凯尔森取得教授资格为起点，1930 年代成员因政治局势相继流散而告一段落。差异在于关注对象：凯尔森与默克尔处理规范结构与层级，菲德罗斯与孔茨则把方法带入国际法。适用范围上须特别提醒一处同名的误会：经济学上的「奥地利学派」（Austrian School of Economics）指十九世纪末维也纳的一支经济学传统，与本派只有城市与年代的重叠，别无关系。详见第十节。
 
 **3. 规范与法律命题（Rechtsnorm / Rechtssatz）。** 规范（norm）是由意志行为设定的、要求特定行为的「应然」；法律规范是法律这个秩序的基本单位。法律命题则是法律科学用以描述规范的命题——它的句式同样是「应当」式，但它属于「实然」：它是关于规范的陈述，而不是规范本身。这一区分自 1911 年的《国家法学说的主要问题》提出，在 1945 年的《法与国家的一般理论》与 1960 年第二版《纯粹法学》中反复申说。差异在对象与层级：规范是被认识的对象，法律命题是认识活动的产物；把二者混为一谈，就等于把法律科学降格为法律，而这正是凯尔森晚年否认逻辑原理（尤其矛盾律）适用于规范的诸前提之一。译名上，张书友译本把 Rechtssatz 作「法条」，本课程改用「法律命题」，以免与通常指制定法条文的「法条」相混。适用范围见第三节。
 
@@ -80,7 +80,7 @@
 
 ### 2. 制裁、义务与权利
 
-有了制裁这一枢纽，凯尔森对义务与权利的分析就有了统一的进路。义务是一个派生的概念：某人负有义务，意味着与他行为相反的情形是制裁的条件。这条定义把义务完全置于制裁的坐标上——这与自然法把义务理解为理性的命令截然不同，也与霍菲尔德式的「义务—权利」相关项分析不同（本课程第七单元第 5 章）。
+有了制裁这一枢纽，凯尔森对义务与权利的分析就有了统一的进路。义务是一个派生的概念：某人负有义务，意味着与他行为相反的情形是制裁的条件。这条定义把义务完全置于制裁的坐标上——这与自然法把义务理解为理性的命令截然不同，也与霍菲尔德（Wesley N. Hohfeld）式的「义务—权利」相关项分析不同（本课程第七单元第 5 章）。
 
 权利则经历了更彻底的降格。在凯尔森的体系中，最严格意义上的权利不是某种先在的道德资格，而是法律秩序授予当事人的一种法律能力：在制裁的启动程序中采取行动的能力，例如提起诉讼、提出请求。至于人们通常所说的「我的权利受到保护」，在凯尔森看来只是他人义务的反射（reflex）——法律秩序要求他人为或不为某行为，从而间接地满足了某个利益，但这一利益本身并不构成独立的规范地位。这一分析与边沁的「权利是法律之子」同出一辙（本课程第四单元第 2 章），区别在于凯尔森不再借助主权者，而是把它建立在制裁与义务的规范结构上。
 
@@ -148,7 +148,7 @@
 
 争论在凯尔森生前最后一次表述中出现了戏剧性的转折。1979 年身后出版的《规范的一般理论》（Allgemeine Theorie der Normen） 改变了基础规范的身份：凯尔森明言它不是一个真的规范，而是一个「法律虚构」（legal fiction），其意义取自法伊欣格（Hans Vaihinger）的《作为如果的哲学》（Die Philosophie des Als Ob）——虚构的特征是自知与事实相悖却仍被使用，这与「假设」（hypothesis）不同，因为假设原则上可以被检验。基础规范之所以只能是虚构，是因为它要完成的事情本身包含矛盾：把效力从意志行为转移到非意志行为，把「应当」从「是」中生出。
 
-这一改动使凯尔森付出了代价。若基础规范自知为假，它是否还能承担效力根据的功能就成了问题；而若不承担，纯粹法学用以回应休谟禁令的那一步就失去了落点。研究文献对如何处理这一转折有不同方案：宾德赖特（Uta Bindreiter）的《为什么要有基础规范？》（2002） 主张把它的功能从「效力根据」改读为「认识规则」；而保罗森与保罗森合编的《规范性规范》（1998）、杜阿尔特·德阿尔梅达等合编的《凯尔森重访》（2013） 以及温克斯（Lars Vinx）的《凯尔森的纯粹法学》（2007） 则分别给出了重构的尝试。凯尔森本人 1965 年的〈斯通教授与纯粹法学〉（收于张书友译本副编） 是一份难得的自我辩护，可作入门读物。
+这一改动使凯尔森付出了代价。若基础规范自知为假，它是否还能承担效力根据的功能就成了问题；而若不承担，纯粹法学用以回应休谟禁令的那一步就失去了落点。研究文献对如何处理这一转折有不同方案：宾德赖特（Uta Bindreiter）的《为什么要有基础规范？》（2002） 主张把它的功能从「效力根据」改读为「认识规则」；而保罗森与保罗森合编的《规范性规范》（1998）、杜阿尔特·德阿尔梅达（Luís Duarte d'Almeida）等合编的《凯尔森重访》（2013） 以及温克斯（Lars Vinx）的《凯尔森的纯粹法学》（2007） 则分别给出了重构的尝试。凯尔森本人 1965 年的〈斯通教授与纯粹法学〉（收于张书友译本副编） 是一份难得的自我辩护，可作入门读物。
 
 > **思考：** 三位批评者从不同方向指向同一处软肋：一个既非事实、又非被制定之物，能否承担「效力根据」的功能？把这个问题移到当下：当规范的生成者本身既不是立法机关也不是习惯，而是一个没有实践、也没有预设的模型，「效力根据」这一位置还留得住吗？
 
@@ -276,8 +276,68 @@
 
 ## 十二、阅读路径
 
+**第一层（课前必读，约两小时）：** 凯尔森〈纯粹法理论与分析法学〉（1941）——全文最短，也最集中地交代了「纯粹性」的双重排除，张书友译《纯粹法理论》副编收有中译，可对照英文原文读；配合沈宗灵译《法与国家的一般理论》第一章「法的概念」，把「法律是强制规范秩序」这一正面定义落到实处。读时随手画出效力链条，读第二层时再往上补基础规范。
+
+**第二层（主读文献）：** 《纯粹法学》第二版（雷磊译《纯粹法学说（第二版）》可全程使用）——重点在开篇论法律概念、法律规范与法律命题的各章，以及论法律秩序及其等级结构的一章，这是本页第三至第八节的文本依据；《法与国家的一般理论》则用于核对基础规范的标准表述，以及论「效力与实效」的部分。
+
+**第三层（延伸阅读）：** 三篇批评文献各代表一个方向——拉兹〈凯尔森的基础规范理论〉（1974）问「基础规范是否多余」，哈特〈凯尔森访察〉（1963）问「效力与接受之别何在」，保罗森〈凯尔森纯粹法学中的新康德主义维度〉（1992）问「预设究竟是哪一种预设」。百科条目 [The Pure Theory of Law （SEP）](https://plato.stanford.edu/entries/lawphil-theory/) 提供连线式的整体导览；张书友译本副编中的〈因果、报应与归属〉与〈科学与政治〉两篇，则是凯尔森自述方法论的样本。
+
+**第四层（研究导向）：** 合编文集与研究专著——保罗森与保罗森编《规范性规范》（1998）、杜阿尔特·德阿尔梅达等编《凯尔森重访》（2013）、宾德赖特《为什么要有基础规范？》（2002）、温克斯《凯尔森的纯粹法学》（2007） 与所编《宪法的守护者》（2015）。批评一侧以罗斯《论法律与正义》（1958） 与哈格斯特伦《法律与道德之性质的探究》（1953） 为原始文本。中文一侧，沈宗灵《现代西方法理学》的相关章节可作教科书叙述的样本，与本章第五、六节对照阅读最能见出差别。
+
 ## 参考文献
+
+**英文文献**
+
+- Bindreiter, U. (2002) *Why Grundnorm? A Treatise on the Implications of Kelsen's Doctrine*, The Hague: Kluwer Law International. [→ Open Library](https://openlibrary.org/works/OL5958101W)
+- Duarte d'Almeida, L., Gardner, J. and Green, L. (eds) (2013) *Kelsen Revisited: New Essays on the Pure Theory of Law*, Oxford: Hart Publishing. [→ Open Library](https://openlibrary.org/works/OL23107646W)
+- Ehrlich, E. (1936) *Fundamental Principles of the Sociology of Law* (German original: *Grundlegung der Soziologie des Rechts*, 1913), trans. W. L. Moll, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL10439370W)
+- Hägerström, A. (1953) *Inquiries into the Nature of Law and Morals*, ed. K. Olivecrona, trans. C. D. Broad, Stockholm: Almqvist & Wiksell. [→ Open Library](https://openlibrary.org/works/OL1321529W)
+- Hart, H. L. A. (1963) 'Kelsen Visited', *UCLA Law Review*, vol. 10, pp. 709–728. [→ HeinOnline](https://heinonline.org/HOL/Page?handle=hein.journals/uclalr10&start_page=709&collection=journals)
+- Hart, H. L. A. (2012) *The Concept of Law*, 3rd edn, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL1420755W)
+- Kelsen, H. (1911) *Hauptprobleme der Staatsrechtslehre entwickelt aus der Lehre vom Rechtssatze*, Tübingen: J. C. B. Mohr. [→ Open Library](https://openlibrary.org/works/OL498020W)
+- Kelsen, H. (1920) *Das Problem der Souveränität und die Theorie des Völkerrechts*, Tübingen: J. C. B. Mohr. [→ Open Library](https://openlibrary.org/works/OL498044W)
+- Kelsen, H. (1925) *Allgemeine Staatslehre*, Berlin: Springer. [→ Open Library](https://openlibrary.org/works/OL498041W)
+- Kelsen, H. (1929) *Vom Wesen und Wert der Demokratie*, 2nd edn, Tübingen: J. C. B. Mohr. [→ Open Library](https://openlibrary.org/works/OL498039W)
+- Kelsen, H. (1931) 'Wer soll der Hüter der Verfassung sein?', *Die Justiz*, vol. 6, pp. 576–628.
+- Kelsen, H. (1934) *Reine Rechtslehre: Einleitung in die rechtswissenschaftliche Problematik*, Leipzig: Franz Deuticke; English trans. B. L. Paulson and S. L. Paulson, *Introduction to the Problems of Legal Theory*, Oxford: Clarendon Press, 1992. [→ Open Library](https://openlibrary.org/works/OL42323562W)
+- Kelsen, H. (1941) 'The Pure Theory of Law and Analytical Jurisprudence', *Harvard Law Review*, vol. 55, pp. 44–70. [→ doi.org](https://doi.org/10.2307/1334739)
+- Kelsen, H. (1944) *Peace Through Law*, Chapel Hill: University of North Carolina Press. [→ Open Library](https://openlibrary.org/works/OL498025W)
+- Kelsen, H. (1945) *General Theory of Law and State*, trans. A. Wedberg, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL17994851W)
+- Kelsen, H. (1955) *The Communist Theory of Law*, London: Stevens & Sons. [→ Open Library](https://openlibrary.org/works/OL33178250W)
+- Kelsen, H. (1967) *Pure Theory of Law*, trans. M. Knight, 2nd edn, Berkeley: University of California Press. [→ Open Library](https://openlibrary.org/works/OL498058W)
+- Kelsen, H. (1973) *Essays in Legal and Moral Philosophy*, ed. O. Weinberger, Dordrecht: D. Reidel. [→ Open Library](https://openlibrary.org/works/OL498047W)
+- Kelsen, H. (1991) *General Theory of Norms* (German original: *Allgemeine Theorie der Normen*, 1979), trans. M. Hartney, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL498018W)
+- Klug, U. (1951) *Juristische Logik*, Berlin: Springer. [→ Open Library](https://openlibrary.org/works/OL1404549W)
+- Merkl, A. J. (1923) *Die Lehre von der Rechtskraft entwickelt aus dem Rechtsbegriff*, Leipzig: Franz Deuticke. [→ Open Library](https://openlibrary.org/works/OL33247225W)
+- Paulson, S. L. (1992) 'The Neo-Kantian Dimension of Kelsen's Pure Theory of Law', *Oxford Journal of Legal Studies*, vol. 12, pp. 311–332. [→ doi.org](https://doi.org/10.1093/ojls/12.3.311)
+- Paulson, S. L. (1998) 'Four Phases in Hans Kelsen's Legal Theory? Reflections on a Periodization', *Oxford Journal of Legal Studies*, vol. 18, pp. 153–166. [→ doi.org](https://doi.org/10.1093/ojls/18.1.153)
+- Paulson, S. L. and Paulson, B. L. (eds) (1998) *Normativity and Norms: Critical Perspectives on Kelsenian Themes*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL18327512W)
+- Raz, J. (1970) *The Concept of a Legal System: An Introduction to the Theory of Legal System*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL3953956W)
+- Raz, J. (1974) 'Kelsen's Theory of the Basic Norm', *American Journal of Jurisprudence*, vol. 19, pp. 94–111. [→ doi.org](https://doi.org/10.1093/ajj/19.1.94)
+- Ross, A. (1958) *On Law and Justice*, London: Stevens & Sons. [→ Open Library](https://openlibrary.org/works/OL8948193W)
+- Somló, B. (1917) *Juristische Grundlehre*, Leipzig: Felix Meiner. [→ Open Library](https://openlibrary.org/works/OL44688244W)
+- Vaihinger, H. (1924) *The Philosophy of 'As If'* (German original: *Die Philosophie des Als Ob*, 1911), trans. C. K. Ogden, London: Kegan Paul. [→ Open Library](https://openlibrary.org/works/OL10690219W)
+- Vinx, L. (2007) *Hans Kelsen's Pure Theory of Law: Legality and Legitimacy*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL9332375W)
+- Vinx, L. (ed.) (2015) *The Guardian of the Constitution: Hans Kelsen and Carl Schmitt on the Limits of Constitutional Law*, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL21091051W)
+
+**中文文献**
+
+- 凯尔森：《法与国家的一般理论》，沈宗灵译，北京：中国大百科全书出版社，1996 年（外国法律文库）；北京：商务印书馆，2013 年重排新版。
+- 凯尔森：《纯粹法理论》，张书友译，北京：中国法制出版社，2008 年（西方法哲学文库；译自 1934 年第一版，副编收论文八篇）。
+- 凯尔森：《纯粹法学说（第二版）》，雷磊译，北京：法律出版社，2021 年（天下·博观；译自 1960 年德文第二版）。
+- 凯尔森：《共产主义的法律理论》，王名扬译，北京：中国法制出版社，2004 年（西方法哲学文库）。
+- 凯尔森：《国际法原理》，王铁崖译，北京：华夏出版社，1989 年（二十世纪文库；英文原著 *Principles of International Law*）。
+- 沈宗灵：《现代西方法理学》，北京：北京大学出版社，1992 年。
+- 张文显：《二十世纪西方法哲学思潮研究》，北京：法律出版社，1996 年。
 
 ---
 
 ## 版权协议（Licence）
+
+本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+
+© 2026 iLINGBIN. 保留本作品的署名权。
+
+This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence （CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright （iLINGBIN） and give credit （acaGPT）；do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+
+© 2026 iLINGBIN. Moral rights of attribution reserved.
