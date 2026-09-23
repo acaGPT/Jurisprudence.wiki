@@ -422,6 +422,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Legal Obligation and Authority (SEP)](https://plato.stanford.edu/entries/legal-obligation/)
 - <img src="images/raz.png" alt="约瑟夫·拉兹" width="48" height="48"> [Joseph Raz (Columbia Law School)](https://www.law.columbia.edu/faculty/joseph-raz)
 
+*课前概览（Pre-class overview）：*
+- [PIV.6. 哈特之后的实证主义（Post-Hart Positivism）](https://github.com/acaGPT/Jurisprudence/wiki/PIV.6.-Post-Hart-Positivism)
+
 **PIV.7. 凯尔森对哈特：基础规范与承认规则** —— 凯尔森的基础规范对哈特的承认规则；纯粹法学对分析性实证主义；围绕法律效力判准的争论。
 
 **PIV.7. Kelsen versus Hart: Grundnorm and Rule of Recognition** — Kelsen's Grundnorm against Hart's rule of recognition; the pure theory of law versus analytical positivism; the contest over the criterion of legal validity.
