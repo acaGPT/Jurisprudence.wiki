@@ -351,7 +351,7 @@ All components must be attempted to pass the course. Seminar participation devel
 *课前预览（Pre-class overview）：*
 - [PIV.2. 古典实证主义（Classical Positivism）](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)
 
-**PIV.3. 凯尔森与纯粹法理论** —— 规范与效力；基础规范（*Grundnorm*）；法律秩序的统合性。
+**PIV.3. 凯尔森与纯粹法学** —— 规范与效力；基础规范（*Grundnorm*）；法律秩序的统合性。
 
 **PIV.3. Kelsen and the Pure Theory of Law** — Norms and validity; the *Grundnorm*; the unity of the legal order.
 
@@ -416,7 +416,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Legal Obligation and Authority (SEP)](https://plato.stanford.edu/entries/legal-obligation/)
 - <img src="images/raz.png" alt="约瑟夫·拉兹" width="48" height="48"> [Joseph Raz (Columbia Law School)](https://www.law.columbia.edu/faculty/joseph-raz)
 
-**PIV.7. 凯尔森对哈特：基础规范与承认规则** —— 凯尔森的基础规范对哈特的承认规则；纯粹法理论对分析性实证主义；围绕法律效力判准的争论。
+**PIV.7. 凯尔森对哈特：基础规范与承认规则** —— 凯尔森的基础规范对哈特的承认规则；纯粹法学对分析性实证主义；围绕法律效力判准的争论。
 
 **PIV.7. Kelsen versus Hart: Grundnorm and Rule of Recognition** — Kelsen's Grundnorm against Hart's rule of recognition; the pure theory of law versus analytical positivism; the contest over the criterion of legal validity.
 
