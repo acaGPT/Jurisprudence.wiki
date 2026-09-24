@@ -191,6 +191,33 @@
 | 法律实证主义：五个半迷思 | Legal Positivism: 5½ Myths |
 | 制定法的不法与超制定法之法 | Statutory Lawlessness and Supra-Statutory Law |
 | 德沃金的谬误，或语言哲学不能教给我们什么 | Dworkin's Fallacy, or What the Philosophy of Language Can't Teach Us about the Law |
+| 永恒之父 | Aeterni Patris |
+| 真理的光辉 | Veritatis Splendor |
+| 实践理性的第一原则 | "The First Principle of Practical Reason" |
+| 伦理学基础 | Fundamentals of Ethics |
+| 道德绝对 | Moral Absolutes: Tradition, Revision, and Truth |
+| 阿奎那：道德、政治与法律理论 | Aquinas: Moral, Political, and Legal Theory |
+| 主的道路 | The Way of the Lord Jesus |
+| 自然法理论：当代论集 | Natural Law Theory: Contemporary Essays |
+| 法律的自主性 | The Autonomy of Law |
+| 为自然法辩护 | In Defense of Natural Law |
+| 自然法与实践合理性 | Natural Law and Practical Rationality |
+| 自然法在法理学与政治中 | Natural Law in Jurisprudence and Politics |
+| 法律作为道德观念 | Law as a Moral Idea |
+| 对新自然法理论的批评 | A Critique of the New Natural Law Theory |
+| 自然作为理由 | Nature as Reason |
+| 基督教伦理学的诸源头 | Les Sources de la morale chrétienne (The Sources of Christian Ethics) |
+| 人的权利与自然法 | Les droits de l'homme et la loi naturelle (The Rights of Man and Natural Law) |
+| 人和国家 | L'Homme et l'État (Man and the State) |
+| 法律作为协调 | "Law as Co-ordination" |
+| 实证主义中的真理 | "The Truth in Legal Positivism" |
+| 法律作为功能性种类 | "Law as a Functional Kind" |
+| 自然法的诸基本原则 | "The Basic Principles of Natural Law: A Reply to Ralph McInerny" |
+| 自然法理论的几种自然误解 | "Some Natural Confusions about Natural Law" |
+| 法律、道德与「性取向」 | "Law, Morality, and 'Sexual Orientation'" |
+| 实践原则、道德真理与终极目的 | "Practical Principles, Moral Truth, and Ultimate Ends" |
+| 世界人权宣言 | Universal Declaration of Human Rights |
+
 ## 人名
 
 | 中文 | 原文 |
@@ -217,14 +244,17 @@
 | 贝卡里亚 | Cesare Beccaria |
 | 贝克尔 | Gary Becker |
 | 彼得·隆巴德 | Peter Lombard |
+| 比克斯 | Brian Bix |
 | 边沁 | Jeremy Bentham |
 | 宾德赖特 | Uta Bindreiter |
 | 博丹 | Jean Bodin |
 | 博登海默 | Edgar Bodenheimer |
 | 伯恩斯 | J. H. Burns |
+| 伯克 | Vernon Bourke |
 | 波斯纳 | Richard A. Posner |
 | 波斯特玛 | Gerald J. Postema |
 | 波特 | Jean Porter |
+| 博伊尔 | Joseph Boyle |
 | 布拉特曼 | Michael Bratman |
 | 布莱克斯通 | William Blackstone |
 | 布洛克 | Penelope A. Bulloch |
@@ -248,6 +278,7 @@
 | 盖尤斯 | Gaius |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
+| 格里塞 | Germain Grisez |
 | 格林（Leslie） | Leslie Green |
 | 格林（T. H.） | T. H. Green |
 | 古特雷斯 | António Guterres |
@@ -259,16 +290,19 @@
 | 霍布斯 | Thomas Hobbes |
 | 霍菲尔德 | Wesley N. Hohfeld |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
+| 吉尔松 | Étienne Gilson |
 | 加德纳 | John Gardner |
 | 卡尔内阿德斯 | Carneades |
 | 卡利克勒斯 | Callicles |
 | 凯尔森 | Hans Kelsen |
+| 凯利 | J. M. Kelly |
 | 坎贝尔（A. C.） | A. C. Campbell |
 | 坎贝尔（R.） | Robert Campbell |
 | 康德 | Immanuel Kant |
 | 考夫曼 | Felix Kaufmann |
 | 科尔曼 | Jules L. Coleman |
 | 柯克 | Edward Coke |
+| 克拉克 | Samuel Clarke |
 | 克莱默 | Matthew H. Kramer |
 | 克勒安忒斯 | Cleanthes |
 | 克卢格 | Ulrich Klug |
@@ -288,6 +322,7 @@
 | 兰布尔 | Wilfrid E. Rumble |
 | 朗 | A. A. Long |
 | 利斯卡 | Anthony J. Lisska |
+| 良十三世 | Leo XIII |
 | 刘易斯 | David Lewis |
 | 鲁菲努斯 | Rufinus |
 | 卢梭 | Jean-Jacques Rousseau |
@@ -297,8 +332,10 @@
 | 罗米利 | Samuel Romilly |
 | 罗斯 | Alf Ross |
 | 马可·奥勒留 | Marcus Aurelius |
+| 马里旦 | Jacques Maritain |
 | 马默 | Andrei Marmor |
 | 马西利乌斯 | Marsilius of Padua |
+| 麦金纳尼 | Ralph McInerny |
 | 麦金太尔 | Alasdair MacIntyre |
 | 麦考莱 | Thomas Babington Macaulay |
 | 麦考密克 | Neil MacCormick |
@@ -306,20 +343,25 @@
 | 梅因 | Henry Maine |
 | 蒙塔古 | F. C. Montague |
 | 密尔 | John Stuart Mill |
+| 摩尔 | Michael S. Moore |
 | 莫尔斯 | Robert N. Moles |
+| 墨菲 | Mark C. Murphy |
 | 默克尔 | Adolf Julius Merkl |
 | 莫里森 | W. L. Morison |
 | 奈特 | Max Knight |
 | 涅尔 | W. B. Kneale |
 | 诺齐克 | Robert Nozick |
 | 帕特森 | Dennis Patterson |
+| 潘卡尔 | Servais Pinckaers |
 | 庞德 | Roscoe Pound |
 | 佩利 | William Paley |
 | 佩里 | Stephen R. Perry |
 | 普芬道夫 | Samuel Pufendorf |
 | 普利斯特里 | Joseph Priestley |
 | 普罗泰戈拉 | Protagoras |
+| 乔治 | Robert P. George |
 | 热尔松 | Jean Gerson |
+| 若望保禄二世 | John Paul II |
 | 萨尔蒙德 | John Salmond |
 | 塞德利 | D. N. Sedley |
 | 塞尔登 | John Selden |
@@ -330,6 +372,7 @@
 | 司各脱 | John Duns Scotus |
 | 斯科菲尔德 | Philip Schofield |
 | 斯特勒 | Jonas Gahr Støre |
+| 斯通 | Julius Stone |
 | 斯图布 | Alexander Stubb |
 | 苏亚雷斯 | Francisco Suarez |
 | 索珀 | Philip Soper |
@@ -338,6 +381,7 @@
 | 韦伯 | Max Weber |
 | 维多利亚 | Francisco de Vitoria |
 | 维莱 | Michel Villey |
+| 韦奇 | Henry Veatch |
 | 韦斯曼 | Friedrich Waismann |
 | 维特根斯坦 | Ludwig Wittgenstein |
 | 温克斯 | Lars Vinx |
@@ -345,7 +389,9 @@
 | 沃尔夫 | Christian Wolff |
 | 乌尔比安 | Ulpian |
 | 希玛 | Kenneth Einar Himma |
+| 西姆蒙兹 | N. E. Simmonds |
 | 西塞罗 | Marcus Tullius Cicero |
+| 希廷格 | Russell Hittinger |
 | 夏皮罗 | Scott J. Shapiro |
 | 肖尔 | Frederick Schauer |
 | 小西庇阿 | P. Cornelius Scipio Aemilianus |
@@ -681,6 +727,48 @@
 | 最高性 | supremacy |
 | 全面性 | comprehensiveness |
 | 开放性 | openness |
+| 新自然法理论 | new natural law theory |
+| 新托马斯主义 | neo-Thomism |
+| 实践理性 | practical reason |
+| 实践合理性 | practical reasonableness |
+| 实践哲学 | practical philosophy |
+| 不可通约性 | incommensurability |
+| 内在善 | intrinsic good |
+| 工具善 | instrumental good |
+| 核心情形 | central case |
+| 焦点意义 | focal meaning |
+| 同名异义 | pros hen / aph'henos homonymy |
+| 共同善 | common good |
+| 完整共同体 | complete community |
+| 生命 | life |
+| 知识 | knowledge |
+| 游戏 | play |
+| 审美经验 | aesthetic experience |
+| 社会性（菲尼斯义） | sociability (friendship) |
+| 友谊 | friendship |
+| 「宗教」（菲尼斯义） | 'religion' |
+| 处于传递之中的生命 | life-in-its-transmission |
+| 超然 | detachment |
+| 投入 | commitment |
+| 有连贯的人生规划 | a coherent plan of life |
+| 诸价值之间不作任意偏好 | no arbitrary preferences amongst values |
+| 诸人之间不作任意偏好 | no arbitrary preferences amongst persons |
+| 在每一行为中尊重每一基本善 | respect for every basic value in every act |
+| 共同善的要求 | the requirements of the common good |
+| 遵从良心 | following one's conscience |
+| 后果主义 | consequentialism |
+| 比例主义 | proportionalism |
+| 无差别的自由 | freedom of indifference |
+| 卓越的自由 | freedom for excellence |
+| 打了折扣意义上的法 | law in a watered-down sense |
+| 规定式派生 | determinatio |
+| 不义之法 | lex injusta (unjust law) |
+| 法治 | the Rule of Law |
+| 政治体 | body politic |
+| 请求权 | claim-right |
+| 豁免 | immunity |
+| 工具主义国家观 | instrumentalist theory of the state |
+
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
