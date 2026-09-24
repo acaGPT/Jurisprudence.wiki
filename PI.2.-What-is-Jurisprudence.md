@@ -30,7 +30,7 @@
 
 ### 1. 奥斯丁的命令说
 
-**命令说**（command theory）。 奥斯丁（John Austin）在 ***《法理学的范围》（[The Province of Jurisprudence Determined](https://openlibrary.org/works/OL463940W)）***（1832）中给出了近代第一个体系化答案：法律是主权者（sovereign）发布的、以制裁（sanction）为后盾的命令（command）。这一定义的策略是「划界」（determining the province）——把道德规范、习惯法、国际法统统排除在「严格意义上的法律」（law properly so called）之外，从而为法理学圈定一块专属领地。命令说简洁、可操作，统治了十九世纪英国法理学，但它的简化也埋下了被推翻的种子：刑法像命令，合同法、婚姻法这类授予权力的规则（power-conferring rules）却完全不像；主权者自身不受法律约束的说法也无法解释现代宪政。
+**命令说**（command theory）。奥斯丁（John Austin）在 ***《法理学的范围》（[The Province of Jurisprudence Determined](https://openlibrary.org/works/OL463940W)）***（1832）中给出了近代第一个体系化答案：法律是主权者（sovereign）发布的、以制裁（sanction）为后盾的命令（command）。这一定义的策略是「划界」（determining the province）——把道德规范、习惯法、国际法统统排除在「严格意义上的法律」（law properly so called）之外，从而为法理学圈定一块专属领地。命令说简洁、可操作，统治了十九世纪英国法理学，但它的简化也埋下了被推翻的种子：刑法像命令，合同法、婚姻法这类授予权力的规则（power-conferring rules）却完全不像；主权者自身不受法律约束的说法也无法解释现代宪政。
 
 奥斯丁的方案建立在一组严格的区分上。他把「法」（laws）分为四类：神法（divine laws）、实证法（positive law）、实证道德（positive morality）与隐喻意义上的法；只有第二类——主权者对臣民发布、以制裁为后盾的命令——才是「严格意义上的法律」。习惯法与国际法因缺乏确定的主权者，被他归入实证道德而非法律。这一划界使法理学第一次获得了边界明确、可以经验研究的对象。哈特后来正是从授予权力的规则与立法者的自我约束这两处缺口发起总攻（见本章第 4 小节），但奥斯丁确立的问题意识（法律作为社会事实、与道德在概念上分离）至今仍是法律实证主义的基本纲领。
 
@@ -38,7 +38,7 @@
 
 ### 2. 霍姆斯的预测论
 
-**预测论**（prediction theory）。 霍姆斯（Oliver Wendell Holmes Jr.）在 ***《法律之道》（[The Path of the Law](https://doi.org/10.2307/1322028)）***（1897）中换了一个视角：如果你想真正理解法律，请站在「坏人」（the bad man）的立场——他不在乎道德义务，只在乎法院实际会怎么判、自己会不会被强制。「法律就是对法院将做什么的预言」（"The prophecies of what the courts will do in fact, and nothing more pretentious, are what I mean by the law."）。这篇不足二十页的演讲把关注点从规则文本移向官方行动，开了美国法律现实主义（American legal realism）的先河（本课程第六单元将详述），其「坏人视角」（the bad man's point of view）至今仍是法律人思维训练的基本功。
+**预测论**（prediction theory）。霍姆斯（Oliver Wendell Holmes Jr.）在 ***《法律之道》（[The Path of the Law](https://doi.org/10.2307/1322028)）***（1897）中换了一个视角：如果你想真正理解法律，请站在「坏人」（the bad man）的立场——他不在乎道德义务，只在乎法院实际会怎么判、自己会不会被强制。「法律就是对法院将做什么的预言」（"The prophecies of what the courts will do in fact, and nothing more pretentious, are what I mean by the law."）。这篇不足二十页的演讲把关注点从规则文本移向官方行动，开了美国法律现实主义（American legal realism）的先河（本课程第六单元将详述），其「坏人视角」（the bad man's point of view）至今仍是法律人思维训练的基本功。
 
 这篇 1897 年在波士顿大学法学院新楼落成典礼上的演讲，几乎每一段都成了格言。霍姆斯开篇即区分法律与道德：研究法律要从「坏人」的视角出发，因为他只关心行为的物质后果；由此得出著名定义——「法律就是对法院将做什么的预言」。同样的反逻辑主义立场，他在更早的 ***《普通法》（[The Common Law](https://openlibrary.org/works/OL500108W)）***（1881）开篇表达得更为彻底：「法律的生命不在于逻辑，而在于经验」（The life of the law has not been logic: it has been experience.）——法律的内容来自时代感受到的需要、流行的道德与政治理论，甚至法官的偏见，而不是三段论的推演。在方法论上，霍姆斯主张把法律「用犬儒的酸液洗净」（wash with cynical acid），清除其中的道德词汇，这与二十世纪的法律实证主义和后来的法律现实主义都接得上头；本课程第六单元将回到这一谱系。
 
@@ -46,7 +46,7 @@
 
 ### 3. 凯尔森的纯粹法学
 
-**纯粹法学**（pure theory of law）。 凯尔森（Hans Kelsen）在 ***《法与国家的一般理论》（[General Theory of Law and State](https://openlibrary.org/works/OL17994851W)）***（1945）第一章给出了与霍姆斯相反方向的净化：法律科学必须同时排除两样东西——排除道德判断（那是自然法的混淆），排除事实描述（那是社会学的混淆），只留下「应然」（ought）层面的规范（norm）体系。法律因此是一种强制规范秩序（coercive norm order），其效力链条最终追溯到一个预设的基础规范（basic norm）。凯尔森把法理学的纯粹性推到极端，也把这种纯粹性带来的困难暴露得最清楚。
+**纯粹法学**（pure theory of law）。凯尔森（Hans Kelsen）在 ***《法与国家的一般理论》（[General Theory of Law and State](https://openlibrary.org/works/OL17994851W)）***（1945）第一章给出了与霍姆斯相反方向的净化：法律科学必须同时排除两样东西——排除道德判断（那是自然法的混淆），排除事实描述（那是社会学的混淆），只留下「应然」（ought）层面的规范（norm）体系。法律因此是一种强制规范秩序（coercive norm order），其效力链条最终追溯到一个预设的基础规范（basic norm）。凯尔森把法理学的纯粹性推到极端，也把这种纯粹性带来的困难暴露得最清楚。
 
 《法与国家的一般理论》是凯尔森移居美国后出版的第一部系统性英文著作，第一章「法律与自然」开宗明义：自然规律描述「是」（is）层面的因果必然，法律规范陈述「应然」（ought）层面的归责关系，两者的逻辑结构完全不同；把法律混同于自然事实（社会学的进路）或混同于自然法（神学的进路），是双重的范畴错误。在此基础上，凯尔森把法律界定为以强制为特征的规范秩序：规范的效力不来自事实或道德，而来自上位规范的授权，层层上溯，最终止于一个被预设的基础规范（Grundnorm）。国家与法律秩序在他看来是同一物——所谓「国家」不过是法律秩序的人格化。这一体系的薄弱处同样明显：基础规范只是预设而无法证立，革命与政权更迭时的效力断裂，成为后世反复攻击的靶子。
 
@@ -54,7 +54,7 @@
 
 ### 4. 哈特的规则体系
 
-**规则体系**（a system of rules）。 哈特的 ***《法律的概念》（[The Concept of Law](https://openlibrary.org/works/OL1420755W)）***（1961）是二十世纪对这一问题最有影响的回答。他批评奥斯丁的理论是「麻匪情形的放大」（the gunman situation writ large），代之以规则的二元结构：设定义务的初级规则（primary rules），加上识别、改变、适用初级规则的次级规则（secondary rules）；一个社会存在法律体系，标志是官员从「内在观点」（internal point of view）接受承认之规则（rule of recognition）。法律与道德概念上分离，但哈特承认「最低限度的自然法」（minimum content of natural law）。第一章的导论性质使其特别适合课前阅读，全书则留待第四单元精读。
+**规则体系**（a system of rules）。哈特的 ***《法律的概念》（[The Concept of Law](https://openlibrary.org/works/OL1420755W)）***（1961）是二十世纪对这一问题最有影响的回答。他批评奥斯丁的理论是「麻匪情形的放大」（the gunman situation writ large），代之以规则的二元结构：设定义务的初级规则（primary rules），加上识别、改变、适用初级规则的次级规则（secondary rules）；一个社会存在法律体系，标志是官员从「内在观点」（internal point of view）接受承认之规则（rule of recognition）。法律与道德概念上分离，但哈特承认「最低限度的自然法」（minimum content of natural law）。第一章的导论性质使其特别适合课前阅读，全书则留待第四单元精读。
 
 哈特对奥斯丁的批评可以浓缩为一个比喻：以威胁为后盾的命令是「麻匪情形」的放大，而法律与抢匪的区别恰恰在于法律的规范性结构。他进一步指出命令说的三处硬伤：内容上无法容纳授予权力的规则（订立合同、遗嘱、婚姻的规则赋予的是「去做某事的能力」，而非「不得做某事的命令」）；范围上无法解释立法者的自我约束；存续上无法解释法律的持续性——先王之法何以约束今之臣民。
 
@@ -104,7 +104,7 @@ Cotterrell 的出发点是一个经验观察：法理学在英国法学院的地
 
 ### 1. 概念分析传统
 
-**概念分析传统**（conceptual analysis）。 哈特把自己的方法称为「描述性社会学」（descriptive sociology）：通过分析法律概念在日常语言中的使用，揭示我们对法律秩序的自我理解。拉兹（Joseph Raz）在 ***《法律理论何以可能？》（[Can There Be a Theory of Law?](https://openlibrary.org/works/OL3953945W)）***（2009）中为这一传统做了最严格的陈述：法律理论必须是真的、且是必然为真（necessarily true）——它解释的是一切可能的法律体系中共通的东西；同时它又是「本地性」（parochial）的，因为它解释的是*我们*这个文化对法律的理解。普遍性与本地性如何兼得，是理解分析法学的关键张力。
+**概念分析传统**（conceptual analysis）。哈特把自己的方法称为「描述性社会学」（descriptive sociology）：通过分析法律概念在日常语言中的使用，揭示我们对法律秩序的自我理解。拉兹（Joseph Raz）在 ***《法律理论何以可能？》（[Can There Be a Theory of Law?](https://openlibrary.org/works/OL3953945W)）***（2009）中为这一传统做了最严格的陈述：法律理论必须是真的、且是必然为真（necessarily true）——它解释的是一切可能的法律体系中共通的东西；同时它又是「本地性」（parochial）的，因为它解释的是*我们*这个文化对法律的理解。普遍性与本地性如何兼得，是理解分析法学的关键张力。
 
 概念分析的核心主张是：通过分析法律概念的日常使用，揭示隐藏在其下的结构化自我理解。拉兹在 ***《法律理论何以可能？》（[Can There Be a Theory of Law?](https://openlibrary.org/works/OL3953945W)）***（原载 2005 年，后收入 ***《权威与解释之间》（[Between Authority and Interpretation](https://openlibrary.org/works/OL3953945W)）***）中为这一方法给出最严格的表述：法律理论必须（一）在所有存在法律体系的地方都为真，因而是必然为真的；（二）它解释的不是「law」这个词，而是我们文化对法律的自我理解——因此它同时是普遍的与本地性的。普遍性要求与本地性要求看似矛盾：理论不是辞典编纂，也不是道德论证，而是对一个社会实践之概念结构的说明。
 
@@ -112,7 +112,7 @@ Cotterrell 的出发点是一个经验观察：法理学在英国法学院的地
 
 ### 2. 描述与评价之争
 
-**描述与评价之争**（description and evaluation）。 Dickson 的 ***《评价与法律理论》（[Evaluation and Legal Theory](https://openlibrary.org/works/OL9010826W)）***（2001）是方法论转向（the methodological turn）的标志：即便自称描述性的法理学，也无法避免评价——因为「法律的哪些特征重要、值得解释」本身就是一个评价判断。她主张的「间接评价」（indirect evaluation）立场，既反对宣称完全价值无涉的实证主义自我理解，也反对把法理学直接等同于道德哲学。
+**描述与评价之争**（description and evaluation）。Dickson 的 ***《评价与法律理论》（[Evaluation and Legal Theory](https://openlibrary.org/works/OL9010826W)）***（2001）是方法论转向（the methodological turn）的标志：即便自称描述性的法理学，也无法避免评价——因为「法律的哪些特征重要、值得解释」本身就是一个评价判断。她主张的「间接评价」（indirect evaluation）立场，既反对宣称完全价值无涉的实证主义自我理解，也反对把法理学直接等同于道德哲学。
 
 Dickson 的发问针对两种极端：一端宣称法理学可以完全价值无涉（纯粹描述），另一端（以晚近德沃金为代表）主张法理学的命题本身就是道德命题。她的拆招是区分两类评价：直接评价（direct evaluation）是对法律本身作道德判断；间接评价（indirect evaluation）则判断法律的哪些特征重要、值得理论化。任何法律理论都无法避免后者：选择解释什么、如何排序重要性，本身就是评价行为；但这并不意味着法理学必须直接从事道德评价。「间接评价」由此成为描述性法理学最精细的防御工事，也成为此后方法论之争的基本词汇。
 
@@ -120,7 +120,7 @@ Dickson 的发问针对两种极端：一端宣称法理学可以完全价值无
 
 ### 3. 自然主义的替代方案
 
-**自然主义的替代方案**（naturalism）。 Leiter 在 ***《自然化法理学》（[Naturalizing Jurisprudence](https://openlibrary.org/works/OL8015986W)）***（2007）中代表对立的一极：概念分析是扶手椅（armchair）上的语义直觉，其切分未必「依乎天理、因其自然」（carve nature at its joints）；法理学应当转向「自然化法理学」（naturalized jurisprudence），即向社会科学（尤其是关于司法行为的实证研究）靠拢。Dickson 与 Leiter 合读，正好构成当代方法论之争的正反双方。
+**自然主义的替代方案**（naturalism）。Leiter 在 ***《自然化法理学》（[Naturalizing Jurisprudence](https://openlibrary.org/works/OL8015986W)）***（2007）中代表对立的一极：概念分析是扶手椅（armchair）上的语义直觉，其切分未必「依乎天理、因其自然」（carve nature at its joints）；法理学应当转向「自然化法理学」（naturalized jurisprudence），即向社会科学（尤其是关于司法行为的实证研究）靠拢。Dickson 与 Leiter 合读，正好构成当代方法论之争的正反双方。
 
 Leiter 的批评指向概念分析的认识论基础：坐在扶手椅上征询语义直觉，得到的可能只是哲学家的方言，而非概念的真实结构。他主张用奎因（W. V. O. Quine）式的自然化纲领取而代之：让经验科学（尤其是关于司法行为的社会科学）来回答法理学的问题。《自然化法理学》的另一项工程是为美国法律现实主义正名：在哈特著名的批评（现实主义等于规则怀疑论）之后，现实主义长期被漫画化；Leiter 论证，现实主义者其实是关于裁判的「自然主义者」——他们试图用可观察的事实（法院的实际行为模式）来解释与预测司法，而不是否定规则。这一正名直接关联本课程第六单元。
 
@@ -138,7 +138,7 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 
 ### 5. 解释主义一翼
 
-**解释主义一翼**（interpretivism）。 德沃金（Ronald Dworkin）在 ***《法律帝国》（[Law's Empire](https://openlibrary.org/works/OL19364786W)）***（1986）中主张法律是一种解释性实践（interpretive practice）：法官不是发现规则，而是在「整全性」（law as integrity）的约束下对法律实践作建构性解释（constructive interpretation）。这一立场将在第五单元详读，此处只需把它登记为方法论地图上的第三极（概念分析、自然化、解释主义）。
+**解释主义一翼**（interpretivism）。德沃金（Ronald Dworkin）在 ***《法律帝国》（[Law's Empire](https://openlibrary.org/works/OL19364786W)）***（1986）中主张法律是一种解释性实践（interpretive practice）：法官不是发现规则，而是在「整全性」（law as integrity）的约束下对法律实践作建构性解释（constructive interpretation）。这一立场将在第五单元详读，此处只需把它登记为方法论地图上的第三极（概念分析、自然化、解释主义）。
 
 德沃金在《法律帝国》中提出法律实践的「解释性」转向：法律命题的真不是被发现（found）的，而是被建构（constructed）的——法官对法律实践作「建构性解释」（constructive interpretation），使其既尽可能符合（fit）既往的立法与判例材料，又在价值上呈现为最佳证立（justification）。他用「连环小说」（chain novel）作喻：每位法官续写前人留下的章节，必须承接既有情节，又要写出自己眼中最好的下文。法律的整体性（law as integrity）由此成为与公平、正义并列的政治美德：它要求国家以融贯一致的原则之声对所有公民说话。这一立场与概念分析、自然化纲领形成方法论的三足鼎立；本课程第五单元即由此展开。
 
