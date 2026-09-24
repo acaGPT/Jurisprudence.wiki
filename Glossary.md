@@ -217,7 +217,6 @@
 | 法律、道德与「性取向」 | "Law, Morality, and 'Sexual Orientation'" |
 | 实践原则、道德真理与终极目的 | "Practical Principles, Moral Truth, and Ultimate Ends" |
 | 世界人权宣言 | Universal Declaration of Human Rights |
-
 ## 人名
 
 | 中文 | 原文 |
@@ -768,7 +767,6 @@
 | 请求权 | claim-right |
 | 豁免 | immunity |
 | 工具主义国家观 | instrumentalist theory of the state |
-
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
