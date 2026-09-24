@@ -309,15 +309,18 @@ All components must be attempted to pass the course. Seminar participation devel
 - Finnis, J. (2011) *Natural Law and Natural Rights*, 2nd edn, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL12054832W)
 - Finnis, J. (1983) *Fundamentals of Ethics*, Washington, DC: Georgetown University Press. [→ Open Library](https://openlibrary.org/works/OL2752915W)
 - Grisez, G., Boyle, J. and Finnis, J. (1987) 'Practical Principles, Moral Truth, and Ultimate Ends', *American Journal of Jurisprudence*, vol. 32, pp. 99–151. [→ doi.org](https://doi.org/10.1093/ajj/32.1.99)
-- George, R. P. (ed.) (1996) *Natural Law Theory: Contemporary Essays*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1929012W)
+- George, R. P. (ed.) (1992) *Natural Law Theory: Contemporary Essays*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL1929012W)
 - Murphy, M. C. (2006) *Natural Law in Jurisprudence and Politics*, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL5824468W)
-- Simmonds, N. E. (2008) *Law as a Moral Idea*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL8017333W)
+- Simmonds, N. E. (2007) *Law as a Moral Idea*, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL8017333W)
 
 *延伸阅读（Further reading）：*
 - [The Natural Law Tradition in Ethics (SEP)](https://plato.stanford.edu/entries/natural-law-ethics/)
 - [Natural Law Theories (SEP)](https://plato.stanford.edu/entries/natural-law-theories/)
 - [Practical Reason (SEP)](https://plato.stanford.edu/entries/practical-reason/)
 - <img src="images/finnis.png" alt="约翰·菲尼斯" width="48" height="48"> [John Finnis (Notre Dame Law School)](https://law.nd.edu/directory/john-finnis/)
+
+*课前概览（Pre-class overview）：*
+- [PIII.3. 菲尼斯与新托马斯主义（Finnis and Neo-Thomism）](https://github.com/acaGPT/Jurisprudence/wiki/PIII.3.-Finnis-and-Neo-Thomism)
 
 ### 第四单元 · 法律实证主义（Part IV — Legal Positivism）
 
