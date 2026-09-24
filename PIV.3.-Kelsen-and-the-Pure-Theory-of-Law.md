@@ -110,7 +110,7 @@
 
 基础规范的特殊性不在内容，而在存在方式。它不是被制定的——没有任何人、任何机关制定过它；它也不以任何意志行为为基础。它是被预设（vorausgesetzt）的：法学家在描述一个法律体系时，必须假定它，否则他所描述的全部规范都无从获得效力。凯尔森由此把它称为「假设性的」基础规范（hypothetical basic norm），并强调它的功能是认识上的，而不是意志上的。
 
-基础规范由此区别于宪法与承认之规则，三者的存在方式各不相同：宪法是被制定的实在规范，它的内容可以被修改，可以被推翻；承认之规则是哈特的，它在存在方式上是一条社会规则，其存在即官员们的这一实践；基础规范则既不是被制定的，也不是一条被实践的社会规则，而是一个认识上的预设。这一组对照的正面展开属于本课程第四单元第 7 章，此处只交代其轮廓。与凯尔森的理论归属相应，他对基础规范采用了明确的可选性表述：「纯粹法学把实证法描述为一个客观上有效的秩序，并指出这种解释只有在基础规范被预设的条件下才可能……纯粹法学因此把这种解释刻画为可能的、而非必然的，并把实证法的客观有效性呈现为有条件的——即以被预设的基础规范为条件」（"The Pure Theory describes the positive law as an objectively valid order and states that this interpretation is possible only under the condition that a basic norm is presupposed…. The Pure Theory, thereby characterizes this interpretation as possible, not necessary, and presents the objective validity of positive law only as conditional—namely conditioned by the presupposed basic norm."; PT2，217–218）。预设基础规范的人，是那些愿意把法律当作行动理由的人——凯尔森的相对主义立场在这一表述中最为清楚。
+基础规范由此区别于宪法与承认之规则，三者的存在方式各不相同：宪法是被制定的实在规范，它的内容可以被修改，可以被推翻；承认之规则是哈特的，它在存在方式上是一条社会规则，其存在即官员们的实践本身；基础规范则既不是被制定的，也不是一条被实践的社会规则，而是一个认识上的预设。这一组对照的正面展开属于本课程第四单元第 7 章，此处只交代其轮廓。与凯尔森的理论归属相应，他对基础规范采用了明确的可选性表述：「纯粹法学把实证法描述为一个客观上有效的秩序，并指出这种解释只有在基础规范被预设的条件下才可能……纯粹法学因此把这种解释刻画为可能的、而非必然的，并把实证法的客观有效性呈现为有条件的——即以被预设的基础规范为条件」（"The Pure Theory describes the positive law as an objectively valid order and states that this interpretation is possible only under the condition that a basic norm is presupposed…. The Pure Theory, thereby characterizes this interpretation as possible, not necessary, and presents the objective validity of positive law only as conditional—namely conditioned by the presupposed basic norm."; PT2，217–218）。预设基础规范的人，是那些愿意把法律当作行动理由的人——凯尔森的相对主义立场在这一表述中最为清楚。
 
 ### 3. 从实然到应然的中转
 
