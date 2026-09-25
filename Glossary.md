@@ -276,7 +276,8 @@
 | 富勒 | Lon Fuller |
 | 弗里曼 | Samuel Freeman |
 | 弗洛伦提努斯 | Florentinus |
-| 福特 | Philippa Foot |
+| 富特 | Philippa Foot |
+
 | 盖尤斯 | Gaius |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
