@@ -241,7 +241,7 @@
 
 ### 2. 斯堪的纳维亚现实主义的解构
 
-与埃利希的交锋更早也更直接。1913 年埃利希出版 ***《法社会学的基本原理》（[Fundamental Principles of the Sociology of Law](https://openlibrary.org/works/OL10439370W)）*** ，凯尔森在书评中批评它犯了「方法上的混合主义」（Synkretismus der Methoden）：社会学能够研究一般意义上的规范，却没有办法把法律规范与其他规范区分开来。凯尔森并不否认经验法社会学的价值，他只否认它可以自称是法律科学本身；后来特雷维斯（Renato Treves）反倒认为，凯尔森比这门学科的奠基者们更精确地界定了经验法社会学的性质与对象。
+与埃利希的交锋更早也更直接。1913 年埃利希出版 ***《法社会学的基本原理》（[Fundamental Principles of the Sociology of Law](https://openlibrary.org/works/OL10439370W)）***（德文原著，英译本 1936 年），凯尔森在书评中批评它犯了「方法上的混合主义」（Synkretismus der Methoden）：社会学能够研究一般意义上的规范，却没有办法把法律规范与其他规范区分开来。凯尔森并不否认经验法社会学的价值，他只否认它可以自称是法律科学本身；后来特雷维斯（Renato Treves）反倒认为，凯尔森比这门学科的奠基者们更精确地界定了经验法社会学的性质与对象。
 
 批评方面，最早、也最具杀伤力的一击来自北欧。哈格斯特伦（Axel Hägerström）的 ***《法律与道德之性质的探究》（[Inquiries into the Nature of Law and Morals](https://openlibrary.org/works/OL1321529W)）***（1953）与罗斯（Alf Ross）的 ***《论法律与正义》（[On Law and Justice](https://openlibrary.org/works/OL8948193W)）***（1958）共享一个立场：效力概念是形而上学残余。罗斯的论证尤为直接——说一条规范「有效」，并不指向任何独立的事实，它的全部内容是：这条规范在司法裁判中被实际用作理由，并且它属于一套整体上可运作的规范体系。换言之，「效力」要么被还原为预测，要么是空话。
 
@@ -263,7 +263,7 @@
 
 ### 1. 译本谱系
 
-凯尔森在汉语世界的进入，比边沁与奥斯丁晚得多，但在译本上却相当齐备，且时间跨度正好覆盖了本课所讨论的两个版本。最早的通行本是《法与国家的一般理论》，沈宗灵译，中国大百科全书出版社 1996 年版（「外国法律文库」，据哈佛大学出版社版译出），2013 年由商务印书馆重排新版；沈宗灵（1923–2012）的译本塑造了汉语学界对凯尔森的基本印象。1934 年第一版《纯粹法学》的中译迟至 2008 年才出现，即《纯粹法理论》，张书友译，中国法制出版社（「西方法哲学文库」）——这一译本不只译出正文九章，还在副编中收入〈何谓正义？〉〈圣经中的正义观念〉〈科学法庭上的自然法学说〉〈纯粹法学与分析法学〉〈斯通教授与纯粹法学〉〈法律科学中的价值判断〉〈因果、报应与归属〉〈科学与政治〉等论文，并附凯尔森生平及著述年表，是本科生最合用的一本。1960 年第二版的完整中译最晚，为雷磊译《纯粹法学说（第二版）》，法律出版社 2021 年版（「天下·博观」），译自德文第二版，即凯尔森生前最后一次完整陈述。此外，《共产主义的法律理论》（王名扬译，中国法制出版社 2004 年版）与《国际法原理》（王铁崖译，华夏出版社 1989 年版）分别覆盖了本章第十节与第八节所涉的两个侧面。汉语学界对凯尔森生平的叙述，至今主要依托张书友译本副编的年表与教科书中的简短介绍。
+凯尔森在汉语世界的进入，比边沁与奥斯丁晚得多，但在译本上却相当齐备，且时间跨度正好覆盖了本课所讨论的两个版本。最早的通行本是《法与国家的一般理论》，沈宗灵译，中国大百科全书出版社 1996 年版（「外国法律文库」，据哈佛大学出版社版译出），2013 年由商务印书馆重排新版；沈宗灵（1923–2012）的译本塑造了汉语学界对凯尔森的基本印象。1934 年第一版《纯粹法学》的中译迟至 2008 年才出现，即《纯粹法理论》，张书友译，中国法制出版社（「西方法哲学文库」）——这一译本不只译出正文九章，还在副编中收入〈何谓正义？〉〈圣经中的正义观念〉〈科学法庭上的自然法学说〉〈纯粹法学与分析法学〉〈斯通教授与纯粹法学〉〈法律科学中的价值判断〉〈因果、报应与归属〉〈科学与政治〉等论文，并附凯尔森生平及著述年表，是本科生最合用的一本。1960 年第二版的完整中译最晚，为雷磊译《纯粹法学说（第二版）》，法律出版社 2021 年版（「天下·博观」），译自德文第二版，即凯尔森生前最后一次完整陈述。此外，《共产主义的法律理论》（王名扬译，中国法制出版社 2004 年版）与《国际法原理》（王铁崖译，华夏出版社 1989 年版）分别覆盖了本章第十节与第八节所涉的两个侧面。汉语学界对凯尔森生平的叙述，至今主要依托张书友译本副编的年表与教科书中的简短介绍；相形之下，德语与英语学界的传记研究已相当完备，奥莱霍夫斯基（Thomas Olechowski）2020 年出版的凯尔森传记是目前最详尽的一种，并有大量档案研究支撑，汉语学界尚无同等规模的独立传记。
 
 译本谱系里有一个语言细节：同一部 Reine Rechtslehre 的两个中译本书名不同——《纯粹法理论》与《纯粹法学说》——而汉语教科书传统又惯用「纯粹法学」。三个名目所指同一，本课统一采用「纯粹法学」，理由与各译本原名的对应关系见本章第二节。
 
@@ -285,7 +285,7 @@
 
 **第三层（延伸阅读）：** 三篇批评文献各代表一个方向——拉兹〈凯尔森的基础规范理论〉（1974）问「基础规范是否多余」，哈特〈探访凯尔森〉（1963）问「效力与接受之别何在」，保罗森〈凯尔森纯粹法学中的新康德主义维度〉（1992）问「预设究竟是哪一种预设」。百科条目 [The Pure Theory of Law (SEP)](https://plato.stanford.edu/entries/lawphil-theory/) 提供连线式的整体导览；张书友译本副编中的〈因果、报应与归属〉与〈科学与政治〉两篇，则是凯尔森自述方法论的样本。
 
-**第四层（研究导向）：** 合编文集与研究专著——保罗森与保罗森编《规范性与规范》（1998）、杜阿尔特·德阿尔梅达等编《重访凯尔森》（2013）、宾德赖特《为什么要有基础规范？》（2002）、温克斯《凯尔森的纯粹法学》（2007）与所编《宪法的守护者》（2015）。批评一侧以罗斯《论法律与正义》（1958）与哈格斯特伦《法律与道德之性质的探究》（1953）为原始文本。中文一侧，沈宗灵《现代西方法理学》的相关章节可作教科书叙述的样本，与本章第五、六节对照阅读最能见出差别。生平方面，[维也纳大学为凯尔森设立的纪念页面](https://geschichte.univie.ac.at/en/persons/hans-kelsen)与汉斯·凯尔森研究所的档案，是查考年表与著述目录的常用入口。
+**第四层（研究导向）：** 合编文集与研究专著——保罗森与保罗森编《规范性与规范》（1998）、杜阿尔特·德阿尔梅达等编《重访凯尔森》（2013）、宾德赖特《为什么要有基础规范？》（2002）、温克斯《凯尔森的纯粹法学》（2007）与所编《宪法的守护者》（2015）。批评一侧以罗斯《论法律与正义》（1958）与哈格斯特伦《法律与道德之性质的探究》（1953）为原始文本。中文一侧，沈宗灵《现代西方法理学》的相关章节可作教科书叙述的样本，与本章第五、六节对照阅读最能见出差别。生平方面，[维也纳大学为凯尔森设立的纪念页面](https://geschichte.univie.ac.at/en/persons/hans-kelsen)与汉斯·凯尔森研究所的档案，是查考年表与著述目录的常用入口；若要系统的生平叙述，可参奥莱霍夫斯基（Thomas Olechowski）2020 年的凯尔森传记。
 
 ## 参考文献
 
@@ -306,7 +306,10 @@
 - Kelsen, H. (1934) *Reine Rechtslehre: Einleitung in die rechtswissenschaftliche Problematik*, Leipzig: Franz Deuticke; English trans. B. L. Paulson and S. L. Paulson, *Introduction to the Problems of Legal Theory*, Oxford: Clarendon Press, 1992. [→ Open Library](https://openlibrary.org/works/OL42323562W)
 - Kelsen, H. (1941) 'The Pure Theory of Law and Analytical Jurisprudence', *Harvard Law Review*, vol. 55, pp. 44–70. [→ doi.org](https://doi.org/10.2307/1334739)
 - Kelsen, H. (1944) *Peace Through Law*, Chapel Hill: University of North Carolina Press. [→ Open Library](https://openlibrary.org/works/OL498025W)
+- Kelsen, H. (1943) *Society and Nature: A Sociological Inquiry*, Boston: Bruce Humphries. [→ Open Library](https://openlibrary.org/works/OL498066W)
 - Kelsen, H. (1945) *General Theory of Law and State*, trans. A. Wedberg, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL17994851W)
+- Kelsen, H. (1948) *Law and Peace in International Relations: The Oliver Wendell Holmes Lectures, 1940–41*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL498049W)
+- Kelsen, H. (1955) 'Foundations of Democracy', *Ethics*, vol. 66, pp. 1–101. [→ doi.org](https://doi.org/10.1086/291419)
 - Kelsen, H. (1955) *The Communist Theory of Law*, London: Stevens & Sons. [→ Open Library](https://openlibrary.org/works/OL33178250W)
 - Kelsen, H. (1967) *Pure Theory of Law*, trans. M. Knight, 2nd edn, Berkeley: University of California Press. [→ Open Library](https://openlibrary.org/works/OL498058W)
 - Kelsen, H. (1973) *Essays in Legal and Moral Philosophy*, ed. O. Weinberger, Dordrecht: D. Reidel. [→ Open Library](https://openlibrary.org/works/OL498047W)
