@@ -222,12 +222,19 @@
 | 司法权的观念 | The idea of judicial power, with special reference to Australian law |
 | 洞见：人类理解研究 | Insight: A Study of Human Understanding |
 | 避孕与自然法 | Contraception and the Natural Law |
+| 法学与国家学百科全书 | Enzyklopädie der Rechts- und Staatswissenschaft |
+| 民主的基础 | Foundations of Democracy |
+| 伦理学 | Ethics |
+| 社会与自然 | Society and Nature |
+| 国际关系中的法律与和平 | Law and Peace in International Relations |
+| 法社会学的基本原理 | Fundamental Principles of the Sociology of Law |
 ## 人名
 
 | 中文 | 原文 |
 | --- | --- |
 | 阿奎那 | Thomas Aquinas |
 | 阿拉里克 | Alaric |
+| 阿里·布托 | Zulfiqar Ali Bhutto |
 | 阿列克西 | Robert Alexy |
 | 阿提库斯 | T. Pomponius Atticus |
 | 爱比克泰德 | Epictetus |
@@ -239,6 +246,7 @@
 | 安提丰 | Antiphon |
 | 奥古斯丁 | Augustine |
 | 奥卡姆的威廉 | William of Ockham |
+| 奥莱霍夫斯基 | Thomas Olechowski |
 | 奥诺尔 | Tony Honoré |
 | 奥斯蒂恩西斯 | Hostiensis |
 | 奥斯丁（J. L.） | J. L. Austin |
@@ -281,6 +289,7 @@
 | 富勒 | Lon Fuller |
 | 弗里曼 | Samuel Freeman |
 | 弗洛伦提努斯 | Florentinus |
+| 弗洛伊德 | Sigmund Freud |
 | 富特 | Philippa Foot |
 | 盖尤斯 | Gaius |
 | 格奥尔格·耶利内克 | Georg Jellinek |
@@ -339,11 +348,13 @@
 | 刘易斯 | David Lewis |
 | 鲁菲努斯 | Rufinus |
 | 卢梭 | Jean-Jacques Rousseau |
+| 罗伯特·塔克 | Robert W. Tucker |
 | 罗尔斯 | John Rawls |
 | 洛克 | John Locke |
 | 罗门 | Heinrich Rommen |
 | 罗米利 | Samuel Romilly |
 | 罗斯 | Alf Ross |
+| 玛格丽特·邦迪 | Margarete Bondi |
 | 马可·奥勒留 | Marcus Aurelius |
 | 马里旦 | Jacques Maritain |
 | 马默 | Andrei Marmor |
@@ -365,6 +376,7 @@
 | 莫里斯·菲尼斯 | Maurice Stericker Finnis |
 | 奈特 | Max Knight |
 | 涅尔 | W. B. Kneale |
+| 纽拉特 | Otto Neurath |
 | 纽曼 | John Henry Newman |
 | 诺齐克 | Robert Nozick |
 | 帕特森 | Dennis Patterson |
@@ -383,6 +395,7 @@
 | 塞尔登 | John Selden |
 | 塞涅卡 | Seneca |
 | 沙夫茨伯里 | Shaftesbury |
+| 石里克 | Moritz Schlick |
 | 施米特 | Carl Schmitt |
 | 施特劳斯 | Leo Strauss |
 | 斯宾诺莎 | Baruch de Spinoza |
@@ -395,6 +408,7 @@
 | 苏亚雷斯 | Francisco Suárez |
 | 索珀 | Philip Soper |
 | 塔克 | Richard Tuck |
+| 特雷维斯 | Renato Treves |
 | 图灵 | Alan Turing |
 | 瓦卢乔 | Wilfrid J. Waluchow |
 | 韦伯 | Max Weber |
@@ -796,6 +810,10 @@
 | 婚姻特许 | marriage dispensation |
 | 日内瓦国际高等研究学院 | Institut universitaire de hautes études internationales |
 | 因其自身而可知 | per se nota |
+| 维也纳学圈 | Vienna Circle |
+| 霍姆斯讲座 | Oliver Wendell Holmes Lectures |
+| 恢复职业公务员法 | Gesetz zur Wiederherstellung des Berufsbeamtentums |
+| 方法上的混合主义 | Synkretismus der Methoden |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
