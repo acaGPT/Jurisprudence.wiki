@@ -712,6 +712,7 @@
 | 二阶理由 | second-order reason |
 | 排他性理由 | exclusionary reason |
 | 依赖性命题 | the dependence thesis |
+| 以撒·柏林 | Isaiah Berlin |
 | 通常证立命题 | the normal justification thesis |
 | 优先性命题 | the pre-emption thesis |
 | 服务性权威观 | the service conception of authority |
