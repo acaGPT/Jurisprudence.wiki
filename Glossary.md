@@ -255,8 +255,10 @@
 | 波斯特玛 | Gerald J. Postema |
 | 波特 | Jean Porter |
 | 博伊尔 | Joseph Boyle |
+| 布克斯鲍姆 | Richard Buxbaum |
 | 布拉特曼 | Michael Bratman |
 | 布莱克斯通 | William Blackstone |
+| 布伦特 | Anthony Blunt |
 | 布洛克 | Penelope A. Bulloch |
 | 德弗林 | Patrick Devlin |
 | 德沃金 | Ronald Dworkin |
@@ -281,6 +283,7 @@
 | 格里塞 | Germain Grisez |
 | 格林（Leslie） | Leslie Green |
 | 格林（T. H.） | T. H. Green |
+| 古德哈特 | A. L. Goodhart |
 | 古特雷斯 | António Guterres |
 | 哈格斯特伦 | Axel Hägerström |
 | 哈特 | H. L. A. Hart |
@@ -373,12 +376,14 @@
 | 斯宾诺莎 | Baruch de Spinoza |
 | 司各脱 | John Duns Scotus |
 | 斯科菲尔德 | Philip Schofield |
+| 斯特劳森 | Peter Strawson |
 | 斯特勒 | Jonas Gahr Støre |
 | 斯通 | Julius Stone |
 | 斯图布 | Alexander Stubb |
 | 苏亚雷斯 | Francisco Suarez |
 | 索珀 | Philip Soper |
 | 塔克 | Richard Tuck |
+| 图灵 | Alan Turing |
 | 瓦卢乔 | Wilfrid J. Waluchow |
 | 韦伯 | Max Weber |
 | 维多利亚 | Francisco de Vitoria |
@@ -401,6 +406,7 @@
 | 亚历山大 | Alexander the Great |
 | 亚里士多德 | Aristotle |
 | 耶罗米 | Jerome |
+| 珍妮弗 | Jenifer Hart |
 | 芝诺 | Zeno of Citium |
 ## 术语
 
