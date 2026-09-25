@@ -38,9 +38,9 @@
 
 ### 2. 霍姆斯的预测论
 
-**预测论**（prediction theory）。霍姆斯（Oliver Wendell Holmes Jr.）在 ***《法律之道》（[The Path of the Law](https://doi.org/10.2307/1322028)）***（1897）中换了一个视角：如果你想真正理解法律，请站在「坏人」（the bad man）的立场——他不在乎道德义务，只在乎法院实际会怎么判、自己会不会被强制。「法律就是对法院将做什么的预言」（"The prophecies of what the courts will do in fact, and nothing more pretentious, are what I mean by the law."）。这篇不足二十页的演讲把关注点从规则文本移向官方行动，开了美国法律现实主义（American legal realism）的先河（本课程第六单元将详述），其「坏人视角」（the bad man's point of view）至今仍是法律人思维训练的基本功。
+**预测论**（prediction theory）。霍姆斯（Oliver Wendell Holmes Jr.）在 ***《法律之道》（[The Path of the Law](https://doi.org/10.2307/1322028)）***（1897）中换了一个视角：如果你想真正理解法律，请站在「坏人」（the bad man）的立场——他不在乎道德义务，只在乎法院实际会怎么判、自己会不会被强制。「法律就是对法院将做什么的预言」（"The prophecies of what the courts will do in fact, and nothing more pretentious, are what I mean by the law."）。这篇不足二十页的演讲把关注点从规则文本移向官方行动，开了美国法律现实主义（American legal realism）的先河（本课程[现实主义与社会学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)将详述），其「坏人视角」（the bad man's point of view）至今仍是法律人思维训练的基本功。
 
-这篇 1897 年在波士顿大学法学院新楼落成典礼上的演讲，几乎每一段都成了格言。霍姆斯开篇即区分法律与道德：研究法律要从「坏人」的视角出发，因为他只关心行为的物质后果；由此得出著名定义——「法律就是对法院将做什么的预言」。同样的反逻辑主义立场，他在更早的 ***《普通法》（[The Common Law](https://openlibrary.org/works/OL500108W)）***（1881）开篇表达得更为彻底：「法律的生命不在于逻辑，而在于经验」（The life of the law has not been logic: it has been experience.）——法律的内容来自时代感受到的需要、流行的道德与政治理论，甚至法官的偏见，而不是三段论的推演。在方法论上，霍姆斯主张把法律「用犬儒的酸液洗净」（wash with cynical acid），清除其中的道德词汇，这与二十世纪的法律实证主义和后来的法律现实主义都接得上头；本课程第六单元将回到这一谱系。
+这篇 1897 年在波士顿大学法学院新楼落成典礼上的演讲，几乎每一段都成了格言。霍姆斯开篇即区分法律与道德：研究法律要从「坏人」的视角出发，因为他只关心行为的物质后果；由此得出著名定义——「法律就是对法院将做什么的预言」。同样的反逻辑主义立场，他在更早的 ***《普通法》（[The Common Law](https://openlibrary.org/works/OL500108W)）***（1881）开篇表达得更为彻底：「法律的生命不在于逻辑，而在于经验」（The life of the law has not been logic: it has been experience.）——法律的内容来自时代感受到的需要、流行的道德与政治理论，甚至法官的偏见，而不是三段论的推演。在方法论上，霍姆斯主张把法律「用犬儒的酸液洗净」（wash with cynical acid），清除其中的道德词汇，这与二十世纪的法律实证主义和后来的法律现实主义都接得上头；本课程[现实主义与社会学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)将回到这一谱系。
 
 > **思考：** 诉讼分析工具（litigation analytics）已能相当准确地预测裁判结果，法国 2019 年甚至立法限制对法官裁判数据的画像式利用；当预测引擎比律师更懂「法院将做什么」，霍姆斯的「坏人」还需要法律吗——还是只需要模型？
 
@@ -54,7 +54,7 @@
 
 ### 4. 哈特的规则体系
 
-**规则体系**（a system of rules）。哈特的 ***《法律的概念》（[The Concept of Law](https://openlibrary.org/works/OL1420755W)）***（1961）是二十世纪对这一问题最有影响的回答。他批评奥斯丁的理论是「麻匪情形的放大」（the gunman situation writ large），代之以规则的二元结构：设定义务的初级规则（primary rules），加上识别、改变、适用初级规则的次级规则（secondary rules）；一个社会存在法律体系，标志是官员从「内在观点」（internal point of view）接受承认之规则（rule of recognition）。法律与道德概念上分离，但哈特承认「最低限度的自然法」（minimum content of natural law）。第一章的导论性质使其特别适合课前阅读，全书则留待第四单元精读。
+**规则体系**（a system of rules）。哈特的 ***《法律的概念》（[The Concept of Law](https://openlibrary.org/works/OL1420755W)）***（1961）是二十世纪对这一问题最有影响的回答。他批评奥斯丁的理论是「麻匪情形的放大」（the gunman situation writ large），代之以规则的二元结构：设定义务的初级规则（primary rules），加上识别、改变、适用初级规则的次级规则（secondary rules）；一个社会存在法律体系，标志是官员从「内在观点」（internal point of view）接受承认之规则（rule of recognition）。法律与道德概念上分离，但哈特承认「最低限度的自然法」（minimum content of natural law）。第一章的导论性质使其特别适合课前阅读，全书则留待[法律实证主义](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)精读。
 
 哈特对奥斯丁的批评可以浓缩为一个比喻：以威胁为后盾的命令是「麻匪情形」的放大，而法律与抢匪的区别恰恰在于法律的规范性结构。他进一步指出命令说的三处硬伤：内容上无法容纳授予权力的规则（订立合同、遗嘱、婚姻的规则赋予的是「去做某事的能力」，而非「不得做某事的命令」）；范围上无法解释立法者的自我约束；存续上无法解释法律的持续性——先王之法何以约束今之臣民。
 
@@ -64,9 +64,9 @@
 
 ### 5. 自然法的一极
 
-**自然法一极。** 上述四位都站在广义的实证主义（legal positivism）一侧；对立的一极——恶法非法（an unjust law is not a law）、法律的内在道德（the inner morality of law）——将在第三单元（哈特—富勒之争、富勒（Lon Fuller）、菲尼斯（John Finnis））正面展开。此处只需记住：任何「法律是什么」的答案，都要回答它与道德的关系，这是谱系划分的第一条轴线。
+**自然法一极。** 上述四位都站在广义的实证主义（legal positivism）一侧；对立的一极——恶法非法（an unjust law is not a law）、法律的内在道德（the inner morality of law）——将在[自然法的复兴](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)（哈特—富勒之争与菲尼斯）正面展开。此处只需记住：任何「法律是什么」的答案，都要回答它与道德的关系，这是谱系划分的第一条轴线。
 
-与实证主义对立的一极断言：法律与道德之间存在概念上的必然联系。其古典形态是阿奎那（Thomas Aquinas）的「恶法非法」；其二十世纪形态将在本课程第三单元正面展开，这里只先登记两支。富勒在 ***《法律的道德性》（[The Morality of Law](https://openlibrary.org/works/OL10680107W)）***（1964）中提出「法律的内在道德」：一般性、公开性、不溯及既往、清晰、不矛盾、可遵行、稳定、官方行为与规则一致——八项原则任何一项彻底失败，其结果都不配称为法律；早在 1958 年，《哈佛法律评论》上的哈特—富勒论战（Hart–Fuller debate）已先就此交锋，《法律的道德性》则是这一立场的系统表述。菲尼斯则在 ***《自然法与自然权利》（[Natural Law and Natural Rights](https://openlibrary.org/works/OL2752917W)）***（1980）中重建古典自然法：法律指向人类繁荣（human flourishing）的诸基本善（basic goods），不义之法只是「法律」的边际情形。
+与实证主义对立的一极断言：法律与道德之间存在概念上的必然联系。其古典形态是阿奎那（Thomas Aquinas）的「恶法非法」；其二十世纪形态将在本课程[自然法的复兴](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)正面展开，这里只先登记两支。富勒在 ***《法律的道德性》（[The Morality of Law](https://openlibrary.org/works/OL10680107W)）***（1964）中提出「法律的内在道德」：一般性、公开性、不溯及既往、清晰、不矛盾、可遵行、稳定、官方行为与规则一致——八项原则任何一项彻底失败，其结果都不配称为法律；早在 1958 年，《哈佛法律评论》上的哈特—富勒论战（Hart–Fuller debate）已先就此交锋，《法律的道德性》则是这一立场的系统表述。菲尼斯则在 ***《自然法与自然权利》（[Natural Law and Natural Rights](https://openlibrary.org/works/OL2752917W)）***（1980）中重建古典自然法：法律指向人类繁荣（human flourishing）的诸基本善（basic goods），不义之法只是「法律」的边际情形。
 
 > **思考：** 荷兰育儿津贴丑闻（toeslagenaffaire）中，算法化的欺诈识别系统（SyRI）把数以万计的家庭错误推入深渊。富勒要求法律可遵行、官方行为与规则一致；当规则由机器零折扣地执行，被取消的不是遵守规则的可能，而是申诉与纠正的余地。此时富勒的「内在道德」还剩几项站得住？
 
@@ -122,7 +122,7 @@ Dickson 的发问针对两种极端：一端宣称法理学可以完全价值无
 
 **自然主义的替代方案**（naturalism）。Leiter 在 ***《自然化法理学》（[Naturalizing Jurisprudence](https://openlibrary.org/works/OL8015986W)）***（2007）中代表对立的一极：概念分析是扶手椅（armchair）上的语义直觉，其切分未必「依乎天理、因其自然」（carve nature at its joints）；法理学应当转向「自然化法理学」（naturalized jurisprudence），即向社会科学（尤其是关于司法行为的实证研究）靠拢。Dickson 与 Leiter 合读，正好构成当代方法论之争的正反双方。
 
-Leiter 的批评指向概念分析的认识论基础：坐在扶手椅上征询语义直觉，得到的可能只是哲学家的方言，而非概念的真实结构。他主张用奎因（W. V. O. Quine）式的自然化纲领取而代之：让经验科学（尤其是关于司法行为的社会科学）来回答法理学的问题。《自然化法理学》的另一项工程是为美国法律现实主义正名：在哈特著名的批评（现实主义等于规则怀疑论）之后，现实主义长期被漫画化；Leiter 论证，现实主义者其实是关于裁判的「自然主义者」——他们试图用可观察的事实（法院的实际行为模式）来解释与预测司法，而不是否定规则。这一正名直接关联本课程第六单元。
+Leiter 的批评指向概念分析的认识论基础：坐在扶手椅上征询语义直觉，得到的可能只是哲学家的方言，而非概念的真实结构。他主张用奎因（W. V. O. Quine）式的自然化纲领取而代之：让经验科学（尤其是关于司法行为的社会科学）来回答法理学的问题。《自然化法理学》的另一项工程是为美国法律现实主义正名：在哈特著名的批评（现实主义等于规则怀疑论）之后，现实主义长期被漫画化；Leiter 论证，现实主义者其实是关于裁判的「自然主义者」——他们试图用可观察的事实（法院的实际行为模式）来解释与预测司法，而不是否定规则。这一正名直接关联本课程[现实主义与社会学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 这里有两个术语略作说明。「自然化」（naturalized）之「自然」指自然科学（natural science），而非「自然界」或「顺其自然」：该用法出自奎因 1969 年的论文 ***《自然化认识论》（[Epistemology Naturalized](https://openlibrary.org/works/OL2910251W)）***，主张把哲学问题改造为经验科学问题——认识论应成为「心理学的一章」；Leiter 借此主张把法理学交给关于司法行为的经验研究。「依乎天理、因其自然」（carve nature at its joints）则出自柏拉图 ***《斐德罗篇》（[Phaedrus](https://openlibrary.org/works/OL40882551W)）***（265e）：好的划分当如高明的屠夫，顺着自然长成的关节下刀，而非乱砍。这一中文译法借自[《庄子·养生主》](https://ctext.org/zhuangzi/nourishing-the-lord-of-life)庖丁解牛的典故：庖丁十九年之刀刃若新发于硎，正因为「依乎天理」「因其固然」——顺着牛体的自然纹理下刀；柏拉图的屠夫与庄子的庖丁，是相隔两千余年的同一隐喻。Leiter 则反用其意：扶手椅上的语义直觉未必切中自然本身的关节，概念分析因此不可靠。
 
@@ -138,9 +138,9 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 
 ### 5. 解释主义一翼
 
-**解释主义一翼**（interpretivism）。德沃金（Ronald Dworkin）在 ***《法律帝国》（[Law's Empire](https://openlibrary.org/works/OL19364786W)）***（1986）中主张法律是一种解释性实践（interpretive practice）：法官不是发现规则，而是在「整全性」（law as integrity）的约束下对法律实践作建构性解释（constructive interpretation）。这一立场将在第五单元详读，此处只需把它登记为方法论地图上的第三极（概念分析、自然化、解释主义）。
+**解释主义一翼**（interpretivism）。德沃金（Ronald Dworkin）在 ***《法律帝国》（[Law's Empire](https://openlibrary.org/works/OL19364786W)）***（1986）中主张法律是一种解释性实践（interpretive practice）：法官不是发现规则，而是在「整全性」（law as integrity）的约束下对法律实践作建构性解释（constructive interpretation）。这一立场将在[解释主义与裁判](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)详读，此处只需把它登记为方法论地图上的第三极（概念分析、自然化、解释主义）。
 
-德沃金在《法律帝国》中提出法律实践的「解释性」转向：法律命题的真不是被发现（found）的，而是被建构（constructed）的——法官对法律实践作「建构性解释」（constructive interpretation），使其既尽可能符合（fit）既往的立法与判例材料，又在价值上呈现为最佳证立（justification）。他用「连环小说」（chain novel）作喻：每位法官续写前人留下的章节，必须承接既有情节，又要写出自己眼中最好的下文。法律的整体性（law as integrity）由此成为与公平、正义并列的政治美德：它要求国家以融贯一致的原则之声对所有公民说话。这一立场与概念分析、自然化纲领形成方法论的三足鼎立；本课程第五单元即由此展开。
+德沃金在《法律帝国》中提出法律实践的「解释性」转向：法律命题的真不是被发现（found）的，而是被建构（constructed）的——法官对法律实践作「建构性解释」（constructive interpretation），使其既尽可能符合（fit）既往的立法与判例材料，又在价值上呈现为最佳证立（justification）。他用「连环小说」（chain novel）作喻：每位法官续写前人留下的章节，必须承接既有情节，又要写出自己眼中最好的下文。法律的整体性（law as integrity）由此成为与公平、正义并列的政治美德：它要求国家以融贯一致的原则之声对所有公民说话。这一立场与概念分析、自然化纲领形成方法论的三足鼎立；本课程[解释主义与裁判](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)即由此展开。
 
 > **思考：** 德沃金的「连环小说」要求每位法官对整体论证负责，而大模型生成的「融贯」只是统计意义上的自洽——AI 可以模仿建构性解释的外观，但整全性要求的是对原则的持续担当，而算法最缺的正是这一点。
 
@@ -150,13 +150,13 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 
 波斯纳（Richard A. Posner）的 ***《法律作为一门自主学科的衰落：1962–1987》（[The Decline of Law as an Autonomous Discipline: 1962–1987](https://doi.org/10.2307/1341093)）***（1987）是思考这一问题的经典诊断：二十世纪中叶以前，法教义分析（doctrinal analysis）足以支撑法学的自主性（autonomy）；此后，经济学、社会学、哲学大举进入法学院，自主的「法律方法」声望持续衰落。无论你是否同意他的判断，这篇文章提出的问题是真实的：如果法律的知识都要从外面借，法理学还剩什么？
 
-波斯纳的诊断以二十五年为跨度：1962 年以前，美国法学以教义分析（doctrinal analysis）为绝对核心——法律人自信仅凭法律材料与法律方法就能回答法律问题；此后，经济学、社会学、哲学、政治学大举进入法学院，自主的「法律方法」声望持续衰落。波斯纳本人既是诊断者也是病因：他与科斯（Ronald Coase）、贝克尔（Gary Becker）共同推动的法律经济学（law and economics）正是「入侵」的主力。文章的深层论点是：教义分析的技术含量不足以支撑一门自主学科，法学要么提升为真正的社会科学，要么沦为手艺。这一判断激起的辩护与反驳，构成了「跨学科法学」时代的开场白——本课程第八单元将接续这一线索。
+波斯纳的诊断以二十五年为跨度：1962 年以前，美国法学以教义分析（doctrinal analysis）为绝对核心——法律人自信仅凭法律材料与法律方法就能回答法律问题；此后，经济学、社会学、哲学、政治学大举进入法学院，自主的「法律方法」声望持续衰落。波斯纳本人既是诊断者也是病因：他与科斯（Ronald Coase）、贝克尔（Gary Becker）共同推动的法律经济学（law and economics）正是「入侵」的主力。文章的深层论点是：教义分析的技术含量不足以支撑一门自主学科，法学要么提升为真正的社会科学，要么沦为手艺。这一判断激起的辩护与反驳，构成了「跨学科法学」时代的开场白——本课程[批判性与跨学科进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)将接续这一线索。
 
 > **思考：** 波斯纳的诊断正在加速：继经济学之后，计算机科学成为最新的「入侵者」——当法律推理本身开始外包给模型，法学的自主性还剩多少可守？
 
 ### 2. 书本与行动之间
 
-社会学方向的起点比波斯纳的诊断早得多。庞德在 ***《书本中的法律与行动中的法律》（[Law in Books and Law in Action](https://heinonline.org/HOL/Page?handle=hein.journals/hlr23&start_page=211&collection=journals)）***（1910）中区分了「书本上的法律」（law in books）与「行动中的法律」（law in action）——纸面规则与司法实践之间的落差，本身就是值得研究的对象。这一区分是社会学法学（sociological jurisprudence）的奠基姿态，也预告了本课程第六单元的几乎全部议程。
+社会学方向的起点比波斯纳的诊断早得多。庞德在 ***《书本中的法律与行动中的法律》（[Law in Books and Law in Action](https://heinonline.org/HOL/Page?handle=hein.journals/hlr23&start_page=211&collection=journals)）***（1910）中区分了「书本上的法律」（law in books）与「行动中的法律」（law in action）——纸面规则与司法实践之间的落差，本身就是值得研究的对象。这一区分是社会学法学（sociological jurisprudence）的奠基姿态，也预告了本课程[现实主义与社会学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的几乎全部议程。
 
 庞德在这篇文章中提出的区分近乎朴素：纸面上的规则体系（law in books）与法院、行政机关的实际行动（law in action）之间存在系统性落差；法学的任务不是假装落差不存在，而是研究它、缩小它。这一区分与他的「机械论法理学」（mechanical jurisprudence,1908 年同名文章）批评互为表里：把法律当作逻辑自足的公理体系、把裁判当作机械推演，既歪曲了司法的实际过程，也放弃了法律的社会使命。由此开出的纲领是：研究法律与社会利益的关系，把法律作为社会工程（social engineering）的工具。这就是后来被称为社会学法学（sociological jurisprudence）的宣言；其问题意识在当代以法律经验研究（empirical legal studies）的名义延续。
 
@@ -194,9 +194,9 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 
 > **思考：** AI 摘要不能替代精读：本章的方法论之争已经说明，任何「总结」都内嵌立场——让模型替你选重点，等于把评价权拱手让人。
 
-**对跨学科有兴趣的读者**：从 Posner（1987）与 Pound（1910）入手，一今一昔、一个诊断一个奠基，再按兴趣预告本课程第六单元（现实主义与社会学进路）与第八单元（批判与跨学科进路）的文献。
+**对跨学科有兴趣的读者**：从 Posner（1987）与 Pound（1910）入手，一今一昔、一个诊断一个奠基，再按兴趣预告本课程[现实主义与社会学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与[批判性与跨学科进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的相关文献。
 
-> **思考：** 跨学科的最新接口就是「法律与计算」：从波斯纳与庞德出发，再进一步便是 computational law 与 AI & Law（国际会议 ICAIL 自 1987 年延续至今）——这条线索将贯穿本课程的第六与第八单元。
+> **思考：** 跨学科的最新接口就是「法律与计算」：从波斯纳与庞德出发，再进一步便是 computational law 与 AI & Law（国际会议 ICAIL 自 1987 年延续至今）——这条线索将贯穿本课程的[现实主义与社会学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与[批判性与跨学科进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)两讲。
 
 ## 参考文献
 
