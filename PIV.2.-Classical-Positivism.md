@@ -74,7 +74,7 @@
 
 ## 七、奥斯丁（上）：法理学的划界（《法理学的范围》第 I 讲）
 
-奥斯丁（John Austin，1790–1859）的学术生涯是一场著名的失败，其身后名声却构成十九世纪英美法理学的正统。1826 年他受命出任新成立的伦敦大学学院法理学教席，为此赴波恩（Bonn）研习德国法学后于 1828 年开课；听众逐年流失（早年听众中包括密尔（John Stuart Mill）），1835 年黯然辞职。1832 年，他把课程的开篇部分单独出版，即 ***《法理学的范围》（[The Province of Jurisprudence Determined](https://archive.org/details/dli.ministry.19306)）***——在线可得的版本为 1861 年 Murray 第二版（遗孀莎拉·奥斯丁（Sarah Austin）编校），现代标准编校本为兰布尔（Wilfrid E. Rumble）所编（剑桥大学出版社 1995）；课程全稿身后整理为 ***《法理学讲演录》（[Lectures on Jurisprudence](https://openlibrary.org/works/OL463941W)）*** 出版。生前滞销的《范围》在 1860 年代后成为法学院的标准读物，奥斯丁由此成为「英国分析法学派」的名义创始人。
+奥斯丁的学术生涯是一场著名的失败，其身后名声却构成十九世纪英美法理学的正统。1826 年他受命出任新成立的伦敦大学学院法理学教席，为此赴波恩（Bonn）研习德国法学后于 1828 年开课；听众逐年流失（早年听众中包括密尔（John Stuart Mill）），1835 年黯然辞职。1832 年，他把课程的开篇部分单独出版，即 ***《法理学的范围》（[The Province of Jurisprudence Determined](https://archive.org/details/dli.ministry.19306)）***——在线可得的版本为 1861 年 Murray 第二版（遗孀莎拉·奥斯丁（Sarah Austin）编校），现代标准编校本为兰布尔（Wilfrid E. Rumble）所编（剑桥大学出版社 1995）；课程全稿身后整理为 ***《法理学讲演录》（[Lectures on Jurisprudence](https://openlibrary.org/works/OL463941W)）*** 出版。生前滞销的《范围》在 1860 年代后成为法学院的标准读物，奥斯丁由此成为「英国分析法学派」的名义创始人。
 
 《法理学的范围》第 I 讲的全部分析从一个分类开始。奥斯丁把「法」（laws）分为四类：神法（divine laws）、实证法（positive law）、实证道德（positive morality）、隐喻或类比意义上的法。只有第二类——由主权者对臣民设定者——才是「严格意义上的法律」（law properly so called）。随之而来的是命令的分析：命令包含三个要素——表达的愿望、违背时施加恶害的权力、以及该愿望的宣示；「每一项法律或规则（在赋予该词以最宽泛的恰当含义时）都是一个命令」，奥斯丁随即自己收紧一步：严格说来，只有「严格意义上的法律或规则」才是命令的一个子类（"Every law or rule (taken with the largest signification which can be given to the term properly) is a command. Or, rather, laws or rules, properly so called, are a species of commands."）；义务（duty）即承受制裁的或然状态，制裁不必严厉也不必频繁，只需存在。这个定义的排他性锋芒随即显露：习惯法在经法院适用转化为实在规则之前只是实证道德，国际法因缺乏共同主权者同样只是实证道德——两个结论都将在第九节引来批评。
 
