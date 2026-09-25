@@ -22,7 +22,7 @@ _持续更新中... updating..._
 
 Jurisprudence is the philosophical study of law in general. It asks conceptual and normative questions that cut across all particular legal systems: What is law? Must law be coercive? Is there a necessary connection between law and morality? Can law claim authority over those it binds? What is the relationship between law and justice? In short, jurisprudence investigates the first principles of law.
 
-本课程沿两条互补的线索展开。**概念线索**经由主要法学流派考察法律的本质、法律规范、法律推理与法律效力。**历史线索**将这些流派置于其思想脉络之中，追溯西方与中国法律理论自古及今的发展。
+本课沿两条互补的线索展开。**概念线索**经由主要法学流派考察法律的本质、法律规范、法律推理与法律效力。**历史线索**将这些流派置于其思想脉络之中，追溯西方与中国法律理论自古及今的发展。
 
 The course proceeds along two complementary tracks. The **conceptual track** examines the nature of law, legal norms, legal reasoning, and legal validity through the main schools of legal thought. The **historical track** situates those schools in their intellectual contexts, tracing the development of Western and Chinese legal theory from antiquity to the present.
 
@@ -32,7 +32,7 @@ The earliest scholarly tradition of jurisprudence is Western, but its reach has 
 
 ## 3. 学习成果（Learning Outcomes）
 
-顺利完成本课程后，学生应能够：
+顺利完成本课后，学生应能够：
 
 On successful completion of the course, a student should be able to:
 
@@ -57,7 +57,7 @@ On successful completion of the course, a student should be able to:
 
 ## 4. 教学策略（Teaching and Learning Strategy）
 
-本课程通过**课堂讲授**、**苏格拉底式研讨**、**指导性阅读**以及**案例与问题导向的讨论**相结合的方式实施。讲授引入理论框架与主要论点；研讨则要求学生围绕指定阅读材料中的既定问题展开，并在讨论中为自己的立场辩护。
+本课通过**课堂讲授**、**苏格拉底式研讨**、**指导性阅读**以及**案例与问题导向的讨论**相结合的方式实施。讲授引入理论框架与主要论点；研讨则要求学生围绕指定阅读材料中的既定问题展开，并在讨论中为自己的立场辩护。
 
 The course is delivered through a combination of **lectures**, **Socratic seminars**, **guided reading**, and **case- and problem-based discussion**. Lectures introduce the theoretical framework and the primary arguments; seminars require students to work through set questions on the assigned readings and to defend positions in discussion.
 
@@ -76,7 +76,7 @@ Students are expected to complete the assigned reading before each session. Indi
 | 研讨参与（Seminar participation） | 20% | 在研讨中有积极、持续地贡献意见（Informed, consistent contribution to seminar discussion） |
 | 期末考核（Final assessment） | 80% | 写作一篇学术论文，字数建议 5,000–10,000 字，具体要求另行发布（Write an academic paper; suggested length 5,000–10,000 words; specific requirements to be announced separately） |
 
-所有考核环节均须参加方可通过本课程。研讨参与训练分析与表达、运用与扩展的能力。期末论文考核检有力的建构与论证、独立的批判与反思能力。
+所有考核环节均须参加方可通过本课。研讨参与训练分析与表达、运用与扩展的能力。期末论文考核检有力的建构与论证、独立的批判与反思能力。
 
 All components must be attempted to pass the course. Seminar participation develops the abilities of analysis and expression, and application and extension. The final paper assesses the capacities of sound construction and argumentation, and independent critique and reflection.
 
@@ -84,7 +84,7 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第一单元 · 基础（Part I — Foundations）
 
-**PI.1. 安提戈涅：法律的源初冲突** —— 索福克勒斯的《安提戈涅》作为本课程全部论争的起点：诸神的不成文法与君主敕令之间的碰撞，家庭与国家、良知与权威之间的碰撞。代表性解读：黑格尔论伦理冲突的悲剧与伦理实体（*Sittlichkeit*）；自然法与实证主义关于不成文法与主权命令的对立；努斯鲍姆论悲剧、审议与善的脆弱性；巴特勒论亲属关系、性别与国家；拉康论欲望与象征秩序；斯坦纳论该剧的接受史；批判性与女性主义解读（杜齐纳斯与沃林顿；卡瓦雷罗；霍尼格）；以及关于克瑞翁主权例外的政治神学解读。
+**PI.1. 安提戈涅：法律的源初冲突** —— 索福克勒斯的《安提戈涅》作为本课全部论争的起点：诸神的不成文法与君主敕令之间的碰撞，家庭与国家、良知与权威之间的碰撞。代表性解读：黑格尔论伦理冲突的悲剧与伦理实体（*Sittlichkeit*）；自然法与实证主义关于不成文法与主权命令的对立；努斯鲍姆论悲剧、审议与善的脆弱性；巴特勒论亲属关系、性别与国家；拉康论欲望与象征秩序；斯坦纳论该剧的接受史；批判性与女性主义解读（杜齐纳斯与沃林顿；卡瓦雷罗；霍尼格）；以及关于克瑞翁主权例外的政治神学解读。
 
 **PI.1. Antigone: The Founding Conflict of Law** — Sophocles' *Antigone* as the origin of the course's debates: the collision between the gods' unwritten law and the sovereign decree, between family and state, conscience and authority. Representative readings: Hegel on the tragedy of ethical collision and *Sittlichkeit*; the natural-law and positivist opposition of unwritten law to sovereign command; Nussbaum on tragedy, deliberation and the fragility of goodness; Butler on kinship, gender and the state; Lacan on desire and the symbolic order; Steiner on the play's reception; critical and feminist readings (Douzinas and Warrington; Cavarero; Honig); and political-theological readings of Creon's sovereign exception.
 

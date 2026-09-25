@@ -6,9 +6,9 @@
 
 1980 年，牛津克拉伦登出版社出版了一部主张自然法的著作；作者是牛津大学法理学讲席的教授，而他的博士导师，是著《法律的概念》的哈特（H. L. A. Hart）。这部书此后成为英语世界自然法理论最重要的著作，也是法律实证主义者长期必须回应的对象：第二版（2011）与第一版相隔三十一年，正文几乎没有改动。作者菲尼斯（John Finnis，1940 年生）的学术身份本身构成一个事实——自然法的复兴是在分析法理学内部发生的，而不是在神学院中发生的。
 
-要理解这一点，必须将 1980 年放回它的两个近邻语境。其一在法理论一侧：1958 年哈特与富勒的论战（本课程[哈特与富勒之争](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[富勒与法律的道德性](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)）将「法律与道德有无必然联系」确立为中心问题，但是论战双方共享一个前提——法律是一种社会事实，争论仅仅在于描述这一事实时是否必须计入道德。其二在伦理学一侧：安斯康姆 1958 年对「法律式的伦理观」的诊断，以及富特与麦金太尔其后的重建（本课程[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)），将问题从「义务从何而来」移向「人的繁荣由什么构成」。菲尼斯的著作同时回应这两侧，而且在两侧给出的都是同一种答案。
+要理解这一点，必须将 1980 年放回它的两个近邻语境。其一在法理论一侧：1958 年哈特与富勒的论战（本课[哈特与富勒之争](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[富勒与法律的道德性](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)）将「法律与道德有无必然联系」确立为中心问题，但是论战双方共享一个前提——法律是一种社会事实，争论仅仅在于描述这一事实时是否必须计入道德。其二在伦理学一侧：安斯康姆 1958 年对「法律式的伦理观」的诊断，以及富特与麦金太尔其后的重建（本课[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)），将问题从「义务从何而来」移向「人的繁荣由什么构成」。菲尼斯的著作同时回应这两侧，而且在两侧给出的都是同一种答案。
 
-于是本章的问题可以精确表述如下。在凯尔森对自然法的清算（本课程[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)）之后，自然法面对三项指控：由实然推出应然，隐蔽的神学前提，内容或者空洞或者专断。菲尼斯的问题因此不是「自然法是否为真」，而是：倘若既不诉诸启示，也不诉诸从人性事实到规范结论的推导，自然法仍然能以什么形式被重述？
+于是本章的问题可以精确表述如下。在凯尔森对自然法的清算（本课[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)）之后，自然法面对三项指控：由实然推出应然，隐蔽的神学前提，内容或者空洞或者专断。菲尼斯的问题因此不是「自然法是否为真」，而是：倘若既不诉诸启示，也不诉诸从人性事实到规范结论的推导，自然法仍然能以什么形式被重述？
 
 他的回答是将自然法改写为实践理性的要求。书中的表述可以引其原话：「（一）有一组基本的实践原则，指明人类繁荣的基本形式是应予追求与实现的各种善，凡思考该做什么的人都在以某种方式运用它们，无论其结论多么不健全；（二）有一组实践合理性的基本方法论要求（实践合理性本身即是人类繁荣的基本形式之一），它们区分健全与不健全的实践思考，并在全部被运用时提供标准，以区分经过通盘考虑为合理的行为与经过通盘考虑为不合理的行为，也就是在道德上正当与在道德上错误的行为方式——从而使人得以表述（三）一组一般的道德标准」（"There is (i) a set of basic practical principles which indicate the basic forms of human flourishing as goods to be pursued and realized, and which are in one way or another used by everyone who considers what to do, however unsound his conclusions; and (ii) a set of basic methodological requirements of practical reasonableness (itself one of the basic forms of human flourishing) which distinguish sound from unsound practical thinking and which, when all brought to bear, provide the criteria for distinguishing between acts that (always or in particular circumstances) are reasonable-all-things-considered (and not merely relative-to-a-particular purpose) and acts that are unreasonable-all-things-considered, i.e. between ways of acting that are morally right or morally wrong—thus enabling one to formulate (iii) a set of general moral standards."）。这一表述一次给出全书的三个层次：基本实践原则，实践合理性的方法论要求，由二者产出的一般道德标准。本章的五节正文（第三至六节与第二，五节）即按照这三层展开。
 
@@ -16,7 +16,7 @@
 
 版本与体例上还有一点必须先交代，因为它直接决定读者能读到什么。《自然法与自然权利》1980 年出版第一版，2011 年出版第二版；而第二版的正文「几乎没有改动」（"almost unchanged"）——校正了印刷与形式上的错误，并调整了两三类含义已经发生变化的措辞，页码与第一版保持一致（每页相差不超过一行）。真正的增补是书末一篇长篇后记：它先作总体回顾，再逐章逐节评论，用意不是重新处理这些问题，而是指出原书何处需要修正或者补充。这一事实对中文读者尤其要紧：汉语世界的第一个完整译本（2005）依据第一版译出，第二版的中译迟至 2025 年才出现（第十节）。
 
-本章的学习地图如下：先辨名实（第二节），再追溯这一理论的起点（第三节），继而依次细读菲尼斯的方法论（第四节），伦理学核心（第五节）与法理论核心（第六节）；随后回望第一波新托马斯主义（第七节），盘点两条论战线——与实证主义的交锋（第八节），与托马斯主义内部的解释权之争（第九节）；最后落到中文语境的译介（第十节），阅读次序的建议见第十一节。与相邻章次的界分需要说明：阿奎那法律论的文本细读，以及安斯康姆、富特与麦金太尔所代表的元伦理学重启，均属本课程[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)；自然法的世俗化与自然权利的谱系之争属[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)；哈特与富勒的论战属[哈特与富勒之争](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[富勒与法律的道德性](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；哈特的承认规则与内在观点属[奥斯丁的命令理论与哈特的法律概念](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)；拉兹的权威论专著，以及德沃金与霍菲尔德各自所属的单元，分别在第四、第五与[正义、权利与价值](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，本章仅仅在必要处取接口，不重复其论证。
+本章的学习地图如下：先辨名实（第二节），再追溯这一理论的起点（第三节），继而依次细读菲尼斯的方法论（第四节），伦理学核心（第五节）与法理论核心（第六节）；随后回望第一波新托马斯主义（第七节），盘点两条论战线——与实证主义的交锋（第八节），与托马斯主义内部的解释权之争（第九节）；最后落到中文语境的译介（第十节），阅读次序的建议见第十一节。与相邻章次的界分需要说明：阿奎那法律论的文本细读，以及安斯康姆、富特与麦金太尔所代表的元伦理学重启，均属本课[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)；自然法的世俗化与自然权利的谱系之争属[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)；哈特与富勒的论战属[哈特与富勒之争](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[富勒与法律的道德性](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；哈特的承认规则与内在观点属[奥斯丁的命令理论与哈特的法律概念](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)；拉兹的权威论专著，以及德沃金与霍菲尔德各自所属的单元，分别在第四、第五与[正义、权利与价值](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，本章仅仅在必要处取接口，不重复其论证。
 
 > **思考：** 「价值对齐」是本节概念的一个当代试验场。倘若诸基本善真的不可通约（第五节），那么将多元价值压缩为单一标量函数加以优化，在何种意义上是可行的，在何种意义上必然失败？请追问两点。其一，一个系统倘若必须对不可通约的价值作出排序，它所需要的是更好的算法，还是一种政治权威？其二，倘若「自明」不能成为机器的理由，那么将道德原则交给机器执行时，我们实际上是在要求机器接受一种它无法持有的论证——这一要求本身是否自洽？
 
@@ -34,7 +34,7 @@
 
 **5. 法律的「核心情形」与「焦点意义」（central case / focal meaning）。** 菲尼斯借亚里士多德用以讨论「同名同源」的装置说明：一个术语可以在核心意义上使用，也可以在派生意义上使用，而派生意义只有参照核心意义才可理解；据此，法理论必须以完全意义上的法为分析对象，边缘情形（如不义之法）依其与核心情形的关联得到说明。该装置由亚里士多德引入，菲尼斯在 1980 年将它移用于法概念的分析。相互差异在于方法论立场：哈特的「描述性社会学」与凯尔森的「纯粹法学」都主张法的识别可以仅仅依据非评价性特征，菲尼斯则主张不能，因为「何者为重要」这一选取本身已经是评价；三者构成一个方法论三角。适用范围：第四节以此立论，第八节的论战也回到这一点。详见第四、六节。
 
-**6. 自然权利（菲尼斯义）（natural rights as derived from natural law）与权利话语（rights-talk）。** 本节沿用本课程[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)既立的义项括注体例（「自然权利（霍布斯义）」「自然权利（格劳秀斯义）」），此处补第三义：权利既不是先于法律而存在的自由域，也不是与自然法并列的另一套规范，而是从自然法所要求的诸种人际关系中派生的——因此菲尼斯将它放在论正义与共同善的章节之后，而非之前。「权利话语」则指以权利为基本范畴来谈论道德与法律问题的语言习惯；菲尼斯在 1980 年以霍菲尔德（W. N. Hohfeld）的四要素（请求权、自由、权力、豁免）分析这一语言，同时指出该分析不能穷尽法律人的实际用法。差异在于顺序：霍布斯与格劳秀斯将权利置于法之先或者法之外，菲尼斯将它置于法之中。适用范围：第六节在此展开，并与本课程[权利理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)（霍菲尔德）相接。
+**6. 自然权利（菲尼斯义）（natural rights as derived from natural law）与权利话语（rights-talk）。** 本节沿用本课[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)既立的义项括注体例（「自然权利（霍布斯义）」「自然权利（格劳秀斯义）」），此处补第三义：权利既不是先于法律而存在的自由域，也不是与自然法并列的另一套规范，而是从自然法所要求的诸种人际关系中派生的——因此菲尼斯将它放在论正义与共同善的章节之后，而非之前。「权利话语」则指以权利为基本范畴来谈论道德与法律问题的语言习惯；菲尼斯在 1980 年以霍菲尔德（W. N. Hohfeld）的四要素（请求权、自由、权力、豁免）分析这一语言，同时指出该分析不能穷尽法律人的实际用法。差异在于顺序：霍布斯与格劳秀斯将权利置于法之先或者法之外，菲尼斯将它置于法之中。适用范围：第六节在此展开，并与本课[权利理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)（霍菲尔德）相接。
 
 ## 三、起点：格里塞与《实践理性的第一原则》
 
@@ -142,7 +142,7 @@
 
 ## 六、菲尼斯（下）：从自然法到自然权利
 
-第五节给出的是伦理学：基本善与九项要求如何合成道德标准。第 6 至第 12 章将这一伦理学翻译成法理论，翻译的路径是确定的：共同体与共同善（第 6 章）、正义（第 7 章）、权利（第 8 章）、权威（第 9 章）、法律（第 10 章）、义务（第 11 章）、不义之法（第 12 章）。本节沿此路径展开，但是仅仅取与法理论直接相关的四处接口；其中第 8 章是标题「从自然法到自然权利」的出处，也是与本课程[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)、[权利理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的两处对接点。
+第五节给出的是伦理学：基本善与九项要求如何合成道德标准。第 6 至第 12 章将这一伦理学翻译成法理论，翻译的路径是确定的：共同体与共同善（第 6 章）、正义（第 7 章）、权利（第 8 章）、权威（第 9 章）、法律（第 10 章）、义务（第 11 章）、不义之法（第 12 章）。本节沿此路径展开，但是仅仅取与法理论直接相关的四处接口；其中第 8 章是标题「从自然法到自然权利」的出处，也是与本课[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)、[权利理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的两处对接点。
 
 ### 1. 共同体、正义与共同善
 
@@ -150,11 +150,11 @@
 
 共同善的定义如下。菲尼斯在第 6 章第 8 节分三个义项，全书的用法是第三个：「一套条件，它使一个共同体的成员能够为自己达成合理的目标，或者为自己合理地实现那些价值——正是为了那些价值，他们才有理由在共同体中（以积极的和/或消极的方式）彼此协作」（"a set of conditions which enables the members of a community to attain for themselves reasonable objectives, or to realize reasonably for themselves the value(s), for the sake of which they have reason to collaborate with each other (positively and/or negatively) in a community."）。这个定义有两点。其一，共同善**不是**个人善的总和，而是使各人得以追求各自善的条件；其二，它「并不断言、也不蕴含共同体的成员必须全都具有相同的（或同一组）价值或目标」，它仅仅蕴含「必须存在某一套（或某些套）条件」。这两点合起来，使共同善成为连接第五节的「诸人之间不作任意偏好」与后文「权威」「法律」的中介概念。
 
-正义在第 7 章被置于共同善之后。菲尼斯分一般正义与特殊正义（分配正义与交换正义）；重要的是次序——权利不是在正义之前被列出的独立范畴，而是在正义之中被重新安顿。这正是本章标题「从自然法到自然权利」的确切含义，也是它与本课程[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)的接续关系：后者同以「从自然法到自然权利」为论题，菲尼斯则把权利重新嵌回正义之中。
+正义在第 7 章被置于共同善之后。菲尼斯分一般正义与特殊正义（分配正义与交换正义）；重要的是次序——权利不是在正义之前被列出的独立范畴，而是在正义之中被重新安顿。这正是本章标题「从自然法到自然权利」的确切含义，也是它与本课[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)的接续关系：后者同以「从自然法到自然权利」为论题，菲尼斯则把权利重新嵌回正义之中。
 
 ### 2. 权利：对「权利话语」的分析
 
-第 8 章第 2 节先做一次技术工作：用霍菲尔德的分析整理「权利话语」（rights-talk）。菲尼斯交代了霍菲尔德体系的两个基本预设：其一，一切权利断言都可无剩余地化约为四种「霍菲尔德式权利」的某一个或者其组合——请求权（claim-right）、自由（liberty）、权力（power）、豁免（immunity）；其二，断言一项霍菲尔德式权利，就是断言一个人、一个行为描述与另一个人之间的三端关系。他随即补上一个限定：这一分析「令人满意地容纳了法律人对『一项权利』及其同源词的广泛用法——尽管不是全部用法」。菲尼斯与霍菲尔德之间的全部距离就在这一限定上（本课程[权利理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)）。
+第 8 章第 2 节先做一次技术工作：用霍菲尔德的分析整理「权利话语」（rights-talk）。菲尼斯交代了霍菲尔德体系的两个基本预设：其一，一切权利断言都可无剩余地化约为四种「霍菲尔德式权利」的某一个或者其组合——请求权（claim-right）、自由（liberty）、权力（power）、豁免（immunity）；其二，断言一项霍菲尔德式权利，就是断言一个人、一个行为描述与另一个人之间的三端关系。他随即补上一个限定：这一分析「令人满意地容纳了法律人对『一项权利』及其同源词的广泛用法——尽管不是全部用法」。菲尼斯与霍菲尔德之间的全部距离就在这一限定上（本课[权利理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)）。
 
 第 3 节处理「义务是否先于权利」。菲尼斯的回答是否定的，但是方式值得注意。他先承认哈特对「选择/意志论」所作的让步——哈特承认该理论不足以解释人们在评估法律的正义性或者合宪性时对权利的用法，此时「权利概念的核心既不是个人的选择，也不是个人的利益，而是基本的或根本的个人需要」；换成菲尼斯的术语，就是「人类繁荣的基本方面」。据此他给出本章的关键表述：「现代的权利用语与语法，是一种多面的工具，用以从受益者的角度，报告与断言正义关系的各项要求或其他含义」（"the modern vocabulary and grammar of rights is a many-faceted instrument for reporting and asserting the requirements or other implications of a relationship of justice from the point of view of the person(s) who benefit(s) from that relationship."）。这一定义即义项括注「自然权利（菲尼斯义）」的全部内容：权利从正义关系派生，而正义关系又从自然法（基本善与九项要求）派生——因此权利既不是先于法律的自由域，也不是与自然法并立的另一套规范，而是**从自然法所要求的诸关系中派生的**。
 
@@ -168,7 +168,7 @@
 
 第 4 节的法治（Rule of Law）给出八项欲求事项：规则必须前溯而不溯及既往、并非不可能被遵守、经颁布、清晰、彼此融贯、足够稳定、下位命令受上位规则指引，以及拥有制定、管理与适用规则之权力者对其自身遵守规则负责并依法施政。菲尼斯强调这八项中「没有一项仅仅是意义内容的特征；全都涉及制度与过程的性质」（"None of the eight desiderata is merely a characteristic of a meaning-content... all involve qualities of institutions and processes."）——颁布要求存在一个法律人职业阶层，融贯要求一个被授权并且愿意超越冲突规则之语词的司法机构。这一强调决定了他与富勒的关系（第八节）。
 
-第 7 节处理「实证法从自然法的派生」。菲尼斯用两个例子区分两种方式。第一种以谋杀法为例：它的要求与「不得故意杀害无辜」这一实践理性要求几乎重合，阿奎那称之为以一种类似于从一般原理推演出可证明结论的方式从自然法派生——这就是**结论式派生**。第二种以交通规则为例：「在『靠左行驶，时速低于 70 英里』以某一方式被确定下来之前，不存在交通规则的法律规则；立法者选择『左』而不选择『右』、选择『70』而不选择『65』，本来也无需理由」（"Until the stipulation 'drive on the left, and at less than 70 miles per hour' was posited by one of these means, there was no legal rule of the road; moreover, there was no need for the legislator to have a reason for choosing 'left' rather than 'right' or '70' rather than '65'."）。然而交通规则同时又「终究从实践理性的恒久原则（它要求我们尊重自己与他人的身体安全）获得其全部规范力」——这就是**规定式派生**（*determinatio*，规定）：内容由制定者选定，一经选定即具约束力，却不是被一般要求所蕴含的。这一区分回指本课程[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)「结论式派生／规定式派生」，也是理解第 12 章的前提。
+第 7 节处理「实证法从自然法的派生」。菲尼斯用两个例子区分两种方式。第一种以谋杀法为例：它的要求与「不得故意杀害无辜」这一实践理性要求几乎重合，阿奎那称之为以一种类似于从一般原理推演出可证明结论的方式从自然法派生——这就是**结论式派生**。第二种以交通规则为例：「在『靠左行驶，时速低于 70 英里』以某一方式被确定下来之前，不存在交通规则的法律规则；立法者选择『左』而不选择『右』、选择『70』而不选择『65』，本来也无需理由」（"Until the stipulation 'drive on the left, and at less than 70 miles per hour' was posited by one of these means, there was no legal rule of the road; moreover, there was no need for the legislator to have a reason for choosing 'left' rather than 'right' or '70' rather than '65'."）。然而交通规则同时又「终究从实践理性的恒久原则（它要求我们尊重自己与他人的身体安全）获得其全部规范力」——这就是**规定式派生**（*determinatio*，规定）：内容由制定者选定，一经选定即具约束力，却不是被一般要求所蕴含的。这一区分回指本课[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)「结论式派生／规定式派生」，也是理解第 12 章的前提。
 
 ### 4. 义务与不义之法
 
@@ -178,7 +178,7 @@
 
 第 4 节处理那句标语。菲尼斯先摆古典文本：奥古斯丁早期对话中一个人物说「不公正的法似乎不像是法」；阿奎那引用了这句话，但是给出自己的更加审慎的表述——不义之法「与其说是法，不如说是暴行」（"more outrages than laws"），「不是法而是法的腐坏」（"not law but a corruption of law"），更加精确地说「不是单纯的法（*simpliciter*，即直截了当或焦点意义上的法），而是法的一种变态」，但是它在一个重要方面仍具法的性质：它是上者对下者的命令。菲尼斯的结论分两层。第一层：「因此，阿奎那小心地避免径直说『不义之法不是法』。但在末了，他即使说了那句话也无妨」（"Thus, Aquinas carefully avoids saying flatly that 'an unjust law is not a law: lex injusta non est lex'. But in the end it would have mattered little had he said just that."）。第二层说明为何无妨：「因为那个陈述要么是纯粹的胡说、径直的自相矛盾，要么就是以戏剧化方式说出阿奎那更字面上所说的那个要点——不义之法在『法』一词的焦点意义上（即 *simpliciter*）不是法，尽管它在该词的派生意义上（即 *secundum quid*）是法」（"the statement either is pure nonsense, flatly self-contradictory, or else is a dramatization of the point more literally made by Aquinas when he says that an unjust law is not law in the focal sense of the term 'law' (i.e. simpliciter) notwithstanding that it is law in a secondary sense of that term (i.e. secundum quid)."）。
 
-这一处理必须与本课程[哈特与富勒之争](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[富勒与法律的道德性](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的哈特—富勒之争对读。菲尼斯在此既不同于富勒——富勒以「内在道德」与「外在道德」之二分立论，菲尼斯仅仅承认一组实践合理性要求；也不同于拉德布鲁赫式的立场——他不将极端不义之法径直排除在「法」之外，而是说它在焦点意义上不是完全的法。问题因此从「它还是不是法」被移到「它是不是完全意义上的法」。这一移动同时构成[法律实证主义](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与[解释主义与裁判](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的起点：前者回答「打了折扣的法」为何仍是法，后者回答「完全意义上的法」由什么构成。
+这一处理必须与本课[哈特与富勒之争](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[富勒与法律的道德性](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的哈特—富勒之争对读。菲尼斯在此既不同于富勒——富勒以「内在道德」与「外在道德」之二分立论，菲尼斯仅仅承认一组实践合理性要求；也不同于拉德布鲁赫式的立场——他不将极端不义之法径直排除在「法」之外，而是说它在焦点意义上不是完全的法。问题因此从「它还是不是法」被移到「它是不是完全意义上的法」。这一移动同时构成[法律实证主义](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与[解释主义与裁判](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的起点：前者回答「打了折扣的法」为何仍是法，后者回答「完全意义上的法」由什么构成。
 
 > **思考：** 将「打了折扣意义上的法」置于自动化治理的场景：一个由系统零折扣地执行的不义规则，其规范资格的减损究竟表现在哪里——规则的文本效力、官员服从的义务，还是公民遵守的理由？先答这一层，再进一层：倘若执行不再需要官员的判断，「官员受约束」这一法治要求是否失去了对象，而这也正是自动化治理区别于人治的地方？菲尼斯说这一命题不供法庭立即适用；那么当法庭面对一个由系统执行的不义规则时，它所能援引的是焦点意义的命题，还是仍需要第 12 章第 3 节关于服从义务的分疏？
 
@@ -204,7 +204,7 @@
 
 第四节的结论已经排除了一种常见误读：菲尼斯与实证主义者的争论不在「法律与道德有无联系」。双方都承认存在经验上的联系——实证主义者不否认法律内容受道德影响，菲尼斯也不否认法律的存在是经验事实。争论因此被精确到两点。其一，描述性法理论能否价值中立：实证主义者主张能以非评价性特征识别法律，菲尼斯主张「何者为重要」的选取本身已经是评价（第四节）。其二，法律是否**必然主张**正当权威：这是本节的主线。
 
-这一精确化有一个背景。1958 年哈特与富勒的论战（本课程[哈特与富勒之争](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[富勒与法律的道德性](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)）之后，双方一度都同意将分歧表述为「分离命题」（separability thesis）之真伪。菲尼斯的介入改变了争点的形态：他不否认法律是实证的社会事实，而是否认「对法律作价值中立的理论描述」这件事本身可以价值中立。因此分歧不在两个阵营之间，而在同一方法论问题上的两种立场。
+这一精确化有一个背景。1958 年哈特与富勒的论战（本课[哈特与富勒之争](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)、[富勒与法律的道德性](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)）之后，双方一度都同意将分歧表述为「分离命题」（separability thesis）之真伪。菲尼斯的介入改变了争点的形态：他不否认法律是实证的社会事实，而是否认「对法律作价值中立的理论描述」这件事本身可以价值中立。因此分歧不在两个阵营之间，而在同一方法论问题上的两种立场。
 
 ### 1. 争点的精确化
 
@@ -240,11 +240,11 @@
 
 ### 1. 三处文本读法之争
 
-**其一，第一实践原则的性质。** 格里塞与菲尼斯将「善应被行、应被追求，恶应被避免」读作纯实践的、自明的第一原则——它指明有待追求的善，而不颁布义务，也不从任何形而上学前提推出（第三节）。麦金纳尼（其著作见本课程[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)）则主张这一原则同时具有形而上学内容：它预设了对「善」与「人的目的」的理论把握，因此实践理性的第一原则不能与其形而上学基础分离。这一读法倘若成立，第三节「绕开实然—应然推导」的收益即部分落空——因为绕开推导的前提，正是第一原则不是从形而上学推导出来的。菲尼斯与格里塞 1981 年的《自然法的诸基本原则——对拉尔夫·麦金纳尼的答复》即回应这一读法。
+**其一，第一实践原则的性质。** 格里塞与菲尼斯将「善应被行、应被追求，恶应被避免」读作纯实践的、自明的第一原则——它指明有待追求的善，而不颁布义务，也不从任何形而上学前提推出（第三节）。麦金纳尼（其著作见本课[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)）则主张这一原则同时具有形而上学内容：它预设了对「善」与「人的目的」的理论把握，因此实践理性的第一原则不能与其形而上学基础分离。这一读法倘若成立，第三节「绕开实然—应然推导」的收益即部分落空——因为绕开推导的前提，正是第一原则不是从形而上学推导出来的。菲尼斯与格里塞 1981 年的《自然法的诸基本原则——对拉尔夫·麦金纳尼的答复》即回应这一读法。
 
 **其二，基本善的依附问题。** 希廷格 1987 年的《对新自然法理论的批评》将争论系统化。其核心指控是：新自然法理论将实践理性与形而上学切割，使基本善成为一份无所依附的价值清单——「善」不再由「人之所是」界定，实践理性因而成为一种脱离其形而上学根基、自行其是的官能。希廷格指出，这一切割的代价是基本善清单失去了可辩护的封闭性：倘若善不由人性界定，则何以恰好是这七项，而不是别的清单？这一指控与第三节所标示的「代价」是同一个问题的两面——放弃从人性推导道德，换来的是「自明」的辩护负担，而这一负担此刻就压在「七项」这个数目上。
 
-**其三，「自由」概念的两种类型。** 潘卡尔 1995 年的《基督教伦理学的诸源头》（法文原著 1985）提出一个更具谱系学深度的批评。他区分两种自由：「卓越的自由」（freedom for excellence）——为善而作选择的能力，其方向由善界定；与「无差别的自由」（freedom of indifference）——在诸善之间作选择的能力，其本身无方向。潘卡尔认为，新自然法理论在反对比例主义时，恰恰继承了近代的「无差别的自由」概念——基本善清单被设想为可供「自由选择」的诸选项——因而它在自由概念上不属于托马斯传统，而属于它所反对的近代传统。波特 2005 年的《自然作为理由》则从另一个方向切入：她从经院文献的历史语境出发，论证自然法学说不能被读成一套自足的理性伦理——它在经院传统中始终预设一个更大的神学框架，将它孤立为一种「无启示的伦理学」，是对文本的误读（回指本课程[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)）。
+**其三，「自由」概念的两种类型。** 潘卡尔 1995 年的《基督教伦理学的诸源头》（法文原著 1985）提出一个更具谱系学深度的批评。他区分两种自由：「卓越的自由」（freedom for excellence）——为善而作选择的能力，其方向由善界定；与「无差别的自由」（freedom of indifference）——在诸善之间作选择的能力，其本身无方向。潘卡尔认为，新自然法理论在反对比例主义时，恰恰继承了近代的「无差别的自由」概念——基本善清单被设想为可供「自由选择」的诸选项——因而它在自由概念上不属于托马斯传统，而属于它所反对的近代传统。波特 2005 年的《自然作为理由》则从另一个方向切入：她从经院文献的历史语境出发，论证自然法学说不能被读成一套自足的理性伦理——它在经院传统中始终预设一个更大的神学框架，将它孤立为一种「无启示的伦理学」，是对文本的误读（回指本课[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)）。
 
 三处争点的位置不同——第一处在第一原则，第二处在基本善清单，第三处在自由概念——但是它们是同一道裂缝的三处外露。这道裂缝在第三节已经标出，此处看它在内部争论中如何被各方据为己用。
 
@@ -284,7 +284,7 @@
 
 > **思考：** 论文写作中最容易得出的结论是「某位作者前后矛盾」。在以矛盾作结之前，请先检验：那是文本自身的矛盾，还是你的解释框架造成的矛盾？以本章第九节为例，麦金纳尼、希廷格、潘卡尔对同一理论的三种读法，看似各自指向不同的「偏离」，实为同一处困难的三处表现——请先辨认困难所在，再判断谁是误读。
 
-**需要系统教科书的读者**：本章的通史位置可参凯利 ***《西方法律理论简史》*** 与莫中森 ***《法理学：从希腊到后现代》*** 的相关章节；英文教材可取西姆蒙兹 ***《法理学的核心问题》*** 与比克斯 ***《法理学：理论与语境》*** 中的自然法部分。倘若仅仅读一本，建议读凯利：他将自然法的世俗化放在法律思想的连续叙事中，便于看清本课程各单元之间的接续关系。
+**需要系统教科书的读者**：本章的通史位置可参凯利 ***《西方法律理论简史》*** 与莫中森 ***《法理学：从希腊到后现代》*** 的相关章节；英文教材可取西姆蒙兹 ***《法理学的核心问题》*** 与比克斯 ***《法理学：理论与语境》*** 中的自然法部分。倘若仅仅读一本，建议读凯利：他将自然法的世俗化放在法律思想的连续叙事中，便于看清本课各单元之间的接续关系。
 
 > **思考：** 教科书给予你的是地图，不是地形。请任选其中一处关于「自然法」的概括，用本章的原始文献检验它是否过度简化——特别注意它是否将「基本善清单」当作自然法理论的核心主张，从而错过了本章第三节所标示的「第一实践原则」这一更加根本的起点。
 

@@ -8,7 +8,7 @@
 
 本章围绕三个问题展开，它们也是贯穿全页的三条轴线。**其一是效力的根据**：自然法为什么拘束人——因为它出自神的理性（阿奎那），因为它是与自然相合的正当理性（西塞罗），还是因为它是上帝植入人心的秩序痕迹（奥古斯丁）？**其二是认识的途径**：人凭什么知道自然法的内容——凭借一种不可磨灭的良知习性（synderesis）与随之而来的良心（conscientia），凭借依自然倾向的秩序（ordo inclinationum naturalium）逐层展开的诸箴规，还是凭借理性对普遍秩序的直观？**其三是与实证法的关系**：人法如何从自然法取得效力——是「结论式」地推演而来，还是「规定式」地被确定下来；而当人法违背自然法时，它是否仍然是法？这三个问题在后世被分别继承：效力的根据问题在近代转成自然法世俗化的论题，认识途径问题转成道德认识论的问题，与实证法的关系问题则成为哈特—富勒论战（Hart–Fuller debate）与菲尼斯（John Finnis）自然法理论的核心。
 
-本章的学习地图如下：先辨名实（第二节），再自希腊与希腊化的渊源读起（第三节），依次细读西塞罗（第四节）与罗马法学家对自然法的实用化（第五节），转入奥古斯丁（第六节），继而用三节篇幅细读阿奎那《神学大全》的法律论（第七至九节），接着考察经院之后古典传统的裂变（第十节），盘点二十世纪的批评与两次复兴（第十一节），最后落到中文语境的译介与「天理」之争（第十二节）；阅读次序的建议见第十三节。与相邻章节的界分需要说明：索福克勒斯《安提戈涅》中诸神的不成文法与君主敕令的冲突属本课程[安提戈涅：法律的源初冲突](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；柏拉图论法律与国家属[古代法](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，亚里士多德《尼各马可伦理学》第五卷的分配正义与矫正正义属[亚里士多德论矫正正义与分配正义](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，本章只在第三节取该卷第七章的「自然正义」；自格劳秀斯（Hugo Grotius）起的自然法世俗化、萨拉曼卡学派与近代早期的万国法论说，以及自然权利的谱系之争，除第十节必要的接缝外，一律归[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)；休谟（David Hume）的「是—应当」之分与康德的道德哲学属[近代哲学：笛卡尔、休谟与康德](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；哈特—富勒论战、菲尼斯的自然法理论属[自然法的复兴](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；布莱克斯通（William Blackstone）与边沁（Jeremy Bentham）则属[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)。
+本章的学习地图如下：先辨名实（第二节），再自希腊与希腊化的渊源读起（第三节），依次细读西塞罗（第四节）与罗马法学家对自然法的实用化（第五节），转入奥古斯丁（第六节），继而用三节篇幅细读阿奎那《神学大全》的法律论（第七至九节），接着考察经院之后古典传统的裂变（第十节），盘点二十世纪的批评与两次复兴（第十一节），最后落到中文语境的译介与「天理」之争（第十二节）；阅读次序的建议见第十三节。与相邻章节的界分需要说明：索福克勒斯《安提戈涅》中诸神的不成文法与君主敕令的冲突属本课[安提戈涅：法律的源初冲突](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；柏拉图论法律与国家属[古代法](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，亚里士多德《尼各马可伦理学》第五卷的分配正义与矫正正义属[亚里士多德论矫正正义与分配正义](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，本章只在第三节取该卷第七章的「自然正义」；自格劳秀斯（Hugo Grotius）起的自然法世俗化、萨拉曼卡学派与近代早期的万国法论说，以及自然权利的谱系之争，除第十节必要的接缝外，一律归[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)；休谟（David Hume）的「是—应当」之分与康德的道德哲学属[近代哲学：笛卡尔、休谟与康德](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；哈特—富勒论战、菲尼斯的自然法理论属[自然法的复兴](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；布莱克斯通（William Blackstone）与边沁（Jeremy Bentham）则属[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)。
 
 > **思考：** 「自然法」在当代的强势回归几乎都不以神为前提：1948 年《世界人权宣言》第 1 条诉诸「固有尊严」，数字权利论者称某些权利先于任何立法，而人工智能的对齐（alignment）讨论常预设一套不依赖于具体立法者的正确规则。请用本章的三条轴线追问：这些主张如果不要神，效力根据落在哪里；如果不要 synderesis 与自然倾向，内容凭什么被认识；而「先于任何立法的权利」与阿奎那所称「人法不得与自然法相悖」，是同一命题的世俗版本，还是根本不同的东西？
 
@@ -18,13 +18,13 @@
 
 **1. 永恒法、自然法、人法与神法（lex aeterna / lex naturalis / lex humana / lex divina）。** 指阿奎那在法律论中建立的四种法的区分。永恒法（lex aeterna）是神的治理理念，即「神用以治理万物的理性」；自然法（lex naturalis）是理性造物对永恒法的分有；人法（lex humana）是人类依实践理性颁布的具体规定；神法（lex divina）是载于圣经的启示之法，用以补足人法在人生的终极目的上无力指引的欠缺。时段上，这一划分的系统表述成于十三世纪（第七、八、九节），但其要素在前代已分散存在：永恒法的语汇源自奥古斯丁，四分法的雏形见于十二世纪教会法学家（格拉提安（Gratian）、鲁菲努斯（Rufinus））的著作。差异的关键不在四项的清单，而在它们的层级关系——这不是四种并列的法，而是分有与派生的序列：自然法分有永恒法，人法又从自然法取得效力。由此可知，「自然法」在本传统中始终是关系性概念，其内容取决于它在上一位阶中的位置。适用范围：凡遇「某规则何以拘束人」或「人法可否违背自然法」的问题，都要在这一层级中定位。
 
-**2. 自然法与万国法（ius naturale / ius gentium）。** 指罗马法传统中两个相邻的规范层级。ius naturale 指自然所立的法，乌尔比安（Ulpian）的著名定义称它是「自然教给一切动物的法」（"quod natura omnia animalia docuit"）；ius gentium 则指「自然理性在一切人之间所确立的法」，由一切民族共同遵守。时段上，三分的结构（自然法、万国法、市民法）由乌尔比安与优士丁尼《法学总论》（I. 2）确立，而在此之前盖尤斯（Gaius）只作市民法与万国法的二分；中世纪注释法学沿用三分，直到十六至十七世纪萨拉曼卡学派与格劳秀斯把万国法从自然法中切割出来（本课程[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)）。差异在于规范根据：ius naturale 的根据是自然，ius gentium 的根据是「一切民族的共同实践」——前者是规范性的，后者是事实性的。二者之所以被长期合并，恰因为它使自然法论证得以借万国法的经验材料充当自身正确性的证据；这一便利也是十七世纪以后必须切割它们的理由。适用范围：第五节；并须与格劳秀斯意义上的万国法对勘。
+**2. 自然法与万国法（ius naturale / ius gentium）。** 指罗马法传统中两个相邻的规范层级。ius naturale 指自然所立的法，乌尔比安（Ulpian）的著名定义称它是「自然教给一切动物的法」（"quod natura omnia animalia docuit"）；ius gentium 则指「自然理性在一切人之间所确立的法」，由一切民族共同遵守。时段上，三分的结构（自然法、万国法、市民法）由乌尔比安与优士丁尼《法学总论》（I. 2）确立，而在此之前盖尤斯（Gaius）只作市民法与万国法的二分；中世纪注释法学沿用三分，直到十六至十七世纪萨拉曼卡学派与格劳秀斯把万国法从自然法中切割出来（本课[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)）。差异在于规范根据：ius naturale 的根据是自然，ius gentium 的根据是「一切民族的共同实践」——前者是规范性的，后者是事实性的。二者之所以被长期合并，恰因为它使自然法论证得以借万国法的经验材料充当自身正确性的证据；这一便利也是十七世纪以后必须切割它们的理由。适用范围：第五节；并须与格劳秀斯意义上的万国法对勘。
 
 **3. 自然与约定（physis / nomos）。** 指希腊语中一对对立的概念：physis 指事物的本性、自然所定者，nomos 指习俗、成文立法与人为约定。二者之争的核心问题是：正义与法律究竟出于自然，还是仅出于约定？时段上，这一对概念在公元前五世纪的智者派论说中成型（安提丰（Antiphon）、卡利克勒斯（Callicles）、普罗泰戈拉（Protagoras）），经柏拉图与亚里士多德的改造而进入哲学传统，亚里士多德以「自然正义／约定正义」的区分给出折中答案（第三节）。差异在于主张的方向：physis 一侧主张规范有自然根据，故普遍而不变；nomos 一侧主张规范只是约定，故随城邦而异。这对概念与「自然法／实证法」的对立并不等同——希腊人尚无近代意义上的「立法者」形象，其 nomos 兼含习俗与立法两义，因而不宜径译为「实证法」。适用范围：第三节；也是理解亚里士多德第五卷第七章的前提。
 
 **4. 良知习性与良心（synderesis / conscientia）。** 指经院哲学区分开的两个环节：synderesis 是心灵对实践第一原理的不可磨灭的自然把握，conscientia 则是把这一把握应用于具体行为的判断，即通常所说的「良心」。前者是习性（habitus），后者是行动（actus）；阿奎那据此解释了一个表面矛盾的现象——人人知晓善恶的一般原理，却仍在具体判断上出错。时段上，synderesis 一词语源可溯至耶罗米（Jerome）注解《以西结书》时的一处讹写（本当作「良知」），经彼得·隆巴德（Peter Lombard）的《箴言四书》进入经院讨论，阿奎那在《神学大全》第一集第 79 题第 12 问与第二集第一部第 94 题第 1 至 2 问中予以系统处理。差异在于与近代诸说的分别：它不同于「道德感」（moral sense），因为它是理性的习性而非情感；也不同于康德的实践理性，因为它是被给予且不可丧失的，而非自律的产物。适用范围：第八节。
 
-**5. 不成文法与成文法（agraphos nomos / written law）。** 指未经颁布而有效者与经正式颁布者之别。不成文法在古希腊以「诸神的不成文法」的形象出现，指一切城邦之上、不因敕令而改易的规范；成文法则是经立法程序颁布的制定法。时段上，这是本课程最早的母题（安提戈涅：法律的源初冲突），在罗马法中它以「一切民族共用的法」延续，在中世纪则以「自然法未经人颁布而有效」的形式重现。差异在于：成文与不成文之别并不就是实证法与自然法之别——自然法在阿奎那那里仍有其「颁布」（promulgation）的时刻，只是颁布者是神；若把二者径直等同，就会误以为自然法的特征是「未成文」，从而错过阿奎那法律论的第一要件（第七节）。适用范围：作为母题回指[安提戈涅：法律的源初冲突](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，其文本依据在第三节处理。
+**5. 不成文法与成文法（agraphos nomos / written law）。** 指未经颁布而有效者与经正式颁布者之别。不成文法在古希腊以「诸神的不成文法」的形象出现，指一切城邦之上、不因敕令而改易的规范；成文法则是经立法程序颁布的制定法。时段上，这是本课最早的母题（安提戈涅：法律的源初冲突），在罗马法中它以「一切民族共用的法」延续，在中世纪则以「自然法未经人颁布而有效」的形式重现。差异在于：成文与不成文之别并不就是实证法与自然法之别——自然法在阿奎那那里仍有其「颁布」（promulgation）的时刻，只是颁布者是神；若把二者径直等同，就会误以为自然法的特征是「未成文」，从而错过阿奎那法律论的第一要件（第七节）。适用范围：作为母题回指[安提戈涅：法律的源初冲突](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，其文本依据在第三节处理。
 
 ## 三、自然法的希腊与希腊化渊源
 
@@ -32,13 +32,13 @@
 
 自然法的问题意识并非始于罗马。它的雏形是公元前五世纪雅典的一场争论：当城邦的法律由公民大会随时增删，当出海经商的人发现异邦的风俗与自己城邦的律法同样稳固，法律之为「约定」（nomos）而非「自然」（physis）便不再只是一句口号。这场争论的极端形态见于智者派。普罗泰戈拉（Protagoras）以「人是万物的尺度」取消了规范的自然根据；安提丰（Antiphon）的 ***《论真理》*** 残篇则把对立推到底：依自然，人人生而平等，无所谓贵贱之别，而人为的律法却要求人尊重那些本性上并不更优越的人——因此违背律法只在被人看见时才可耻，违背自然则在任何情况下都造成实际损害。柏拉图 ***《高尔吉亚》（[Gorgias](https://www.gutenberg.org/ebooks/1672)）*** 中的卡利克勒斯（Callicles）走得更远：所谓自然正义，就是强者应当统治弱者、并取得多于他人的份额，城邦的律法不过是弱者为了保护自己而设的圈套。
 
-这一争论的成果与限度如下。**成果**在于它第一次把「高于人为立法的正当」确立为一个必须回答的问题——本课程[安提戈涅：法律的源初冲突](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)中「诸神的不成文法」正是这一问题的悲剧形式，此处不再重复。**限度**在于智者派只完成了否定的一半：他们指出了 nomos 的人为性，却没有说明自然凭什么提供规范。填补这一空缺的正是斯多亚派，而在此之前，亚里士多德给出了一个折中方案。
+这一争论的成果与限度如下。**成果**在于它第一次把「高于人为立法的正当」确立为一个必须回答的问题——本课[安提戈涅：法律的源初冲突](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)中「诸神的不成文法」正是这一问题的悲剧形式，此处不再重复。**限度**在于智者派只完成了否定的一半：他们指出了 nomos 的人为性，却没有说明自然凭什么提供规范。填补这一空缺的正是斯多亚派，而在此之前，亚里士多德给出了一个折中方案。
 
 ### 2. 亚里士多德：自然正义与约定正义
 
 亚里士多德（Aristotle）在 ***《尼各马可伦理学》（[Nicomachean Ethics](https://www.gutenberg.org/ebooks/8438)）*** 第五卷第七章（1134b18–35）把政治的正义再分为两支：一支是**自然正义**（physikon dikaion），「处处相同，不因其人以为真而真，亦不因其人以为假而假」；另一支是**约定正义**（nomikon dikaion），其内容起初并无定准，一旦定下便起作用——如赎金的数额、祭祀的规格。这一区分的关键在于它同时拒绝了智者派的两端：亚里士多德既不承认一切法律只是约定（他承认有自然正当之事），也不主张存在一套处处相同、不待立法而详尽的规则清单（自然正义的内容仍须由城邦立法去确定）。
 
-他在 ***《修辞学》（[Rhetoric](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0060)）*** 第一卷第十三章（1373b6–18）重述了这一区分，并给了它一个更接近后来自然法的表述：法律有「特殊」与「共同」之分，特殊者由各城邦自定，共同者「依自然而存在」，凡有争议而当城邦法律无从裁决时，便应诉诸这种共同的法——索福克勒斯的安提戈涅正是以此为自己的行动辩护。此处有两点：**其一**，亚里士多德的「自然正义」是政治正义之内的一个分支，而非一套评判一切实在法的上位法；**其二**，它在第五卷中被明确称为可变者（1134b35–1135a5），这与后世自然法「不可变更」的形象不同。至于本卷中的分配正义与矫正正义，属本课程[亚里士多德论矫正正义与分配正义](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，此处不复述。
+他在 ***《修辞学》（[Rhetoric](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0060)）*** 第一卷第十三章（1373b6–18）重述了这一区分，并给了它一个更接近后来自然法的表述：法律有「特殊」与「共同」之分，特殊者由各城邦自定，共同者「依自然而存在」，凡有争议而当城邦法律无从裁决时，便应诉诸这种共同的法——索福克勒斯的安提戈涅正是以此为自己的行动辩护。此处有两点：**其一**，亚里士多德的「自然正义」是政治正义之内的一个分支，而非一套评判一切实在法的上位法；**其二**，它在第五卷中被明确称为可变者（1134b35–1135a5），这与后世自然法「不可变更」的形象不同。至于本卷中的分配正义与矫正正义，属本课[亚里士多德论矫正正义与分配正义](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)，此处不复述。
 
 ### 3. 斯多亚：自然法的第一次系统表述
 
@@ -66,13 +66,13 @@
 
 这一句是西塞罗对自然法传统最实质的贡献：它把法的位置从宇宙移到了人的心灵——宇宙的正当理性与人心中的理性是同一个东西，区别只在后者需要被确认和完善。**由此才有后来「自然法」的完整形态**：它既是对宇宙秩序的表述，又是人凭理性可以认识的规范。同卷第 19 节再给出一个区分：严格说来，「法是命令与禁止的正当理性」（"lex est recta ratio imperandi atque prohibendi"），而「不知此法者即为不义之人，无论它写在某处，或根本无处可寻」（"quam qui ignorat, is est iniustus, siue est illa scripta uspiam siue nusquam"）。**「无论写在某处，或根本无处可寻」** 一句是本节要害：成文与否不影响法之为法，这就把「成文法／不成文法」之别与「法／非法」之别彻底分开（概念辨析第 5 组）。
 
-西塞罗随即承认，日常言谈难免「通俗地」把成文的规定也称作法——「有时不得不通俗地说，把成文规定其所欲者也称为法」（"populariter interdum loqui necesse erit, et appellare eam legem, quae scripta sancit quod vult"）。于是《论法律》第一卷实际给出了一个两层结构：**严格意义的法出于自然，通常所谓的法则是它的成文形式**。这一区分与两千余年后奥斯丁所谓「严格意义上的法律」（law properly so called）恰成遥远的对照——同一短语，一个指合乎自然的理性秩序，一个指以制裁为后盾的主权命令（本课程[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)）。
+西塞罗随即承认，日常言谈难免「通俗地」把成文的规定也称作法——「有时不得不通俗地说，把成文规定其所欲者也称为法」（"populariter interdum loqui necesse erit, et appellare eam legem, quae scripta sancit quod vult"）。于是《论法律》第一卷实际给出了一个两层结构：**严格意义的法出于自然，通常所谓的法则是它的成文形式**。这一区分与两千余年后奥斯丁所谓「严格意义上的法律」（law properly so called）恰成遥远的对照——同一短语，一个指合乎自然的理性秩序，一个指以制裁为后盾的主权命令（本课[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)）。
 
 ### 3. 《论义务》与伦理学的转写
 
 ***《论义务》（[De Officiis](https://www.gutenberg.org/ebooks/47001)）*** 写于公元前 44 年，即恺撒被刺之后数月，以书信体致其子马库斯，凡三卷。它的哲学底本仍是斯多亚，但体裁已由思辨转为规训：讨论的不是「法是什么」，而是「人应如何行事」。第一卷把「合宜」（honestum）分为四端——"omne, quod est honestum, id quattuor partium oritur ex aliqua": 求真的智虑、维护人类社会的正义、心志的高迈与刚毅、以及言行中的秩序与节度（即wise、just、brave、temperate 四德）——并强调四者"inter se colligata atque implicata"（「相互联结、彼此交织」），因而不可分离地取得其一。这一「诸德一体」的主张，是自然法的秩序观在行为层面的投影：既然人的本性有其确定的结构，德性便不是任意的偏好集合，而是一套彼此蕴含的要求。
 
-《论义务》在法理学史上的位置不在其理论深度，而在其**传播宽度**。它把自然法的框架转写为罗马统治阶层的行动准则，并在四世纪被安布罗斯（Ambrose）仿写为基督教的 ***《论义务》***，从而进入教会伦理的谱系。**西塞罗的总贡献因此不在原创**：他的宇宙论、社会性与正当理性皆取自斯多亚（第三节），他关于自然法的实质命题也大体沿袭前人。他的贡献在术语与传播——lex、ius、ratio、natura、officium 这一组拉丁词汇在其笔下被固定下来，成为此后一千五百年思考自然法时的默认语汇；而他为共和国危机所写的论证，又把自然法从希腊化的宇宙论变成了政治论战中的武器。这一转换的代价同样明显：当他以「与自然相合的正当理性」为罗马的支配地位辩护时（本课程[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)将接续这一线索），自然法的普遍性与罗马的帝国利益之间便出现了难以弥合的张力。
+《论义务》在法理学史上的位置不在其理论深度，而在其**传播宽度**。它把自然法的框架转写为罗马统治阶层的行动准则，并在四世纪被安布罗斯（Ambrose）仿写为基督教的 ***《论义务》***，从而进入教会伦理的谱系。**西塞罗的总贡献因此不在原创**：他的宇宙论、社会性与正当理性皆取自斯多亚（第三节），他关于自然法的实质命题也大体沿袭前人。他的贡献在术语与传播——lex、ius、ratio、natura、officium 这一组拉丁词汇在其笔下被固定下来，成为此后一千五百年思考自然法时的默认语汇；而他为共和国危机所写的论证，又把自然法从希腊化的宇宙论变成了政治论战中的武器。这一转换的代价同样明显：当他以「与自然相合的正当理性」为罗马的支配地位辩护时（本课[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)将接续这一线索），自然法的普遍性与罗马的帝国利益之间便出现了难以弥合的张力。
 
 > **思考：** 西塞罗的论证结构在当代有两个显眼的对应物。其一是宪法中的「高级法」主张：某些规范之所以约束立法机关，不是因为它们由更高的机关制定，而是因为它们与「事物的本性」或实践理性相合；其二是国际法中的国际习惯法与强行法（jus cogens）——其效力据称不依赖任何国家的同意。两者都重演了西塞罗的困难：若效力不依赖立法者，那么由谁认定何为「与自然相合」？西塞罗本人恰恰否认需要一个解释者——"neque est quaerendus explanator aut interpres"——因为法就写在人的理性中。请追问：当代宪法法院宣布某项立法违宪时，它执行的是自然法式的审查，还是成文宪法的授权？若是前者，西塞罗「无需解释者」的自信如何成立；若是后者，自然法的论证又提供了什么额外的东西？
 
@@ -82,7 +82,7 @@
 
 盖尤斯（Gaius）的做法不同。D. 1.1.9 只作两分：「一切由法律与习俗治理的民族，一部分使用自己固有的法，一部分使用全人类共有的法」（"Omnes populi, qui legibus et moribus reguntur, partim suo proprio, partim communi omnium hominum iure utuntur."）。前者是市民法（ius civile），后者是万国法（ius gentium）；而万国法的根据是「一切人之间的自然理性」（"naturalis ratio inter omnes homines"）。**这里的分歧不是术语之争**：乌尔比安的自然法包纳兽类，因而无法充当人类特有的义务根据；盖尤斯的万国法以人的自然理性为据，因而可以。优士丁尼 ***《法学总论》（[The Institutes of Justinian](https://openlibrary.org/works/OL25751359W)）*** 的 I. 2 把两支合为三支，于是这一张力被写进了传世的法源文本，成为中世纪注释法学与近代自然法学反复处理的难题。
 
-罗马法学家留给后世的还有一份更实用的遗产：把自然法的观念压缩为几条可以记诵的箴规。D. 1.1.10.1 载乌尔比安之说——「法的箴规是：正直地生活，不损害他人，各得其所」（"Iuris praecepta sunt haec: honeste vivere, alterum non laedere, suum cuique tribuere"）。这一组三句在近代自然法学中被直接继承，成为自然法内容的清单式表述（本课程[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)）。同时，三分结构的内在矛盾在罗马法内部就已暴露：D. 1.5.4.1 载弗洛伦提努斯（Florentinus）的定义——「奴隶制是万国法上的一种制度，借此某人违背自然地被置于他人的支配之下」（"Servitus est constitutio iuris gentium, qua quis dominio alieno contra naturam subicitur"）。**奴隶制既属万国法，又「违背自然」**：若万国法即自然法（概念辨析第 2 组），这一条文便自相矛盾；而罗马法学家并未试图消解它，因为他们的关切不是体系的融贯，而是裁判的可操作。这一「实用化的自然法」正是奥古斯丁与阿奎那得以接手罗马文明的具体渠道——他们继承的不只是西塞罗的理论，更是这套已经进入契约与法庭的范畴体系（参 Helmholz 对自然法在法院中之实际运用的考察，第十一节）。
+罗马法学家留给后世的还有一份更实用的遗产：把自然法的观念压缩为几条可以记诵的箴规。D. 1.1.10.1 载乌尔比安之说——「法的箴规是：正直地生活，不损害他人，各得其所」（"Iuris praecepta sunt haec: honeste vivere, alterum non laedere, suum cuique tribuere"）。这一组三句在近代自然法学中被直接继承，成为自然法内容的清单式表述（本课[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)）。同时，三分结构的内在矛盾在罗马法内部就已暴露：D. 1.5.4.1 载弗洛伦提努斯（Florentinus）的定义——「奴隶制是万国法上的一种制度，借此某人违背自然地被置于他人的支配之下」（"Servitus est constitutio iuris gentium, qua quis dominio alieno contra naturam subicitur"）。**奴隶制既属万国法，又「违背自然」**：若万国法即自然法（概念辨析第 2 组），这一条文便自相矛盾；而罗马法学家并未试图消解它，因为他们的关切不是体系的融贯，而是裁判的可操作。这一「实用化的自然法」正是奥古斯丁与阿奎那得以接手罗马文明的具体渠道——他们继承的不只是西塞罗的理论，更是这套已经进入契约与法庭的范畴体系（参 Helmholz 对自然法在法院中之实际运用的考察，第十一节）。
 
 > **思考：** 罗马法的「万国法」依据的是「一切民族的共同实践」，这在当代跨国商法与国际商事仲裁中有直接的对应物：所谓商人法（lex mercatoria）、国际习惯法，以及仲裁庭援引的「一般法律原则」都以「各国普遍实践」为其效力外观。请用本节的概念追问：「各国事实上都这么做」与「这么做是正当的」之间隔着什么？当罗马人说万国法即自然法时，他们是在用一个规范性命题掩护一个事实性断言；当代论证中的同一步骤（把统计上的普遍性当作规范上的有效性）是否也在发生？
 
@@ -218,7 +218,7 @@
 
 **松动的第一处是效力根据的位移。** 阿奎那在第 90 题第 1 问得出结论：法律是理性的东西，不是意志的东西（第七节）。约翰·邓斯·司各脱（John Duns Scotus，约 1266—1308）与奥卡姆的威廉（William of Ockham，约 1287—1347）把这一顺序倒转过来。在司各脱的读法中，**十诫的两块法版地位不同**：第二块法版（涉及人与人的关系）属于严格意义的自然法，因为它可由人的自然目的推出；第一块法版（涉及对神的义务）则不然，它取决于神的意志的自由规定。奥卡姆进一步把义务的根据放在**立法者的意志**上：神的意志不受受造物之善的必然限制，他可以依其「绝对能力」（potentia absoluta）另作安排，而事实上选择的安排则属于其「秩序化能力」（potentia ordinata）。可参 ***《全集》（[Opera omnia](https://openlibrary.org/works/OL761458W)）***。
 
-**须立即加上一条学术保留。** 把司各脱与奥卡姆读成「法学实证主义的先驱」，是二十世纪教科书中的常见做法，但晚近研究对此持谨慎态度：两人都没有主张「法律就是命令」，也没有放弃自然法的认识论地位；他们争的是**自然法约束力的最后根据究竟是神的理性还是神的意志**（参 [SEP: John Duns Scotus](https://plato.stanford.edu/entries/duns-scotus/)）。**这一保留对本课程有用，因为它把真正的问题暴露出来**：如果效力根据从「正确的理由」移向「被决定的意志」，那么当意志不再是神的意志时，剩下的只能是人的意志——而这一置换正是[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)的全部内容。奥卡姆一笔的详细处理另见该章第八节。
+**须立即加上一条学术保留。** 把司各脱与奥卡姆读成「法学实证主义的先驱」，是二十世纪教科书中的常见做法，但晚近研究对此持谨慎态度：两人都没有主张「法律就是命令」，也没有放弃自然法的认识论地位；他们争的是**自然法约束力的最后根据究竟是神的理性还是神的意志**（参 [SEP: John Duns Scotus](https://plato.stanford.edu/entries/duns-scotus/)）。**这一保留对本课有用，因为它把真正的问题暴露出来**：如果效力根据从「正确的理由」移向「被决定的意志」，那么当意志不再是神的意志时，剩下的只能是人的意志——而这一置换正是[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)的全部内容。奥卡姆一笔的详细处理另见该章第八节。
 
 ### 2. 教会法与主权
 
@@ -260,7 +260,7 @@
 
 ### 3. 一次重述：d'Entrèves 与战后教科书传统
 
-**战后英语世界对自然法最重要的一次重述，是登特列夫（A. P. d'Entrèves）的《自然法》（[Natural Law](https://openlibrary.org/works/OL31246583W)，1951）**（本课程大纲指定文献）。该书的做法不是重述一套规则，而是把自然法当作**一种法的哲学**来读：它问的不是「自然法包含哪些规范」，而是「自然法这一观念为什么反复出现」——这也就是该书以「永恒回归」（eternal return）为题的那一章所处理的问题。**这一视角转换在方法上有实质后果**：若自然法是一种「关于法的哲学」，那么评价它的标准就不是它能否提供一份可用的规范清单（凯尔森的第三项指控），而是它在多大程度上维持了「法律与正义的关系」这一问题不被遗忘。
+**战后英语世界对自然法最重要的一次重述，是登特列夫（A. P. d'Entrèves）的《自然法》（[Natural Law](https://openlibrary.org/works/OL31246583W)，1951）**（本课大纲指定文献）。该书的做法不是重述一套规则，而是把自然法当作**一种法的哲学**来读：它问的不是「自然法包含哪些规范」，而是「自然法这一观念为什么反复出现」——这也就是该书以「永恒回归」（eternal return）为题的那一章所处理的问题。**这一视角转换在方法上有实质后果**：若自然法是一种「关于法的哲学」，那么评价它的标准就不是它能否提供一份可用的规范清单（凯尔森的第三项指控），而是它在多大程度上维持了「法律与正义的关系」这一问题不被遗忘。
 
 **三种后续研究围绕这一视角展开。** 罗门（Heinrich Rommen）的 ***《自然法》（[The Natural Law](https://openlibrary.org/works/OL31719057W)，1947）*** 以托马斯主义为立场，把自然法的历史写成一个连续的传统：其价值在于史料密度，其立场也需读者自行辨识。克罗（Michael Bertram Crowe）的 ***《自然法的变迁面貌》（[The Changing Profile of the Natural Law](https://openlibrary.org/works/OL6461909W)，1977）*** 则相反，它的全部工作是**追踪「自然法」一词的含义如何随语境变化**——从希腊的自然（physis）到罗马的万国法，从教父的永恒法到经院的分有，从近代的自然权利到现代的批判功能。对课前预习而言，这本书的功能是把「自然法是一个词还是许多个词」这一问题直接摆在读者面前（参第二节的概念辨析）。波特（Jean Porter）的 ***《自然法与神法》（[Natural and Divine Law](https://openlibrary.org/works/OL3482381W)，1999）*** 针对一个具体的误读：经院自然法常被读成一种「自主理性」的伦理，仿佛神学语境只是外包装；波特以十二世纪教会法学家与神学家文献为例，论证**神学语境是这一学说的构成部分，而非外衣**。这一论点直接关系到第七至九节的读法：阿奎那的自然法之所以是「分有」而不是一份独立的清单，正因为它嵌在永恒法与神法之间（第七节）。
 
@@ -306,7 +306,7 @@
 
 > **思考：** 论文写作中最容易得出的结论是「某位作者前后矛盾」。在以矛盾作结之前，请先检验：那是文本自身的矛盾，还是你的解释框架造成的矛盾？以第 94 题第 5、6 问为例，两问关于「可变」与「可抹除」的答案分两层给出，表面紧张，实为同一区分的两面。
 
-**需要系统教科书的读者**：本章的通史位置可参凯利 ***《西方法律理论简史》***（[A Short History of Western Legal Theory](https://openlibrary.org/works/OL3402963W)）与莫里森 ***《法理学：从希腊到后现代》***（[Jurisprudence](https://openlibrary.org/works/OL2875813W)）的相关章节。**若只读一本，建议读凯利**：他把古典自然法放在法律思想的连续叙事中，便于看清本课程各单元之间的接续关系——尤其便于看清本章第十节与[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)之间的接缝。中译本可作辅助，但涉及术语时宜回英文原书核对：希腊语与拉丁语的不同术语在中译中常被统一为「自然法」，层次因而被抹平。
+**需要系统教科书的读者**：本章的通史位置可参凯利 ***《西方法律理论简史》***（[A Short History of Western Legal Theory](https://openlibrary.org/works/OL3402963W)）与莫里森 ***《法理学：从希腊到后现代》***（[Jurisprudence](https://openlibrary.org/works/OL2875813W)）的相关章节。**若只读一本，建议读凯利**：他把古典自然法放在法律思想的连续叙事中，便于看清本课各单元之间的接续关系——尤其便于看清本章第十节与[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)之间的接缝。中译本可作辅助，但涉及术语时宜回英文原书核对：希腊语与拉丁语的不同术语在中译中常被统一为「自然法」，层次因而被抹平。
 
 > **思考：** 教科书给你的是地图，不是地形。请任选其中的一处概括，用本章的原始文献检验它是否过度简化——例如教科书常说「阿奎那认为恶法非法」，而本章第九节已指出：阿奎那笔下并无这句话。
 
@@ -329,7 +329,7 @@
 - Aquinas, T. (c. 1265–1274) ***《神学大全》第二集第一部第 90–97 题「论法律」（[Summa Theologiae, I–II, qq. 90–97](https://www.newadvent.org/summa/2090.htm)）***：拉丁原文据 Corpus Thomisticum（[q. 90–92](https://www.corpusthomisticum.org/sth2090.html)、[q. 93](https://www.corpusthomisticum.org/sth2093.html)、[q. 94](https://www.corpusthomisticum.org/sth2094.html)、[q. 95–97](https://www.corpusthomisticum.org/sth2095.html)）；英译据 Fathers of the English Dominican Province。[→ New Advent](https://www.newadvent.org/summa/2090.htm)
 - Aquinas, T. (c. 1265–1274) ***《神学大全》第二集第二部第 57 题「论正当」（[Summa Theologiae, II–II, q. 57](https://www.corpusthomisticum.org/sth3057.html)）***：拉丁原文据 Corpus Thomisticum。本章第八节所引 ius naturale 与 ius gentium 之别出此。
 - Aquinas, T. (c. 1271–1272) ***《〈尼各马可伦理学〉评注》（[Commentary on Aristotle's Nicomachean Ethics](https://openlibrary.org/works/OL546453W)）***.
-- Aristotle. ***《尼各马可伦理学》第五卷第 7 章***（自然正义与约定正义）：本章仅取该章一处，全文处理见本课程[亚里士多德论矫正正义与分配正义](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+- Aristotle. ***《尼各马可伦理学》第五卷第 7 章***（自然正义与约定正义）：本章仅取该章一处，全文处理见本课[亚里士多德论矫正正义与分配正义](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 - Augustine. (c. 388–395) ***《论自由意志》（[On Free Choice of the Will](https://openlibrary.org/works/OL31491557W)）*** (Latin: *De Libero Arbitrio*), Book I.
 - Augustine. (413–426) ***《上帝之城》（[The City of God](https://www.newadvent.org/fathers/1201.htm)）*** (Latin: *De Civitate Dei*), Books IV, XIV, XIX.
 - Cicero. (54–51 BCE) ***《论共和国》《论法律》（[On the Commonwealth and on the Laws](https://openlibrary.org/books/OL40784494M)）***, ed. J. E. G. Zetzel, Cambridge: Cambridge University Press, 1999.
