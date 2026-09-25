@@ -228,6 +228,7 @@
 | 社会与自然 | Society and Nature |
 | 国际关系中的法律与和平 | Law and Peace in International Relations |
 | 法社会学的基本原理 | Fundamental Principles of the Sociology of Law |
+| 疑难案件 | Hard Cases |
 ## 人名
 
 | 中文 | 原文 |
@@ -763,6 +764,7 @@
 | 确定性 | determinacy |
 | 最高性 | supremacy |
 | 全面性 | comprehensiveness |
+| 疑难案件 | hard cases |
 | 开放性 | openness |
 | 新自然法理论 | new natural law theory |
 | 新托马斯主义 | neo-Thomism |
