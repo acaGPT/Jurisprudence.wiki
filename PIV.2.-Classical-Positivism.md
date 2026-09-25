@@ -1,6 +1,6 @@
 # 第四单元第 2 章　古典实证主义（Classical Positivism）
 
-> **本页用途。** 本文是《法理学》课程第四单元第 2 章「古典实证主义」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：边沁与奥斯丁的法律定义、命令说（command theory）、主权（sovereignty）、法律与道德的分离（the separation of law and morals）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章用途。** 本文是《法理学》课程第四单元第 2 章「古典实证主义」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：边沁与奥斯丁的法律定义、命令说（command theory）、主权（sovereignty）、法律与道德的分离（the separation of law and morals）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：把法律「洗净」的十九世纪纲领
 
@@ -114,7 +114,7 @@
 
 ## 十一、阅读路径
 
-**第一层（课前必读，约两小时）：** 奥斯丁《法理学的范围》第 I、V–VI 讲（刘星译本可读，对照 1861 年 Murray 版原文更佳），是本章的核心文本；可与本页第二节的概念辨析配合使用。
+**第一层（课前必读，约两小时）：** 奥斯丁《法理学的范围》第 I、V–VI 讲（刘星译本可读，对照 1861 年 Murray 版原文更佳），是本章的核心文本；可与本章第二节的概念辨析配合使用。
 
 **第二层（主读文献）：** 边沁《道德与立法原理导论》第 1、17 章（时殷弘译本），可以见出功利原理与法律定义的分工；边沁《政府片论》（沈叔平等译本）篇幅短小，适合观察命令说的最初形态与批判风格。
 
@@ -163,10 +163,10 @@
 
 ## 版权协议（Licence）
 
-本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+本章由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
-This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+This chapter is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
 
 © 2026 iLINGBIN. Moral rights of attribution reserved.

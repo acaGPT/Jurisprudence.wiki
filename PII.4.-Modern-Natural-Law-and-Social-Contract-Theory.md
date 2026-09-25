@@ -1,6 +1,6 @@
 # 第二单元第 4 章　近代自然法与社会契约论（Modern Natural Law and Social Contract Theory）
 
-> **本页用途。** 本文是《法理学》课程第二单元第 4 章「近代自然法与社会契约论」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：自然法的世俗化（the secularisation of natural law）、自然权利（natural rights）、社会契约（social contract）、从自然法到自然权利的转变（the transition from natural law to natural rights）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章用途。** 本文是《法理学》课程第二单元第 4 章「近代自然法与社会契约论」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：自然法的世俗化（the secularisation of natural law）、自然权利（natural rights）、社会契约（social contract）、从自然法到自然权利的转变（the transition from natural law to natural rights）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：当自然法不再以上帝为前提
 
@@ -20,7 +20,7 @@
 
 **2. ius 的歧义：客观法与主观权利（ius as objective law / subjective right）。** 拉丁语 ius 兼含两义：一为「正当之事」（id quod iustum est），即客观的规范秩序；一为「某人应得、可主张者」，即主观权利。两个意义在中世纪长期并存，12 世纪教会法学（格拉提安（Gratianus）的《矛盾教令集》，约 1140 年）已出现主观意义的 ius；14 至 15 世纪唯名论（奥卡姆的威廉（William of Ockham）、热尔松（Jean Gerson））使其凸显；17 世纪以后，主观义成为常态。差异与争论在于时段归属：蒂尔尼（Brian Tierney）主张主观自然权利的观念在中世纪教会法传统中已经成形，塔克（Richard Tuck）则把它推迟到 14 至 15 世纪，并据此提出自然权利理论的两阶段发展（两人的争论见第八节）。适用范围：本章副标题所指的转变就落在这一歧义上，鉴别中译也以它为据（「天赋人权」「自然权利」）的工具。
 
-**3. 自然法与自然权利（natural law / natural rights）。** 自然法指一套不依赖人为立法、普遍有效的规范秩序，规定何为正当（即本课程第二单元第 3 章的 lex naturalis 传统）；自然权利则指主体固有的、可向他人主张的自由域或请求权。时段上，从格劳秀斯经霍布斯到洛克，讨论重心由前者移向后者；至 18 世纪，自然权利成为革命话语的语法（美国《独立宣言》、法国《人权宣言》）。差异在于落脚点：自然法落在「义务—秩序」（我应当做什么），自然权利落在「主张—界限」（你不可以对我做什么）；但两者并非简单的对立——霍布斯的自然权利由自然法划界，洛克的自然法则被称为「理性之法」，权利与法在同一体系内互为条件。适用范围：这一对概念是与本课程第三单元第 3 章（菲尼斯的《自然法与自然权利》）的接口。本页按一词一义处理：本页凡指霍布斯式的「依自己意志运用力量的自由」，作「自然权利（霍布斯义）」；凡指格劳秀斯在 ius 第二义上所说的「道德品质」，作「自然权利（格劳秀斯义）」——同一译名在不同作者处的义项不一，以括注分辨。
+**3. 自然法与自然权利（natural law / natural rights）。** 自然法指一套不依赖人为立法、普遍有效的规范秩序，规定何为正当（即本课程第二单元第 3 章的 lex naturalis 传统）；自然权利则指主体固有的、可向他人主张的自由域或请求权。时段上，从格劳秀斯经霍布斯到洛克，讨论重心由前者移向后者；至 18 世纪，自然权利成为革命话语的语法（美国《独立宣言》、法国《人权宣言》）。差异在于落脚点：自然法落在「义务—秩序」（我应当做什么），自然权利落在「主张—界限」（你不可以对我做什么）；但两者并非简单的对立——霍布斯的自然权利由自然法划界，洛克的自然法则被称为「理性之法」，权利与法在同一体系内互为条件。适用范围：这一对概念是与本课程第三单元第 3 章（菲尼斯的《自然法与自然权利》）的接口。本章按一词一义处理：本章凡指霍布斯式的「依自己意志运用力量的自由」，作「自然权利（霍布斯义）」；凡指格劳秀斯在 ius 第二义上所说的「道德品质」，作「自然权利（格劳秀斯义）」——同一译名在不同作者处的义项不一，以括注分辨。
 
 **4. 自然状态与市民社会（state of nature / civil society）。** 自然状态指尚无政治权威时人的处境；它通常不是历史断言，而是一个分析装置（thought experiment），用来暴露政治权威的必要性与限度。市民社会则指已建立共同权力与法律的政治社会（political society）。这组装置由霍布斯系统化（第 13 章），洛克沿用而改造其性质（第 2 章），卢梭则把视野推向更远的史前（第六节）。三者的差异是理解本章的关键：霍布斯的自然状态即战争状态，是「一切人反对一切人的战争」；洛克的自然状态是「完备的自由，却不是放任」（"a state of perfect freedom... but not a state of licence"），且必须与战争状态（state of war）严格区分——自然状态的缺陷是无共同裁判者，战争状态则是有人以强力侵犯他人；卢梭的自然状态先于理性与语言，其动力是自爱（amour de soi）与怜悯（pitié）。适用范围：任何契约论的论证起点。
 
@@ -105,7 +105,7 @@
 
 二十世纪中叶以后，译介转入体系化的轨道。商务印书馆「汉译世界学术名著丛书」陆续提供了本章读物的标准中译：斯宾诺莎 ***《神学政治论》*** （温锡增译，1963）、洛克 ***《政府论》*** 下篇（叶启芳、瞿菊农译，1964; 上篇迟至 1982 年才出版）、卢梭 ***《社会契约论》*** （何兆武译，1980）、霍布斯 ***《利维坦》*** （黎思复、黎廷弼译，1985）。格劳秀斯 ***《战争与和平法》*** 的中译要晚得多：1930 年商务印书馆曾出版岑德彰以文言节译的 ***《国际法典》***，完整的现代译本是 2005 年何勤华等据坎贝尔（A. C. Campbell）1901 年英译本转译、2017 年修订再版的。这条转译路径带来一个具体后果：坎贝尔节译本省略的章节（包括格劳秀斯关于海洋与河流权利的讨论），涉及《海洋自由论》与《战争与和平法》的关联（第三节），因此严格的研究仍须回到拉丁文原本或 Liberty Fund 的 Tuck 校勘本。
 
-当代中文语境中最活跃的一条线索，是对「自然权利」谱系的再讨论。施特劳斯 ***《自然权利与历史》*** 的中译（彭刚译，三联书店，2003）把「现代自然权利的危机」这一诊断带入汉语学界，并引发持续争论：有论者接受其对历史主义与相对主义的批评，也有论者指出这一叙事以古典目的论为预设，难以与中国思想传统对接。研究层面的缺口也相当具体：塔克与蒂尔尼的著作尚无中译，普芬道夫八卷本《自然法与万民法》亦无完整中译（第七节），相关讨论因此仍主要依赖外文文献。此外还有一个更本土的问题：中国传统中的「天理」「天命」观念与自然法是否可比——这一争论长期存在，也直接关系到本课程第二单元第 3 章所讨论的经院自然法能否被平行阅读。本页不预设结论，只提示一点方法上的区分：讨论「自然法在中国」时，须先分清是在比较两种理论的内部结构，还是在寻找功能上的等价物。
+当代中文语境中最活跃的一条线索，是对「自然权利」谱系的再讨论。施特劳斯 ***《自然权利与历史》*** 的中译（彭刚译，三联书店，2003）把「现代自然权利的危机」这一诊断带入汉语学界，并引发持续争论：有论者接受其对历史主义与相对主义的批评，也有论者指出这一叙事以古典目的论为预设，难以与中国思想传统对接。研究层面的缺口也相当具体：塔克与蒂尔尼的著作尚无中译，普芬道夫八卷本《自然法与万民法》亦无完整中译（第七节），相关讨论因此仍主要依赖外文文献。此外还有一个更本土的问题：中国传统中的「天理」「天命」观念与自然法是否可比——这一争论长期存在，也直接关系到本课程第二单元第 3 章所讨论的经院自然法能否被平行阅读。本章不预设结论，只提示一点方法上的区分：讨论「自然法在中国」时，须先分清是在比较两种理论的内部结构，还是在寻找功能上的等价物。
 
 > **思考：** 译名本身就是理论：「天赋人权」把 ius 的主观义与「天」的超越义缝在一处，因而携带着一个它自己无法兑现的论证——权利既被说成「自然」的，又被说成「天」所赋予的，两种根据一旦分离，译名便开始摇晃；而「自然权利」的译法则把这个缺口留在了明处。请比较这两种译名的论证后果，并想一想：今天谈论「数字人权」「数据主权」时，我们是否也在重复同一种缝合？
 
@@ -178,10 +178,10 @@
 
 ## 版权协议（Licence）
 
-本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+本章由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
-This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+This chapter is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
 
 © 2026 iLINGBIN. Moral rights of attribution reserved.

@@ -1,6 +1,6 @@
-# 第四单元第 5 章　哈特的《法律的概念》（Hart's *The Concept of Law*）
+# 第四单元第 5 章　哈特与《法律的概念》（Hart and *The Concept of Law*）
 
-> **本页用途。** 本文是《法理学》课程第四单元第 5 章「哈特的《法律的概念》」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个核心议题展开：初级规则与次级规则（primary and secondary rules）、承认之规则（rule of recognition）、内在观点（internal point of view）、法律的开放结构（the open texture of law）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章用途。** 本文是《法理学》课程第四单元第 5 章「哈特的《法律的概念》」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个核心议题展开：初级规则与次级规则（primary and secondary rules）、承认之规则（rule of recognition）、内在观点（internal point of view）、法律的开放结构（the open texture of law）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：1961 年的一次重新提问
 
@@ -58,7 +58,7 @@
 
 由此出发，哈特给出两组影响深远的区分。其一是**规则的两种陈述方式**：一个普通公民说「红灯亮时不得通行」，是在表达一种内在观点；一个旁观的观察者说「红灯亮时人们通常会停下来」，则是在作外在描述。其二是**规范性的来源**：法律的拘束力不来自制裁的或然性，而来自参与者对规则的接受——即把规则当作自己行为的理由，以及批评他人与自我批评的依据（第七节）。第 VI 章因此得出一个结构性结论：法体系的基础不在某个最高的命令，而在官员共享的、以承认之规则为核心的规范性实践。
 
-两处困难已在此埋下。其一是**边界问题**：承认之规则能否包含道德判准？哈特的态度是宽容的——如果某一法系的官员事实上把「符合基本权利」当作效力条件，那么该法系的承认之规则就包含道德判准。二十世纪九十年代围绕包容性实证主义（inclusive legal positivism）与排他性实证主义（exclusive legal positivism）的争论即由此展开（本课程第四单元第 6 章）。其二是**同一性问题**：一个法系在革命、分裂或宪法断裂之后，是否还是同一个法系？如果承认之规则的存在就是官员的实践，那么实践的断裂便意味着法系的断裂——这一推论是否过于干脆，成了后来批评的靶子（第十节）。
+两处困难已在此埋下。其一是**边界问题**：承认之规则能否包含道德判准？哈特的态度是宽容的——如果某一法系的官员事实上把「符合基本权利」当作效力条件，那么该法系的承认之规则就包含道德判准。二十世纪九十年代围绕包容性实证主义（inclusive legal positivism）与排他性实证主义（exclusive legal positivism）的争论即由此展开（本课程第四单元第 6 章）。其二是**同一性问题**：一个法系在革命、分裂或宪法断裂之后，是否还是同一个法系？如果承认之规则的存在就是官员的实践，那么实践的断裂便意味着法系的断裂——这一推论是否过于干脆，成了后来批评的对象（第十节）。
 
 > **思考：** 「承认之规则不必被写成条文」这一论断，在成文法中心主义的语境里显得格格不入，却解释了一个日常现象：人们能准确判断某条规则「算不算数」，即使说不出判准在哪一条法条里。今天许多数字平台的规则体系也有这种性质——用户大体知道什么会被处罚、什么不会，尽管平台从未公开一份效力判准。这种「不说出口的承认之规则」若要被问责，第一步就是把它写出来；写出来之后，它是否还是同一条规则？
 
@@ -140,7 +140,7 @@
 
 ## 十二、阅读路径
 
-**第一层（课前必读，约两小时）：**《法律的概念》第 V、VI 两章——前者是「初级规则与次级规则」的原始表述，后者给出承认之规则与法体系的基础，其余各章的论证都回到这两章。读时对照本页第四、五节的概念说明；建议用法律出版社引进的许家馨、李冠宜译本（据 1994 年第二版），或直接读 2012 年第三版英文原文。
+**第一层（课前必读，约两小时）：**《法律的概念》第 V、VI 两章——前者是「初级规则与次级规则」的原始表述，后者给出承认之规则与法体系的基础，其余各章的论证都回到这两章。读时对照本章第四、五节的概念说明；建议用法律出版社引进的许家馨、李冠宜译本（据 1994 年第二版），或直接读 2012 年第三版英文原文。
 
 **第二层（主读文献）：**《法律的概念》第 I 章（问题缘起）、第 IV 章（主权者与臣民）、第 VII 章（形式主义与规则怀疑论）——第 I 章交代三个反复出现的困惑，第 VII 章是「开放结构」的出处。若读完全书其余章节仍有时间，优先补第 IX 章中「最低限度的自然法」一节，它决定了本章第八节与第三单元对话的接口。
 
@@ -194,10 +194,10 @@
 
 ## 版权协议（Licence）
 
-本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+本章由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
-This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+This chapter is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
 
 © 2026 iLINGBIN. Moral rights of attribution reserved.

@@ -1,6 +1,6 @@
 # 第四单元第 3 章　凯尔森与纯粹法学（Kelsen and the Pure Theory of Law）
 
-> **本页用途。** 本文是《法理学》课程第四单元第 3 章「凯尔森与纯粹法学」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章三个子问题展开：规范与效力（norm and validity）、基础规范（*Grundnorm*）、法律秩序的统合性（the unity of the legal order）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章用途。** 本文是《法理学》课程第四单元第 3 章「凯尔森与纯粹法学」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章三个子问题展开：规范与效力（norm and validity）、基础规范（*Grundnorm*）、法律秩序的统合性（the unity of the legal order）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：从命令到规范
 
@@ -260,9 +260,9 @@
 
 ### 1. 译本谱系
 
-凯尔森在汉语世界的进入，比边沁与奥斯丁晚得多，但在译本上却相当齐备，且时间跨度正好覆盖了本课程所讨论的两个版本。最早的通行本是《法与国家的一般理论》，沈宗灵译，中国大百科全书出版社 1996 年版（「外国法律文库」，据哈佛大学出版社版译出），2013 年由商务印书馆重排新版；沈宗灵（1923–2012）的译本塑造了汉语学界对凯尔森的基本印象。1934 年第一版《纯粹法学》的中译迟至 2008 年才出现，即《纯粹法理论》，张书友译，中国法制出版社（「西方法哲学文库」）——这一译本不只译出正文九章，还在副编中收入〈何谓正义？〉〈圣经中的正义观念〉〈科学法庭上的自然法学说〉〈纯粹法理论与分析法学〉〈斯通教授与纯粹法学〉〈法律科学中的价值判断〉〈因果、报应与归属〉〈科学与政治〉等论文，并附凯尔森生平及著述年表，是本科生最合用的一本。1960 年第二版的完整中译最晚，为雷磊译《纯粹法学说（第二版）》，法律出版社 2021 年版（「天下·博观」），译自德文第二版，即凯尔森生前最后一次完整陈述。此外，《共产主义的法律理论》（王名扬译，中国法制出版社 2004 年版）与《国际法原理》（王铁崖译，华夏出版社 1989 年版）分别覆盖了本页第十节与第八节所涉的两个侧面。
+凯尔森在汉语世界的进入，比边沁与奥斯丁晚得多，但在译本上却相当齐备，且时间跨度正好覆盖了本课程所讨论的两个版本。最早的通行本是《法与国家的一般理论》，沈宗灵译，中国大百科全书出版社 1996 年版（「外国法律文库」，据哈佛大学出版社版译出），2013 年由商务印书馆重排新版；沈宗灵（1923–2012）的译本塑造了汉语学界对凯尔森的基本印象。1934 年第一版《纯粹法学》的中译迟至 2008 年才出现，即《纯粹法理论》，张书友译，中国法制出版社（「西方法哲学文库」）——这一译本不只译出正文九章，还在副编中收入〈何谓正义？〉〈圣经中的正义观念〉〈科学法庭上的自然法学说〉〈纯粹法理论与分析法学〉〈斯通教授与纯粹法学〉〈法律科学中的价值判断〉〈因果、报应与归属〉〈科学与政治〉等论文，并附凯尔森生平及著述年表，是本科生最合用的一本。1960 年第二版的完整中译最晚，为雷磊译《纯粹法学说（第二版）》，法律出版社 2021 年版（「天下·博观」），译自德文第二版，即凯尔森生前最后一次完整陈述。此外，《共产主义的法律理论》（王名扬译，中国法制出版社 2004 年版）与《国际法原理》（王铁崖译，华夏出版社 1989 年版）分别覆盖了本章第十节与第八节所涉的两个侧面。
 
-译本谱系里有一个语言细节：同一部 Reine Rechtslehre 的两个中译本书名不同——《纯粹法理论》与《纯粹法学说》——而汉语教科书传统又惯用「纯粹法学」。三个名目所指同一，本课程统一采用「纯粹法学」，理由与各译本原名的对应关系见本页第二节。
+译本谱系里有一个语言细节：同一部 Reine Rechtslehre 的两个中译本书名不同——《纯粹法理论》与《纯粹法学说》——而汉语教科书传统又惯用「纯粹法学」。三个名目所指同一，本课程统一采用「纯粹法学」，理由与各译本原名的对应关系见本章第二节。
 
 ### 2. 教科书传统与法教义学中的位置
 
@@ -278,7 +278,7 @@
 
 **第一层（课前必读，约两小时）：** 凯尔森〈纯粹法理论与分析法学〉（1941）——全文最短，也最集中地交代了「纯粹性」的双重排除，张书友译《纯粹法理论》副编收有中译，可对照英文原文读；配合沈宗灵译《法与国家的一般理论》第一章「法的概念」，把「法律是强制规范秩序」这一正面定义落到实处。第一层止于效力链条的下段，基础规范由第二层补上。
 
-**第二层（主读文献）：** 《纯粹法学》第二版（雷磊译《纯粹法学说（第二版）》可全程使用）——重点在开篇论法律概念、法律规范与法律命题的各章，以及论法律秩序及其等级结构的一章，这是本页第三至第八节的文本依据；《法与国家的一般理论》则用于核对基础规范的标准表述，以及论「效力与实效」的部分。
+**第二层（主读文献）：** 《纯粹法学》第二版（雷磊译《纯粹法学说（第二版）》可全程使用）——重点在开篇论法律概念、法律规范与法律命题的各章，以及论法律秩序及其等级结构的一章，这是本章第三至第八节的文本依据；《法与国家的一般理论》则用于核对基础规范的标准表述，以及论「效力与实效」的部分。
 
 **第三层（延伸阅读）：** 三篇批评文献各代表一个方向——拉兹〈凯尔森的基础规范理论〉（1974）问「基础规范是否多余」，哈特〈凯尔森访察〉（1963）问「效力与接受之别何在」，保罗森〈凯尔森纯粹法学中的新康德主义维度〉（1992）问「预设究竟是哪一种预设」。百科条目 [The Pure Theory of Law (SEP)](https://plato.stanford.edu/entries/lawphil-theory/) 提供连线式的整体导览；张书友译本副编中的〈因果、报应与归属〉与〈科学与政治〉两篇，则是凯尔森自述方法论的样本。
 
@@ -334,10 +334,10 @@
 
 ## 版权协议（Licence）
 
-本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+本章由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
-This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+This chapter is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
 
 © 2026 iLINGBIN. Moral rights of attribution reserved.

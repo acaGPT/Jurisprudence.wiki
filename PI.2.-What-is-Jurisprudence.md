@@ -1,6 +1,6 @@
-# 第一单元第 2 章　法理学是什么（What is Jurisprudence?）
+# 第一单元第 2 章　什么是法理学（What is Jurisprudence?）
 
-> **本页用途。** 本文是《法理学》课程第一单元第 2 章「导论：什么是法理学？」的课前概览，面向法学院高年级本科生与研究生，假设读者无法理学先修背景。全文围绕本章四个子问题展开：「法律是什么」之问、法理学与法律理论的界分、法律哲学的方法、法理学与其他学科的关系；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章用途。** 本文是《法理学》课程第一单元第 2 章「导论：什么是法理学？」的课前概览，面向法学院高年级本科生与研究生，假设读者无法理学先修背景。全文围绕本章四个子问题展开：「法律是什么」之问、法理学与法律理论的界分、法律哲学的方法、法理学与其他学科的关系；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：一个看似不必问的问题
 
@@ -48,7 +48,7 @@
 
 **纯粹法学**（pure theory of law）。凯尔森（Hans Kelsen）在 ***《法与国家的一般理论》（[General Theory of Law and State](https://openlibrary.org/works/OL17994851W)）***（1945）第一章给出了与霍姆斯相反方向的净化：法律科学必须同时排除两样东西——排除道德判断（那是自然法的混淆），排除事实描述（那是社会学的混淆），只留下「应然」（ought）层面的规范（norm）体系。法律因此是一种强制规范秩序（coercive norm order），其效力链条最终追溯到一个预设的基础规范（basic norm）。凯尔森把法理学的纯粹性推到极端，也把这种纯粹性带来的困难暴露得最清楚。
 
-《法与国家的一般理论》是凯尔森移居美国后出版的第一部系统性英文著作，第一章「法律与自然」开宗明义：自然规律描述「是」（is）层面的因果必然，法律规范陈述「应然」（ought）层面的归责关系，两者的逻辑结构完全不同；把法律混同于自然事实（社会学的进路）或混同于自然法（神学的进路），是双重的范畴错误。在此基础上，凯尔森把法律界定为以强制为特征的规范秩序：规范的效力不来自事实或道德，而来自上位规范的授权，层层上溯，最终止于一个被预设的基础规范（Grundnorm）。国家与法律秩序在他看来是同一物——所谓「国家」不过是法律秩序的人格化。这一体系的薄弱处同样明显：基础规范只是预设而无法证立，革命与政权更迭时的效力断裂，成为后世反复攻击的靶子。
+《法与国家的一般理论》是凯尔森移居美国后出版的第一部系统性英文著作，第一章「法律与自然」开宗明义：自然规律描述「是」（is）层面的因果必然，法律规范陈述「应然」（ought）层面的归责关系，两者的逻辑结构完全不同；把法律混同于自然事实（社会学的进路）或混同于自然法（神学的进路），是双重的范畴错误。在此基础上，凯尔森把法律界定为以强制为特征的规范秩序：规范的效力不来自事实或道德，而来自上位规范的授权，层层上溯，最终止于一个被预设的基础规范（Grundnorm）。国家与法律秩序在他看来是同一物——所谓「国家」不过是法律秩序的人格化。这一体系的薄弱处同样明显：基础规范只是预设而无法证立，革命与政权更迭时的效力断裂，成为后世反复攻击的对象。
 
 > **思考：** 凯尔森的效力链条预设了人的「立法行为」，而当规则由机器生成、机器执行（如自动定价、自动风控条款），效力的源头该追溯到谁的意志？纯粹法学「排除事实」的洁癖，在算法社会最难维持。
 
@@ -252,10 +252,10 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 
 ## 版权协议（Licence）
 
-本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+本章由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
-This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+This chapter is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
 
 © 2026 iLINGBIN. Moral rights of attribution reserved.
