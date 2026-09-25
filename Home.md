@@ -12,7 +12,7 @@
 - [PIV.2. Classical Positivism](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism) —— 第四单元[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)（课前概览）：边沁与奥斯丁的法律定义、命令说、主权、法律与道德的分离，以及十九世纪与二十世纪的批评与重估。
 - [PIV.3. Kelsen and the Pure Theory of Law](https://github.com/acaGPT/Jurisprudence/wiki/PIV.3.-Kelsen-and-the-Pure-Theory-of-Law) —— 第四单元[凯尔森与纯粹法学](https://github.com/acaGPT/Jurisprudence/wiki/PIV.3.-Kelsen-and-the-Pure-Theory-of-Law)（课前概览）：纯粹法学的双重纯粹性、规范与效力、基础规范与「法律虚构」之争、阶梯结构与统合性、国家与国际法的一元论、宪法法院与民主理论，以及维也纳学派的遗产与中文语境的译介。
 - [PIV.5. Hart and The Concept of Law](https://github.com/acaGPT/Jurisprudence/wiki/PIV.5.-Hart-and-The-Concept-of-Law) —— 第四单元[哈特与《法律的概念》](https://github.com/acaGPT/Jurisprudence/wiki/PIV.5.-Hart-and-The-Concept-of-Law)（课前概览）：初级规则与次级规则、承认之规则、内在观点、法律的开放结构，以及附文、六十年来的批评与遗产、中文语境的译介。
-- [PIV.6. Post-Hart Positivism](https://github.com/acaGPT/Jurisprudence/wiki/PIV.6.-Post-Hart-Positivism) —— 第四单元[哈特之后的实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.6.-Post-Hart-Positivism)（课前概览）：拉兹论权威、排他性理由与渊源命题，社会事实命题与惯习性之争，包容性实证主义与排他性实证主义，夏皮罗的规划法学，德沃金与阿列克西的非实证主义回应，以及中文语境的译介。
+- [PIV.6. Post-Hart Positivism](https://github.com/acaGPT/Jurisprudence/wiki/PIV.6.-Post-Hart-Positivism) —— 第四单元[哈特之后的实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.6.-Post-Hart-Positivism)（课前概览）：拉兹论权威、排他性理由与渊源命题，社会事实命题与俗成性之争，包容性实证主义与排他性实证主义，夏皮罗的规划法学，德沃金与阿列克西的非实证主义回应，以及中文语境的译介。
 - [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits) —— 各章「延伸阅读」所用作者肖像的来源与授权说明。
 - [Glossary](https://github.com/acaGPT/Jurisprudence/wiki/Glossary) —— 译名词典：书名、人名与术语的中英对照，各页写作与核校的对照基准。
 

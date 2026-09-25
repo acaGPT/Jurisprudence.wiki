@@ -277,7 +277,7 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第三单元 · 自然法的复兴（Part III — Natural Law Revival）
 
-**PIII.1. 哈特与富勒之争** —— 法律实证主义对自然法：法律与道德的分离（哈特 1958）对法律的内在道德（富勒 1958、1964）；纽伦堡审判，以及“不正义的法律是否根本不是法律”这一问题。
+**PIII.1. 哈特与富勒之争** —— 法律实证主义对自然法：法律与道德的分离（哈特 1958）对法律的内在道德性（富勒 1958、1964）；纽伦堡审判，以及“不正义的法律是否根本不是法律”这一问题。
 
 **PIII.1. The Hart-Fuller Debate** — Legal positivism versus natural law: the separation of law and morals (Hart 1958) against the inner morality of law (Fuller 1958 and 1964); Nuremberg and the question whether an unjust law is no law at all.
 
@@ -288,7 +288,7 @@ All components must be attempted to pass the course. Seminar participation devel
 
 *延伸阅读（Further reading）：*
 
-**PIII.2. 富勒与法律的道德性** —— “法律的内在道德”；八项要件；哈特与富勒之争。
+**PIII.2. 富勒与法律的道德性** —— “法律的内在道德性”；八项要件；哈特与富勒之争。
 
 **PIII.2. Fuller and the Morality of Law** — The "inner morality of law"; the eight desiderata; the Hart–Fuller debate.
 

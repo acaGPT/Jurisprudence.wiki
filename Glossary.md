@@ -43,7 +43,7 @@
 | 边沁著作集 | The Collected Works of Jeremy Bentham |
 | 边沁全集 | The Works of Jeremy Bentham |
 | 无政府主义谬论 | Anarchical Fallacies |
-| 致所有持自由意见之国家的法典编纂建议书 | Codification Proposal |
+| 法典编纂建议书 | Codification Proposal |
 | 英国法释义 | Commentaries on the Laws of England |
 | 利维坦 | Leviathan |
 | 一位哲学家与一位普通法学者的对话 | A Dialogue between a Philosopher and a Student of the Common Laws of England |
@@ -62,7 +62,7 @@
 | 约翰·奥斯丁 | John Austin |
 | 功利与民主 | Utility and Democracy |
 | 法律理论中的定义与规则 | Definition and Rule in Legal Theory |
-| 呼吁管控前沿人工智能模型 | A Call for Control of Frontier AI Models |
+| 管控前沿人工智能模型倡议 | A Call for Control of Frontier AI Models |
 | 战争与和平法 | De Iure Belli ac Pacis (The Rights of War and Peace) |
 | 海洋自由论 | Mare Liberum (The Freedom of the Seas) |
 | 论捕获法 | De Iure Praedae (Commentary on the Law of Prize and Booty) |
@@ -108,7 +108,7 @@
 | 德性之后 | After Virtue |
 | 自然法（登特列夫） | Natural Law |
 | 自然法（罗门） | The Natural Law |
-| 自然法的变迁面貌 | The Changing Profile of the Natural Law |
+| 自然法的面貌变迁 | The Changing Profile of the Natural Law |
 | 自然法与神法 | Natural and Divine Law |
 | 自然法与道德哲学 | Natural Law and Moral Philosophy |
 | 法院中的自然法 | Natural Law in Court |
@@ -128,15 +128,15 @@
 | 法律体系的概念 | The Concept of a Legal System |
 | 论法律与正义 | On Law and Justice |
 | 法律与道德之性质探究 | Inquiries into the Nature of Law and Morals |
-| 法社会学奠基 | Grundlegung der Soziologie des Rechts (Fundamental Principles of the Sociology of Law) |
+| 法社会学的基础原则 | Grundlegung der Soziologie des Rechts (Fundamental Principles of the Sociology of Law) |
 | 作为如果的哲学 | Die Philosophie des Als Ob (The Philosophy of 'As If') |
-| 规范性规范 | Normativity and Norms |
+| 规范性与规范 | Normativity and Norms |
 | 宪法的守护者 | Der Hüter der Verfassung (The Guardian of the Constitution) |
-| 凯尔森重访 | Kelsen Revisited |
+| 重访凯尔森 | Kelsen Revisited |
 | 为什么要有基础规范？ | Why Grundnorm? |
 | 凯尔森的纯粹法学 | Hans Kelsen's Pure Theory of Law |
-| 凯尔森访察 | "Kelsen Visited" |
-| 纯粹法理论与分析法学 | "The Pure Theory of Law and Analytical Jurisprudence" |
+| 探访凯尔森 | "Kelsen Visited" |
+| 纯粹法学与分析法学 | "The Pure Theory of Law and Analytical Jurisprudence" |
 | 凯尔森纯粹法学中的新康德主义维度 | "The Neo-Kantian Dimension of Kelsen's Pure Theory of Law" |
 | 凯尔森的基础规范理论 | "Kelsen's Theory of the Basic Norm" |
 | 凯尔森法律理论中的四个阶段？ | "Four Phases in Hans Kelsen's Legal Theory?" |
@@ -149,24 +149,24 @@
 | 如何以言行事 | How to Do Things with Words |
 | 哲学研究 | Philosophical Investigations |
 | 可验证性 | Verifiability |
-| 法律、自由与道德 | Law, Liberty, and Morality |
+| 法律、自由与道德性 | Law, Liberty, and Morality |
 | 实证主义与法律和道德的分离 | Positivism and the Separation of Law and Morals |
 | 规则模式 | The Model of Rules |
 | 法律中的模糊性 | Vagueness in Law |
 | 论法律的开放结构 | On the Open Texture of Law |
 | 哈特〈附文〉 | Hart's Postscript |
-| 哈特的一生：噩梦与美梦 | A Life of H. L. A. Hart: The Nightmare and the Noble Dream |
-| 分析性法理学与描述性社会学再探 | Analytical Jurisprudence versus Descriptive Sociology Revisited |
+| 哈特的一生：噩梦与高贵之梦 | A Life of H. L. A. Hart: The Nightmare and the Noble Dream |
+| 分析法学与描述性社会学重访 | Analytical Jurisprudence versus Descriptive Sociology Revisited |
 | 法律中的因果关系 | Causation in the Law |
 | H. L. A. 哈特 | H. L. A. Hart |
 | 实践理性与规范 | Practical Reason and Norms |
 | 法律的权威 | The Authority of Law |
-| 自由的道德 | The Morality of Freedom |
+| 自由的道德性 | The Morality of Freedom |
 | 认真对待权利 | Taking Rights Seriously |
 | 包容性法律实证主义 | Inclusive Legal Positivism |
 | 普通法司法审查理论 | A Common Law Theory of Judicial Review |
-| 为实证主义辩护 | In Defense of Legal Positivism |
-| 法律与道德在何处相遇 | Where Law and Morality Meet |
+| 为法律实证主义辩护 | In Defense of Legal Positivism |
+| 法律与道德性在何处相遇 | Where Law and Morality Meet |
 | 实证法与客观价值 | Positive Law and Objective Values |
 | 法律作为信仰的一跃 | Law as a Leap of Faith |
 | 原则的实践 | The Practice of Principle |
@@ -177,14 +177,14 @@
 | 牛津法理学与法哲学手册 | The Oxford Handbook of Jurisprudence and Philosophy of Law |
 | 劳特里奇法哲学指南 | The Routledge Companion to Philosophy of Law |
 | 法哲学与法律理论指南 | A Companion to Philosophy of Law and Legal Theory |
-| 权威、法律与道德 | Authority, Law and Morality |
+| 权威、法律与道德性 | Authority, Law and Morality |
 | 权威问题：重访服务性权威观 | The Problem of Authority: Revisiting the Service Conception |
 | 三十年之后 | Thirty Years On |
 | 否定性与肯定性实证主义 | Negative and Positive Positivism |
 | 确定性、客观性与权威 | Determinacy, Objectivity, and Authority |
-| 安置论、惯习性与实践差异命题 | Incorporationism, Conventionality, and the Practical Difference Thesis |
-| 法律基础处的协调与惯习 | Coordination and Convention at the Foundations of Law |
-| 法律惯习论 | Legal Conventionalism |
+| 安置论、俗成性与实践差异命题 | Incorporationism, Conventionality, and the Practical Difference Thesis |
+| 法律基础中的协调与俗成 | Coordination and Convention at the Foundations of Law |
+| 法律俗成论 | Legal Conventionalism |
 | 法律理论与法官的义务：哈特／德沃金之争 | Legal Theory and the Obligation of a Judge: The Hart/Dworkin Dispute |
 | 原则、实证主义与法律理论 | Principles, Positivism, and Legal Theory |
 | 哈特如何出局 | On Hart's Way Out |
@@ -193,7 +193,7 @@
 | 德沃金的谬误，或语言哲学不能教给我们什么 | Dworkin's Fallacy, or What the Philosophy of Language Can't Teach Us about the Law |
 | 永恒之父 | Aeterni Patris |
 | 真理的光辉 | Veritatis Splendor |
-| 实践理性的第一原则 | "The First Principle of Practical Reason" |
+| 实践理性的第一性原理 | "The First Principle of Practical Reason" |
 | 伦理学基础 | Fundamentals of Ethics |
 | 道德绝对 | Moral Absolutes: Tradition, Revision, and Truth |
 | 阿奎那：道德、政治与法律理论 | Aquinas: Moral, Political, and Legal Theory |
@@ -214,7 +214,7 @@
 | 法律作为功能性种类 | "Law as a Functional Kind" |
 | 自然法的诸基本原则 | "The Basic Principles of Natural Law: A Reply to Ralph McInerny" |
 | 自然法理论的几种自然误解 | "Some Natural Confusions about Natural Law" |
-| 法律、道德与「性取向」 | "Law, Morality, and 'Sexual Orientation'" |
+| 法律、道德性与「性取向」 | "Law, Morality, and 'Sexual Orientation'" |
 | 实践原则、道德真理与终极目的 | "Practical Principles, Moral Truth, and Ultimate Ends" |
 | 世界人权宣言 | Universal Declaration of Human Rights |
 ## 人名
@@ -419,7 +419,7 @@
 | 规则体系 | a system of rules |
 | 划界 | determining the province |
 | 实证法 | positive law |
-| 实证道德 | positive morality |
+| 实证道德性 | positive morality |
 | 神法 | lex divina (divine law) |
 | 严格意义上的法律 | law properly so called |
 | 授予权力的规则 | power-conferring rules |
@@ -440,7 +440,7 @@
 | 最低限度的自然法 | minimum content of natural law |
 | 自明之理 | truisms |
 | 恶法非法 | an unjust law is not a law |
-| 法律的内在道德 | the inner morality of law |
+| 法律的内在道德性 | the inner morality of law |
 | (法律)实证主义 | (legal) positivism |
 | 人类繁荣 | human flourishing |
 | 基本善 | basic goods |
@@ -713,9 +713,9 @@
 | 内容无关的理由 | content-independent reason |
 | 权威声称 | the claim to authority |
 | 社会事实命题 | the social fact thesis |
-| 惯习性命题 | the conventionality thesis |
-| 惯习 | convention |
-| 构成性惯习 | constitutive convention |
+| 俗成性命题 | the conventionality thesis |
+| 俗成 | convention |
+| 构成性俗成 | constitutive convention |
 | 协调问题 | coordination problem |
 | 安置命题 | the incorporation thesis |
 | 安置论 | incorporationism |

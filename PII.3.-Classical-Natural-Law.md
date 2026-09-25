@@ -262,7 +262,7 @@
 
 **战后英语世界对自然法最重要的一次重述，是登特列夫（A. P. d'Entrèves）的《自然法》（[Natural Law](https://openlibrary.org/works/OL31246583W)，1951）**（本课大纲指定文献）。该书的做法不是重述一套规则，而是把自然法当作**一种法的哲学**来读：它问的不是「自然法包含哪些规范」，而是「自然法这一观念为什么反复出现」——这也就是该书以「永恒回归」（eternal return）为题的那一章所处理的问题。**这一视角转换在方法上有实质后果**：若自然法是一种「关于法的哲学」，那么评价它的标准就不是它能否提供一份可用的规范清单（凯尔森的第三项指控），而是它在多大程度上维持了「法律与正义的关系」这一问题不被遗忘。
 
-**三种后续研究围绕这一视角展开。** 罗门（Heinrich Rommen）的 ***《自然法》（[The Natural Law](https://openlibrary.org/works/OL31719057W)，1947）*** 以托马斯主义为立场，把自然法的历史写成一个连续的传统：其价值在于史料密度，其立场也需读者自行辨识。克罗（Michael Bertram Crowe）的 ***《自然法的变迁面貌》（[The Changing Profile of the Natural Law](https://openlibrary.org/works/OL6461909W)，1977）*** 则相反，它的全部工作是**追踪「自然法」一词的含义如何随语境变化**——从希腊的自然（physis）到罗马的万国法，从教父的永恒法到经院的分有，从近代的自然权利到现代的批判功能。对课前预习而言，这本书的功能是把「自然法是一个词还是许多个词」这一问题直接摆在读者面前（参第二节的概念辨析）。波特（Jean Porter）的 ***《自然法与神法》（[Natural and Divine Law](https://openlibrary.org/works/OL3482381W)，1999）*** 针对一个具体的误读：经院自然法常被读成一种「自主理性」的伦理，仿佛神学语境只是外包装；波特以十二世纪教会法学家与神学家文献为例，论证**神学语境是这一学说的构成部分，而非外衣**。这一论点直接关系到第七至九节的读法：阿奎那的自然法之所以是「分有」而不是一份独立的清单，正因为它嵌在永恒法与神法之间（第七节）。
+**三种后续研究围绕这一视角展开。** 罗门（Heinrich Rommen）的 ***《自然法》（[The Natural Law](https://openlibrary.org/works/OL31719057W)，1947）*** 以托马斯主义为立场，把自然法的历史写成一个连续的传统：其价值在于史料密度，其立场也需读者自行辨识。克罗（Michael Bertram Crowe）的 ***《自然法的面貌变迁》（[The Changing Profile of the Natural Law](https://openlibrary.org/works/OL6461909W)，1977）*** 则相反，它的全部工作是**追踪「自然法」一词的含义如何随语境变化**——从希腊的自然（physis）到罗马的万国法，从教父的永恒法到经院的分有，从近代的自然权利到现代的批判功能。对课前预习而言，这本书的功能是把「自然法是一个词还是许多个词」这一问题直接摆在读者面前（参第二节的概念辨析）。波特（Jean Porter）的 ***《自然法与神法》（[Natural and Divine Law](https://openlibrary.org/works/OL3482381W)，1999）*** 针对一个具体的误读：经院自然法常被读成一种「自主理性」的伦理，仿佛神学语境只是外包装；波特以十二世纪教会法学家与神学家文献为例，论证**神学语境是这一学说的构成部分，而非外衣**。这一论点直接关系到第七至九节的读法：阿奎那的自然法之所以是「分有」而不是一份独立的清单，正因为它嵌在永恒法与神法之间（第七节）。
 
 **另一类研究把自然法放回近代思想史。** 哈康森的 ***《自然法与道德哲学》（[Natural Law and Moral Philosophy](https://openlibrary.org/works/OL3751015W)，1996）*** 考察自然法在近代道德哲学形成史中的位置，提示自然法并非只是被实证主义击败的旧学说，它同时是功利主义与道德感学派得以生长的土壤。**至此可以给出一条便于记忆的分工**：凯尔森与实证主义处理的是**效力与内容**的关系；安斯康姆、富特、麦金太尔处理的是**事实与规范**的关系；登特列夫与战后教科书传统处理的是**一个观念的历史形态**。三组问题不同，因此三组批评可以同时成立而不互相取消。
 
@@ -344,7 +344,7 @@
 
 **研究与批评**
 - Anscombe, G. E. M. (1958) 〈现代道德哲学〉（[Modern Moral Philosophy](https://openlibrary.org/works/OL8222894W)），收入 *Ethics, Religion and Politics*（Collected Philosophical Papers, Vol. 3）。
-- Crowe, M. B. (1977) ***《自然法的变迁面貌》（[The Changing Profile of the Natural Law](https://openlibrary.org/works/OL6461909W)）***, The Hague: Nijhoff.
+- Crowe, M. B. (1977) ***《自然法的面貌变迁》（[The Changing Profile of the Natural Law](https://openlibrary.org/works/OL6461909W)）***, The Hague: Nijhoff.
 - D'Entrèves, A. P. (1951) ***《自然法》（[Natural Law](https://openlibrary.org/works/OL31246583W)）***, London: Hutchinson.
 - Foot, P. (2001) ***《自然善》（[Natural Goodness](https://openlibrary.org/works/OL5957471W)）***, Oxford: Clarendon Press.
 - Haakonssen, K. (1996) ***《自然法与道德哲学》（[Natural Law and Moral Philosophy](https://openlibrary.org/works/OL3751015W)）***, Cambridge: Cambridge University Press.

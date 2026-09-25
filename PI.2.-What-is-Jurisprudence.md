@@ -8,7 +8,7 @@
 
 人工智能的兴起让这一追问重新变得迫切。过去十余年中的一系列 AI 相关争议，都是在重新回答「法律是什么」。智能合约（smart contracts）之争——自 Lessig 提出「代码即法律」（"code is law"）以来，以太坊「DAO 事件」（2016）让代码与法院的合同解释权正面相撞：代码究竟是不是法律的一种渊源（source of law）？AI 生成物的权利归属之争——美国版权局与法院在 *Thaler v. Perlmutter*（2025）中坚持「人类作者」要件，迫使我们重问法律主体与法律人格（legal personality）的边界何在。自动化裁判之争——在 *State v. Loomis*（2016）中，量刑算法 COMPAS 引发正当程序（due process）质疑，实质是「法律的适用能否交给不给出理由的机器」。AI 虚构先例之争——在 *Mata v. Avianca*（2023）中，律师因提交聊天机器人生成的虚假判例而被处罚，暴露出当「法律文本」可以被无限伪造时，法律的权威与渊源如何识别。预测司法之争——当机器学习可以高精度预测裁判结果，Holmes 的「坏人视角」似乎被算法彻底实现，而「预测是否就是法律的全部」正是 Hart 当年批评现实主义的核心。这些争议没有一个是单纯的技术问题：它们都要求我们重新说明，什么才算法律。
 
-> **思考：** 2026 年 9 月 21 日，芬兰总统府公布由芬兰总统斯图布（Alexander Stubb）与挪威首相斯特勒（Jonas Gahr Støre）共同发起的国际倡议《呼吁管控前沿人工智能模型》（A Call for Control of Frontier AI Models），二十国领导人与欧盟委员会主席联署，美国与中国均未参与；倡议呼吁企业接受强制性的部署前测试与独立评估、各国协调共同标准并通报重大安全事件，还建议联合国会员国探索设立一个制定标准与负责核查的国际机构（联合国秘书长古特雷斯（António Guterres）已公开表示欢迎）。但它不设机构、不定阈值、没有制裁，本身并无约束力。请用本章的概念追问：这是「法律」吗？在什么意义上是、在什么意义上不是？可执行与创设义务，究竟是不是「法律」的必要条件？（报道：[新华每日电讯](http://mrdx.cn/h5/mrdx/content/20260923/Articel08007NR.htm)）
+> **思考：** 2026 年 9 月 21 日，芬兰总统府公布由芬兰总统斯图布（Alexander Stubb）与挪威首相斯特勒（Jonas Gahr Støre）共同发起的国际倡议《管控前沿人工智能模型倡议》（A Call for Control of Frontier AI Models），二十国领导人与欧盟委员会主席联署，美国与中国均未参与；倡议呼吁企业接受强制性的部署前测试与独立评估、各国协调共同标准并通报重大安全事件，还建议联合国会员国探索设立一个制定标准与负责核查的国际机构（联合国秘书长古特雷斯（António Guterres）已公开表示欢迎）。但它不设机构、不定阈值、没有制裁，本身并无约束力。请用本章的概念追问：这是「法律」吗？在什么意义上是、在什么意义上不是？可执行与创设义务，究竟是不是「法律」的必要条件？（报道：[新华每日电讯](http://mrdx.cn/h5/mrdx/content/20260923/Articel08007NR.htm)）
 
 哈特（H. L. A. Hart）在 ***《法律的概念》（[The Concept of Law](https://openlibrary.org/works/OL1420755W)）***（1961）第一章把这个问题拆成三个递归性议题（recurrent issues）：法律与以威胁为后盾的命令（orders backed by threats）有何区别？法律与道德有何关系？把法律理解为规则究竟意味着什么？他提醒读者，这三个问题之所以「持久」（persistent），是因为提问者往往已经知道很多法律，却仍然困惑——困惑的不是事实，而是概念本身。在更早的 1954 年就职演讲 ***《法理学中的定义与理论》（[Definition and Theory in Jurisprudence](https://heinonline.org/HOL/Page?handle=hein.journals/lqr70&start_page=37&collection=journals)）*** 中，哈特进一步指出，传统定义方法（属加种差，per genus et differentiam）在法律概念上系统性失败，「法律」（law）、「国家」（state）、「权利」（right）这类词的意义只能在具体语句的使用中把握；法学理论的出路不是下定义，而是描述这些概念如何运作。这两篇文献合起来，构成了本章乃至全课程的问题总纲：我们追问的不是「哪一部是法律」，而是「当我们谈论法律时，我们在谈论什么」。
 
@@ -32,7 +32,7 @@
 
 **命令说**（command theory）。奥斯丁（John Austin）在 ***《法理学的范围》（[The Province of Jurisprudence Determined](https://openlibrary.org/works/OL463940W)）***（1832）中给出了近代第一个体系化答案：法律是主权者（sovereign）发布的、以制裁（sanction）为后盾的命令（command）。这一定义的策略是「划界」（determining the province）——把道德规范、习惯法、国际法统统排除在「严格意义上的法律」（law properly so called）之外，从而为法理学圈定一块专属领地。命令说简洁、可操作，统治了十九世纪英国法理学，但它的简化也埋下了被推翻的种子：刑法像命令，合同法、婚姻法这类授予权力的规则（power-conferring rules）却完全不像；主权者自身不受法律约束的说法也无法解释现代宪政。
 
-奥斯丁的方案建立在一组严格的区分上。他把「法」（laws）分为四类：神法（divine laws）、实证法（positive law）、实证道德（positive morality）与隐喻意义上的法；只有第二类——主权者对臣民发布、以制裁为后盾的命令——才是「严格意义上的法律」。习惯法与国际法因缺乏确定的主权者，被他归入实证道德而非法律。这一划界使法理学第一次获得了边界明确、可以经验研究的对象。哈特后来正是从授予权力的规则与立法者的自我约束这两处缺口发起总攻（见本章第 4 小节），但奥斯丁确立的问题意识（法律作为社会事实、与道德在概念上分离）至今仍是法律实证主义的基本纲领。
+奥斯丁的方案建立在一组严格的区分上。他把「法」（laws）分为四类：神法（divine laws）、实证法（positive law）、实证道德性（positive morality）与隐喻意义上的法；只有第二类——主权者对臣民发布、以制裁为后盾的命令——才是「严格意义上的法律」。习惯法与国际法因缺乏确定的主权者，被他归入实证道德性而非法律。这一划界使法理学第一次获得了边界明确、可以经验研究的对象。哈特后来正是从授予权力的规则与立法者的自我约束这两处缺口发起总攻（见本章第 4 小节），但奥斯丁确立的问题意识（法律作为社会事实、与道德在概念上分离）至今仍是法律实证主义的基本纲领。
 
 > **思考：** 平台时代的「命令说」有了新样本：内容审核规则由算法自动执行（automated enforcement），账号封禁由机器即时作出——平台是否成了某种不受约束的「主权者」？由机器发布并执行的制裁，还算不算奥斯丁意义上的「命令」？
 
@@ -64,11 +64,11 @@
 
 ### 5. 自然法的一极
 
-**自然法一极。** 上述四位都站在广义的实证主义（legal positivism）一侧；对立的一极——恶法非法（an unjust law is not a law）、法律的内在道德（the inner morality of law）——将在[自然法的复兴](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)（哈特—富勒之争与菲尼斯）正面展开。此处只需记住：任何「法律是什么」的答案，都要回答它与道德的关系，这是谱系划分的第一条轴线。
+**自然法一极。** 上述四位都站在广义的实证主义（legal positivism）一侧；对立的一极——恶法非法（an unjust law is not a law）、法律的内在道德性（the inner morality of law）——将在[自然法的复兴](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)（哈特—富勒之争与菲尼斯）正面展开。此处只需记住：任何「法律是什么」的答案，都要回答它与道德的关系，这是谱系划分的第一条轴线。
 
-与实证主义对立的一极断言：法律与道德之间存在概念上的必然联系。其古典形态是阿奎那（Thomas Aquinas）的「恶法非法」；其二十世纪形态将在本课[自然法的复兴](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)正面展开，这里只先登记两支。富勒在 ***《法律的道德性》（[The Morality of Law](https://openlibrary.org/works/OL10680107W)）***（1964）中提出「法律的内在道德」：一般性、公开性、不溯及既往、清晰、不矛盾、可遵行、稳定、官方行为与规则一致——八项原则任何一项彻底失败，其结果都不配称为法律；早在 1958 年，《哈佛法律评论》上的哈特—富勒论战（Hart–Fuller debate）已先就此交锋，《法律的道德性》则是这一立场的系统表述。菲尼斯则在 ***《自然法与自然权利》（[Natural Law and Natural Rights](https://openlibrary.org/works/OL2752917W)）***（1980）中重建古典自然法：法律指向人类繁荣（human flourishing）的诸基本善（basic goods），不义之法只是「法律」的边际情形。
+与实证主义对立的一极断言：法律与道德之间存在概念上的必然联系。其古典形态是阿奎那（Thomas Aquinas）的「恶法非法」；其二十世纪形态将在本课[自然法的复兴](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)正面展开，这里只先登记两支。富勒在 ***《法律的道德性》（[The Morality of Law](https://openlibrary.org/works/OL10680107W)）***（1964）中提出「法律的内在道德性」：一般性、公开性、不溯及既往、清晰、不矛盾、可遵行、稳定、官方行为与规则一致——八项原则任何一项彻底失败，其结果都不配称为法律；早在 1958 年，《哈佛法律评论》上的哈特—富勒论战（Hart–Fuller debate）已先就此交锋，《法律的道德性》则是这一立场的系统表述。菲尼斯则在 ***《自然法与自然权利》（[Natural Law and Natural Rights](https://openlibrary.org/works/OL2752917W)）***（1980）中重建古典自然法：法律指向人类繁荣（human flourishing）的诸基本善（basic goods），不义之法只是「法律」的边际情形。
 
-> **思考：** 荷兰育儿津贴丑闻（toeslagenaffaire）中，算法化的欺诈识别系统（SyRI）把数以万计的家庭错误推入深渊。富勒要求法律可遵行、官方行为与规则一致；当规则由机器零折扣地执行，被取消的不是遵守规则的可能，而是申诉与纠正的余地。此时富勒的「内在道德」还剩几项站得住？
+> **思考：** 荷兰育儿津贴丑闻（toeslagenaffaire）中，算法化的欺诈识别系统（SyRI）把数以万计的家庭错误推入深渊。富勒要求法律可遵行、官方行为与规则一致；当规则由机器零折扣地执行，被取消的不是遵守规则的可能，而是申诉与纠正的余地。此时富勒的「内在道德性」还剩几项站得住？
 
 ## 四、学科的自我界定：jurisprudence、legal theory 与 legal philosophy
 
