@@ -1,13 +1,19 @@
 name: markdown-lint
 
-# 百科全站 markdown 体检。W001 之类只提示、不拦, 因此默认不 fail;
-# 需要严格时加 env: STRICT: true。
+# 百科全站 markdown 体检。
+# push / PR 走常规档: 只有 E/A/B 级才判失败, W 级提示照常输出但不拦。
+# 需要连 W 级一起管时, 在 Actions 页面手工触发并在输入框勾上 strict。
 on:
   push:
     branches: [master]
   pull_request:
     branches: [master]
   workflow_dispatch:
+    inputs:
+      strict:
+        description: '严格模式: W 级体例提示也判失败'
+        type: boolean
+        default: false
 
 jobs:
   lint:
@@ -15,14 +21,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 星号强调纪律
-        run: python3 tools/markdown-emphasis-lint.py --quiet *.md
+      - name: 全量体检
+        if: ${{ !inputs.strict }}
+        run: tools/lint.sh
 
-      - name: 块级语法
-        run: python3 tools/markdown-syntax-lint.py --quiet *.md
-
-      - name: 全量严格体检(可选)
-        if: ${{ env.STRICT == 'true' }}
+      - name: 全量体检(严格模式)
+        if: ${{ inputs.strict }}
         run: tools/lint.sh --strict
-        env:
-          STRICT: ${{ secrets.STRICT }}
