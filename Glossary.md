@@ -278,6 +278,8 @@
 | 弗洛伦提努斯 | Florentinus |
 | 富特 | Philippa Foot |
 
+| 中文 | 原文 |
+| --- | --- |
 | 盖尤斯 | Gaius |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |

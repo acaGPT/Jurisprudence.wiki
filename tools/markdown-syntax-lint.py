@@ -122,17 +122,28 @@ def scan(lines):
 
         # ---------------- 表格 ----------------
         if s.startswith(u"|"):
+            # 收集连续的表格行(行首为 | 的非空行); 围栏内的行除外
+            run, k = [i], i + 1
+            while k < n and lines[k].strip().startswith(u"|") and not FENCE.match(lines[k]):
+                run.append(k)
+                k += 1
             cnt = cells(ln)
-            if i + 1 < n and DELIM.match(lines[i + 1].strip()):
-                dn = cells(lines[i + 1])
+            if len(run) >= 2 and DELIM.match(lines[run[1]].strip()):
+                dn = cells(lines[run[1]])
                 if dn != cnt:
                     out.append((no + 1, u"A", u"表格分隔行列数与表头不符(%d vs %d)" % (dn, cnt)))
-                tbl_head = cnt
-                i += 2
-                continue
-            if tbl_head is not None and cnt != tbl_head:
-                out.append((no, u"A", u"表格单元格数与表头不一致(%d vs %d)" % (cnt, tbl_head)))
-            i += 1
+                head = cnt
+                for r in run[2:]:
+                    cn = cells(lines[r])
+                    if cn != head:
+                        out.append((r + 1, u"A",
+                                    u"表格单元格数与表头不一致(%d vs %d)" % (cn, head)))
+            else:
+                # 整块找不到分隔行: GFM 不认, 竖线会原样输出(2026-09-26 Glossary 实测 131 行)
+                out.append((no, u"A" if len(run) >= 2 else u"B",
+                            u"表格缺少分隔行, GFM 不会解析成表格, 竖线将原样输出"
+                            u"(块内 %d 行)" % len(run)))
+            i = k
             continue
         tbl_head = None
 
@@ -252,6 +263,7 @@ SEED = [
     (u"围栏未闭合", [u"下面是一段代码:", u"```python", u"print(1)"]),
     (u"表头与分隔线不符", [u"| a | b |", u"| --- |", u"| 1 | 2 |"]),
     (u"表格行数不符", [u"| a | b |", u"| --- | --- |", u"| 1 |"]),
+    (u"表格缺分隔行", [u"| a | b |", u"| 1 | 2 |", u"| 3 | 4 |"]),
     (u"标题缺空格", [u"##没有空格"]),
     (u"同页标题重复", [u"## 纲要", u"", u"## 纲要"]),
     (u"链接目标为空", [u"见[这里]()"]),
