@@ -242,7 +242,7 @@
 
 ### 1. 一次清算：从边沁到凯尔森
 
-**对古典自然法的第一次清算来自实证主义。** 边沁在《无政府主义谬论》（Anarchical Fallacies，1796 年撰，1816 年出版）中以「踩着高跷的胡说」（nonsense upon stilts）一语否弃自然权利，其锋芒主要指向法国人权宣言所代表的自然权利话语（参第四单元第 2 章）。**但真正针对自然法方法论的清算，由凯尔森完成**：1949 年的论文《自然法学说在科学法庭之前》（"The Natural-Law Doctrine Before the Tribunal of Science"，后收入 1957 年文集 ***《什么是正义？》（[What is Justice?](https://openlibrary.org/works/OL498040W)）***）提出三项指控。
+**对古典自然法的第一次清算来自实证主义。** 边沁在《无政府主义谬论》（Anarchical Fallacies，约 1795 年撰成，1816 年以法文首度出版，英译迟至 1843 年始收入鲍林版《边沁全集》第二卷）中以「踩着高跷的胡说」（nonsense upon stilts）一语否弃自然权利，其锋芒主要指向法国人权宣言所代表的自然权利话语（参第四单元第 2 章）。**但真正针对自然法方法论的清算，由凯尔森完成**：1949 年的论文《自然法学说在科学法庭之前》（"The Natural-Law Doctrine Before the Tribunal of Science"，后收入 1957 年文集 ***《什么是正义？》（德文原题 Was ist Gerechtigkeit?）***）提出三项指控。
 
 **第一项是逻辑的。** 自然法论说从关于人性的事实前提（人自然地趋向某些目的、自然倾向于保存自身）推出规范结论（人应当如此行为），这在凯尔森看来是「从实然推出应然」的典型谬误：事实命题有真假可言，规范命题则不然，两者之间不存在逻辑过渡。**第二项是神学的。** 自然法的规范效力最终需要一个颁布者；若把神从体系中移去，「自然」本身并不颁布任何东西——因此自然法学说在逻辑上依赖一个未明说的神学前提，它的世俗版本是不完整的伪装。**第三项是实用的。** 自然法的诸原则或者过于空洞（「善应被行」），因而不能裁决任何具体争议；或者一旦具体化，就暴露出它们不过是把特定时代、特定群体的意见装扮成本性使然。凯尔森由此主张，法学的任务是研究规范的结构与效力条件，而不是评判规范的内容——这一立场构成第四单元的全部出发点。
 
@@ -350,7 +350,7 @@
 - Haakonssen, K. (1996) ***《自然法与道德哲学》（[Natural Law and Moral Philosophy](https://openlibrary.org/works/OL3751015W)）***, Cambridge: Cambridge University Press.
 - Helmholz, R. H. (2015) ***《法院中的自然法》（[Natural Law in Court](https://openlibrary.org/works/OL21098519W)）***, Cambridge, MA: Harvard University Press.
 - Kelly, J. M. (1992) ***《西方法律理论简史》（[A Short History of Western Legal Theory](https://openlibrary.org/works/OL3402963W)）***, Oxford: Clarendon Press.
-- Kelsen, H. (1949) 〈自然法学说在科学法庭之前〉（[The Natural-Law Doctrine Before the Tribunal of Science](https://openlibrary.org/works/OL498040W)），*The Western Political Quarterly* 2(4); 重印于 *What is Justice?*, Berkeley: University of California Press, 1957.
+- Kelsen, H. (1949) 〈自然法学说在科学法庭之前〉（*The Natural-Law Doctrine Before the Tribunal of Science*），*The Western Political Quarterly* 2(4); 重印于 *Was ist Gerechtigkeit?*（《什么是正义？》，[OL498040W](https://openlibrary.org/works/OL498040W)）, Berkeley: University of California Press, 1957.
 - Lisska, A. J. (1996) ***《阿奎那的自然法理论》（[Aquinas's Theory of Natural Law: An Analytic Reconstruction](https://openlibrary.org/works/OL2956513W)）***, Oxford: Clarendon Press.
 - Long, A. A. & Sedley, D. N. (1987) ***《希腊化哲学家》（[The Hellenistic Philosophers](https://openlibrary.org/works/OL2959440W)）***, 2 vols., Cambridge: Cambridge University Press.
 - MacIntyre, A. (1981) ***《德性之后》（[After Virtue](https://openlibrary.org/works/OL10446730W)）***, London: Duckworth.
