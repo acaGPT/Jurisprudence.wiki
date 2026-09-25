@@ -1,6 +1,6 @@
 # 第四单元第 5 章　哈特与《法律的概念》（Hart and *The Concept of Law*）
 
-> **本页用途。** 本文是《法理学》课程第四单元第 5 章「哈特与《法律的概念》」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个核心议题展开：初级规则与次级规则（primary and secondary rules）、承认之规则（rule of recognition）、内在观点（internal point of view）、法律的开放结构（the open texture of law）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章用途。** 本文是《法理学》课程第四单元第 5 章「哈特的《法律的概念》」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个核心议题展开：初级规则与次级规则（primary and secondary rules）、承认之规则（rule of recognition）、内在观点（internal point of view）、法律的开放结构（the open texture of law）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：1961 年的一次重新提问
 
@@ -140,7 +140,7 @@
 
 ## 十二、阅读路径
 
-**第一层（课前必读，约两小时）：**《法律的概念》第 V、VI 两章——前者是「初级规则与次级规则」的原始表述，后者给出承认之规则与法体系的基础，其余各章的论证都回到这两章。读时对照本页第四、五节的概念说明；建议用法律出版社引进的许家馨、李冠宜译本（据 1994 年第二版），或直接读 2012 年第三版英文原文。
+**第一层（课前必读，约两小时）：**《法律的概念》第 V、VI 两章——前者是「初级规则与次级规则」的原始表述，后者给出承认之规则与法体系的基础，其余各章的论证都回到这两章。读时对照本章第四、五节的概念说明；建议用法律出版社引进的许家馨、李冠宜译本（据 1994 年第二版），或直接读 2012 年第三版英文原文。
 
 **第二层（主读文献）：**《法律的概念》第 I 章（问题缘起）、第 IV 章（主权者与臣民）、第 VII 章（形式主义与规则怀疑论）——第 I 章交代三个反复出现的困惑，第 VII 章是「开放结构」的出处。若读完全书其余章节仍有时间，优先补第 IX 章中「最低限度的自然法」一节，它决定了本章第八节与第三单元对话的接口。
 
@@ -194,10 +194,10 @@
 
 ## 版权协议（Licence）
 
-本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+本章由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
-This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+This chapter is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
 
 © 2026 iLINGBIN. Moral rights of attribution reserved.

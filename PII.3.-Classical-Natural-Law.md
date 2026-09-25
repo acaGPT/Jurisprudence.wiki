@@ -1,6 +1,6 @@
 # 第二单元第 3 章　古典自然法（Classical Natural Law）
 
-> **本页用途。** 本文是《法理学》课程第二单元第 3 章「古典自然法」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：西塞罗论自然法、奥古斯丁的永恒法与两座城、阿奎那与经院哲学的自然法体系，以及自然法（*lex naturalis*）传统在经院之后的裂变；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章用途。** 本文是《法理学》课程第二单元第 3 章「古典自然法」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：西塞罗论自然法、奥古斯丁的永恒法与两座城、阿奎那与经院哲学的自然法体系，以及自然法（*lex naturalis*）传统在经院之后的裂变；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：古典自然法的三重问题
 
@@ -166,7 +166,7 @@
 
 **这些箴规的统一性是这一问的主题。** 一条回应说，这些箴规「就其都指向第一条箴规而言，具有同一个自然法的性质」（"omnia ista praecepta legis naturae, inquantum referuntur ad unum primum praeceptum, habent rationem unius legis naturalis"）；另一条说，它们「在自身中是许多箴规，却共同存在于同一个根上」（"sunt multa praecepta legis naturae in seipsis, quae tamen communicant in una radice"）。**第 3 问把范围推到极致**：若就德行的行为「作为德行」而言，则「一切德行行为都属于自然法」（"omnes actus virtuosi pertinent ad legem naturae"）——因为人依其自然形式（理性灵魂）而有依理性行动的倾向，而依理性行动就是依德行行动。
 
-**附：ius naturale 与 ius positivum。** 第 94 题谈的是 lex naturalis；阿奎那在别处还使用罗马法的词汇 ius naturale（自然正当）。II-II 第 57 题第 2 问给出对应：「一物可以两种方式与某人相称。一种方式出于事物本身的性质……**这被称为自然正当**（ius naturale）。另一种方式是出于约定或共同意见……**这被称为实证正当**（ius positivum）」（"Et hoc vocatur ius naturale... Et hoc dicitur ius positivum."）。**这一对区分就是后世「自然法与实证法」二分的中世纪原型。** 同题第 3 问更进一步，直接接手了本页第五节所述的罗马法张力：阿奎那引用盖尤斯——「凡自然理性在一切人之间所确立者，在一切民族那里都被遵守，被称为万国法」（"naturalis ratio inter omnes homines constituit, id apud omnes gentes custoditur, vocaturque ius gentium"）——并据此把两分法归位：「万国法区别于如此称谓的自然法，因为后者为一切动物所共有，前者仅为人类彼此之间所共有」（"A iure autem naturali sic dicto recedit ius gentium... quia illud omnibus animalibus, hoc solum hominibus inter se commune est"）。**乌尔比安把自然法扩及兽类、盖尤斯把它收归人的自然理性，这一矛盾在阿奎那手中以「自然正当的两种含义」被化解**：奴隶制正是检验的例子——它「就绝对的考虑而言」不合自然，只依「随后的某种效用」而合自然，故「属于万国法的奴隶制是第二种意义上的自然，而非第一种意义上的自然」（"servitus pertinens ad ius gentium est naturalis secundo modo, sed non primo"）。第五节留下的矛盾至此有了一个技术性的解决。
+**附：ius naturale 与 ius positivum。** 第 94 题谈的是 lex naturalis；阿奎那在别处还使用罗马法的词汇 ius naturale（自然正当）。II-II 第 57 题第 2 问给出对应：「一物可以两种方式与某人相称。一种方式出于事物本身的性质……**这被称为自然正当**（ius naturale）。另一种方式是出于约定或共同意见……**这被称为实证正当**（ius positivum）」（"Et hoc vocatur ius naturale... Et hoc dicitur ius positivum."）。**这一对区分就是后世「自然法与实证法」二分的中世纪原型。** 同题第 3 问更进一步，直接接手了本章第五节所述的罗马法张力：阿奎那引用盖尤斯——「凡自然理性在一切人之间所确立者，在一切民族那里都被遵守，被称为万国法」（"naturalis ratio inter omnes homines constituit, id apud omnes gentes custoditur, vocaturque ius gentium"）——并据此把两分法归位：「万国法区别于如此称谓的自然法，因为后者为一切动物所共有，前者仅为人类彼此之间所共有」（"A iure autem naturali sic dicto recedit ius gentium... quia illud omnibus animalibus, hoc solum hominibus inter se commune est"）。**乌尔比安把自然法扩及兽类、盖尤斯把它收归人的自然理性，这一矛盾在阿奎那手中以「自然正当的两种含义」被化解**：奴隶制正是检验的例子——它「就绝对的考虑而言」不合自然，只依「随后的某种效用」而合自然，故「属于万国法的奴隶制是第二种意义上的自然，而非第一种意义上的自然」（"servitus pertinens ad ius gentium est naturalis secundo modo, sed non primo"）。第五节留下的矛盾至此有了一个技术性的解决。
 
 ### 3. 第 94 题第 4 至 6 问：一致性、可变性与不可磨灭性
 
@@ -194,7 +194,7 @@
 
 **第 96 题第 4 问是「恶法非法」的全部文本依据。** 该问题目是「人法是否在良心法庭上给人施加义务」。答覆先把法律分为公正与不公正，并给出公正的三项条件——**目的**（"ex fine"：以共同善为指向）、**作者**（"ex auctore"：立法者未逾越所受委托的权力）、**形式**（"ex forma"：依比例的平等对臣民施加负担）；三者具备，「就是法律，约束良心，且是合法的法律」（"et sunt leges legales"）。
 
-**不公正的法律有两类。** 第一类「与人的善相冲突」，其情形恰与上述三项条件相反：「或出于目的，如某位执政者把与共同效用无关的负担加于臣民，而更指向自己的贪欲或荣耀；或出于作者，如某人立法的权力超出所受的委托；或出于形式，如负担在人群中分配不均，即使这些负担指向共同善」。**对这类法律，阿奎那给出本页最常被引用的一句**：「**诸如此类者毋宁是暴力，而非法律**」（"Et huiusmodi magis sunt violentiae quam leges"），理由是「如同奥古斯丁在《论自由意志》一书中所说，**凡不公正者，看来就不是法律**」（"lex esse non videtur, quae iusta non fuerit"）。由此得出的结论是：「故这类法律不约束良心，除非为了免于丑闻或动荡」——**注意这一转折**：义务在此并未被彻底取消，而是被一项外在的、后果性的理由所暂时维持。
+**不公正的法律有两类。** 第一类「与人的善相冲突」，其情形恰与上述三项条件相反：「或出于目的，如某位执政者把与共同效用无关的负担加于臣民，而更指向自己的贪欲或荣耀；或出于作者，如某人立法的权力超出所受的委托；或出于形式，如负担在人群中分配不均，即使这些负担指向共同善」。**对这类法律，阿奎那给出本章最常被引用的一句**：「**诸如此类者毋宁是暴力，而非法律**」（"Et huiusmodi magis sunt violentiae quam leges"），理由是「如同奥古斯丁在《论自由意志》一书中所说，**凡不公正者，看来就不是法律**」（"lex esse non videtur, quae iusta non fuerit"）。由此得出的结论是：「故这类法律不约束良心，除非为了免于丑闻或动荡」——**注意这一转折**：义务在此并未被彻底取消，而是被一项外在的、后果性的理由所暂时维持。
 
 **须在此纠正一句流行语。** 教科书与通俗论述常把这里的命题表述为「lex iniusta non est lex」（不义之法不是法），并把它当作自然法理论的标语；**但阿奎那笔下并无这句话**。他在本问中引用的是奥古斯丁《论自由意志》第一卷的措辞——「看来就不是法律」（"lex esse non videtur"）——第 95 题第 2 问所引的也是同一句的另一种译写（"non videtur esse lex"）。差别不是措辞上的：**「不是法」是一个本体论的断定，「看来不是法」则是一个规范性的判断**；后者留下了一个空间，使阿奎那能够同时主张「这类法律不约束良心」与「为免于丑闻仍应服从」。把两句等同起来，会把一个分层的学说压成一条口号，也会使本问第二类不义之法无从理解。
 
@@ -256,7 +256,7 @@
 
 **福特（Philippa Foot）在《自然善》（[Natural Goodness](https://openlibrary.org/works/OL5957471W)，2001）中把这一想法做成体系**：她以「生命形式」为轴，说明对有机体的部位、习性、行为的评价如何以「这一物种如何生活」为标准；人作为具理性与意志的存在者，其「善」依同一逻辑展开，只是加入了实践理性的自我规定。**麦金太尔（Alasdair MacIntyre）在《德性之后》（[After Virtue](https://openlibrary.org/works/OL10446730W)，1981）中则从另一侧切入**：他诊断启蒙道德筹划的失败——各派都试图为道德提供合理基础，结果只是把道德语言变成互相不可通约的碎片之间的争吵；出路在于恢复德性、实践与叙事统一性的框架。他此后在《谁之正义？何种合理性？》（1988）与《三种对立的道德探究观》（1990）中转向托马斯主义，是这一诊断的逻辑延伸。
 
-**本节不含菲尼斯。** 《自然法与自然权利》与「实践理性的基本善」、「基本善的不可通约性」等装置属于第三单元第 3 章，此处只作接口说明：安斯康姆—福特—麦金太尔这一线提供的是**元伦理学层面**的重启，菲尼斯提供的是**法理论层面**的重述，两者的分工需要在本页与第三单元之间保持清楚。
+**本节不含菲尼斯。** 《自然法与自然权利》与「实践理性的基本善」、「基本善的不可通约性」等装置属于第三单元第 3 章，此处只作接口说明：安斯康姆—福特—麦金太尔这一线提供的是**元伦理学层面**的重启，菲尼斯提供的是**法理论层面**的重述，两者的分工需要在本章与第三单元之间保持清楚。
 
 ### 3. 一次重述：d'Entrèves 与战后教科书传统
 
@@ -272,9 +272,9 @@
 
 ### 1. 两种进入方式
 
-**西塞罗与阿奎那进入汉语的路径不同，这一差别对读法有实际影响。** 西塞罗较早、也较顺畅：王焕生译《论共和国 论法律》（中国政法大学出版社 1997；后由上海人民出版社分册重印，2006）自 1990 年代起流通，其中「真正的法」一段常被收入法理学教材与文选。**但正因它进入得早、进入得散，西塞罗的 lex naturalis 在汉语中极易与近代的「自然权利」（natural rights）话语混同**：前者是秩序与正当的客观标准，后者是主体所主张的资格，二者的主体、内容与功能都不同。这一混同在教材层面至今可见，是本页第二节「概念辨析」所要处理的问题在汉语语境中的具体形态。
+**西塞罗与阿奎那进入汉语的路径不同，这一差别对读法有实际影响。** 西塞罗较早、也较顺畅：王焕生译《论共和国 论法律》（中国政法大学出版社 1997；后由上海人民出版社分册重印，2006）自 1990 年代起流通，其中「真正的法」一段常被收入法理学教材与文选。**但正因它进入得早、进入得散，西塞罗的 lex naturalis 在汉语中极易与近代的「自然权利」（natural rights）话语混同**：前者是秩序与正当的客观标准，后者是主体所主张的资格，二者的主体、内容与功能都不同。这一混同在教材层面至今可见，是本章第二节「概念辨析」所要处理的问题在汉语语境中的具体形态。
 
-**阿奎那的进入分两条线索，且长期以节译为主。** 第一条是政治思想史线索：《阿奎那政治著作选》（马清槐译，商务印书馆 1963）收入「一般的法」「各种类型的法」「法的效果」「永恒法」「自然法」「人法」「人法的效能」「人法的易变性」「法律义务和道德义务的区别」等节，这是《神学大全》法律论第一次以中译形式出现。**该译本据以翻译的英文本正是登特列夫选编的本子**（第十一节）——**换言之，汉语世界最初接触阿奎那的法律学说，是通过一位把自然法读作「法的哲学」的学者的筛选。** 第二条是经院哲学线索：阿奎那作为哲学家被系统译介，但法律论长期只有转述与节选；直到杨天江译《论法律》（商务印书馆 2016，收入「自然法名著译丛」）才出现第 90 至 108 题的单行全译。**「单行全译迟至 2016 年」意味着**：此前中文研究者的工作建立在节选、转述与英译本之上；本页第七至九节所引文本凡以拉丁原文为据者，仍以校勘本为准。
+**阿奎那的进入分两条线索，且长期以节译为主。** 第一条是政治思想史线索：《阿奎那政治著作选》（马清槐译，商务印书馆 1963）收入「一般的法」「各种类型的法」「法的效果」「永恒法」「自然法」「人法」「人法的效能」「人法的易变性」「法律义务和道德义务的区别」等节，这是《神学大全》法律论第一次以中译形式出现。**该译本据以翻译的英文本正是登特列夫选编的本子**（第十一节）——**换言之，汉语世界最初接触阿奎那的法律学说，是通过一位把自然法读作「法的哲学」的学者的筛选。** 第二条是经院哲学线索：阿奎那作为哲学家被系统译介，但法律论长期只有转述与节选；直到杨天江译《论法律》（商务印书馆 2016，收入「自然法名著译丛」）才出现第 90 至 108 题的单行全译。**「单行全译迟至 2016 年」意味着**：此前中文研究者的工作建立在节选、转述与英译本之上；本章第七至九节所引文本凡以拉丁原文为据者，仍以校勘本为准。
 
 ### 2. 「天理」与自然法之争
 
@@ -282,7 +282,7 @@
 
 **一类主张功能等价。** 其做法是从法律史材料中找出以「天」或「天理」为根据否弃现行规则的实例，据此论证存在一个超越于制定法之上的评判标准，其功能与自然法相当。**这类论证的说服力取决于材料的性质**：若所引材料只是修辞性的（判词中的套语），则不足以证明一种规范结构；若材料显示裁判者确实以「天理」为由拒斥或改写了制定法，则论证成立。方向本身是对的，但它需要比常识更严格的取证。
 
-**另一类主张不可比。** 其核心论点是：自然法的成立依赖一个**颁布者**——如本页第七节所示，阿奎那的永恒法是神的实践理性，自然法是它的分有；而中国的「天」并不立法。**若把颁布（promulgatio）视为自然法的构成要件（第 90 题第 4 问），那么一个不立法的「天」所支撑的规范秩序就不是自然法。** 这一论证在形式上是强的，但它有代价：它把自然法完全绑定于有神论前提，从而与第十一节所述新自然法理论产生张力——安斯康姆、福特、麦金太尔恰恰是在放弃神的前提下重建规范性的。**换言之，坚持「不可比」的论证，需要同时说明为什么当代自然法理论家可以放弃神而保留自然法，却仍不许中国传统进入比较。**
+**另一类主张不可比。** 其核心论点是：自然法的成立依赖一个**颁布者**——如本章第七节所示，阿奎那的永恒法是神的实践理性，自然法是它的分有；而中国的「天」并不立法。**若把颁布（promulgatio）视为自然法的构成要件（第 90 题第 4 问），那么一个不立法的「天」所支撑的规范秩序就不是自然法。** 这一论证在形式上是强的，但它有代价：它把自然法完全绑定于有神论前提，从而与第十一节所述新自然法理论产生张力——安斯康姆、福特、麦金太尔恰恰是在放弃神的前提下重建规范性的。**换言之，坚持「不可比」的论证，需要同时说明为什么当代自然法理论家可以放弃神而保留自然法，却仍不许中国传统进入比较。**
 
 **梁治平《寻求自然秩序中的和谐》是被双方共同引用的文本。** 该书以「自然秩序」为线索解释传统中国的法律与秩序观念；其论点常被读作「中国传统中存在功能等价物」的支撑，但该书的旨趣在于说明传统秩序观念的内在逻辑，而不在于论证可比性。**把它当作论据使用，需要先分辨它在论证中承担哪一种角色。** 汉语专著中，刘素民《托马斯·阿奎那自然法思想研究》（人民出版社 2007）处理了阿奎那自然法与中国传统哲学的比较，可作为进入这一争论的起点。
 
@@ -292,7 +292,7 @@
 
 **这两个问题的答案彼此独立，这是本节要求掌握的方法要点。** 一种学说可以结构与自然法截然不同，却在功能上承担了同样的批判工作；也可以结构上高度相似，却在实践中从未被用来限制任何权力。**把两者混为一谈，会使争论无法收敛**：主张可比者举出功能上的实例，主张不可比者指出结构上的差异，双方说的不是同一件事，因而谁也无法说服对方。
 
-**这一区分也影响对「儒家与自然法」争论的评价。** 若问题是结构比较，那么需要给出命题清单并逐条对勘，这是可以完成的学术工作；若问题是功能等价，那么需要的是制度史与判例史的证据，其结论必然是经验性的、有时段与地域限定的。**两种工作都不以「中国文化与自然法孰高孰低」为目的**，把争论推向文明优劣的层次，通常意味着方法上的失守。本页第二节所列的五组概念，正是为这类对勘准备的工具。
+**这一区分也影响对「儒家与自然法」争论的评价。** 若问题是结构比较，那么需要给出命题清单并逐条对勘，这是可以完成的学术工作；若问题是功能等价，那么需要的是制度史与判例史的证据，其结论必然是经验性的、有时段与地域限定的。**两种工作都不以「中国文化与自然法孰高孰低」为目的**，把争论推向文明优劣的层次，通常意味着方法上的失守。本章第二节所列的五组概念，正是为这类对勘准备的工具。
 
 > **思考：** 若把「天理」当作自然法的功能等价物，则须回答一个问题：**不依赖人格神的超越根据是否可能**？这不是替古人辩护，而是追问规范根据能否完全内在。请用本节与第七节的概念追问三点。**其一，**阿奎那的方案把自然法的效力最终系于永恒法，即神的实践理性（第七节）；若移去这一层，「自然」本身还剩什么？可替换的候选有三：人的自然倾向（第 94 题第 2 问）、实践理性的自明原理（同处）、或「生命形式的善」（福特）。请逐一判断，这三者哪一个是内在的，哪一个是准超越的。**其二，**若规范根据必须完全内在，那么「批判现有秩序」的立足点从何而来——如果标准完全由既定秩序提供，批判便只能是内部调整；如果标准来自秩序之外，它就必须有一个来源。「天理」在传统中之所以能承担批判功能，是否恰恰因为它被当作一种超出人力的东西？**其三，**若结论是「超越根据不可避免」，那么它是否必须是有神论的？请用三个反向例子检验：康德的道德法则、罗尔斯的正义原则、以及人权话语，各自把根据放在何处，它们是否都能被完整地内在化。
 
@@ -306,9 +306,9 @@
 
 > **思考：** 论文写作中最容易得出的结论是「某位作者前后矛盾」。在以矛盾作结之前，请先检验：那是文本自身的矛盾，还是你的解释框架造成的矛盾？以第 94 题第 5、6 问为例，两问关于「可变」与「可抹除」的答案分两层给出，表面紧张，实为同一区分的两面。
 
-**需要系统教科书的读者**：本章的通史位置可参凯利 ***《西方法律理论简史》***（[A Short History of Western Legal Theory](https://openlibrary.org/works/OL3402963W)）与莫里森 ***《法理学：从希腊到后现代》***（[Jurisprudence](https://openlibrary.org/works/OL2875813W)）的相关章节。**若只读一本，建议读凯利**：他把古典自然法放在法律思想的连续叙事中，便于看清本课程各单元之间的接续关系——尤其便于看清本页第十节与第二单元第 4 章之间的接缝。中译本可作辅助，但涉及术语时宜回英文原书核对：希腊语与拉丁语的不同术语在中译中常被统一为「自然法」，层次因而被抹平。
+**需要系统教科书的读者**：本章的通史位置可参凯利 ***《西方法律理论简史》***（[A Short History of Western Legal Theory](https://openlibrary.org/works/OL3402963W)）与莫里森 ***《法理学：从希腊到后现代》***（[Jurisprudence](https://openlibrary.org/works/OL2875813W)）的相关章节。**若只读一本，建议读凯利**：他把古典自然法放在法律思想的连续叙事中，便于看清本课程各单元之间的接续关系——尤其便于看清本章第十节与第二单元第 4 章之间的接缝。中译本可作辅助，但涉及术语时宜回英文原书核对：希腊语与拉丁语的不同术语在中译中常被统一为「自然法」，层次因而被抹平。
 
-> **思考：** 教科书给你的是地图，不是地形。请任选其中的一处概括，用本章的原始文献检验它是否过度简化——例如教科书常说「阿奎那认为恶法非法」，而本页第九节已指出：阿奎那笔下并无这句话。
+> **思考：** 教科书给你的是地图，不是地形。请任选其中的一处概括，用本章的原始文献检验它是否过度简化——例如教科书常说「阿奎那认为恶法非法」，而本章第九节已指出：阿奎那笔下并无这句话。
 
 **对中文语境与译名问题有兴趣的读者**：从梁治平《寻求自然秩序中的和谐》与刘素民《托马斯·阿奎那自然法思想研究》两本入手，再回到第十二节提示的两个问题：「自然法」与「自然权利」在汉语中的混同如何形成；以及「天理」能否作为功能等价物。若进一步追问，则可延伸到汉语学界关于「儒家与自然法」的长期争论——阅读时建议先分辨作者是在比较结构还是在比较功能（第十二节第 3 小节）。
 
@@ -327,15 +327,15 @@
 
 **原著与选段**
 - Aquinas, T. (c. 1265–1274) ***《神学大全》第二集第一部第 90–97 题「论法律」（[Summa Theologiae, I–II, qq. 90–97](https://www.newadvent.org/summa/2090.htm)）***：拉丁原文据 Corpus Thomisticum（[q. 90–92](https://www.corpusthomisticum.org/sth2090.html)、[q. 93](https://www.corpusthomisticum.org/sth2093.html)、[q. 94](https://www.corpusthomisticum.org/sth2094.html)、[q. 95–97](https://www.corpusthomisticum.org/sth2095.html)）；英译据 Fathers of the English Dominican Province。[→ New Advent](https://www.newadvent.org/summa/2090.htm)
-- Aquinas, T. (c. 1265–1274) ***《神学大全》第二集第二部第 57 题「论正当」（[Summa Theologiae, II–II, q. 57](https://www.corpusthomisticum.org/sth3057.html)）***：拉丁原文据 Corpus Thomisticum。本页第八节所引 ius naturale 与 ius gentium 之别出此。
+- Aquinas, T. (c. 1265–1274) ***《神学大全》第二集第二部第 57 题「论正当」（[Summa Theologiae, II–II, q. 57](https://www.corpusthomisticum.org/sth3057.html)）***：拉丁原文据 Corpus Thomisticum。本章第八节所引 ius naturale 与 ius gentium 之别出此。
 - Aquinas, T. (c. 1271–1272) ***《〈尼各马可伦理学〉评注》（[Commentary on Aristotle's Nicomachean Ethics](https://openlibrary.org/works/OL546453W)）***.
-- Aristotle. ***《尼各马可伦理学》第五卷第 7 章***（自然正义与约定正义）：本页仅取该章一处，全文处理见本课程第二单元第 1 章，此处不另列链接。
+- Aristotle. ***《尼各马可伦理学》第五卷第 7 章***（自然正义与约定正义）：本章仅取该章一处，全文处理见本课程第二单元第 1 章，此处不另列链接。
 - Augustine. (c. 388–395) ***《论自由意志》（[On Free Choice of the Will](https://openlibrary.org/works/OL31491557W)）*** (Latin: *De Libero Arbitrio*), Book I.
 - Augustine. (413–426) ***《上帝之城》（[The City of God](https://www.newadvent.org/fathers/1201.htm)）*** (Latin: *De Civitate Dei*), Books IV, XIV, XIX.
 - Cicero. (54–51 BCE) ***《论共和国》《论法律》（[On the Commonwealth and on the Laws](https://openlibrary.org/books/OL40784494M)）***, ed. J. E. G. Zetzel, Cambridge: Cambridge University Press, 1999.
 - Cicero. (44 BCE) ***《论义务》（[On Duties](https://openlibrary.org/works/OL3100944W)）*** (Latin: *De Officiis*), Book I.
 - Diogenes Laertius. ***《名哲言行录》第七卷（[Lives of Eminent Philosophers, Book VII](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258)）***：斯多亚派自然法定义的原始出处。
-- Duns Scotus, J. ***《全集》（[Opera omnia](https://openlibrary.org/works/OL761458W)）***：本页第十节所据为《牛津讲演录》（*Ordinatio*／*Lectura*）相关段落。
+- Duns Scotus, J. ***《全集》（[Opera omnia](https://openlibrary.org/works/OL761458W)）***：本章第十节所据为《牛津讲演录》（*Ordinatio*／*Lectura*）相关段落。
 - Justinian. (533) ***《法学总论》（[The Institutes of Justinian](https://openlibrary.org/works/OL25751359W)）*** (Latin: *Institutiones*), Book I.
 - Marsilius of Padua. (1324) ***《和平的保卫者》（[Defensor Pacis](https://openlibrary.org/works/OL1125770W)）***, Dictio I, cap. 12.
 - Suárez, F. (1612) ***《论法律与作为立法者的神》（[Tractatus de legibus ac Deo legislatore](https://openlibrary.org/works/OL24989981W)）***.
@@ -377,10 +377,10 @@
 
 ## 版权协议（Licence）
 
-本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+本章由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
 
 © 2026 iLINGBIN. 保留本作品的署名权。
 
-This page is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
+This chapter is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
 
 © 2026 iLINGBIN. Moral rights of attribution reserved.
