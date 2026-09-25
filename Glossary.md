@@ -217,6 +217,8 @@
 | 法律、道德性与「性取向」 | "Law, Morality, and 'Sexual Orientation'"* |
 | 实践原则、道德真理与终极目的 | "Practical Principles, Moral Truth, and Ultimate Ends" |
 | 世界人权宣言 | Universal Declaration of Human Rights |
+| 公法杂志 | Zeitschrift für öffentliches Recht |
+| 加州人日报 | Daily Californian |
 ## 人名
 
 | 中文 | 原文 |
@@ -277,10 +279,8 @@
 | 弗里曼 | Samuel Freeman |
 | 弗洛伦提努斯 | Florentinus |
 | 富特 | Philippa Foot |
-
-| 中文 | 原文 |
-| --- | --- |
 | 盖尤斯 | Gaius |
+| 格奥尔格·耶利内克 | Georg Jellinek |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
 | 格里塞 | Germain Grisez |
@@ -300,6 +300,7 @@
 | 吉尔松 | Étienne Gilson |
 | 加德纳 | John Gardner |
 | 卡尔内阿德斯 | Carneades |
+| 卡尔·伦纳 | Karl Renner |
 | 卡利克勒斯 | Callicles |
 | 凯尔森 | Hans Kelsen |
 | 凯利 | J. M. Kelly |
@@ -375,6 +376,7 @@
 | 塞尔登 | John Selden |
 | 塞涅卡 | Seneca |
 | 沙夫茨伯里 | Shaftesbury |
+| 施米特 | Carl Schmitt |
 | 施特劳斯 | Leo Strauss |
 | 斯宾诺莎 | Baruch de Spinoza |
 | 司各脱 | John Duns Scotus |
@@ -390,6 +392,7 @@
 | 瓦卢乔 | Wilfrid J. Waluchow |
 | 韦伯 | Max Weber |
 | 维多利亚 | Francisco de Vitoria |
+| 韦尔 | František Weyr |
 | 维莱 | Michel Villey |
 | 韦奇 | Henry Veatch |
 | 韦斯曼 | Friedrich Waismann |
@@ -779,6 +782,10 @@
 | 请求权 | claim-right |
 | 豁免 | immunity |
 | 工具主义国家观 | instrumentalist theory of the state |
+| 布尔诺规范学派 | Brno normative school |
+| 汉斯·凯尔森研究所 | Hans Kelsen-Institut |
+| 婚姻特许 | marriage dispensation |
+| 日内瓦国际高等研究学院 | Institut universitaire de hautes études internationales |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
