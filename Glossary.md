@@ -431,6 +431,7 @@
 | 肖尔 | Frederick Schauer |
 | 小西庇阿 | P. Cornelius Scipio Aemilianus |
 | 休谟 | David Hume |
+| 雅布隆纳 | Clemens Jabloner |
 | 亚历山大 | Alexander the Great |
 | 亚里士多德 | Aristotle |
 | 耶罗米 | Jerome |
