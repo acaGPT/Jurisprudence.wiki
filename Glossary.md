@@ -219,6 +219,9 @@
 | 世界人权宣言 | Universal Declaration of Human Rights |
 | 公法杂志 | Zeitschrift für öffentliches Recht |
 | 加州人日报 | Daily Californian |
+| 司法权的观念 | The idea of judicial power, with special reference to Australian law |
+| 洞见：人类理解研究 | Insight: A Study of Human Understanding |
+| 避孕与自然法 | Contraception and the Natural Law |
 ## 人名
 
 | 中文 | 原文 |
@@ -330,6 +333,7 @@
 | 莱西 | Nicola Lacey |
 | 兰布尔 | Wilfrid E. Rumble |
 | 朗 | A. A. Long |
+| 朗尼根 | Bernard Lonergan |
 | 利斯卡 | Anthony J. Lisska |
 | 良十三世 | Leo XIII |
 | 刘易斯 | David Lewis |
@@ -348,6 +352,7 @@
 | 麦金太尔 | Alasdair MacIntyre |
 | 麦考莱 | Thomas Babington Macaulay |
 | 麦考密克 | Neil MacCormick |
+| 迈克尔·斯科特 | Michael Scott |
 | 麦克弗森 | C. B. Macpherson |
 | 梅因 | Henry Maine |
 | 蒙塔古 | F. C. Montague |
@@ -357,8 +362,10 @@
 | 墨菲 | Mark C. Murphy |
 | 默克尔 | Adolf Julius Merkl |
 | 莫里森 | W. L. Morison |
+| 莫里斯·菲尼斯 | Maurice Stericker Finnis |
 | 奈特 | Max Knight |
 | 涅尔 | W. B. Kneale |
+| 纽曼 | John Henry Newman |
 | 诺齐克 | Robert Nozick |
 | 帕特森 | Dennis Patterson |
 | 潘卡尔 | Servais Pinckaers |
@@ -385,7 +392,7 @@
 | 斯特勒 | Jonas Gahr Støre |
 | 斯通 | Julius Stone |
 | 斯图布 | Alexander Stubb |
-| 苏亚雷斯 | Francisco Suarez |
+| 苏亚雷斯 | Francisco Suárez |
 | 索珀 | Philip Soper |
 | 塔克 | Richard Tuck |
 | 图灵 | Alan Turing |
@@ -412,6 +419,7 @@
 | 亚历山大 | Alexander the Great |
 | 亚里士多德 | Aristotle |
 | 耶罗米 | Jerome |
+| 约翰·麦凯勒·斯图尔特 | John McKellar Stewart |
 | 珍妮弗 | Jenifer Hart |
 | 芝诺 | Zeno of Citium |
 ## 术语
@@ -787,6 +795,7 @@
 | 汉斯·凯尔森研究所 | Hans Kelsen-Institut |
 | 婚姻特许 | marriage dispensation |
 | 日内瓦国际高等研究学院 | Institut universitaire de hautes études internationales |
+| 因其自身而可知 | per se nota |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
