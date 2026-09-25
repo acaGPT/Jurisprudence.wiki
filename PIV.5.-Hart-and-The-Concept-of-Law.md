@@ -1,4 +1,4 @@
-# 第四单元第 5 章　哈特的《法律的概念》（Hart's *The Concept of Law*）
+# 第四单元第 5 章　哈特的《法律的概念》（Hart and *The Concept of Law*）
 
 > **本页用途。** 本文是《法理学》课程第四单元第 5 章「哈特的《法律的概念》」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个核心议题展开：初级规则与次级规则（primary and secondary rules）、承认之规则（rule of recognition）、内在观点（internal point of view）、法律的开放结构（the open texture of law）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
