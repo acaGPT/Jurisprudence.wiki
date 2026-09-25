@@ -6,7 +6,7 @@
 
 凯尔森（Hans Kelsen，1881–1973）面对的是与奥斯丁（John Austin）同一个问题，却交出了完全不同的一类答案。奥斯丁把法律的存在寄托于一个可被经验查验的社会事实——主权者与被普遍服从的习惯；要证明一条规则是法律，只需指出「谁是主权者」。这一答案在本课[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)收束处留下了三处断裂：宪法对最高权力的约束在体系中无处安放；服从习惯解释不了主权者更替之际法律效力的延续；而独立政治社会的判别标准在联邦制国家找不到对应物。哈特（H. L. A. Hart）后来的回应是换一套社会事实，即以承认之规则（rule of recognition）取代主权者；凯尔森的方向相反——他不再诉诸任何事实，而是把整个问题移出事实领域：法律的效力不从事实而来，只从规范而来。
 
-凯尔森 1881 年 10 月 11 日生于布拉格一个操德语的犹太商人家庭，两岁时随全家迁居维也纳，此后大半生在维也纳度过。他在维也纳大学最初的志趣在哲学，因谋生的现实考虑而改习法律：1905 年出版的第一部著作研究的是但丁的国家学说，与后来的法律实证主义相距尚远；同年他受洗改宗天主教，此举在当时的维也纳是同化之路上的一步，而非信仰的转向；1906 年获法学博士学位，1912 年与玛格丽特·邦迪（Margarete Bondi）结婚，育有二女。此后三十年，这个家庭的每一次迁徙都由政治决定。他的学术起点不是法哲学，而是国家法学说（Staatsrechtslehre）：1911 年的教授资格论文 ***《国家法学说的主要问题，从法律命题学说出发阐发》（[Hauptprobleme der Staatsrechtslehre entwickelt aus der Lehre vom Rechtssatze](https://openlibrary.org/works/OL498020W)）*** 清算的正是当时德国国家学的主流——把「国家」当作先于法律而存在的实体，把「法律」当作国家意志的产物。凯尔森主张，如此设想的国家是一个双重的、多余的实体：国家就是法律秩序本身。这不是一句口号，而是他此后六十年全部工作所服务的命题。1919 年他升任维也纳大学公法学正教授，次年任法学院院长。
+凯尔森 1881 年 10 月 11 日生于布拉格一个操德语的犹太商人家庭，两岁时随全家迁居维也纳，此后大半生在维也纳度过。他在维也纳大学最初的志趣在哲学，因谋生的现实考虑而改习法律：1905 年出版的第一部著作研究的是但丁的国家学说，与后来的法律实证主义相距尚远；同年他受洗改宗天主教，此举在当时的维也纳是同化之路上的一步，而非信仰的转向；1906 年获法学博士学位，1912 年与玛格丽特·邦迪（Margarete Bondi）结婚，育有二女。此后三十年，这个家庭的每一次迁徙都由政治决定。他的学术起点不是法哲学，而是国家法学说（Staatsrechtslehre）：1911 年的教授资格论文 ***《国家法学说的主要问题，从法律命题学说出发阐发》（[Hauptprobleme der Staatsrechtslehre entwickelt aus der Lehre vom Rechtssatze](https://openlibrary.org/works/OL498020W)）*** 清算的正是当时德国国家学的主流——把「国家」当作先于法律而存在的实体，把「法律」当作国家意志的产物。凯尔森主张，如此设想的国家是一个双重的、多余的实体：国家就是法律秩序本身。这不是一句口号，而是他此后六十年全部工作所服务的命题。
 
 「纯粹法学」（reine Rechtslehre）这一名称约在 1911 至 1913 年间定下，其成熟形态由三部著作给出：1934 年的 ***《纯粹法学》（[Reine Rechtslehre](https://openlibrary.org/works/OL42323562W)）*** 第一版、1945 年以英文写就的 ***《法与国家的一般理论》（[General Theory of Law and State](https://openlibrary.org/works/OL17994851W)）***，以及 1960 年出版、1967 年由奈特（Max Knight）译为英文的《纯粹法学》第二版。三者构成同一条思路的三个刻度：1934 年版最精简，也最接近新康德主义的先验腔调；1945 年版为英语读者重写，把规范理论、国家理论与国际法理论并置；1960 年版则是凯尔森最后一次完整陈述，也是中译本最晚近所依据的文本。本章的三个子问题——规范与效力、基础规范、法律秩序的统合性——恰好对应这套体系的三根支柱：法律的「存在」是效力而非事实；效力的链条必须有一个终点，这个终点即基础规范（Grundnorm）；而全部规范必须被组织为单一的秩序，否则「一个法律体系」根本无从谈起。
 
@@ -17,6 +17,8 @@
 > **思考：** 凯尔森坚持效力只从规范推出规范，事实至多充当效力的条件。当立法、解释与执行越来越多地由模型完成——训练语料取代了立法史，奖励信号取代了制裁——这条看似与事实无关的规则是被推翻了，还是比任何时候都更清楚？
 
 ## 二、概念辨析：纯粹法学邻域的概念地图
+
+1925 年，他出版了 ***《一般国家学》（[Allgemeine Staatslehre](https://openlibrary.org/works/OL498041W)）***，书名与格奥尔格·耶利内克（Georg Jellinek）1900 年的同名著作（Berlin: O. Häring）完全相同。这不是巧合：耶利内克那一部是德语国家学的集大成之作，凯尔森用它装的是一套相反的结论——国家不是法律之上的人格，国家就是法律秩序本身。同一副书名底下，两套国家学换了方向。
 
 本章的术语密度在全部课程中居首，且不少关键词在汉语里尚未定型。本节先辨名实，再读理论——以下六组概念，每组按「含义与范围、产生与演变的时段、相互差异、各自的主要适用范围」四项依次说明；它们与后文各节互为索引，读至相应处可回看。
 
@@ -224,7 +226,7 @@
 
 ### 3. 民主的本质与价值
 
-与宪法法院相配套的是凯尔森的民主理论。***《民主的本质与价值》（[Vom Wesen und Wert der Demokratie](https://openlibrary.org/works/OL498039W)）***（1920；修订二版 1929）的核心主张是：民主不是一个关于「谁在统治」的实质命题，而是一套关于规范如何产生的方法。民主与专制之别，在于规范的产生方向——自下而上的授权对自上而下的命令。由此得出两个推论。第一，多数决原则具有相对性：多数与少数的关系是流动的，今天的少数是明天的多数，因此多数决必须与少数保护、与妥协相伴，否则它只是「多数的专制」。第二，把民主奠基于共同价值、民族同质性或「人民意志」是危险的误置：那些东西被当作法律之外的实体，而这正是他一生反对的国家人格说的另一种写法。他在流亡中把这一立场说得很直白。1942 年 12 月他抵达伯克利，当地报纸引述他的话说：「在我一生所获得的全部荣誉中，最大的一项是位列希特勒 1933 年首批解职、列入黑名单的教授之中；这是我确曾站在民主与和平一边的最好证明」（"Of all the honors I have received in my life, the greatest is to be among the first professors blacklisted and dismissed by Hitler in 1933. This is the best proof that I am really for democracy and peace."; 《加州人日报》（Daily Californian），1942 年 12 月 3 日）。
+与宪法法院相配套的是凯尔森的民主理论。据雅布隆纳（Clemens Jabloner）的记述，凯尔森终生未加入任何政党，但对「红色维也纳」表示同情，并参与奥地利社会民主党的讨论与活动；一个把民主定义为一整套规范产生方法的人，在党派上始终站在党派之外。***《民主的本质与价值》（[Vom Wesen und Wert der Demokratie](https://openlibrary.org/works/OL498039W)）***（1920；修订二版 1929）的核心主张是：民主不是一个关于「谁在统治」的实质命题，而是一套关于规范如何产生的方法。民主与专制之别，在于规范的产生方向——自下而上的授权对自上而下的命令。由此得出两个推论。第一，多数决原则具有相对性：多数与少数的关系是流动的，今天的少数是明天的多数，因此多数决必须与少数保护、与妥协相伴，否则它只是「多数的专制」。第二，把民主奠基于共同价值、民族同质性或「人民意志」是危险的误置：那些东西被当作法律之外的实体，而这正是他一生反对的国家人格说的另一种写法。他在流亡中把这一立场说得很直白。1942 年 12 月他抵达伯克利，当地报纸引述他的话说：「在我一生所获得的全部荣誉中，最大的一项是位列希特勒 1933 年首批解职、列入黑名单的教授之中；这是我确曾站在民主与和平一边的最好证明」（"Of all the honors I have received in my life, the greatest is to be among the first professors blacklisted and dismissed by Hitler in 1933. This is the best proof that I am really for democracy and peace."; 《加州人日报》（Daily Californian），1942 年 12 月 3 日）。
 
 这一民主观与他的整个体系高度一致，也与施米特形成最尖锐的对照：对施米特而言，民主的实质在于同质性的人民与主权决断；对凯尔森而言，这些恰恰是取消规范的诱饵。二者在二十世纪三十年代的现实走向，是政治思想史上被反复讨论的一页。凯尔森的民主论著绵延一生：1920 年初版、1929 年修订二版之后，他于 1955 年又为《伦理学》（Ethics）杂志写了〈民主的基础〉（Foundations of Democracy），把价值相对主义与多数决、少数保护的关系讲得更为直白。
 
@@ -263,6 +265,8 @@
 
 ### 1. 译本谱系
 
+他一生的远行不出西方：布拉格、维也纳、科隆、日内瓦、伯克利。据其传记的记述，他的著作迄今已被译成三十余种语言。汉语世界的进入不在他的行迹之内，而在这些译本之中。
+
 凯尔森在汉语世界的进入，比边沁与奥斯丁晚得多，但在译本上却相当齐备，且时间跨度正好覆盖了本课所讨论的两个版本。最早的通行本是《法与国家的一般理论》，沈宗灵译，中国大百科全书出版社 1996 年版（「外国法律文库」，据哈佛大学出版社版译出），2013 年由商务印书馆重排新版；沈宗灵（1923–2012）的译本塑造了汉语学界对凯尔森的基本印象。1934 年第一版《纯粹法学》的中译迟至 2008 年才出现，即《纯粹法理论》，张书友译，中国法制出版社（「西方法哲学文库」）——这一译本不只译出正文九章，还在副编中收入〈何谓正义？〉〈圣经中的正义观念〉〈科学法庭上的自然法学说〉〈纯粹法学与分析法学〉〈斯通教授与纯粹法学〉〈法律科学中的价值判断〉〈因果、报应与归属〉〈科学与政治〉等论文，并附凯尔森生平及著述年表，是本科生最合用的一本。1960 年第二版的完整中译最晚，为雷磊译《纯粹法学说（第二版）》，法律出版社 2021 年版（「天下·博观」），译自德文第二版，即凯尔森生前最后一次完整陈述。此外，《共产主义的法律理论》（王名扬译，中国法制出版社 2004 年版）与《国际法原理》（王铁崖译，华夏出版社 1989 年版）分别覆盖了本章第十节与第八节所涉的两个侧面。汉语学界对凯尔森生平的叙述，至今主要依托张书友译本副编的年表与教科书中的简短介绍；相形之下，德语与英语学界的传记研究已相当完备，奥莱霍夫斯基（Thomas Olechowski）2020 年出版的凯尔森传记是目前最详尽的一种，并有大量档案研究支撑，汉语学界尚无同等规模的独立传记。
 
 译本谱系里有一个语言细节：同一部 Reine Rechtslehre 的两个中译本书名不同——《纯粹法理论》与《纯粹法学说》——而汉语教科书传统又惯用「纯粹法学」。三个名目所指同一，本课统一采用「纯粹法学」，理由与各译本原名的对应关系见本章第二节。
@@ -297,6 +301,7 @@
 - Hägerström, A. (1953) *Inquiries into the Nature of Law and Morals*, ed. K. Olivecrona, trans. C. D. Broad, Stockholm: Almqvist & Wiksell. [→ Open Library](https://openlibrary.org/works/OL1321529W)
 - Hart, H. L. A. (1963) 'Kelsen Visited', *UCLA Law Review*, vol. 10, pp. 709–728. [→ HeinOnline](https://heinonline.org/HOL/Page?handle=hein.journals/uclalr10&start_page=709&collection=journals)
 - Hart, H. L. A. (2012) *The Concept of Law*, 3rd edn, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL1420755W)
+- Jabloner, C. (1998) 'Kelsen and his Circle: The Viennese Years', *European Journal of International Law*, vol. 9, no. 2, pp. 368–385. [→ doi.org](https://doi.org/10.1093/ejil/9.2.368)
 - Jellinek, G. (1900) *Allgemeine Staatslehre*, Berlin: O. Häring. [→ Open Library](https://openlibrary.org/works/OL2885721W)
 - Kelsen, H. (1911) *Hauptprobleme der Staatsrechtslehre entwickelt aus der Lehre vom Rechtssatze*, Tübingen: J. C. B. Mohr. [→ Open Library](https://openlibrary.org/works/OL498020W)
 - Kelsen, H. (1920) *Das Problem der Souveränität und die Theorie des Völkerrechts*, Tübingen: J. C. B. Mohr. [→ Open Library](https://openlibrary.org/works/OL498044W)
@@ -316,6 +321,7 @@
 - Kelsen, H. (1991) *General Theory of Norms* (German original: *Allgemeine Theorie der Normen*, 1979), trans. M. Hartney, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL498018W)
 - Klug, U. (1951) *Juristische Logik*, Berlin: Springer. [→ Open Library](https://openlibrary.org/works/OL1404549W)
 - Merkl, A. J. (1923) *Die Lehre von der Rechtskraft entwickelt aus dem Rechtsbegriff*, Leipzig: Franz Deuticke. [→ Open Library](https://openlibrary.org/works/OL33247225W)
+- Olechowski, T. (2020) *Hans Kelsen: Biographie eines Rechtswissenschaftlers*, Tübingen: Mohr Siebeck. ISBN 978-3-16-159292-8.
 - Paulson, S. L. (1992) 'The Neo-Kantian Dimension of Kelsen's Pure Theory of Law', *Oxford Journal of Legal Studies*, vol. 12, pp. 311–332. [→ doi.org](https://doi.org/10.1093/ojls/12.3.311)
 - Paulson, S. L. (1998) 'Four Phases in Hans Kelsen's Legal Theory? Reflections on a Periodization', *Oxford Journal of Legal Studies*, vol. 18, pp. 153–166. [→ doi.org](https://doi.org/10.1093/ojls/18.1.153)
 - Paulson, S. L. and Paulson, B. L. (eds) (1998) *Normativity and Norms: Critical Perspectives on Kelsenian Themes*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL18327512W)
