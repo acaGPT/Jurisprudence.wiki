@@ -282,7 +282,7 @@
 
 **第三层（延伸阅读）：** 三篇批评文献各代表一个方向——拉兹〈凯尔森的基础规范理论〉（1974）问「基础规范是否多余」，哈特〈探访凯尔森〉（1963）问「效力与接受之别何在」，保罗森〈凯尔森纯粹法学中的新康德主义维度〉（1992）问「预设究竟是哪一种预设」。百科条目 [The Pure Theory of Law (SEP)](https://plato.stanford.edu/entries/lawphil-theory/) 提供连线式的整体导览；张书友译本副编中的〈因果、报应与归属〉与〈科学与政治〉两篇，则是凯尔森自述方法论的样本。
 
-**第四层（研究导向）：** 合编文集与研究专著——保罗森与保罗森编《规范性与规范》（1998）、杜阿尔特·德阿尔梅达等编《重访凯尔森》（2013）、宾德赖特《为什么要有基础规范？》（2002）、温克斯《凯尔森的纯粹法学》（2007）与所编《宪法的守护者》（2015）。批评一侧以罗斯《论法律与正义》（1958）与哈格斯特伦《法律与道德之性质的探究》（1953）为原始文本。中文一侧，沈宗灵《现代西方法理学》的相关章节可作教科书叙述的样本，与本章第五、六节对照阅读最能见出差别。
+**第四层（研究导向）：** 合编文集与研究专著——保罗森与保罗森编《规范性与规范》（1998）、杜阿尔特·德阿尔梅达等编《重访凯尔森》（2013）、宾德赖特《为什么要有基础规范？》（2002）、温克斯《凯尔森的纯粹法学》（2007）与所编《宪法的守护者》（2015）。批评一侧以罗斯《论法律与正义》（1958）与哈格斯特伦《法律与道德之性质的探究》（1953）为原始文本。中文一侧，沈宗灵《现代西方法理学》的相关章节可作教科书叙述的样本，与本章第五、六节对照阅读最能见出差别。生平方面，[维也纳大学为凯尔森设立的纪念页面](https://geschichte.univie.ac.at/en/persons/hans-kelsen)与汉斯·凯尔森研究所的档案，是查考年表与著述目录的常用入口。
 
 ## 参考文献
 
@@ -294,6 +294,7 @@
 - Hägerström, A. (1953) *Inquiries into the Nature of Law and Morals*, ed. K. Olivecrona, trans. C. D. Broad, Stockholm: Almqvist & Wiksell. [→ Open Library](https://openlibrary.org/works/OL1321529W)
 - Hart, H. L. A. (1963) 'Kelsen Visited', *UCLA Law Review*, vol. 10, pp. 709–728. [→ HeinOnline](https://heinonline.org/HOL/Page?handle=hein.journals/uclalr10&start_page=709&collection=journals)
 - Hart, H. L. A. (2012) *The Concept of Law*, 3rd edn, Oxford: Oxford University Press. [→ Open Library](https://openlibrary.org/works/OL1420755W)
+- Jellinek, G. (1900) *Allgemeine Staatslehre*, Berlin: O. Häring. [→ Open Library](https://openlibrary.org/works/OL2885721W)
 - Kelsen, H. (1911) *Hauptprobleme der Staatsrechtslehre entwickelt aus der Lehre vom Rechtssatze*, Tübingen: J. C. B. Mohr. [→ Open Library](https://openlibrary.org/works/OL498020W)
 - Kelsen, H. (1920) *Das Problem der Souveränität und die Theorie des Völkerrechts*, Tübingen: J. C. B. Mohr. [→ Open Library](https://openlibrary.org/works/OL498044W)
 - Kelsen, H. (1925) *Allgemeine Staatslehre*, Berlin: Springer. [→ Open Library](https://openlibrary.org/works/OL498041W)
