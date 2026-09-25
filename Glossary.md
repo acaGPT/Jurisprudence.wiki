@@ -713,7 +713,7 @@
 | 形式主义 | formalism |
 | 规则怀疑论 | rule-scepticism |
 | 核心 | core |
-| 边缘 | penumbra |
+| 伴影 | penumbra |
 | 目的的相对不确定性 | relative indeterminacy of aim |
 | 裁量 | discretion |
 | 造法 | legislation |
