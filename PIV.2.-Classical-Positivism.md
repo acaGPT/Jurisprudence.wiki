@@ -42,7 +42,7 @@
 
 ## 四、边沁（上）：《政府片论》（1776）
 
-1776 年 4 月，二十八岁的边沁匿名出版 ***《政府片论》（[A Fragment on Government](https://openlibrary.org/works/OL738259W)）***——这个谦逊的书名掩盖了一场伏击：他选取布莱克斯通《英国法释义》导论中关于社会与政府之起源的五六页文字，逐句加注清算，写成了比所评原文长出数倍的专著。现代标准本为伯恩斯（J. H. Burns）与哈特所编、1977 年收入 ***《边沁著作集》（The Collected Works of Jeremy Bentham）*** 的校勘本，与更长篇的同时期残稿***《评〈释义〉》（A Comment on the Commentaries）***合刊。边沁攻击的靶心不是布莱克斯通的某个具体观点，而是他的修辞本身：把英国法打扮成完美理性之化身，从而免除一切改革的必要。
+1776 年 4 月，二十八岁的边沁匿名出版 ***《政府片论》（[A Fragment on Government](https://openlibrary.org/works/OL738259W)）***——这个谦逊的书名掩盖了一场伏击：他选取布莱克斯通《英国法释义》导论中关于社会与政府之起源的五六页文字，逐句加注清算，写成了比所评原文长出数倍的专著。现代标准本为伯恩斯（J. H. Burns）与哈特所编、1977 年收入 ***《边沁著作集》（The Collected Works of Jeremy Bentham）*** 的校勘本，与更长篇的同时期残稿 ***《评〈释义〉》（A Comment on the Commentaries）*** 合刊。边沁攻击的靶心不是布莱克斯通的某个具体观点，而是他的修辞本身：把英国法打扮成完美理性之化身，从而免除一切改革的必要。
 
 《政府片论》的序言里藏着古典实证主义的方法论宣言——解说者（expositor）与审查者（censor）的区分。任何就法律发言的人，「都可谓采取了两种身份之一」：解说者「属于向我们说明，据他所设想的，法律是什么」（"to explain to us what, as he supposes, the Law is"），审查者「属于向我们指出，他认为法律应当是什么」（"to observe to us what he thinks it ought to be"）；前者处理事实，后者讨论理由。布莱克斯通的罪状正是把两种身份混为一谈，用描述的语言偷运赞美的结论。正文的核心学说则是以服从习惯（habit of obedience）取代社会契约：当一群人习惯于向某个共同的上位者服从，这个群体便处于政治社会之中——服从的理由不是祖先的许诺（许诺之说纯属虚构），而是功利计算：不服从的害处大于服从的害处。主权者由此获得定义：被普遍服从而自身不受法律限制者。
 
@@ -66,7 +66,7 @@
 
 《论一般法律》的核心是一部「法律的逻辑学」。边沁主张：每一项法律都表达主权者意志的一个「方面」（aspect）——命令、禁止、许可或不干预，四者在逻辑上穷尽；自由不过是无法律的领域，因此每一项许可性法律都是对某项命令性法律的限缩，而非独立的规范类型；每一项命令性法律都创设一种「罪」（offence），义务与权利皆由此派生。最具野心的是法律的个体化问题（individuation）：「一部法律」（a law）作为完整规范的最小单位如何界定——这个问题的提出服务于法典编纂：只有当法律可以被穷尽地切分与编号，一部逻辑上完整的法典才可设想。
 
-晚年的边沁把这套逻辑学兑换为政治行动：他的万全法典（Pannomion）方案以 1822 年***《致所有持自由意见之国家的法典编纂建议书》（Codification Proposal, Addressed ... to All Nations Professing Liberal Opinions）***为代表，向欧美各国政府逐一兜售。与之配套的是对自然权利的总清算——收于鲍林（John Bowring）版 ***《边沁全集》（The Works of Jeremy Bentham）*** 第二卷（1843 年）的 ***《无政府主义谬论》（[Anarchical Fallacies](https://archive.org/details/worksofjeremyben0002unse)）*** 针对法国《人权宣言》写下了法学史上最刻薄的名句之一：「自然权利纯粹是胡说；自然的、不可让渡的权利，是修辞上的胡说——踩着高跷的胡说」（"Natural rights is simple nonsense: natural and imprescriptible rights, rhetorical nonsense, — nonsense upon stilts."）。其正面主张同样干脆：权利是法律之子（"Right is ... the child of law"）——在法律出现之前，谈论权利只是谈论「应当有法律」的理由。这条「权利由法律创设」的命题是古典实证主义对自然法传统最决绝的决裂，也为二十世纪的法律权利分析（本课程第七单元第 5 章霍菲尔德）铺平了道路。
+晚年的边沁把这套逻辑学兑换为政治行动：他的万全法典（Pannomion）方案以 1822 年 ***《致所有持自由意见之国家的法典编纂建议书》（Codification Proposal, Addressed ... to All Nations Professing Liberal Opinions）*** 为代表，向欧美各国政府逐一兜售。与之配套的是对自然权利的总清算——收于鲍林（John Bowring）版 ***《边沁全集》（The Works of Jeremy Bentham）*** 第二卷（1843 年）的 ***《无政府主义谬论》（[Anarchical Fallacies](https://archive.org/details/worksofjeremyben0002unse)）*** 针对法国《人权宣言》写下了法学史上最刻薄的名句之一：「自然权利纯粹是胡说；自然的、不可让渡的权利，是修辞上的胡说——踩着高跷的胡说」（"Natural rights is simple nonsense: natural and imprescriptible rights, rhetorical nonsense, — nonsense upon stilts."）。其正面主张同样干脆：权利是法律之子（"Right is ... the child of law"）——在法律出现之前，谈论权利只是谈论「应当有法律」的理由。这条「权利由法律创设」的命题是古典实证主义对自然法传统最决绝的决裂，也为二十世纪的法律权利分析（本课程第七单元第 5 章霍菲尔德）铺平了道路。
 
 法典编纂理想的现实后果比边沁生前看到的更多：罗米利（Samuel Romilly）的刑法改革、1832 年议会改革，以及 1860 年通过的《印度刑法典》（由麦考莱（Thomas Babington Macaulay）主持起草，1862 年 1 月 1 日施行）——后者常被视为功利主义法典编纂最成功的实际样本。边沁的改革谱系说明：古典实证主义从来不只是书斋学说，它是十九世纪法律现代化的意识形态引擎。
 
