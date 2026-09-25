@@ -1,6 +1,6 @@
 # 第三单元第 3 章　菲尼斯与新托马斯主义（Finnis and Neo-Thomism）
 
-> **本章用途。** 本文是《法理学》课程第三单元第 3 章「菲尼斯与新托马斯主义」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章三个子问题展开：基本善（basic goods）、实践理性（practical reasonableness）、自然法与自然权利（natural law and natural rights）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章目标。** 本文是《法理学》课程第三单元第 3 章「菲尼斯与新托马斯主义」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章三个子问题展开：基本善（basic goods）、实践理性（practical reasonableness）、自然法与自然权利（natural law and natural rights）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：在实证主义的世纪重述自然法
 

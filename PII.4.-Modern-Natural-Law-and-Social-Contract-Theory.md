@@ -1,6 +1,6 @@
 # 第二单元第 4 章　近代自然法与社会契约论（Modern Natural Law and Social Contract Theory）
 
-> **本章用途。** 本文是《法理学》课程第二单元第 4 章「近代自然法与社会契约论」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：自然法的世俗化（the secularisation of natural law）、自然权利（natural rights）、社会契约（social contract）、从自然法到自然权利的转变（the transition from natural law to natural rights）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章目标。** 本文是《法理学》课程第二单元第 4 章「近代自然法与社会契约论」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章四个子问题展开：自然法的世俗化（the secularisation of natural law）、自然权利（natural rights）、社会契约（social contract）、从自然法到自然权利的转变（the transition from natural law to natural rights）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：当自然法不再以上帝为前提
 
@@ -46,7 +46,7 @@
 
 > **思考：** 霍布斯的自然状态是一种「无共同权力」的结构性描述，它最现代的对应物或许不是内战，而是国家之间的技术竞争：霍布斯本人也承认，「君主与拥有主权权威者，由于相互独立而处在持续的猜疑之中……如同竞技场上的角斗士」。若前沿 AI 的开发竞赛处在这样的处境中，那么「对齐」（alignment）所需要的是一个技术问题，还是一个霍布斯式的政治问题——需要何种意义上的「共同权力」，才可能让「契约」不至于只是空言？
 
-## 五、洛克：《政府论》下篇与菲尔默的靶子
+## 五、洛克：《政府论》下篇与菲尔默的标靶
 
 洛克（John Locke，1632–1704）的 ***《政府论》两篇（[Two Treatises of Government](https://openlibrary.org/works/OL31805824W)）*** 于 1690 年匿名出版，写作时间却在十年前的 1679 至 1683 年间——那是他与辉格党领袖沙夫茨伯里（Shaftesbury）共事的岁月，也是英国围绕王位继承权而急剧对峙的年代。全书是对 1688 年光荣革命的事后辩护与前期的论战准备。上篇逐章清算菲尔默（Robert Filmer）的 ***《父权制》（[Patriarcha](https://openlibrary.org/works/OL4809894W)）*** （1680 年身后刊行）：菲尔默以亚当的父权为原型论证君权神授，洛克的反驳有两层——其一，父权在性质上是有限的（父亲对子女的权力是暂时的、可分割的），与政治权力不同；其二，即使亚当曾拥有这种权力，也无从证明其后嗣中谁真的继承它。第二条看似琐碎，实则摧毁了神学政治论的论证方式：一旦权威必须凭可考的血统证明，它就再也不能自我确证。中译本体例上有一处差异：商务印书馆先于 1964 年译出下篇，上篇迟至 1982 年才出版（第十节）。
 

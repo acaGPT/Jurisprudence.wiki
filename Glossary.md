@@ -234,6 +234,7 @@
 | 安提丰 | Antiphon |
 | 奥古斯丁 | Augustine |
 | 奥卡姆的威廉 | William of Ockham |
+| 奥诺尔 | Tony Honoré |
 | 奥斯蒂恩西斯 | Hostiensis |
 | 奥斯丁（J. L.） | J. L. Austin |
 | 奥斯丁（John） | John Austin |
@@ -283,6 +284,7 @@
 | 古特雷斯 | António Guterres |
 | 哈格斯特伦 | Axel Hägerström |
 | 哈特 | H. L. A. Hart |
+| 汉普希尔 | Stuart Hampshire |
 | 赫尔姆霍兹 | R. H. Helmholz |
 | 荷兰德 | Thomas Erskine Holland |
 | 黑格尔 | G. W. F. Hegel |
@@ -315,6 +317,7 @@
 | 拉克坦提乌斯 | Lactantius |
 | 拉兹 | Joseph Raz |
 | 莱昂斯 | David Lyons |
+| 赖尔 | Gilbert Ryle |
 | 莱利乌斯 | Gaius Laelius |
 | 莱特 | Brian Leiter |
 | 莱西 | Nicola Lacey |

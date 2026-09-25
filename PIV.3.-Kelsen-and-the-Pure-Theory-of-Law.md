@@ -1,6 +1,6 @@
 # 第四单元第 3 章　凯尔森与纯粹法学（Kelsen and the Pure Theory of Law）
 
-> **本章用途。** 本文是《法理学》课程第四单元第 3 章「凯尔森与纯粹法学」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章三个子问题展开：规范与效力（norm and validity）、基础规范（*Grundnorm*）、法律秩序的统合性（the unity of the legal order）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章目标。** 本文是《法理学》课程第四单元第 3 章「凯尔森与纯粹法学」的课前概览，面向法学院高年级本科生与研究生。全文围绕本章三个子问题展开：规范与效力（norm and validity）、基础规范（*Grundnorm*）、法律秩序的统合性（the unity of the legal order）；并对本章涉及的全部文献逐一作出导览。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：从命令到规范
 
