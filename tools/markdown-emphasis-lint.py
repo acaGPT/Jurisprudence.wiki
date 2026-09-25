@@ -77,6 +77,20 @@ FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 RUN_RE = re.compile(r"\*{1,}")
 # 行首 "* " 与 "* 内容 *" 是无序列表项, 不是失效的强调, 整行排除
 BULLET_RE = re.compile(r"^ {0,3}\*(?=[ \t]|$)")
+# 校对标记: Glossary 凡例明写「原文栏末缀星号(*)者, 表示该条译名与原文已经人工核校」。
+# 它是紧跟单元格内容、夹在最后一个 | 之前的那个星号, 不是强调标记(2026-09-26 实测
+# Glossary 28 处, 全部落在此形态上)。判定顺序: 行首是表格行 -> 取行内最后一个
+# 「非空白字符 + 星号 + 空白*|」-> 把它摘掉再数奇偶。
+PROOF_MARK_RE = re.compile(r"^ *(?:\|.*?)?\S\*(?= *\|? *$)")
+
+
+def proof_mark(masked):
+    """若本行带校对标记(Glossary 凡例: 原文栏末缀星号 = 已人工核校), 返回
+    (摘掉该星号后的文本, 标记); 否则原样返回。判定须与 scan_line 一致。"""
+    pm = PROOF_MARK_RE.match(masked)
+    if pm:
+        return masked[:pm.start()] + masked[pm.end():], pm.group(0)
+    return masked, None
 # 中文判定范围一律用 chr() 拼接, 不手写 CJK 字符(见本仓库记忆: 手写全角标点会退化)
 CJK_RE = re.compile("[" + chr(0x3000) + "-" + chr(0x303F) +
                     chr(0x4E00) + "-" + chr(0x9FFF) +
@@ -258,7 +272,9 @@ def scan_line(line, lineno, path):
     masked = mask_line(line)
     issues = []
 
-    if masked.count("*") % 2 == 1:
+    # 先摘掉校对标记再数奇偶, 否则 Glossary 里缀星号核校过的条目会被当成未闭合
+    probe, _proof = proof_mark(masked)
+    if probe.count("*") % 2 == 1:
         issues.append(make_issue("E002", line, lineno, None, None,
                                  line[:80], None))
     if BULLET_RE.match(masked):
@@ -510,6 +526,12 @@ def selftest():
         ("*** 内侧空格 *** 后接", False, "三连星号内侧空格同样失效", "E001"),
         ("** 未闭合的强调", False, "未配对 run 的内侧空白 -> E001", "E001"),
         ("*未闭合的强调", False, "奇数星号 -> E002", "E002"),
+        # 校对标记(Glossary 凡例: 原文栏末缀星号 = 已人工核校), 不是未闭合的强调
+        ("| 法典编纂建议书 | Codification Proposal* |", True,
+         "末单元格缀星号是校对标记, 不报"),
+        ("| 书名 | An English Title* |", True, "同上, 表格行形态"),
+        ("| 首格* | 乙 |", False, "首单元格的孤立星号仍是未闭合 -> E002", "E002"),
+        ("| a | b* | 后还有内容", False, "不在单元格末尾的星号不豁免", "E002"),
         ("*中文斜体*", False, "单星号包中文 -> W001", "W001"),
         ("3 * 4 * 5 = 60", False, "乘法带空白 -> W002", "W002"),
     ]
@@ -520,7 +542,7 @@ def selftest():
     for case in cases:
         text, expect_ok, note = case[0], case[1], case[2]
         expect_rule = case[3] if len(case) > 3 else None
-        masked = mask_line(text)
+        masked, _proof = proof_mark(mask_line(text))   # 与 scan_line 同一口径
         rules = set()
         if masked.count("*") % 2 == 1:
             rules.add("E002")
