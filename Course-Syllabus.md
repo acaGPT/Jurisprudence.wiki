@@ -392,7 +392,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/arendt.png" alt="汉娜·阿伦特" width="48" height="48"> [Hannah Arendt (SEP)](https://plato.stanford.edu/entries/arendt/)
 - <img src="images/agamben.png" alt="吉奥乔·阿甘本" width="48" height="48"> [Giorgio Agamben (IEP)](https://iep.utm.edu/agamben/)
 
-**PIV.5. 哈特的《法律的概念》** —— 初级规则与次级规则；承认规则；内在观点；法律的开放结构。
+**PIV.5. 哈特与《法律的概念》** —— 初级规则与次级规则；承认规则；内在观点；法律的开放结构。
 
 **PIV.5. Hart and *The Concept of Law*** — Primary and secondary rules; the rule of recognition; the internal point of view; the open texture of law.
 
@@ -406,7 +406,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/hart.png" alt="H. L. A. 哈特" width="48" height="48"> [H. L. A. Hart (University of Oxford, Bodleian Law Library)](https://libguides.bodleian.ox.ac.uk/c.php?g=423072&p=2888888)
 
 *课前概览（Pre-class overview）：*
-- [PIV.5. 哈特的《法律的概念》（Hart and *The Concept of Law*）](https://github.com/acaGPT/Jurisprudence/wiki/PIV.5.-Hart-and-The-Concept-of-Law)
+- [PIV.5. 哈特与《法律的概念》（Hart and *The Concept of Law*）](https://github.com/acaGPT/Jurisprudence/wiki/PIV.5.-Hart-and-The-Concept-of-Law)
 
 **PIV.6. 哈特之后的实证主义** —— 拉兹论权威与排他性理由；包容性实证主义与排他性实证主义；渊源命题。
 
