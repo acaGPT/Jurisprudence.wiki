@@ -1,0 +1,20 @@
+#!/bin/sh
+# 提交前体检: 只检查本次提交涉及的 .md 页面, 有 A/B 级错误就拦下。
+# 安装(本仓库已设 core.hooksPath=.githooks, 新克隆的机器需跑一次):
+#   git config core.hooksPath .githooks
+# 注意: git 可能不经 shebang 直接用 sh 跑钩子, 因此这里只写 POSIX, 不用 mapfile/数组。
+set -u
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+list=$(mktemp "${TMPDIR:-/tmp}/wiki-lint.XXXXXX") || exit 1
+git diff --cached --name-only --diff-filter=ACM | grep -E '\.md$' | grep -v '^$' > "$list"
+
+if [ ! -s "$list" ]; then
+  rm -f "$list" && exit 0
+fi
+echo "提交前体检将检查: $(wc -l < "$list" | tr -d ' ') 个页面"
+
+xargs tools/lint.sh < "$list"   # macOS 的 xargs 无 -a, 只能走 stdin
+rc=$?
+rm -f "$list"
+exit "$rc"

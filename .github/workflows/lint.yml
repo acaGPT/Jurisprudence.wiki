@@ -1,0 +1,28 @@
+name: markdown-lint
+
+# 百科全站 markdown 体检。W001 之类只提示、不拦, 因此默认不 fail;
+# 需要严格时加 env: STRICT: true。
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 星号强调纪律
+        run: python3 tools/markdown-emphasis-lint.py --quiet *.md
+
+      - name: 块级语法
+        run: python3 tools/markdown-syntax-lint.py --quiet *.md
+
+      - name: 全量严格体检(可选)
+        if: ${{ env.STRICT == 'true' }}
+        run: tools/lint.sh --strict
+        env:
+          STRICT: ${{ secrets.STRICT }}
