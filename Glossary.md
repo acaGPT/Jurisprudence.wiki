@@ -809,9 +809,7 @@
 | 豁免 | immunity |
 | 工具主义国家观 | instrumentalist theory of the state |
 | 布尔诺规范学派 | Brno normative school |
-| 汉斯·凯尔森研究所 | Hans Kelsen-Institut |
 | 婚姻特许 | marriage dispensation |
-| 日内瓦国际高等研究学院 | Institut universitaire de hautes études internationales |
 | 因其自身而可知 | per se nota |
 | 维也纳学圈 | Vienna Circle |
 | 霍姆斯讲座 | Oliver Wendell Holmes Lectures |
@@ -822,6 +820,8 @@
 | 中文 | 原文 |
 | --- | --- |
 | 波恩 | Bonn |
+| 汉斯·凯尔森研究所 | Hans Kelsen-Institut |
+| 日内瓦国际高等研究学院 | Institut universitaire de hautes études internationales |
 | 伦敦大学学院 | University College London |
 | 维也纳 | Vienna |
 ## 版权协议（Licence）
