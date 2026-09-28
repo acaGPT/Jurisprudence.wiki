@@ -287,7 +287,7 @@
 | 菲尔默 | Robert Filmer |
 | 菲鲁斯 | L. Furius Philus |
 | 菲尼斯 | John Finnis |
-| 富勒 | Lon Fuller |
+| 富勒 | Lon L. Fuller |
 | 弗里曼 | Samuel Freeman |
 | 弗洛伦提努斯 | Florentinus |
 | 弗洛伊德 | Sigmund Freud |
