@@ -40,6 +40,8 @@
 
 ### 4. 蒂堡对萨维尼：立法者还是法律科学？
 
+德国应否立即制定一部统一的民法典？这个问题在一八一四年被两位学者以两本小册子同时推到台前。海德堡的蒂堡以「论统一民法典对于德意志的必要性」为名，主张以一部理性的、统一的法典取代纷杂的地方习惯法与罗马法继受物，其前提是立法者能够凭借理性一次性地把成熟的法秩序制定出来（所据哥特体印本 OCR 不可用，此处转述其主张，不逐字摘录）。柏林的反驳同年而至。萨维尼在《论立法与法学的当代使命》中提出另一种时间观：法律的起源不必经由立法者，而可以来自习俗、民族信念，再经法学加以整理——「它先由风俗与民族信念，后由法学产生，也就是说，到处都由内在的、静默作用的种种力量所产生，而不是由立法者的任意所产生」（<!-- original:start -->daß es erst durch Sitte und Volksglaube, dann durch Jurisprudenz erzeugt wird, überall also durch innere, stillwirkende Kräfte, nicht durch die Willkühr eines Gesetzgebers<!-- original:end -->）。由此推出的是法律与民族的同生共长：「法律因而随民族而生长，与民族一同成长，而当民族失掉其特性时，它终于消逝」（<!-- original:start -->Das Recht wächst also mit dem Volke fort, bildet sich aus mit diesem, und stirbt endlich ab, so wie das Volk seine Eigenthümlichkeit verliert.<!-- original:end -->）。在这一图景中，法典不是不够好，而是不合时宜：成熟的法律秩序无法被一次性制造出来，它只能被缓慢地认识。论战的结果不止于「要不要法典」。萨维尼把认识法律的任务交予一门专业学科，法学由是作为独立的主体登上解释权的舞台：权威图谱自此不再只是君主、立法者与法官的三角，而扩为立法者、法官与法律科学的三方；本章此后各节所争的方法问题，都是从这一新主体的登场开始的。
+
 ## 四、方法之争：概念、目的、利益与经验
 
 ### 1. 概念法学：法律能否从概念推出？
