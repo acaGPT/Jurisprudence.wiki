@@ -506,6 +506,9 @@ All components must be attempted to pass the course. Seminar participation devel
 *延伸阅读（Further reading）：*
 - <img src="images/langdell.png" alt="克里斯托弗·兰代尔" width="48" height="48"> [Christopher Columbus Langdell (Wikipedia)](https://en.wikipedia.org/wiki/Christopher_Columbus_Langdell)
 
+*课前概览（Pre-class overview for PVI.1b）：*
+- [PVI.1b. 法律形式主义与法律现实主义的全球论战（Global Debates on Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1.b.-Global-Debates-on-Legal-Formalism-vs-Legal-Realism)
+
 **PVI.2. 法律现实主义** —— 美国法律现实主义（霍姆斯、卢埃林、弗兰克）；斯堪的纳维亚现实主义（海格斯特伦、奥利维克罗纳、罗斯）；行动中的法律与书本上的法律。
 
 **PVI.2. Legal Realism** — American Legal Realism (Holmes, Llewellyn, Frank); the Scandinavian realists (Hägerström, Olivecrona, Ross); law in action versus law in books.
