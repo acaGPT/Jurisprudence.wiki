@@ -54,6 +54,8 @@
 
 ### 6. 现实主义高潮：卢埃林与弗兰克
 
+规则究竟能不能决定案件？现实主义把这个问题推到了极点。庞德先为这场运动铺垫了中间路线：他一再指出，我们的困境在于书本上的法律很多、行动中的法律却很少（<!-- original:start -->We had abundance of law in the books, but very little law in action<!-- original:end -->），并主张把法学设想为一门社会工程（<!-- original:start -->think of jurisprudence for a moment as a science of social engineering<!-- original:end -->），关注法律秩序借政治组织起来的社会力量所能成就的部分。卢埃林与弗兰克则分别把怀疑推向两极。卢埃林在《荆棘丛》（1930）中主张，官员关于纠纷的所作所为就是法律本身，把视线从规则文本移向官员的实际行为；弗兰克在《法律与现代心灵》（1930）中更进一层，指出法院意见里宣告的形式规则——他称之为「纸面规则」——往往不能作为预测裁判的可靠指南（<!-- original:start -->the formal legal rules enunciated in courts’ opinions—sometimes called “paper rules”—too often prove unreliable as guides<!-- original:end -->），并把不确定性从规则追到事实认定。一九三一年，庞德以《对现实主义法理学的召唤》应战，卢埃林以《关于现实主义的若干现实主义》正面回应，现实主义在这场交锋中完成自我澄清：它并不否认规则的存在，而是坚持规则的意义须在官员的实际运作中求得。书本与行动、规则与事实，这两组对子由此成为美国现实主义留给后世的分析框架。
+
 ## 五、约束之争：解释者能走多远
 
 ### 1. 凯尔森对施米特：谁是宪法的守护者？
