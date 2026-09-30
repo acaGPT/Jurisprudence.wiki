@@ -86,6 +86,8 @@
 
 ### 1. 凯尔森对施米特：谁是宪法的守护者？
 
+宪法由谁来守护？魏玛共和国晚期的这场争执，把约束之争推到了制度层面。一九三一年，施米特出版《宪法的守护者》，主张宪法争议的裁断权专属于帝国总统，法院不宜承担此责。他的论据出自《政治的神学》开篇那句断语：「主权者，就是决断例外状态的那个人」（<!-- original:start -->the “Sovereign is he who decides on the exception”<!-- original:end -->）。倘若规范的适用以常态为前提，那么判断常态是否存在的权力便落在规范之外；把它交给法院，等于让司法潜入政治，而政治的归属不容分割。凯尔森在同一年以《谁应当是宪法的守护者？》正面回应。他的理由出自纯粹法学的构造：规范的效力只能来自另一个规范，而不能来自事实或意志——「一个规范的效力根据，只能是一个另外的规范的效力」（<!-- original:start -->Der Geltungsgrund einer Norm kann nur die Geltung einer anderen Norm sein<!-- original:end -->）。由此，法律秩序呈现为层层授权、最终止于基础规范（Grundnorm）的阶梯结构；宪法居于这一阶梯的高处，它的守护因此不是政治决断，而是法律技术。凯尔森据此主张设立专门的宪法法院，并把违宪审查理解为一种「消极立法」：以规范废止规范，而非以意志取代规范。他对施米特的指责因此并不止于方法：他把对手的立场读作君主制原则的延长。「阻止宪法获得有效保障这一真实的政治目的无法公开宣示」，于是「被这样一种学说掩盖起来：保障宪法乃是国家元首的任务」（<!-- original:start -->Since the true political objective of preventing an effective guarantee of the constitution could not be openly declared<!-- original:end -->；<!-- original:start -->it was masked by the doctrine that such a guarantee would be the task of the head of state<!-- original:end -->）。而从制度史的角度看，施米特的用意也可被读作一种补偿：其主张所补偿的，是国家元首在由绝对君主制转为立宪君主制的过程中所失去的权力（<!-- original:start -->Schmitt was aiming to compensate for the loss of power that the head of state had experienced in the transition from absolute to constitutional monarchy<!-- original:end -->）。这场争执留下的问题比它的结论更为长久：法律解释的约束究竟来自规范体系内部的授权链条，还是来自某个能够在非常状态下作出决断的主权者？前者把约束交给结构，后者把约束交给决断；而一旦决断优先于规范，所谓「解释的界限」便失去了可以指认的坐标。
+
 ### 2. 哈特对富勒：效力还是道德？
 
 ### 3. 现代法教义学：教义学能否在形式主义之后存续？
