@@ -151,7 +151,7 @@
 | 可验证性 | Verifiability |
 | 法律、自由与道德性 | Law, Liberty, and Morality* |
 | 实证主义与法律和道德的分离 | Positivism and the Separation of Law and Morals |
-| 规则模式 | The Model of Rules |
+| 规则模型 | The Model of Rules |
 | 法律中的模糊性 | Vagueness in Law |
 | 论法律的开放结构 | On the Open Texture of Law |
 | 哈特〈附文〉 | Hart's Postscript |
@@ -229,6 +229,12 @@
 | 国际关系中的法律与和平 | Law and Peace in International Relations |
 | 法社会学的基本原理 | Fundamental Principles of the Sociology of Law |
 | 疑难案件 | Hard Cases |
+| 实证私法的解释方法与法源 | Méthode d'interprétation et sources en droit privé positif |
+| 实证私法中科学与技术 | Science et technique en droit privé positif |
+| 法律与现代心智 | Law and the Modern Mind |
+| 依规而行 | Playing by the Rules |
+| 为法律科学而斗争 | Der Kampf um die Rechtswissenschaft |
+| 美国宪法：当代的批准 | The Constitution of the United States: Contemporary Ratification |
 ## 人名
 
 | 中文 | 原文 |
@@ -275,6 +281,7 @@
 | 布克斯鲍姆 | Richard Buxbaum |
 | 布拉特曼 | Michael Bratman |
 | 布莱克斯通 | William Blackstone |
+| 布伦南 | William J. Brennan Jr. |
 | 布伦特 | Anthony Blunt |
 | 布洛克 | Penelope A. Bulloch |
 | 德弗林 | Patrick Devlin |
@@ -327,6 +334,7 @@
 | 凯利 | J. M. Kelly |
 | 坎贝尔（A. C.） | A. C. Campbell |
 | 坎贝尔（R.） | Robert Campbell |
+| 坎托罗维奇 | Hermann Kantorowicz |
 | 康德 | Immanuel Kant |
 | 考夫曼 | Felix Kaufmann |
 | 科尔曼 | Jules L. Coleman |
@@ -469,6 +477,7 @@
 | 划界 | determining the province |
 | 实证法 | positive law |
 | 实证道德性 | positive morality* |
+| 实证私法 | droit privé positif |
 | 神法 | lex divina (divine law) |
 | 严格意义上的法律 | law properly so called |
 | 授予权力的规则 | power-conferring rules |
@@ -557,7 +566,7 @@
 | 解说者与审查者 | expositor and censor |
 | 禁欲主义原理 | asceticism |
 | 同情与反感原理 | sympathy and antipathy |
-| 技艺理性 | artificial reason |
+| 人为理性 | artificial reason |
 | 法律的个体化 | individuation |
 | 历史法学 | historical jurisprudence |
 | 法律 | law |
@@ -739,7 +748,7 @@
 | 利益法学 | Interessenjurisprudenz |
 | 评价 | Wertung |
 | 自由法学派 | Freirechtslehre |
-| 远作用 | Fernwirkung |
+| 远程作用 | Fernwirkung |
 | 自由的科学研究 | la libre recherche scientifique |
 | 规则怀疑论 | rule-scepticism |
 | 核心 | core |
@@ -785,7 +794,9 @@
 | 柔性实证主义 | soft positivism |
 | 刚性实证主义 | hard positivism |
 | 非实证主义 | non-positivism |
-| 原则论 | the model of rules |
+| 规则模型 | the model of rules |
+| 模式 | mode |
+| 模型 | model |
 | 融贯命题 | the coherence thesis |
 | 正确性声称 | claim to correctness |
 | 拉德布鲁赫公式 | the Radbruch formula |
@@ -845,6 +856,8 @@
 | 霍姆斯讲座 | Oliver Wendell Holmes Lectures |
 | 恢复职业公务员法 | Gesetz zur Wiederherstellung des Berufsbeamtentums |
 | 方法上的混合主义 | Synkretismus der Methoden |
+| 活宪法 | living constitution |
+| 原旨主义 | originalism |
 ## 机构与地名
 
 | 中文 | 原文 |
