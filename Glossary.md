@@ -242,6 +242,7 @@
 | 埃伏第乌斯 | Evodius |
 | 埃弗雷特 | Charles Warren Everett |
 | 埃利希 | Eugen Ehrlich |
+| 埃塞尔 | Josef Esser |
 | 埃因格 | Karl Engisch |
 | 安布罗斯 | Ambrose |
 | 安斯康姆 | G. E. M. Anscombe |
@@ -268,6 +269,7 @@
 | 伯克 | Vernon Bourke |
 | 波斯纳 | Richard A. Posner |
 | 波斯特玛 | Gerald J. Postema |
+| 波塔利斯 | Jean-Étienne-Marie Portalis |
 | 波特 | Jean Porter |
 | 博伊尔 | Joseph Boyle |
 | 布克斯鲍姆 | Richard Buxbaum |
@@ -278,6 +280,7 @@
 | 德弗林 | Patrick Devlin |
 | 德沃金 | Ronald Dworkin |
 | 登特列夫 | A. P. d'Entrèves |
+| 蒂堡 | Anton Friedrich Justus Thibaut |
 | 蒂尔尼 | Brian Tierney |
 | 狄克逊 | Julie Dickson |
 | 第欧根尼·拉尔修 | Diogenes Laertius |
@@ -288,6 +291,7 @@
 | 菲尔默 | Robert Filmer |
 | 菲鲁斯 | L. Furius Philus |
 | 菲尼斯 | John Finnis |
+| 弗兰克 | Jerome Frank |
 | 富勒 | Lon L. Fuller |
 | 弗里曼 | Samuel Freeman |
 | 弗洛伦提努斯 | Florentinus |
@@ -297,6 +301,7 @@
 | 格奥尔格·耶利内克 | Georg Jellinek |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
+| 格雷 | Thomas C. Grey |
 | 格里塞 | Germain Grisez |
 | 格林（Leslie） | Leslie Green |
 | 格林（T. H.） | T. H. Green |
@@ -308,6 +313,7 @@
 | 赫尔姆霍兹 | R. H. Helmholz |
 | 荷兰德 | Thomas Erskine Holland |
 | 黑格尔 | G. W. F. Hegel |
+| 黑克 | Philipp Heck |
 | 霍布斯 | Thomas Hobbes |
 | 霍菲尔德 | Wesley N. Hohfeld |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
@@ -316,6 +322,7 @@
 | 卡尔内阿德斯 | Carneades |
 | 卡尔·伦纳 | Karl Renner |
 | 卡利克勒斯 | Callicles |
+| 卡纳里斯 | Claus-Wilhelm Canaris |
 | 凯尔森 | Hans Kelsen |
 | 凯利 | J. M. Kelly |
 | 坎贝尔（A. C.） | A. C. Campbell |
@@ -336,6 +343,7 @@
 | 奎因 | W. V. O. Quine |
 | 拉德布鲁赫 | Gustav Radbruch |
 | 拉克坦提乌斯 | Lactantius |
+| 拉伦茨 | Karl Larenz |
 | 拉兹 | Joseph Raz |
 | 莱昂斯 | David Lyons |
 | 赖尔 | Gilbert Ryle |
@@ -343,11 +351,13 @@
 | 莱特 | Brian Leiter |
 | 莱西 | Nicola Lacey |
 | 兰布尔 | Wilfrid E. Rumble |
+| 兰代尔 | Christopher Columbus Langdell |
 | 朗 | A. A. Long |
 | 朗尼根 | Bernard Lonergan |
 | 利斯卡 | Anthony J. Lisska |
 | 良十三世 | Leo XIII |
 | 刘易斯 | David Lewis |
+| 卢埃林 | Karl N. Llewellyn |
 | 鲁菲努斯 | Rufinus |
 | 卢梭 | Jean-Jacques Rousseau |
 | 罗伯特·塔克 | Robert W. Tucker |
@@ -368,6 +378,7 @@
 | 迈克尔·斯科特 | Michael Scott |
 | 麦克弗森 | C. B. Macpherson |
 | 梅因 | Henry Maine |
+| 孟德斯鸠 | Montesquieu |
 | 蒙塔古 | F. C. Montague |
 | 密尔 | John Stuart Mill |
 | 摩尔 | Michael S. Moore |
@@ -387,12 +398,16 @@
 | 佩利 | William Paley |
 | 佩里 | Stephen R. Perry |
 | 普芬道夫 | Samuel Pufendorf |
+| 普赫塔 | Georg Friedrich Puchta |
 | 普利斯特里 | Joseph Priestley |
 | 普罗泰戈拉 | Protagoras |
 | 乔治 | Robert P. George |
 | 热尔松 | Jean Gerson |
+| 热尼 | François Gény |
 | 若望保禄二世 | John Paul II |
 | 萨尔蒙德 | John Salmond |
+| 萨莱耶 | Raymond Saleilles |
+| 萨维尼 | Friedrich Carl von Savigny |
 | 塞德利 | D. N. Sedley |
 | 塞尔登 | John Selden |
 | 塞涅卡 | Seneca |
@@ -402,6 +417,7 @@
 | 施特劳斯 | Leo Strauss |
 | 斯宾诺莎 | Baruch de Spinoza |
 | 司各脱 | John Duns Scotus |
+| 斯卡利亚 | Antonin Scalia |
 | 斯科菲尔德 | Philip Schofield |
 | 斯特劳森 | Peter Strawson |
 | 斯特勒 | Jonas Gahr Støre |
@@ -420,6 +436,7 @@
 | 韦奇 | Henry Veatch |
 | 韦斯曼 | Friedrich Waismann |
 | 维特根斯坦 | Ludwig Wittgenstein |
+| 温德沙伊得 | Bernhard Windscheid |
 | 温克斯 | Lars Vinx |
 | 沃尔德伦 | Jeremy Waldron |
 | 沃尔夫 | Christian Wolff |
@@ -435,8 +452,10 @@
 | 雅布隆纳 | Clemens Jabloner |
 | 亚历山大 | Alexander the Great |
 | 亚里士多德 | Aristotle |
+| 耶林 | Rudolf von Jhering |
 | 耶罗米 | Jerome |
 | 约翰·麦凯勒·斯图尔特 | John McKellar Stewart |
+| 詹姆士一世 | James I |
 | 珍妮弗 | Jenifer Hart |
 | 芝诺 | Zeno of Citium |
 ## 术语
