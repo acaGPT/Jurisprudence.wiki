@@ -242,6 +242,7 @@
 | 埃伏第乌斯 | Evodius |
 | 埃弗雷特 | Charles Warren Everett |
 | 埃利希 | Eugen Ehrlich |
+| 埃因格 | Karl Engisch |
 | 安布罗斯 | Ambrose |
 | 安斯康姆 | G. E. M. Anscombe |
 | 安提丰 | Antiphon |
@@ -713,6 +714,14 @@
 | 习惯 | habit |
 | 社会规则 | social rule |
 | 形式主义 | formalism |
+| 法律形式主义 | legal formalism |
+| 法律现实主义 | legal realism |
+| 概念法学 | Begriffsjurisprudenz |
+| 利益法学 | Interessenjurisprudenz |
+| 评价 | Wertung |
+| 自由法学派 | Freirechtslehre |
+| 远作用 | Fernwirkung |
+| 自由的科学研究 | la libre recherche scientifique |
 | 规则怀疑论 | rule-scepticism |
 | 核心 | core |
 | 伴影 | penumbra |
@@ -727,6 +736,8 @@
 | 原则 | principles |
 | 渊源命题 | the sources thesis |
 | 权威 | authority |
+| 方法 | method |
+| 约束 | constraint |
 | 权力 | power |
 | 正当权威 | legitimate authority |
 | 事实权威 | de facto authority |
