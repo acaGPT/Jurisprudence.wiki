@@ -8,5 +8,6 @@
 - [PIV.3. Kelsen and the Pure Theory of Law](PIV.3.-Kelsen-and-the-Pure-Theory-of-Law)
 - [PIV.5. Hart and The Concept of Law](PIV.5.-Hart-and-The-Concept-of-Law)
 - [PIV.6. Post-Hart Positivism](PIV.6.-Post-Hart-Positivism)
+- [PVI.1. Legal Formalism vs Legal Realism](PVI.1.-Legal-Formalism-vs-Legal-Realism)
 - [Portrait Credits](Portrait-Credits)
 - [Glossary](Glossary)
