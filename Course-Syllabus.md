@@ -491,9 +491,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第六单元 · 现实主义与社会学进路（Part VI — Realism and Sociological Approaches）
 
-**PVI.1a. 法律形式主义对法律现实主义** —— 二十世纪美国法学的主轴论战：形式主义主张法律为自足的逻辑体系，裁判可由规则与先例演绎而出（兰代尔的法律科学与判例教学法）；现实主义反击规则并不能决定案件——“书本上的法律”对“行动中的法律”，法官实则在造法（霍姆斯、庞德、卢埃林、弗兰克）；论战的后续重估：格雷重构兰代尔正统，肖尔为形式主义辩护。
+**PVI.1.a. 法律形式主义对法律现实主义** —— 二十世纪美国法学的主轴论战：形式主义主张法律为自足的逻辑体系，裁判可由规则与先例演绎而出（兰代尔的法律科学与判例教学法）；现实主义反击规则并不能决定案件——“书本上的法律”对“行动中的法律”，法官实则在造法（霍姆斯、庞德、卢埃林、弗兰克）；论战的后续重估：格雷重构兰代尔正统，肖尔为形式主义辩护。
 
-**PVI.1a. Legal Formalism vs. Legal Realism** — The defining debate of twentieth-century American jurisprudence: formalism's claim that law is an autonomous logical system in which adjudication proceeds deductively from rules and precedent (Langdell's legal science and the case method); the realist counter-attack that rules do not decide cases — law in books versus law in action, with judges as lawmakers in fact (Holmes, Pound, Llewellyn, Frank); later reassessments of the debate: Grey's reconstruction of the Langdellian orthodoxy and Schauer's defence of formalism.
+**PVI.1.a. Legal Formalism vs. Legal Realism** — The defining debate of twentieth-century American jurisprudence: formalism's claim that law is an autonomous logical system in which adjudication proceeds deductively from rules and precedent (Langdell's legal science and the case method); the realist counter-attack that rules do not decide cases — law in books versus law in action, with judges as lawmakers in fact (Holmes, Pound, Llewellyn, Frank); later reassessments of the debate: Grey's reconstruction of the Langdellian orthodoxy and Schauer's defence of formalism.
 
 *经典文献（Classic references）：*
 - Langdell, C. C. (1879) *A Selection of Cases on the Law of Contracts*, 2nd edn, Boston: Little, Brown. [→ Internet Archive](https://archive.org/details/cu31924018826721)
@@ -507,8 +507,8 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/langdell.png" alt="克里斯托弗·兰代尔" width="48" height="48"> [Christopher Columbus Langdell (Wikipedia)](https://en.wikipedia.org/wiki/Christopher_Columbus_Langdell)
 
 *课前概览（Pre-class overview）：*
-- [PVI.1a. 法律形式主义对法律现实主义（Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1a.-Legal-Formalism-vs-Legal-Realism)
-- [PVI.1b. 法律形式主义与法律现实主义的全球论战（Global Debates on Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1.b.-Global-Debates-on-Legal-Formalism-vs-Legal-Realism)
+- [PVI.1.a. 法律形式主义对法律现实主义（Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1.a.-Legal-Formalism-vs-Legal-Realism)
+- [PVI.1.b. 法律形式主义与法律现实主义的全球论战（Global Debates on Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1.b.-Global-Debates-on-Legal-Formalism-vs-Legal-Realism)
 
 **PVI.2. 法律现实主义** —— 美国法律现实主义（霍姆斯、卢埃林、弗兰克）；斯堪的纳维亚现实主义（海格斯特伦、奥利维克罗纳、罗斯）；行动中的法律与书本上的法律。
 
