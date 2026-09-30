@@ -100,6 +100,8 @@
 
 形式主义在德国受到清算之后，法教义学是否还有立足之处？这个问题在二十世纪中叶以后的德国被正面提出，得到的答案是一次内部的改造。埃因格（Karl Engisch）在其一九三五年的《法律秩序的统一》中，把统一性明确指认为法教义学赖以成立的根据：「法教义学就是法律秩序的统一！」（<!-- original:start -->Dogmatics is the unity of the legal order!<!-- original:end -->）。他并未把这种统一说成既存事实，而是承认它出自法学的建构：「人们甚至可以进一步说，法律秩序的统一不过是一种调节性理念，或者是特定法学方法的产物」（<!-- original:start -->One may even go as far as to say that the unity of the legal order is nothing but a regulative idea or the product of particular juridical methods<!-- original:end -->）。这一承认把教义学的位置由「发现」移到「建构」：它不再声称自己读出了既存的体系，而是声称自己依方法建立起一个可检验的整体。拉伦茨在战后的《法学方法论》中把这一转向系统化，主张一种取向于规范的法律方法论的可能与必要（<!-- original:start -->Karl Larenz, quien sostuvo la posibilidad (y la necesidad) de una metodología del derecho orientada normativamente<!-- original:end -->），并把评价（Wertung）确立为法律适用的中心环节。卡纳里斯随后给出最明确的界限：把一个法律秩序的概念体系设想为形式的体系，或者设想为公理—演绎的体系，「从一开始就注定失败」（<!-- original:start -->the attempt to conceptualize the system of a particular legal order as a formal one or as an axiomatic-deductive one is doomed to failure from the very beginning<!-- original:end -->），因为体系所把握的内在意义统一「不是逻辑性质的，而是价值取向的，即公理—价值论的性质」（<!-- original:start -->not of a logical kind but rather of a value-driven, i.e. axiological kind<!-- original:end -->）。教义学由此在形式主义之后存续下来，代价是放弃演绎的自我形象：它的产品不再是必然结论，而是可争辩、可援引、可被上级法院推翻的价值判断的整理。「教义学能否在形式主义之后存续」这一问题，答案因此是分裂的——旧的教义学不能存续，新的教义学以放弃演绎为条件换得了存续。
 
+> **思考：** 卡纳里斯把体系的统一判为价值取向的，而非逻辑的；这一判断要求解释者说明自己所援引的价值判断，并接受同行的检验。今天由检索与生成工具给出的「体系化」答案，恰恰缺少这一说明环节：它从海量文本中归纳出概念之间的稳定关联，把结果呈现为一个连贯的整体，却无法指出该整体所依据的价值判断是哪一项，也无法说明这一判断由谁作出。这种形态的体系是否会重新落入卡纳里斯所拒绝的公理—演绎模式——只不过其公理由统计得出？倘若不会，那么与旧体系相比，它多出来的究竟是什么？是更强的预测能力，还是仅仅换了一种无法追问的形式？
+
 ### 4. 哈特对德沃金：裁量还是原则？
 
 ### 5. 重估形式主义：格雷与肖尔
