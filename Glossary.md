@@ -463,7 +463,7 @@
 | 耶林 | Rudolf von Jhering |
 | 耶罗米 | Jerome |
 | 约翰·麦凯勒·斯图尔特 | John McKellar Stewart |
-| 詹姆士一世 | James I |
+| 詹姆斯一世 | James I |
 | 珍妮弗 | Jenifer Hart |
 | 芝诺 | Zeno of Citium |
 ## 术语
