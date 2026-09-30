@@ -22,9 +22,9 @@
 
 **3. 法教义学（legal dogmatics / Rechtsdogmatik）。** 法教义学以概念、体系与教义为法律答案的组织形式，本课程把这一路线概括为 <!-- original:start -->Concept / System / Doctrine<!-- original:end -->。这是三个称谓中歧义最大的一个：汉语「教义」二字容易让人望文生训，把它当作「教条」的同义词，进而把它理解为僵化的概念推演。实则相反——它是一条贯穿三问的独立谱系：它一方面借助法律科学、概念与体系限制解释者，另一方面又不断吸收目的、利益、价值与实践因素。因此它不是形式主义与现实主义之外的第三种主义，而是二者交锋的场域本身：一场在自身内部持续发生的形式主义与反形式主义之争。其内部先后形成的几个阶段各有专名——概念法学、利益法学与评价法学，本章将在方法之争一节逐一处理。
 
-> **思考：** 本节辨析了三个标签的名实，但标签最终要接受一项检验。当我们说某个判决「太形式主义」或者「太现实主义」时，我们究竟在指责什么——是指责它忽略规则，还是指责它忽略后果？本章最终收束为一个追问：什么使一种解释成为法律解释，而不是一次权力的行使（<!-- original:start -->What makes an interpretation a legal interpretation rather than an exercise of power?<!-- original:end -->）。不妨把这句追问当作此后每一节的标尺：凡是能够回答它的解释，无论被贴上什么标签，都还在法律之内；凡是不能回答的，标签之争便只是立场之争。
+> **思考：** 本节辨析了三个标签的名实，但标签最终要接受一项检验。当我们说某个判决「太形式主义」或者「太现实主义」时，我们究竟在指责什么——是指责它忽略规则，还是指责它忽略后果？本章最终收束为一个追问：什么使一种解释成为法律解释，而不是一次权力的行使（<!-- original:start -->What makes an interpretation a legal interpretation rather than an exercise of power?<!-- original:end -->）。不妨把此一追问当作此后每一节的标尺：凡是能够回答它的解释，无论被贴上什么标签，都还在法律之内；凡是不能回答的，标签之争便只是立场之争。
 
-## 三、权威之争：从主权者到法律科学
+## 三、权威之争：从主权者、立法者到法官、法学家
 
 ### 1. 柯克对詹姆士一世：国王还是法律？
 
@@ -46,9 +46,9 @@
 
 柯克之后一个半世纪，布莱克斯通（William Blackstone）以一己之力把普通法从判例的汪洋整理成一部体系。***《英国法释义》（[Commentaries on the Laws of England](https://openlibrary.org/works/OL2417578W)）***（1765–1769）四卷初版问世后，迅速成为英美法律教育的标准读物，普通法第一次有了可供系统讲授的文本形态。
 
-这部著作的意义不止于整理——它在导论中为普通法的裁判给出了一套理论安顿。布莱克斯通追问：普通法的规则如何被认识，其效力由谁确定？他的答案是法官。法官是法律的保管人，是活的宣示者，须在一切疑案中作出裁断，并且宣誓依本国法律裁判。但法官的权力不在于创制：法官并非受任去宣告新的法律，而是维护并阐明旧的法律（<!-- original:start -->not delegated to pronounce a new law, but to maintain and expound the old one<!-- original:end -->）。这一宣示一方面约束法官，禁止其依一己私见裁判；另一方面又正当化法官，因为法官的权威来自对既存法律的宣示，而非来自立法。
+这部著作的意义不止于整理——它在导论中为普通法的裁判给出了一套理论安顿。布莱克斯通追问：普通法的规则如何被认识，其效力由谁确定？他的答案是法官。法官是法律的保管人，是活的宣示者，须在一切疑案中作出裁断，并且宣誓依本国法律裁判。但法官的权力不在于创制：法官并非受任去宣告新的法律，而是维护并阐明旧的法律（<!-- original:start -->not delegated to pronounce a new law, but to maintain and expound the old one<!-- original:end -->）。这一宣示一方面约束法官，禁止其依一己私见裁判；另一方面又正当化法官，因为法官的权威来自对既存法律的宣示，而非来自立法。这是安提戈涅的自然法主张跨越世纪与海峡的千古回响。
 
-支撑宣示说的是先例拘束：布莱克斯通确立，同一争点再次争讼时应当遵循先例，使法律的确定不随法官的更迭而摇摆。经由这一体系化工作，「法官发现而非创制法律」被锻造成普通法的正统教义；它随后跨越大西洋，成为十九世纪美国形式主义与二十世纪现实主义之争的桥梁——现实主义者日后要拆解的，正是这一宣示说。
+支撑宣示说的是先例拘束：布莱克斯通确立，同一争点再次争讼时应当遵循先例，使法律的确定不随法官的更迭而摇摆。经由这一体系化工作，「法官发现而非创制法律」被锻造成普通法的正统教义；它随后跨越大西洋，成为十九世纪美国形式主义与二十世纪现实主义之争的桥梁——现实主义者日后要拆解的，也正是这个法官宣示说。
 
 > **思考：** 布莱克斯通把法官设想为法律的宣示者而非创制者，这一设想有一个具体的背景：他那个时代的判例难以尽数检索，「发现」因此必须依赖法官多年的研习与记忆。倘若全部判例都能被检索、统计与预测，机器已经能够就一个新案件给出既有裁判的分布与走向，那么「发现法律」与「创制法律」的界线还能划在哪里？当一次宣示足以改变此后同类案件的预期时，宣示与创制是否仍然是两件事？
 
@@ -56,7 +56,7 @@
 
 法官能否解释法典而不变成立法者？这是法国大革命留给法典化的难题。它的政治背景是旧制度下的司法政治化：革命前的巴黎高等法院屡屡以登记与谏诤之权干预王政，使革命者对法官干政深怀戒惧，于是以分权之名把解释权收归立法者。
 
-革命前夜，孟德斯鸠（Montesquieu）已在权力分立的图景里给出了法官的位置：法官不过是法律的嘴，是宣告法律之言的无生命存在，既不能减轻其力量，也不能缓和其严厉（<!-- original:start -->que la bouche qui prononce les paroles de la loi ; des êtres inanimés, qui n’en peuvent modérer ni la force ni la rigueur<!-- original:end -->）。这一论断把法官降格为法律的传声筒，为革命以后把解释权收归立法者预备了理论根据。一八〇四年《法国民法典》把这一原则写成条文，却同时制造出一道制度张力。第 5 条禁止法官以一般性、规章性处分裁判其受理的案件（<!-- original:start -->Il est défendu aux juges de prononcer par voie de disposition générale et réglementaire sur les causes qui leur sont soumises<!-- original:end -->）——法官一旦越出个案创制一般规则，便是僭越立法权；然而第 4 条又强迫法官裁判，法官倘若以法律沉默、晦涩或不足为由拒绝裁判，便得依拒绝裁判罪予以追诉（<!-- original:start -->Le juge qui refusera de juger sous prétexte du silence, de l’obscurité ou de l’insuffisance de la loi, pourra être poursuivi comme coupable de déni de justice<!-- original:end -->）。
+革命前夜，孟德斯鸠（Montesquieu）已在权力分立的图景里给出了法官的位置：法官不过是法律的嘴替，是宣告法律之言的无生存在，既不能减轻其力量，也不能缓和其严厉（<!-- original:start -->que la bouche qui prononce les paroles de la loi ; des êtres inanimés, qui n’en peuvent modérer ni la force ni la rigueur<!-- original:end -->）。这一论断把法官降格为法律的传声筒，为革命以后把解释权收归立法者预备了理论根据。一八〇四年《法国民法典》把这一原则写成条文，却同时制造出一道制度张力。第 5 条禁止法官以一般性、规章性处分裁判其受理的案件（<!-- original:start -->Il est défendu aux juges de prononcer par voie de disposition générale et réglementaire sur les causes qui leur sont soumises<!-- original:end -->）——法官一旦越出个案创制一般规则，便是僭越立法权；然而第 4 条又强迫法官裁判，法官倘若以法律沉默、晦涩或不足为由拒绝裁判，便得依拒绝裁判罪予以追诉（<!-- original:start -->Le juge qui refusera de juger sous prétexte du silence, de l’obscurité ou de l’insuffisance de la loi, pourra être poursuivi comme coupable de déni de justice<!-- original:end -->）。
 
 两条并置，解释权的问题便在法典内部重新产生：法官既不能立法，又不能拒绝裁判，那么法典沉默之处，究竟由谁补足法律？
 
@@ -84,9 +84,9 @@
 
 萨维尼在 ***《当代罗马法体系》（[System des heutigen römischen Rechts](https://openlibrary.org/works/OL18102852W)）***（1840–1849）中把法律材料整理为一个有机的体系，但在他那里，体系是历史生成的产物，而非演算的起点。普赫塔（Georg Friedrich Puchta）把体系改写为可以层层生成的结构：他在 ***《潘德克顿教科书》（[Lehrbuch der Pandekten](https://openlibrary.org/works/OL42733483W)）***（1838）中主张，法律科学由一般概念推出中间概念，再由中间概念推出具体规则，最后由规则推出个案后果；教科书的任务，就是把这条金字塔状的生成链条完整展示出来。
 
-他对这一路线的自信，集中体现在两处自陈。论法律的性质：「法律确实具有一种逻辑的性格」（<!-- original:start -->Das Recht hat in der That einen logischen Charakter<!-- original:end -->）。论体系的根据：「这部教科书所依据的体系，立足于这样一个命题：法律的真正内容，是由法律所给予我们的那些权利构成的」（<!-- original:start -->Das System, welches dem Lehrbuch zu Grunde liegt, beruht auf dem Satz, daß den eigentlichen Inhalt des Rechts die Rechte bilden, die es uns gewährt<!-- original:end -->）。与此相反，他把那种主张体系应当建立于「诸关系的事实性」、而非其法学性质之上的见解，视为必将以「法律概念的混乱与毁坏」告终的做法，并自认不难在民法领域举出例证。
+他对这一路线的自信，集中体现在两处自陈。一是法律的性质：「法律确实具有一种逻辑的性格」（<!-- original:start -->Das Recht hat in der That einen logischen Charakter<!-- original:end -->）。这一理念在几十年后传入美国，却也因此成为了美国大法官和法学家霍姆斯及其开启的法律现实主义传统致力于打击的标靶。一是体系的根据：「这部教科书所依据的体系，立足于这样一个命题：法律的真正内容，是由法律所给予我们的那些权利构成的」（<!-- original:start -->Das System, welches dem Lehrbuch zu Grunde liegt, beruht auf dem Satz, daß den eigentlichen Inhalt des Rechts die Rechte bilden, die es uns gewährt<!-- original:end -->）。与此相反，他把那种主张体系应当建立于「诸关系的事实性」、而非其法学性质之上的见解，视为必将以「法律概念的混乱与毁坏」告终的做法，并自认不难在民法领域举出例证。
 
-后继者温德沙伊得（Bernhard Windscheid）的 ***《潘德克顿法教科书》（[Lehrbuch des Pandektenrechts](https://openlibrary.org/works/OL12409952W)）*** 把这一方法推向成熟，也使它获得了一个后起的名称：「概念法学」（Begriffsjurisprudenz）。这个名称出自批评者之手，与「形式主义」一样，自诞生起便带着贬义。耶林（Rudolf von Jhering）此后的反戈，正是对准这座金字塔。
+后继者温德沙伊得（Bernhard Windscheid）的 ***《潘德克顿法教科书》（[Lehrbuch des Pandektenrechts](https://openlibrary.org/works/OL12409952W)）*** 把这一方法推向成熟，也使它获得了一个后起的名称：「概念法学」（Begriffsjurisprudenz）。这个名称出自批评者之手，与「形式主义」一样，自诞生起便带着贬义。耶林（Rudolf von Jhering）此后的反戈，对准的正是这座金字塔。
 
 > **思考：** 概念金字塔要求每一层结论都能自上一层概念演绎而得，因而体系内部不允许出现无法归位的情形。今天的法律知识图谱与检索模型给出了另一种完备性：概念之间的关联由统计共现确定，每一个新情形都能被归入若干节点，并据此推算其后果。这是否正是普赫塔所设想的那种完备性？倘若不是，两者的差别究竟在哪里——在于推理的方向，在于概念的来源，还是在于体系内部是否容得下演绎之外的推理？
 
@@ -94,19 +94,17 @@
 
 兰代尔在大西洋彼岸复刻了概念法学的理想，这一复刻出自美国镀金时代的两个潮流：一是大学的职业化，法律要从学徒制转入大学，成为一门可以研究的学科；二是对「科学」的普遍崇拜，任何学问都要以归纳出少量一般原则、再由原则演绎为务。
 
-一八七一年，他在哈佛法学院首创判例教学法，其 ***《合同法判例选编》（[A Selection of Cases on the Law of Contracts](https://openlibrary.org/works/OL18088460W)）*** 序言开宗明义：法律被视为一门科学，由若干原则或教义构成（<!-- original:start -->Law, considered as a science, consists of certain principles or doctrines<!-- original:end -->），掌握它们并能确定地应用于纷繁人事，才是真正的法律人。在兰代尔的图景里，法律科学从判例中归纳出少数根本原则，再由这些原则演绎出具体规则，判例教学正是训练这种归纳与演绎的方法。
+一八七一年，他在哈佛法学院首创判例教学法，其 ***《合同法判例选编》（[A Selection of Cases on the Law of Contracts](https://openlibrary.org/works/OL18088460W)）*** 序言开宗明义：法律被视为一门科学，由若干原则或教义构成（<!-- original:start -->Law, considered as a science, consists of certain principles or doctrines<!-- original:end -->），掌握它们并能确定地应用于纷繁人事，才是真正的法律人。在兰代尔的图景里，法律科学从判例中归纳出少数根本原则，再由这些原则演绎出具体规则，判例教学正是训练这种归纳与演绎的逻辑方法。
 
-这一理想很快招来反击。
+这一理想很快招来反击。霍姆斯（Oliver Wendell Holmes Jr.）在 ***《普通法》（[The Common Law](https://openlibrary.org/works/OL500108W)）***（1881）开篇写下那句名言：法律的生命从来不是逻辑，而是经验（<!-- original:start -->The life of the law has not been logic : it has been experience<!-- original:end -->）——时代的紧迫需要、流行的道德与政治理论、甚至法官与同侪共有的偏见，对法律规则的塑造远甚于三段论。到 ***《法律的道路》（[The Path of the Law](https://doi.org/10.2307/1322028)）***（1897），霍姆斯更进一步，主张从坏人的视角预测法院的实际行为，把法律从概念演绎改造成对结果的预测。
 
-霍姆斯（Oliver Wendell Holmes Jr.）在 ***《普通法》（[The Common Law](https://openlibrary.org/works/OL500108W)）***（1881）开篇写下那句名言：法律的生命从来不是逻辑，而是经验（<!-- original:start -->The life of the law has not been logic : it has been experience<!-- original:end -->）——时代的紧迫需要、流行的道德与政治理论、甚至法官与同侪共有的偏见，对法律规则的塑造远甚于三段论。到 ***《法律的道路》（[The Path of the Law](https://doi.org/10.2307/1322028)）***（1897），霍姆斯更进一步，主张从坏人的视角预测法院的实际行为，把法律从概念演绎改造成对结果的预测。
-
-一九〇八年，庞德（Roscoe Pound）在 ***《机械法理学》（[Mechanical Jurisprudence](https://doi.org/10.2307/1108954)）*** 中为这场论战命名：他批评那种把概念固定、前提不再受检视、一切被还原为对前提的简单演绎、法律变成一堆规则的状态（<!-- original:start -->Conceptions are fixed. The premises are no longer to be examined. Everything is reduced to simple deduction from them<!-- original:end -->），主张以关注结果的法学取代概念法学，并径直沿用了德国的称谓「概念法学」（Begriffsjurisprudenz）。形式主义由此在美国成为贬称。兰代尔的科学与霍姆斯、庞德的经验，构成了美国版形式主义之争的两极。
+一九〇八年，庞德（Roscoe Pound）在 ***《机械法理学》（[Mechanical Jurisprudence](https://doi.org/10.2307/1108954)）*** 中为这场论战命名：他批评那种把概念固定、前提不再受检视、一切被还原为对前提的简单演绎、法律变成一堆规则的状态（<!-- original:start -->Conceptions are fixed. The premises are no longer to be examined. Everything is reduced to simple deduction from them<!-- original:end -->），主张以关注结果的法学取代概念法学，并径直沿用了德国的称谓「概念法学」（Begriffsjurisprudenz）。形式主义由此在美国成为贬称。兰代尔的科学与霍姆斯、庞德的经验，构成了形式主义与现实主义之争的两个极端与正式开端。
 
 > **思考：** 兰代尔要从判例中归纳出可供演绎的原则，霍姆斯则主张法律只是对法院将做什么的预测。今天以真实判例训练出来的法律大模型，究竟更像兰代尔的「科学」，还是霍姆斯的「经验」？它从海量判例中学到的，是兰代尔设想的那些稳定原则，还是霍姆斯强调的那些连法官自己也未必明言的倾向？倘若二者都不是，我们是否需要第三个词来描述它？
 
 ### 3. 耶林的转向：概念还是目的？
 
-概念并不行动，为目的而行动的才是人和制度。这句后来被反复引用的判词，出自这座概念金字塔曾经的建筑师之一。耶林的转向有其时代为衬：一八七一年德意志帝国成立，法典化提上日程，工业与社会问题同时涌现，以概念演绎为业的建构法学越来越难以回应「法律应当服务于什么」的追问。
+概念并不行动，是人和制度在为目的而行动。这句后来被反复引用的判词，出自这座概念金字塔曾经的建筑师之一。耶林的转向有其时代为衬：一八七一年德意志帝国成立，法典化提上日程，工业与社会问题同时涌现，以概念演绎为业的建构法学越来越难以回应「法律应当服务于什么」的追问。
 
 耶林在 ***《罗马法精神》（[Geist des römischen Rechts](https://openlibrary.org/works/OL42573245W)）***（1852–1865）中本是「建构法学」的高手，善以「法律身体」「法律技术」之类概念把罗马法材料重组为严密体系。
 
@@ -124,21 +122,19 @@
 
 热尼（François Gény）在一八九九年的 ***《实证私法的解释方法与法源》（[Méthode d’interprétation et sources en droit privé positif](https://openlibrary.org/works/OL152836W)）*** 中改写了这一任务，其序者为当时已负盛名的萨莱耶（Raymond Saleilles）。热尼主张，解释的渊源不止于文本，还包括习惯、学说、判例乃至事物的本性；法律家的作业因此不再是注释，而是一种「自由的科学研究」（la libre recherche scientifique）。这一纲领在他后续的 ***《实证私法中科学与技术》（[Science et technique en droit privé positif](https://openlibrary.org/works/OL152837W)）*** 中获得体系化的展开。在那里，自由研究被表述为一种精神态度，而不只是一种方法：法律家应当「以自由研究的精神穿透各门科学」，并「尽力按其本性与固有方法处理其中的每一门」（<!-- original:start -->en les pénétrant toutes de l'esprit de libre recherche<!-- original:end -->）。与此相应，他主张实证法的科学加工回到材料本身，也就是「追问那些实在」，即「划定其领域、决定其运动的诸实在」（<!-- original:start -->à interroger les réalités, qui en circonscrivent le domaine et en conditionnent le mouvement<!-- original:end -->）。
 
-法大于文，解释即重建——这是法国版的「反形式主义」。它所处理的问题与德国同侪并无二致，只是德国的争论发生在体系与概念之间，法国的争论发生在法典与文本之外。
+这是法国版的「反形式主义」。它所处理的问题与德国同侪并无二致，只是德国的争论发生在体系与概念之间，法国的争论发生在法典与文本之外。
 
 > **思考：** 热尼把制定法不足时的作业称作「自由的科学研究」，其中的「自由」以「科学」为限：依据事物的本性、比较法与学说的累积，而非解释者的偏好。今天出现了一种更为自由的生成者：模型能在法典沉默处直接给出条文式答案，其依据是训练语料中的统计规律。两者都以「回到材料」自居，差别却在别处——一个必须说明自己依据何种渊源、受同行审查与上级法院的检验，另一个的依据难以复述，也难以被追责。那么，制定法不足时的自由研究，究竟需要哪些制度性约束才算「科学」？
 
 ### 5. 利益法学：体系还是利益？
 
-耶林留下的目的论能否成为一门可以操作的方法？黑克的工作处于德意志帝国晚期：帝国《民法典》一九〇〇年刚刚生效，概念法学却已备受自由法学派的攻击。
+耶林留下的目的论能否成为一门可以操作的方法？在德意志帝国晚期，帝国《民法典》一九〇〇年刚刚生效，概念法学已备受自由法学派的攻击。一九〇六年，坎托罗维奇（Hermann Kantorowicz）以笔名发表《为法律科学而斗争》（Der Kampf um die Rechtswissenschaft），把对概念法学的不满推向极点：法官不应只是涵摄的机器，在法有漏洞时应当径直创造法律。
 
-这个问题由黑克（Philipp Heck）接了过来。黑克自一九一四年起，以 ***《法律的解释与利益法学》（Gesetzesauslegung und Interessenjurisprudenz）*** 一文把耶林的洞见改造为一套解释学说，并为它取了一个与「概念法学」相对的名字：「利益法学」（Interessenjurisprudenz）。他并不否认概念在法律作业中的位置，却更换了体系的根据：法律命题不是概念自我展开的产物，而是相互竞逐的利益在立法程序中留下的结果；解释者的作业因而首先是历史的，「最切合生活利益的解释形式」，在他看来，「显现为一种历史的利益探究」（<!-- original:start -->die den Lebensinteressen am besten entsprechende Form der Gesetzesauslegung sich als eine historische Interessenforschung darstellt<!-- original:end -->）。历史在这里并不指向立法者的心理事实，而指向因果性的利益结构。黑克由此给出了他最常被引用的一句断语：「『立法者』并非幻影，而是对诸种因果性利益的概括称谓」（<!-- original:start -->Der „Gesetzgeber“ ist kein Phantom, sondern die zusammenfassende Bezeichnung für die kausalen Interessen<!-- original:end -->）。既然规范的根据是利益，法官所受的约束也就不再是立法者的心理意愿，而是「法条中所包含的价值判断」，即「法官在形成命令时受法条中所包含的价值判断之约束，并须依立法者的意旨补充法律的漏洞」（<!-- original:start -->daß der Richter bei der Gebotsbildung an die im Gesetze enthaltenen Werturteile gebunden ist, daß er die Lücken zu ergänzen hat im Sinne des Gesetzgebers<!-- original:end -->）。
+这个问题由黑克（Philipp Heck）接了过来。黑克自一九一四年起，以 ***《法律的解释与利益法学》（Gesetzesauslegung und Interessenjurisprudenz）*** 一文把耶林的洞见改造为一套解释学说，并为它取了一个与「概念法学」相对的名字：「利益法学」（Interessenjurisprudenz）。
 
-这一约束并不因法条的字面于个案无从直接适用而消失。黑克用「远程作用」（Fernwirkung）说明法律在涵摄之外的效力：「法律对于法官的作业，即便在法官超出涵摄、另行形成新的命令时，也仍然具有决定意义」（<!-- original:start -->Es wird für die Richtertätigkeit auch dann maßgebend, wenn der Richter über die Subsumtion hinausgeht und neue Gebote bildet<!-- original:end -->）。
+黑克并不否认概念在法律作业中的位置，却更换了体系的根据：法律命题不是概念自我展开的产物，而是相互竞逐的利益在立法程序中留下的结果；解释者的作业因而首先是历史的，「最切合生活利益的解释形式」，在他看来，「显现为一种历史的利益探究」（<!-- original:start -->die den Lebensinteressen am besten entsprechende Form der Gesetzesauslegung sich als eine historische Interessenforschung darstellt<!-- original:end -->）。历史在这里并不指向立法者的心理事实，而指向因果性的利益结构。黑克由此给出了他最常被引用的一句断语：「『立法者』并非幻影，而是对诸种因果性利益的概括称谓」（<!-- original:start -->Der „Gesetzgeber“ ist kein Phantom, sondern die zusammenfassende Bezeichnung für die kausalen Interessen<!-- original:end -->）。既然规范的根据是利益，法官所受的约束也就不再是立法者的心理意愿，而是「法条中所包含的价值判断」，即「法官在形成命令时受法条中所包含的价值判断之约束，并须依立法者的意旨补充法律的漏洞」（<!-- original:start -->daß der Richter bei der Gebotsbildung an die im Gesetze enthaltenen Werturteile gebunden ist, daß er die Lücken zu ergänzen hat im Sinne des Gesetzgebers<!-- original:end -->）。
 
-黑克必须与之划清界限的，是同道中的自由法学派。一九〇六年，坎托罗维奇（Hermann Kantorowicz）以笔名发表《为法律科学而斗争》（Der Kampf um die Rechtswissenschaft），把对概念法学的不满推向极点：法官不应只是涵摄的机器，在法有漏洞时应当径直创造法律。
-
-正是「远程作用」这一条，把他与自由法学派（Freirechtslehre）区分开来：他所主张的是一门「忠于法律的利益法学」（<!-- original:start -->der die gesetzestreue Interessenjurisprudenz von der eigentlichen Freirechtslehre scheidet<!-- original:end -->）。
+这一约束并不因法条的字面于个案无从直接适用而消失。黑克用「远程作用」（Fernwirkung）说明法律在涵摄之外的效力：「法律对于法官的作业，即便在法官超出涵摄、另行形成新的命令时，也仍然具有决定意义」（<!-- original:start -->Es wird für die Richtertätigkeit auch dann maßgebend, wenn der Richter über die Subsumtion hinausgeht und neue Gebote bildet<!-- original:end -->）。正是「远程作用」这一条，把他与自由法学派（Freirechtslehre）区分开来：他所主张的是一门「忠于法律的利益法学」（<!-- original:start -->der die gesetzestreue Interessenjurisprudenz von der eigentlichen Freirechtslehre scheidet<!-- original:end -->）。
 
 十余年之后，他在 ***《概念形成与利益法学》（[Begriffsbildung und Interessenjurisprudenz](https://openlibrary.org/works/OL45049561W)）***（1932）中把这层约束说得更重：法官「虽然必须裁判摆在他面前的那一个案，却是通过适用整个法律秩序来做的」（<!-- original:start -->while [the judge] must decide the individual case before him, he does so by applying the entire legal order<!-- original:end -->）。体系由此并未被抛弃，只是更换了身份：它不再是演绎的起点，而成为价值判断的存储与检索结构。利益与体系之争走到这里，「体系还是利益」这一二选一的问法已经失效——利益需要体系来安放，体系则以利益为内容。
 
@@ -146,7 +142,7 @@
 
 ### 6. 现实主义高潮：卢埃林与弗兰克
 
-规则究竟能不能决定案件？现实主义把这个问题推到了极点。它的兴起恰与大萧条、新政同期：当既有的法律秩序在经济与社会危机中显得无能为力，「规则能不能决定案件」便不再只是学理问题。
+规则究竟能不能决定案件？法律现实主义把这个问题推到了极点。这一思想和流派在美国的兴起恰与大萧条、新政同期：当既有的法律秩序在经济与社会危机中显得无能为力，「规则能不能决定案件」便不再只是学理问题。
 
 庞德先为这场运动铺垫了中间路线：他在 ***《书本中的法律与行动中的法律》（Law in Books and Law in Action）***（1910）中一再指出，我们的困境在于书本上的法律很多、行动中的法律却很少（<!-- original:start -->We had abundance of law in the books, but very little law in action<!-- original:end -->），并主张把法学设想为一门社会工程（<!-- original:start -->think of jurisprudence for a moment as a science of social engineering<!-- original:end -->），关注法律秩序借政治组织起来的社会力量所能成就的部分；此后的 ***《普通法的精神》（[The Spirit of the Common Law](https://openlibrary.org/works/OL1177635W)）***（1921）与 ***《法律史解释》（[Interpretations of Legal History](https://openlibrary.org/works/OL1177631W)）***（1923）把这一路线继续用于法律史的梳理。
 
@@ -188,11 +184,11 @@
 
 ### 3. 现代法教义学：教义学能否在形式主义之后存续？
 
-形式主义在德国受到清算之后，法教义学是否还有立足之处？这里所说的「清算」，指的是一九四五年以后对法律职业在第三帝国中所扮演角色的总追问：纽伦堡审判及其后续的司法部审判（一九四七年）直接把法官送上被告席，拉德布鲁赫（Gustav Radbruch）则在同一时期断言——「法律就是法律」的实证主义信念，使德国法律界在专断而犯罪的制定法面前丧失了抵抗能力。不问价值、唯制定法是从的裁判自我形象，由此成为被清算的对象；法教义学要存续，就必须摆脱这一形象。
+形式主义在德国受到清算之后，法教义学是否还有立足之处？这里所说的「清算」，指的是一九四五年以后对法律职业在第三帝国中所扮演角色的总追问：纽伦堡审判及其后续的司法部审判（一九四七年）直接把法官送上被告席，拉德布鲁赫（Gustav Radbruch）则在同一时期断言：「法律就是法律」的实证主义信念，使德国法律界在专断而犯罪的制定法面前丧失了抵抗能力。不问价值、唯制定法是从的裁判自我形象，由此成为被清算的对象；法教义学要存续，就必须摆脱这一形象。
 
 这个问题在二十世纪中叶以后的德国被正面提出，得到的答案是一次内部的改造。
 
-埃因格（Karl Engisch）在其一九三五年的 ***《法律秩序的统一》（[Die Einheit der Rechtsordnung](https://openlibrary.org/works/OL1312452W)）*** 中，把统一性明确指认为法教义学赖以成立的根据：「法教义学就是法律秩序的统一！」（<!-- original:start -->Dogmatics is the unity of the legal order!<!-- original:end -->）。他并未把这种统一说成既存事实，而是承认它出自法学的建构：「人们甚至可以进一步说，法律秩序的统一不过是一种调节性理念，或者是特定法学方法的产物」（<!-- original:start -->One may even go as far as to say that the unity of the legal order is nothing but a regulative idea or the product of particular juridical methods<!-- original:end -->）。这一承认把教义学的位置由「发现」移到「建构」：它不再声称自己读出了既存的体系，而是声称自己依方法建立起一个可检验的整体。
+埃因格（Karl Engisch）早在其一九三五年的 ***《法律秩序的统一》（[Die Einheit der Rechtsordnung](https://openlibrary.org/works/OL1312452W)）*** 中，把统一性明确指认为法教义学赖以成立的根据：「法教义学就是法律秩序的统一！」（<!-- original:start -->Dogmatics is the unity of the legal order!<!-- original:end -->）。他并未把这种统一说成既存事实，而是承认它出自法学的建构：「人们甚至可以进一步说，法律秩序的统一不过是一种调节性理念，或者是特定法学方法的产物」（<!-- original:start -->One may even go as far as to say that the unity of the legal order is nothing but a regulative idea or the product of particular juridical methods<!-- original:end -->）。这一承认把教义学的位置由「发现」移到「建构」：它不再声称自己读出了既存的体系，而是声称自己依方法建立起一个可检验的整体。
 
 埃塞尔（Josef Esser）在 ***《先理解与方法选择》（Vorverständnis und Methodenwahl in der Rechtsfindung）***（1970）中把裁判者的先见推到方法论讨论的前台，指出方法的运用始终受其引导；拉伦茨（Karl Larenz）在战后的 ***《法学方法论》（[Methodenlehre der Rechtswissenschaft](https://openlibrary.org/works/OL4337947W)）*** 中把这一转向系统化，主张一种取向于规范的法律方法论的可能与必要（<!-- original:start -->Karl Larenz, quien sostuvo la posibilidad (y la necesidad) de una metodología del derecho orientada normativamente<!-- original:end -->），并把评价（Wertung）确立为法律适用的中心环节。
 
@@ -216,7 +212,7 @@
 
 > **思考：** 德沃金要求法官在疑难案件中援引原则，并为之说明理由；这一要求以法官能够辨识并权衡原则为前提。今天常见的做法是为判决草稿生成若干候选理由，再依与既有判决的相似度排序。这看起来很像是「援引原则」，因为候选理由往往正是那些被反复表述过的原则；但排序的依据是相似度而非分量，而分量是德沃金用来区分原则与规则的那个维度。那么，一个能够稳定复现原则表述、却无法说明其分量的系统，所完成的是德沃金意义上的「适用原则」，还是一种外观相近的替代？德沃金所要求的说明理由，是否可以由「依若干先例」这样的答案来满足？倘若不能，理由的说明究竟要求什么？
 
-### 5. 重估形式主义：格雷与肖尔
+### 5. 重估法律形式主义：格雷与肖尔
 
 「形式主义」这个贬称是否名副其实？这两篇重估之作出自二十世纪八〇年代的美国：批判法学与法律现实主义的余绪把「形式主义」当作现成的贬称使用，与此同时保守主义法律运动正在兴起——在这样的语境里，「形式主义究竟是什么、又坏在哪里」重新成为需要正面回答的问题。
 
@@ -226,13 +222,15 @@
 
 五年以后，肖尔（Frederick Schauer）在 ***《形式主义》（[Formalism](https://doi.org/10.2307/796369)）***（1988）中把问题由人名转向概念。他指出，「形式主义」一词被如此频繁地用来责难裁判与理论，以至于「形式主义究竟指什么、它又坏在哪里」（<!-- original:start -->With accelerating frequency, legal decisions and theories are condemned as "formalist" or "formalistic." But what is formalism, and what is so bad about it?<!-- original:end -->），几乎无人说得清楚。他的回答是：各种形式主义观念共享一个内核，即「规则限制了裁判者的选择」（<!-- original:start -->the notion that rules constrict the choice of the decisionmaker<!-- original:end -->）。而对形式主义的反感，恰恰来自否认规则的语言能够或者应当如此限制选择：「我们对形式主义的反感，源于否认规则的语言能够或者应当以这种方式限制选择」（<!-- original:start -->Our aversion to formalism stems from denial that the language of rules either can or should constrict choice in this way.<!-- original:end -->）。
 
-肖尔随后论证这种否认并不成立。规则之所以为规则，正在于它的刚性：「恰恰是规则的刚性，即便面对那些不能很好地服务于其目的的适用情形，才使规则成为规则」（<!-- original:start -->it is exactly a rule's rigidity, even in the face of applications that would ill serve its purpose, that renders it a rule<!-- original:end -->）。这种刚性有其独立的价值。规则以同等方式处理大量不同的个别情形，由此「抑制对大量可能相关的差异的考虑」，缩小裁判结果的离散程度（<!-- original:start -->dampens the range of variance in result by suppressing consideration of a wide range of potentially relevant differences<!-- original:end -->）；而「由于依规则的裁判本身具有稳定作用，它本身便是保守的」（<!-- original:start -->Because rule-bound decisionmaking is inherently stabilizing, it is inherently conservative<!-- original:end -->），「规则把未来塞进过去的范畴之中」（<!-- original:start -->Rules force the future into the categories of the past.<!-- original:end -->）。他也坦承，规则是否真能限制选择仍是一个经验问题：「问题在于选择是否能够被印在纸面上的、权威的一套语词约束住」（<!-- original:start -->the question is whether choice can be constricted by a canonical set of words on a printed page<!-- original:end -->）。三年以后，这一分析扩展为 ***《依规而行》（[Playing by the Rules](https://openlibrary.org/works/OL4085219W)）***（1991）一书。就此他的结论是：「形式主义」不应当被用作对某一裁判过程的笼统谴责（<!-- original:start -->should not be used as a blanket condemnation of a decisionmaking process<!-- original:end -->），关于依规则裁判的争论应当按其自身的问题来展开。形式主义由此获得了一次身份上的恢复：它不再是一个用来结束讨论的标签，而重新成为一个可以被郑重主张、也可以被郑重反驳的立场。
+肖尔随后论证这种否认并不成立。规则之所以为规则，正在于它的刚性：「恰恰是规则的刚性，即便面对那些不能很好地服务于其目的的适用情形，才使规则成为规则」（<!-- original:start -->it is exactly a rule's rigidity, even in the face of applications that would ill serve its purpose, that renders it a rule<!-- original:end -->）。这种刚性有其独立的价值。规则以同等方式处理大量不同的个别情形，由此「抑制对大量可能相关的差异的考虑」，缩小裁判结果的离散程度（<!-- original:start -->dampens the range of variance in result by suppressing consideration of a wide range of potentially relevant differences<!-- original:end -->）；而「由于依规则的裁判本身具有稳定作用，它本身便是保守的」（<!-- original:start -->Because rule-bound decisionmaking is inherently stabilizing, it is inherently conservative<!-- original:end -->），「规则把未来塞进过去的范畴之中」（<!-- original:start -->Rules force the future into the categories of the past.<!-- original:end -->）。他也坦承，规则是否真能限制选择仍是一个经验问题：「问题在于选择是否能够被印在纸面上的、权威的一套语词约束住」（<!-- original:start -->the question is whether choice can be constricted by a canonical set of words on a printed page<!-- original:end -->）。
+
+三年以后，这一分析扩展为 ***《依规而行》（[Playing by the Rules](https://openlibrary.org/works/OL4085219W)）***（1991）一书。就此他的结论是：「形式主义」不应当被用作对某一裁判过程的笼统谴责（<!-- original:start -->should not be used as a blanket condemnation of a decisionmaking process<!-- original:end -->），关于依据规则裁判的争论应当按其自身的问题来展开。形式主义由此获得了一次身份上的恢复：它不再是一个用来结束讨论的标签，而重新成为一个可以被郑重主张、也可以被郑重反驳的立场。
 
 > **思考：** 肖尔把形式主义的内核界定为规则限制了裁判者的选择，并承认规则能否真正限制选择是一个经验问题。若把这一判准移用到今天以规则驱动的自动化裁判上，限制似乎是彻底的：条件写定之后，系统不会在个案中另寻理由，也不会因结果荒谬而改判。但肖尔同时指出，规则以「抑制相关的差异」为代价换取稳定与可预测，而这一代价之所以可被接受，是因为有一个人或机构能够察觉到代价过高并决定例外。自动化系统恰恰没有留下这一层。那么它所实现的究竟是肖尔意义上的形式主义，还是一种更为彻底的形态——在其中，「代价是否过高」这个问题自始就不被提出？倘若如此，肖尔为形式主义所作的辩护是否反而构成了反对它的理由？
 
-### 6. 斯卡利亚对非原旨主义：文本还是活的含义？
+### 6. 活的宪法对原旨主义：历史传统还是当代批准？
 
-宪法是一部活的文件，还是一份已经写定的法律？斯卡利亚的靶子，是与原旨主义相对的活宪法（living constitution）理论：宪法不是含义固定于制宪之时的文件，而是一份随社会价值的演进而生长的「活文件」。这一立场在二十世纪后半叶的美国宪法裁判中影响深远，其经典表述是一九八五年布伦南（William J. Brennan Jr.）在乔治城大学的讲演《美国宪法：当代的批准》（The Constitution of the United States: Contemporary Ratification）——宪法的意义必须在每个时代的目光下重新确认。
+宪法是一部活的文件，还是一份已经写定的法律？二十世纪八十年代以来的近半个世纪，美国宪法的核心议题，在于原旨主义与活的宪法（living constitution）理论的对峙。“活的宪法”意味着：宪法不是含义固定于制宪之时的文件，而是一份随社会价值的演进而生长的「活文件」。这一立场在二十世纪后半叶的美国宪法裁判中影响深远，其经典表述是一九八五年布伦南（William J. Brennan Jr.）在乔治城大学的讲演《美国宪法：当代的批准》（The Constitution of the United States: Contemporary Ratification）——宪法的意义必须在每个时代的目光下重新确认。
 
 一九八九年，斯卡利亚在 ***《原旨主义：较小的恶》（Originalism: The Lesser Evil）*** 中把这个问题摆成非此即彼的选择。他的出发点是关于司法审查正当性的一项论证：「非原旨主义在理论上的主要缺陷，在我看来，在于它与使合宪性司法审查获得正当化的那项原则不相容」（<!-- original:start -->The principal theoretical defect of nonoriginalism, in my view, is its incompatibility with the very principle that legitimizes judicial review of constitutionality.<!-- original:end -->）。
 
