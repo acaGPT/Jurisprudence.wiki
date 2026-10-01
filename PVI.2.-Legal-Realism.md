@@ -45,6 +45,20 @@ teasing out rules from precedents.<!-- original:end -->（〈法律之道〉与�
 
 ## 五、美国支：弗兰克的心理学维度（简述）
 
+卢埃林把怀疑落在规则上，弗兰克（Jerome Frank）的怀疑则更深一层，落在事实认定上。在 ***《法律与现代心智》（[Law and the Modern Mind](https://openlibrary.org/works/OL6664416W)）***（1930 初版、1949 增订） 里，弗兰克把「法律可以保持不变而确定」的观念斥为一种非理性的神话，并称之为「基本法律神话」（the basic legal myth）——
+<!-- original:start -->
+the widespread notion that law either is or can be made approximately stationary and certain is irrational and should be classed as an illusion or a myth.
+<!-- original:end -->
+（法律要么已经、要么能够被弄得大体固定而确定，这一流传甚广的观念是非理性的，应当归入幻象或神话）。这一神话的心理根源，弗兰克诉诸精神分析式的解释：人对确定性的渴求，来自童年对父亲形象的幼稚依恋——法律被当作那位不会犯错之「父亲—法官」的替代物，
+<!-- original:start -->
+the childish father-image
+<!-- original:end -->
+正是这一依恋的残留。循此，法律的确定性信仰不是对现实的忠实描述，而是一种情感上的需求投射。弗兰克的诊断不止于此：即便放下心理根源，裁判的不确定也首先落在事实这一关，而非规则。他明确断言，法律不确定性的主因是事实认定的不确定性——
+<!-- original:start -->
+In truth, the major cause of legal uncertainty is fact-uncertainty — the unknowability, before the decision, of what the trial court will “find” as the facts, and the unknowability after the decision of the way in which it “found” those facts.
+<!-- original:end -->
+审判之前，谁也无法预知初审法院将「认定」什么事实；审判之后，也难以确知它依据何种方式作了那一认定。这一诊断与卢埃林的规则怀疑论恰好构成并立的两翼：规则怀疑论假定事实清楚，把不确定性归咎于规则之不能决定案件；事实怀疑论则更进一步，连「案件是什么」这一关都动摇了。在弗兰克看来，上诉审的规则体系看似堂皇，却建立在对初审事实认定的某种不可靠的依赖之上。不过，弗兰克的这一立场在美国支内部终归只是一翼：他本人并不否认规则的作用，只是坚持确定性首先坏在事实而非规则。正因如此，弗兰克的心理学维度与卢埃林的纲领界定相映成趣——后者为主流的经验研究方案奠基，前者则提醒这支运动注意裁判中那份无法祛除的主观与偶然。上一章「法律形式主义对法律现实主义」已经详述了弗兰克基本法律神话与事实怀疑论的论证细节，此处仅作学派定位的简述，以补全美国支「先声—纲领—异见」的完整脉络。
+
 ## 六、斯堪的纳维亚支：海格斯特伦的形而上学批判
 
 ## 七、斯堪的纳维亚支：奥利维克罗纳《作为事实的法律》
