@@ -19,6 +19,15 @@ nothing more pretentious, are what I mean by the law.<!-- original:end -->这一
 
 ## 三、美国支：霍姆斯的先声与预测论
 
+如果要在美国支的历史源头立起一块界碑，这块界碑应当属于霍姆斯——更准确地说，属于他在一八九七年发表的〈法律之道〉（The Path of the Law）。这并非说美国现实主义自他始，而是说这场经验转向最醒目的姿态由他率先做出。此前的一八八一年，霍姆斯已在《普通法》的开篇写下那句日后被反复援引的判语：法律的生命不是逻辑，而是经验（the life of the law has not been logic, it has been experience）。这句判语并非否认裁判呈现为逻辑的形式，而是断言逻辑形式之外另有其根本。它把法律理论的重心从规范的演绎体系，拨向立法理由的相互竞逐与隐藏其后的价值权衡。到了〈法律之道〉，霍姆斯把这一立场收拢为一种关于法律性质的正面主张——预测论。他给出的经典界定，正是以「坏人」的视角来框定法律义务：<!-- original:start -->If you want to know the law and nothing else, you must
+look at it as a bad man, who cares only for the material consequences
+which such knowledge enables him to predict, not as a good one, who
+finds his reasons for conduct, whether inside the law or outside of it,
+in the vaguer sanctions of conscience.<!-- original:end -->坏人并不关心法律所许诺的正义或道德理由，他只问一件事：如果照此行事，法院将如何处置我。于是法律义务便不再是某种内含于规则的意义，而被改写为对法院行为的预测——法律，不过是预测法院事实上将如何作为的工具。这一视角把法学的目光从规则的纸面世界，引向主体对裁判后果的经验预期，正是美国支经验转向的种子。预测论之所以成立，是因为霍姆斯看到了裁判的真正引擎。他并不否认法律推理使用逻辑的语言与形式，但他断言，在这种逻辑形式的背后另有一番光景：<!-- original:start -->Behind the logical form lies a judgment as
+to the relative worth and importance of competing legislative grounds,
+often an inarticulate and unconscious judgment, it is true, and yet the
+very root and nerve of the whole proceeding.<!-- original:end -->逻辑形式背后，是一份关于彼此竞争的立法理由孰轻孰重、孰贵孰贱的判断——这份判断时常含混而不自觉，却是裁判「整个过程的根源与神经」。正因规则无法自足地决定自身的外延，裁判的最终依据才落在法官对立法理由轻重高低的权衡之上；这使预测不只是一种技术性的规避，而触及法律推理的认识论根基。循此回望，霍姆斯的先声在美国支的自我界定中占据双重位置。一方面，它把法律重新定义为关于法院行为的经验预测，为后来卢埃林「法律即官员实际作为」的纲领铺下基调；另一方面，它对规则自足性的质疑，正是上一章「法律形式主义对法律现实主义」所铺陈的形式主义论战在学理上的策源地——霍姆斯对奥斯丁式命令理论的批判，也在此与[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)划开界限。不过，〈法律之道〉终究只是先声：它提出预测论与坏人视角的姿态，却尚未把这一姿态展开为可供研究的方法或纲领。真正的凝聚，要待卢埃林在一九三〇年前后以两份文本为这运动命名。这一由霍姆斯开启、而由卢埃林完成的转折，正是下一节「美国支：卢埃林与学派纲领的确立」的主题。
+
 ## 四、美国支：卢埃林与学派纲领的确立
 
 ## 五、美国支：弗兰克的心理学维度（简述）
