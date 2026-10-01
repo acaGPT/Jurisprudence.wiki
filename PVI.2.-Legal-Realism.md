@@ -61,6 +61,24 @@ In truth, the major cause of legal uncertainty is fact-uncertainty — the unkno
 
 ## 六、斯堪的纳维亚支：海格斯特伦的形而上学批判
 
+如果说美国支的刀锋落在裁判的行为上，那么斯堪的纳维亚支的刀锋则落在法律概念本身。这支北欧乌普萨拉学派的奠基者，是瑞典哲学家海格斯特伦（Axel Hägerström，1868–1939）。他对形而上学的决绝态度，可用他自拟的格言概括——*præterea censeo metaphysicam esse delendam*（此外，我主张形而上学应当被消灭），这几乎是借加图「迦太基必须被摧毁」的句式，宣布与整个形而上学传统的决裂。这一姿态落进法学，便是对传统法律概念的清算。海格斯特伦主张，「权利」「义务」这些法学的奠基性概念，并不指称时空中任何可感可触的实在事物，它们只是表达人类感受与利益的用词——
+<!-- original:start -->
+legal concepts like right and duty do not correspond to something tangible in reality in time and space that can be seen or touched. It follows that there are no legal concepts but only the use of words to express various feelings and interests, evoking the appropriate response that can be enforced, if necessary, by means of coercive sanctions. This is the magical use of words.
+<!-- original:end -->
+（权利义务之类的法律概念并不对应时空中任何可感可触的实在事物；因此并无法律概念，而只有用以表达各种感受与利益、可借强制制裁唤起相应回应的用词——这便是魔法式的用词）。对海格斯特伦而言，法律概念的空洞使其无法充当行为的理由，法律词汇因此沦为一种借权威维持秩序的「空转」工具——这一立场可恰切地命名为法律虚无主义，
+<!-- original:start -->
+Hägerström is committed to what can be called legal nihilism
+<!-- original:end -->
+：不存在规范事实意义上的法律现实。由此推演，道德判断也失去其客观真值。既然道德只是主观感受的表达，那么便无所谓道德知识、也无所谓道德教学——
+<!-- original:start -->
+there can be no moral knowledge and no moral teaching.
+<!-- original:end -->
+（不可能有道德知识，也不可能有道德教学）。道德纯属个人良心，其内容不过是对何谓对错好坏的主观感觉。这一对道德判断客观真值的否定，正是后世所称的「价值虚无主义」（value nihilism）——需要说明的是，这个标签并非海格斯特伦自称，而更接近他者对这一立场的概括。法律的规范性内容被彻底掏空之后，法律秩序在海格斯特伦眼中只是一部运转的社会机器：
+<!-- original:start -->
+the legal order is throughout nothing but a social machine, in which the cogs are men
+<!-- original:end -->
+（法律秩序自始至终不过是一部社会机器，其中齿轮是人）。这一比喻把霍姆斯式的「经验」主张进一步推到极致：法律的意义不在纸面规则，而在规则作用于人的实际机制之中。《法律与道德性质探究》（Inquiries into the Nature of Law and Morals，1953）是这一纲领的英译结晶——由奥利维克罗纳编订、布罗德（C. D. Broad）英译，汇编了他自一九一一年就职演讲以来的一系列瑞典文论文。海格斯特伦对「应然」的处理，与凯尔森纯粹法学把规范性奠基于基础规范的做法形成鲜明对照（详见[凯尔森与纯粹法学](https://github.com/acaGPT/Jurisprudence/wiki/PIV.3.-Kelsen-and-the-Pure-Theory-of-Law)章）：既然道德与规范判断都无客观真值，海格斯特伦便不承认凯尔森意义上自足的自在法律领域，而把法律还原为心理—社会事实。这一意义分析的路向，由奥利维克罗纳以《作为事实的法律》承接，把法律重建为心理—强制事实——那正是下一节的主题。
+
 ## 七、斯堪的纳维亚支：奥利维克罗纳《作为事实的法律》
 
 ## 八、斯堪的纳维亚支：罗斯《论法律与正义》
