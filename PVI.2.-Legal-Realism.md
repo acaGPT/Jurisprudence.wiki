@@ -30,6 +30,19 @@ very root and nerve of the whole proceeding.<!-- original:end -->逻辑形式背
 
 ## 四、美国支：卢埃林与学派纲领的确立
 
+如果霍姆斯是美国支的先声，那么把这一声音凝聚为一个可指名的「现实主义运动」的，则是卢埃林。一九三〇年，卢埃林在《哥伦比亚法律评论》发表〈现实主义法理学——下一步〉（A Realistic Jurisprudence — The Next Step），正面提出一个取代概念法学的研究纲领；一九三一年，他又在《哈佛法律评论》发表〈为现实主义辩护〉（Some Realism about Realism — Responding to Dean Pound），直接回应庞德的批评，并为运动列出一份「共同点」清单。这两份文本，正是美国现实主义自我界定的权威文献。卢埃林的出发点是对「纸上规则」的不满：概念法学把法律视为一套自足、可由演绎推出的规则体系，裁判遂被设想为法官从规则与先例中推出的结论。卢埃林的反叛恰恰落在这一点上——纸面规则并不能决定具体案件。他主张，法律研究应当转向官员与实际发生的行为。这一纲领后来被概括为「回到黄铜图钉」（getting down to brass tacks）的方法——研究行为本身，而不是行为者给出的说辞：<!-- original:start -->For
+Llewellyn, getting down to brass tacks thus meant studying conduct —
+what officials and citizens do, not the reasons they give for doing what
+they do.<!-- original:end -->沿此方法，法律被重新定义：<!-- original:start -->Getting down to brass tacks, in oth-
+er words, meant recognizing that law is nothing other than particular
+officials resolving particular kinds of disputes in particular settings on
+particular terms.<!-- original:end -->法律，不是纸上的规则体系，而是特定的官员在特定的情境下、以特定的条件解决特定类型纠纷的活动。这正是规则怀疑论（rule-scepticism）的锋利之处：既然纸面规则含混如神谕、不足以决定案件，研究者就必须进入现场观察——<!-- original:start -->Llewellyn regarded cases and statutes as ora-
+cles so Delphic as to be of little use. One had to go into the field for
+close observation — to look for patterns in who actually pays which
+tolls under what circumstances.<!-- original:end -->（判例与制定法在卢埃林眼中含混得几近无用，研究者必须到现场去作近距离观察，寻找谁在何种情形下实际付出何种代价的规律）。〈为现实主义辩护〉延续了这一诊断。戈德堡的回顾指出，〈法律之道〉与〈为现实主义辩护〉共享同一个靶心：<!-- original:start -->Like The Path of the Law, Some Realism About Realism focused on
+law schools’ tendency to present law merely as a matter of judges’
+teasing out rules from precedents.<!-- original:end -->（〈法律之道〉与〈为现实主义辩护〉同样聚焦于法学院把法律仅仅呈现为「法官从先例中提炼规则」的做法）。所谓「现实主义」的共同点，正是在于拒绝这种把裁判化约为规则演绎的图式，转而研究决定裁判的真实力量。经此界定，「行动中的法律」不再只是一个动人的口号，而上升为一项系统的研究方案：考察官员实际作为，观察法律在行动中的真实样貌。这一方案与卢埃林同庞德的论战、以及他对法律宏大风格的再评价，构成美国支内部更细致的脉络，留待后续章节展开；本章所要确立的，正是这份纲领性文件在运动中自我界定的地位。
+
 ## 五、美国支：弗兰克的心理学维度（简述）
 
 ## 六、斯堪的纳维亚支：海格斯特伦的形而上学批判
