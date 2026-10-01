@@ -36,3 +36,15 @@ nothing more pretentious, are what I mean by the law.<!-- original:end -->这一
 ## 十一、阅读路径
 
 ## 参考文献
+
+---
+
+## 版权协议（Licence）
+
+本章由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。
+
+© 2026 iLINGBIN. 保留所有权利。
+
+This chapter is authored by iLINGBIN. All rights reserved: without prior written permission, the material may not be reproduced, adapted, compiled, translated, uploaded online, made into derivative teaching materials, or used commercially. Lecturing, projection and photocopying for teaching purposes within the classroom fall within the permitted scope; public publication, online disclosure, commercial training or secondary adaptation require prior written consent. See the [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE) file at the repository root.
+
+© 2026 iLINGBIN. All Rights Reserved.
