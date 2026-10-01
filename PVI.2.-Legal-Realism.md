@@ -123,6 +123,29 @@ internal normative statement of a special kind”
 
 ## 九、哈特〈斯堪的纳维亚现实主义〉评介与英国回应
 
+<!-- original:start -->
+“even if in the mouth
+of the ordinary citizen or lawyer ‘this is a valid rule of
+English law’ is a prediction of what [English] judge[s] will do,
+say and/or feel, this cannot be its meaning in the mouth of a judge
+who is not engaged in predicting his own or others’ behaviour or
+feelings.”
+<!-- original:end -->
+
+斯堪的纳维亚现实主义内部的三家理论至此已逐一展开：海格斯特伦的意义分析、奥利维克罗纳对法律强制性的心理化解释、罗斯对法律效力的行为主义重构。站在这一思想谱系的另一端，哈特（H. L. A. Hart）1959 年发表于《剑桥法律杂志》的评介文章〈斯堪的纳维亚现实主义〉，既肯定了斯支对唯心主义法学的祛魅成就，也以分析哲学的方式暴露了其行为主义方案的根本困难。哈特并不否认，在普通公民或律师口中，「这是英国法的有效规则」这句话确实带有预测的意味——预测法官将如何裁断；但他随即追问：这句话在法官本人嘴里又是什么意思？法官并非在预测自己或他人的行为与感受，因此对法官而言，说「这是一条有效规则」绝不可能仅仅是对法官行为的预测。换言之，效力不是一种从外部观察到的可能行为，而是法官据以裁判时的规范性前提。哈特由此把效力的核心重新放回一种「承认规则」的运用——承认该规则满足某些被接受的一般准入判准，因而成为制度体系的一条规则、一种法律行为标准——
+<!-- original:start -->
+it is an “act of recognition” of
+“the rule in question as one satisfying certain accepted general
+criteria for admission as a rule of the system and so as a legal
+standard of behaviour”
+<!-- original:end -->
+在哈特看来，罗斯对法律效力概念的分析之所以失败，正因为它把这种规范性陈述错当成关于经验事实的陈述；而「合法有效」的正常核心用法，其实是某种特殊的内部规范性陈述——
+<!-- original:start -->
+“the normal central use of ‘legally valid’ is in an
+internal normative statement of a special kind”
+<!-- original:end -->
+这样一来，效力观的争论便从「要不要祛魅」转向「如何理解规范性的性质」：罗斯（以及奥利维克罗纳）把效力还原为对法官行为与心理的预测，这是从外部观察规则的外部观点；哈特则主张，规则之所以能够指引行为，端赖那些站在规则之内、把规则当作行为标准的参与者所持的内部观点。外部观点与内部观点的分野，正是分析传统吸收并超越斯堪的纳维亚现实主义的接桥所在；而哈特的规则理论——承认规则、内在观点与规则的开放结构——的完整展开，则留给专章《哈特与〈法律的概念〉》（见 [哈特与《法律的概念》](https://github.com/acaGPT/Jurisprudence/wiki/PIV.5.-Hart-and-The-Concept-of-Law)）。就此而言，斯堪的纳维亚现实主义并未因行为主义的限度而失去意义：它以自己的方式揭示了法律强制性与规范性之间那条难以弥合的裂缝，也正是这条裂缝，把后继的分析法理学推向了对规则之内部结构更为精微的考察。
+
 ## 十、中文语境：现实主义在中国的译介与回响
 
 ## 十一、阅读路径
