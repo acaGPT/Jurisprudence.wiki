@@ -252,10 +252,9 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 
 ## 版权协议（Licence）
 
-本章由 iLINGBIN 编写，托管于 acaGPT 组织，采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权。您可自由分享与改编本作品，惟须：注明版权所有（iLINGBIN）和原始出处（acaGPT）；不得用于商业目的；若基于本作品进行演绎，须以相同协议发布。
+本章由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。
 
-© 2026 iLINGBIN. 保留本作品的署名权。
+© 2026 iLINGBIN. 保留所有权利。
 
-This chapter is authored by iLINGBIN and hosted by the acaGPT organisation, and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). You are free to share and adapt the material, provided that you: acknowledge copyright (iLINGBIN) and give credit (acaGPT); do not use it for commercial purposes; and, if you remix or build upon it, distribute your contributions under the same licence.
-
+This chapter is authored by iLINGBIN. All rights reserved: without prior written permission, the material may not be reproduced, adapted, compiled, translated, uploaded online, made into derivative teaching materials, or used commercially. Lecturing, projection and photocopying for teaching purposes within the classroom fall within the permitted scope; public publication, online disclosure, commercial training or secondary adaptation require prior written consent. See the [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE) file at the repository root.
 © 2026 iLINGBIN. Moral rights of attribution reserved.
