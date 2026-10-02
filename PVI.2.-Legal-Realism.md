@@ -152,6 +152,8 @@ internal normative statement of a special kind”
 
 ## 十一、阅读路径
 
+本章的阅读宜循「由自我界定而原典选读、再由原典而当代研究」的分层次序推进[^src-p11-ordering]。第一阶段先读两支现实主义各自的自我界定：就美国支而言，当从卢埃林〈为现实主义辩护〉（1931）回应庞德的那篇纲领文中，挑出「现实主义运动共同点」一节细读，以把握其经验转向与规则怀疑主义的自我定位；就斯堪的纳维亚支及其回应而言，则可先读哈特〈斯堪的纳维亚现实主义〉（1959）的节选，看他如何既肯定祛魅成就、又指出行为主义方案的困难。第二阶段进入原典选读，聚焦斯支的方法论核心：海格斯特伦《法律与道德性质探究》中对义务与权利概念的意义分析选段，以及罗斯《论法律与正义》中把法律效力还原为法官行为的效力观选段，足以为读者提供一个与分析传统相对照的概念坐标。第三阶段则延伸到当代研究，可进一步选读卢埃林〈现实主义法理学——下一步〉（1930）、奥利维克罗纳《作为事实的法律》、弗兰克对法律确定性的批判，乃至莱特《自然化法理学》（2007）这一当代重构文本[^src-p11-three-stances]。如此依次读来，既可见美国支以经验纲领与裁判研究应对法律不确定性的关切，也可见斯支以概念分析与行为主义重构展开的祛魅，更可见哈特所代表的分析传统如何在二者之外另立规范性立场——三支线索相互对照，正合于还原本章论题的完整光谱。
+
 ## 参考文献
 
 ---
@@ -167,6 +169,12 @@ This chapter is authored by iLINGBIN. All rights reserved: without prior written
 © 2026 iLINGBIN. All Rights Reserved.
 
 ## 来源与待核说明
+
+<!-- source-notes:p11-reading-path:start sha256=f6fbff81c5774e6aaf28e44e967e2657a7d46af4fab9c5405714189a9baf277e -->
+[^src-p11-ordering]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮核实所开各文献书目信息并回核『自我界定→原典选读→当代研究』分层次序的表述。
+[^src-p11-three-stances]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮核实阅读次序兼顾两支现实主义与分析传统三方立场表述的影响边界。
+<!-- source-notes:p11-reading-path:end -->
+
 
 <!-- source-notes:p10-chinese-context:start sha256=96c32a60efebe5f9a73d7e3e6e867545f7f6ac44bacb19d4e6f97fc711dc4755 -->
 [^src-p10-us-translation]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮获取美国法律现实主义中译接受史的可核验二手综述，并回核『行动中的法律』在司法改革与类案检索语境中的具体使用。
