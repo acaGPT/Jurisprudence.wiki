@@ -148,6 +148,8 @@ internal normative statement of a special kind”
 
 ## 十、中文语境：现实主义在中国的译介与回响
 
+西方现实主义的东传，不是思想文本的一次性平移，而是经由中译本与论文的长期译介、在一个全然不同的法学语境里被重新挑选、命名与使用的过程[^src-p10-us-translation]。就其中一翼而言，美国法律现实主义最早随霍姆斯之名进入汉语世界：其名文〈法律之道〉由刘思达翻译、张芝梅校对，收入 2009 年上海三联书店出版的《霍姆斯读本：论文与公共演讲选集》；弗兰克的《法律与现代精神》则由刘楠、王竹翻译，2020 年由法律出版社出版。这些中译本的陆续问世，为「行动中的法律」（the law in action）这一口号在中文法学界的流通提供了文本基础。在中国司法改革、类案检索与裁判研究持续升温的背景下，「行动中的法律」逐渐成为一种高频概念，常被用来标示法律文本与法律实践之间的落差、以及研究者对裁判过程的经验关切。与之相比，斯堪的纳维亚现实主义的中译则单薄得多：海格斯特伦、奥利维克罗纳与罗斯的代表性著作，迄今未见系统的中译出版[^src-p10-nordic-marginal]。这一不对称的译介结果，深刻影响了汉语学界对两支现实主义的理解方式。美国支以其经验转向与裁判研究切中当代中国议题的关切，因而不断被征引、阐发与争论；斯堪的纳维亚支则长期停留在概念史的介绍与二手转述层面，其意义分析、心理化解释与行为主义重构，多半经由分析实证主义传统的转达而为中文读者所知，而非经由原典的直接阅读[^src-p10-asymmetric-effect]。
+
 ## 十一、阅读路径
 
 ## 参考文献
@@ -163,3 +165,11 @@ internal normative statement of a special kind”
 This chapter is authored by iLINGBIN. All rights reserved: without prior written permission, the material may not be reproduced, adapted, compiled, translated, uploaded online, made into derivative teaching materials, or used commercially. Lecturing, projection and photocopying for teaching purposes within the classroom fall within the permitted scope; public publication, online disclosure, commercial training or secondary adaptation require prior written consent. See the [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE) file at the repository root.
 
 © 2026 iLINGBIN. All Rights Reserved.
+
+## 来源与待核说明
+
+<!-- source-notes:p10-chinese-context:start sha256=96c32a60efebe5f9a73d7e3e6e867545f7f6ac44bacb19d4e6f97fc711dc4755 -->
+[^src-p10-us-translation]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮获取美国法律现实主义中译接受史的可核验二手综述，并回核『行动中的法律』在司法改革与类案检索语境中的具体使用。
+[^src-p10-nordic-marginal]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮检索斯堪的纳维亚现实主义著作的中译本出版记录，核实『无系统中译』的表述。
+[^src-p10-asymmetric-effect]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮核实译介不对称对中文学界理解两支现实主义的具体影响范围。
+<!-- source-notes:p10-chinese-context:end -->
