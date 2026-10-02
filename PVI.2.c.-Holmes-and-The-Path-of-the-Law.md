@@ -16,6 +16,8 @@
 
 ## 三、讲演与刊出：一篇文本的来历
 
+本篇的来历可以从原刊的刊头与篇首脚注读出来。刊头一行记明其所以为定本：<!-- original:start -->HARVARD LAW REVIEW. Vol. X.  MARCH 25, 1897. No. 8.<!-- original:end -->篇首脚注则记明讲演的场合：<!-- original:start -->An Address delivered by Mr. Justice Holmes, of the Supreme Judicial Court of Massachusetts, at the dedication of the new hall of the Boston University School of Law, on January 8, 1897. Copyrighted by O. W. Holmes, 1897.<!-- original:end -->这是一八九七年一月八日在波士顿大学法学院新讲堂落成典礼上的讲演，讲演者其时为马萨诸塞州最高法院大法官。听众是即将执业的法律人，而非学院中的同行；正文首句也正以此自道——研究法律所研究者，是一个人尽皆知的职业。故本篇是一份面向法律职业的纲领性训诫，不是一篇学院论文。定本正文起于该刊印刷第 457 页，止于第 478 页；后世通行的引注则多本一九二〇年拉斯基所辑《法律文集》，该集目录按年代编次，此篇列于一八九七年项下，起于第 167 页。此种文体并非偶发：早在 1881 年《普通法》第一讲，作者已写下<!-- original:start -->The life of the law has not been logic: it has been experience.<!-- original:end -->（法律的生命不在于逻辑，而在于经验。）；1891 年结集的《讲演集》又收有一八八五年萨福克律师协会晚宴的讲词，其篇名之下另起一行记明场合的体例，与本篇篇首脚注同属一类。可见本篇短句、训诫、面向职业的语调，在此前十余年的著作与讲演中已有前身。两处流俗之误须先澄清：其一，出版方简介常记本篇首次发表于一八九八年，然据原刊刊头，其刊出之日为一八九七年三月二十五日；其二，「法律的生命在于经验」出自《普通法》（1881），并非本篇之语，凡以此句概括本篇者，皆属张冠李戴。
+
 > **思考：** 篇首脚注所记的场合——新讲堂落成典礼，讲演者与听众同处一室——正是本篇体裁与语调的根据。霍姆斯交代全篇之志时，把说者与听者一并说破：<!-- original:start -->I wish, if I can, to lay down some first principles for the study of this body of dogma or systematized prediction which we call the law, for men who want to use it as the instrument of their business to enable them to prophesy in their turn, and, as bearing upon the study, I wish to point out an ideal which as yet our law has not attained.<!-- original:end -->（我愿为那些将以法律为业、借此预言结果的人，立下研究这套教义——或曰体系化的预测——的若干第一原理；并就此指出一项我们的法律尚未达到的理想。）请设想：倘若这类文本不再由人于某一场合一次写成，而是按「为将要执业者说法」这一目的随时生成，那么「训诫」还能剩下什么？讲演者与听众同处一室，究竟是这一体裁的构成部分，还是它当时偶然披上的外衣？若你答以后者，那么开篇所谓「研究的是一个人所共知的职业」，无须在场的听众也能成立；若你答以前者，那么一份随时随地生成、无人宣之于口的「纲领」，与本篇究竟还算不算同一类文本？
 
 ## 四、法律是什么：预测论与「坏人」
