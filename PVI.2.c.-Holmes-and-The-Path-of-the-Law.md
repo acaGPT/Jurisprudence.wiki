@@ -10,6 +10,8 @@
 
 ## 二、概念辨析：五组必须先分清的概念
 
+> **思考：** 概念辨析说，五组术语各有稳定的误解形态，来源也不相同——或望文生训，或跨语境挪用，或后期学派倒灌。霍姆斯当年已指认其中一路，而且是语词层面的滑动，不是立场层面的分歧：<!-- original:start -->The law talks about rights, and duties, and malice, and intent, and negligence, and so forth, and nothing is easier, or, I may say, more common in legal reasoning, than to take these words in their moral sense, at some stage of the argument, and so to drop into fallacy.<!-- original:end -->（法律谈论权利、义务、恶意、意图、过失等等，而在法律推理中，最易犯也最常见的毛病，莫过于在论证的某一处把这些词作道德意义解，从而滑入谬误。）如今试想另一种来源：机器所生成的通俗法律解释，正以最平易的语言向最多的人复述这五组术语。请就五组术语各作一次判断：哪一组最可能被望文生训，哪一组最可能被跨语境挪用，哪一组最可能被后期学派倒灌？再进一层：这类解释会标出「语词改义」之处，还是以整齐的格式把它掩盖起来？倘若误解与澄清被同时成倍放大，那么辨名实这件事，最终该由写作者承担，还是由读者承担？
+
 ## 三、讲演与刊出：一篇文本的来历
 
 ## 四、法律是什么：预测论与「坏人」
