@@ -511,7 +511,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [PVI.1.b. 法律形式主义与法律现实主义的全球论战（Global Debates on Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1.b.-Global-Debates-on-Legal-Formalism-vs-Legal-Realism)
 - [PVI.2.b. 霍姆斯与法律现实主义（Holmes and Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.2.b.-Holmes-and-Legal-Realism)
 
-**PVI.2. 法律现实主义** —— 美国法律现实主义（霍姆斯、卢埃林、弗兰克）；斯堪的纳维亚现实主义（海格斯特伦、奥利维克罗纳、罗斯）；行动中的法律与书本上的法律。
+**PVI.2. 法律现实主义** —— 美国法律现实主义（霍姆斯、卢埃林、弗兰克）；斯堪的纳维亚现实主义（哈格斯特伦、奥利维克罗纳、罗斯）；行动中的法律与书本上的法律。
 
 **PVI.2. Legal Realism** — American Legal Realism (Holmes, Llewellyn, Frank); the Scandinavian realists (Hägerström, Olivecrona, Ross); law in action versus law in books.
 
@@ -530,6 +530,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/hagerstrom.png" alt="阿克塞尔·哈格斯特伦" width="48" height="48"> [Axel Hägerström (Wikipedia)](https://en.wikipedia.org/wiki/Axel_H%C3%A4gerstr%C3%B6m)
 - [Naturalism in Legal Philosophy (SEP)](https://plato.stanford.edu/entries/lawphil-naturalism/)
 - [Legal Realism (Wex, Cornell LII)](https://www.law.cornell.edu/wex/legal_realism)
+
+*课前概览（Pre-class overview）：*
+- [PVI.2. 法律现实主义（Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.2.-Legal-Realism)
 
 **PVI.3. 社会学法理学** —— 韦伯论法律理性；涂尔干论法律与社会连带；埃利希与庞德论法律与社会工程。
 
