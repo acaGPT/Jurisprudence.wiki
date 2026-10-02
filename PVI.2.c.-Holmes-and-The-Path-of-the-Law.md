@@ -16,6 +16,8 @@
 
 ## 三、讲演与刊出：一篇文本的来历
 
+> **思考：** 篇首脚注所记的场合——新讲堂落成典礼，讲演者与听众同处一室——正是本篇体裁与语调的根据。霍姆斯交代全篇之志时，把说者与听者一并说破：<!-- original:start -->I wish, if I can, to lay down some first principles for the study of this body of dogma or systematized prediction which we call the law, for men who want to use it as the instrument of their business to enable them to prophesy in their turn, and, as bearing upon the study, I wish to point out an ideal which as yet our law has not attained.<!-- original:end -->（我愿为那些将以法律为业、借此预言结果的人，立下研究这套教义——或曰体系化的预测——的若干第一原理；并就此指出一项我们的法律尚未达到的理想。）请设想：倘若这类文本不再由人于某一场合一次写成，而是按「为将要执业者说法」这一目的随时生成，那么「训诫」还能剩下什么？讲演者与听众同处一室，究竟是这一体裁的构成部分，还是它当时偶然披上的外衣？若你答以后者，那么开篇所谓「研究的是一个人所共知的职业」，无须在场的听众也能成立；若你答以前者，那么一份随时随地生成、无人宣之于口的「纲领」，与本篇究竟还算不算同一类文本？
+
 ## 四、法律是什么：预测论与「坏人」
 
 ## 五、义务与权利：预言说的展开
