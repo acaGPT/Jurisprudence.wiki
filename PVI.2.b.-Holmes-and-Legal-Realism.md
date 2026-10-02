@@ -8,6 +8,8 @@
 
 ## 三、思想来源：内战、职业与历史方法
 
+霍姆斯的「经验」法律观并非凭空而生，它从内战经历、律师执业与历史法学思潮三者中生长出来；本节只取与思想论证直接相关的生平节点，不作全面传记。一八六一年，霍姆斯刚从哈佛学院毕业，即应征加入马萨诸塞第二十志愿步兵团；四年战争中，他三度负伤——波尔悬崖（Ball's Bluff）胸部中弹、安提塔姆（Antietam）颈部受创、弗雷德里克斯堡（Fredericksburg）足部受伤，都曾濒临死亡。战场的亲历没有把他推向教条，反而凝成一种对抽象确定性的深刻怀疑：在生死无常与党派纷争之间，他体会到的不是某套信念的胜利，而是信念本身的可朽。多年后他在阵亡将士纪念日演讲中追忆，说每个人的心都被战火所触及（"our hearts were touched with fire"），这句自白常被引为理解其怀疑气质的钥匙[^src-p03-civil-war]。这段经历对他此后法律观的意义在于：既然时代与世相如此脆弱多变，那么把法律建立在永恒理性或先天原则之上，就显得既幼稚又危险；法律必须从人们实际承受的经验中寻找根据。战后霍姆斯进入律师业，一八七〇年起在《美国法律评论》任编辑，随即受聘校编肯特（James Kent）《美国法释义》第十二版（1873）。肯特这部四卷本著作是十九世纪美国普通法的标准读本，霍姆斯为其逐卷校注，通读了判例、学说与历史文献，普通法的部门知识与历史脉络由此在他手中扎下根；更重要的是，执业与校编都要求他站在诉讼人与法官的实际立场上看待规则——规则的价值不在其体系上的优雅，而在它对现实纠纷的处置效果，这已隐约透出日后「预测论」的实践视角[^src-p03-kent]。第三重来源是历史法学。十九世纪中叶，梅因（Henry Sumner Maine）《古代法》（Ancient Law，1861）把法律研究引向历史比较：法律并非从抽象原则演绎而来，而是自远古习俗中逐步演化的产物。梅因以「法律拟制」（legal fiction）说明规则如何在形式不变的外观下悄然改变内容——假定的陈述不容被告否认，制度因此得以在不触动文字的前提下适应新情势；他又以一句著名概括点明进步社会的运动方向，即从身份（status）到契约（contract）[^src-p03-historical-method]。这套历史演进观为霍姆斯提供了方法论上的支点：《普通法》第一讲把「历史的与理性的探究」并列为理解法律的两条途径，主张要知道法律是什么，须先知道它曾经是什么、又要变成什么——这正是把梅因式的历史方法移植到普通法各部门的体现。三重合流，霍姆斯的思想来源于是清晰可辨：内战给了他怀疑的底色，执业与校编给了他预测的视角，历史法学给了他演进的框架；三者在〈法律之道〉与《普通法》中凝结为同一个主张——法律是活的、经验的、面向未来的，而不是静态的、逻辑的、面向永恒的。
+
 ## 四、《普通法》与「法律的生命是经验」纲领
 
 一八八一年，《普通法》（The Common Law）出版，这是霍姆斯应洛厄尔学院邀请所作十二讲演的结果，也是他唯一一部系统著作。全书依次重述责任、刑法、侵权、契约、占有与继承等部门的历史起源，其方法不是从抽象原则演绎规则，而是追溯每一规则在历史中的成因。《普通法》第一讲开篇即点明全书的方法论立场：<!-- original:start -->The object of this book is to present a general view of the
@@ -57,3 +59,11 @@ if you do not keep it--and nothing else.<!-- original:end -->不履行则须赔�
 This chapter is authored by iLINGBIN. All rights reserved: without prior written permission, the material may not be reproduced, adapted, compiled, translated, uploaded online, made into derivative teaching materials, or used commercially. Lecturing, projection and photocopying for teaching purposes within the classroom fall within the permitted scope; public publication, online disclosure, commercial training or secondary adaptation require prior written consent. See the [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE) file at the repository root.
 
 © 2026 iLINGBIN. All Rights Reserved.
+
+## 来源与待核说明
+
+<!-- source-notes:p03-sources-thought:start sha256=6550e6c4204e399bc73f1096e3ba71264a9c9260bb8d0b0c244f25c4c9431406 -->
+[^src-p03-historical-method]: **依据等级 A：已读原始文献正文。** 实际所读来源：Maine, Henry Sumner. Ancient Law: Its Connection with the Early History of Society and Its Relation to Modern Ideas. London: John Murray, 1861.（版本：Project Gutenberg EBook #22910（1861 首版公版全文）），定位：章节 Ancient Law, Chap. V 'Primitive Society and Ancient Law' 末段；章节 Ancient Law, Chap. II 'Legal Fictions' 开篇。
+[^src-p03-kent]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮核对肯特第 12 版的卷次、起止页与霍姆斯校编说明的原文。
+[^src-p03-civil-war]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮核对 Touched with Fire 书信集的出版信息与三度负伤的具体战役与日期。
+<!-- source-notes:p03-sources-thought:end -->
