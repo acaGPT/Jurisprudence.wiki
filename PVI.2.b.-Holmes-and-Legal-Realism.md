@@ -10,6 +10,19 @@
 
 ## 四、《普通法》与「法律的生命是经验」纲领
 
+一八八一年，《普通法》（The Common Law）出版，这是霍姆斯应洛厄尔学院邀请所作十二讲演的结果，也是他唯一一部系统著作。全书依次重述责任、刑法、侵权、契约、占有与继承等部门的历史起源，其方法不是从抽象原则演绎规则，而是追溯每一规则在历史中的成因。《普通法》第一讲开篇即点明全书的方法论立场：<!-- original:start -->The object of this book is to present a general view of the
+Common Law. To accomplish the task, other tools are needed
+besides logic. It is something to show that the consistency of a
+system requires a particular result, but it is not all. The life
+of the law has not been logic: it has been experience.<!-- original:end -->「法律的生命不是逻辑，而是经验」——这句话是《普通法》的纲领，却常被脱离语境地当作反逻辑的宣言。霍姆斯接着说，时代感到的需要、盛行的道德与政治理论、对公共政策的直觉（无论自觉与否），乃至法官与同胞共有的偏见，在决定人们应受其支配的规则上，比三段论起的作用大得多。法律体现了一个民族经由许多世纪的发展故事，不能当作只含公理与推论的数学书来处理；要知道法律是什么，必须知道它曾经是什么，以及它倾向于变成什么。可见霍姆斯并不否认逻辑在裁判中的地位——他本人承认，要证明一个体系的融贯性要求某一特定结果，这本身是重要的工作；他否认的是逻辑的自足性：规则的内容不是由演绎推出的，而是由历史与社会经验塑造的。这一方法论立场贯穿全书，并与「外在标准」（objective standard）的学说相连：在侵权与刑法部分，霍姆斯反复论证，普通法所确立的责任标准不是行为人的主观意图，而是一个理性人在同样情境下的外部行为标准；标准之所以是外在的，正因为它的确立依赖社会对一般经验的判断，而非概念上自明的原则。历史方法在此不是考据的癖好，而是理解规则现实内容的钥匙：只有知道规则因何而生，才谈得上判断它是否还服务于当下的目的。辨正至此，《普通法》的「经验」纲领与上一章已述的形式主义论战呈现为一种对照：上一章引「经验」句作为反形式主义的一击，本章则展开其论证结构——霍姆斯不是以一句格言否定逻辑，而是指出逻辑形式之下另有根据。这一立场在十六年后的〈法律之道〉中得到更明确的表述：<!-- original:start -->The language of
+judicial decision is mainly the language of logic. And the logical
+method and form flatter that longing for certainty and for repose which
+is in every human mind. But certainty generally is illusion, and repose
+is not the destiny of man. Behind the logical form lies a judgment as
+to the relative worth and importance of competing legislative grounds,
+often an inarticulate and unconscious judgment, it is true, and yet the
+very root and nerve of the whole proceeding.<!-- original:end -->裁判的语言主要是逻辑的语言，但逻辑方法与其形式所迎合的，是人心中对确定与安息的渴望；而这种确定多半是幻象。逻辑形式背后，是一份关于相互竞争的立法理由孰轻孰重的判断——它往往含混而不自觉，却是整个过程的根源与神经。由此，《普通法》的经验纲领与〈法律之道〉的逻辑批评首尾相贯：法律的生命在经验，不在逻辑，并不是说裁判无须逻辑，而是说逻辑是形式，经验才是内容。
+
 ## 五、〈法律之道〉与预测论：坏人、权利即预测与法律之目的
 
 ## 六、司法意见：Lochner 异议与一战言论自由诸案
@@ -25,3 +38,11 @@
 ## 参考文献
 
 ## 版权协议（Licence）
+
+本章由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。
+
+© 2026 iLINGBIN. 保留所有权利。
+
+This chapter is authored by iLINGBIN. All rights reserved: without prior written permission, the material may not be reproduced, adapted, compiled, translated, uploaded online, made into derivative teaching materials, or used commercially. Lecturing, projection and photocopying for teaching purposes within the classroom fall within the permitted scope; public publication, online disclosure, commercial training or secondary adaptation require prior written consent. See the [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE) file at the repository root.
+
+© 2026 iLINGBIN. All Rights Reserved.
