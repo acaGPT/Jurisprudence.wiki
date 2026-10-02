@@ -156,6 +156,23 @@ internal normative statement of a special kind”
 
 ## 参考文献
 
+- Holmes, O. W. (1897) 'The Path of the Law', Harvard Law Review, vol. 10, no. 8, pp. 457-478.
+- Pound, R. (1910) 'Law in Books and Law in Action', American Law Review, vol. 44, no. 1, pp. 12-36.
+- Llewellyn, K. N. (1930) 'A Realistic Jurisprudence: The Next Step', Columbia Law Review, vol. 30, pp. 431-465.
+- Llewellyn, K. N. (1931) 'Some Realism about Realism: Responding to Dean Pound', Harvard Law Review, vol. 44, no. 8, pp. 1222-1264.
+- Frank, J. (1930) Law and the Modern Mind, New York: Coward-McCann; 2nd edn 1949.
+- Olivecrona, K. (1939) Law as Fact, Copenhagen: Einar Munksgaard; London: Oxford University Press.
+- Hägerström, A. (1953) Inquiries into the Nature of Law and Morals, ed. K. Olivecrona, trans. C. D. Broad, Stockholm: Almqvist & Wiksell.
+- Ross, A. (1958) On Law and Justice, trans. M. Dutton, London: Stevens & Sons (Danish original 1953).
+- Hart, H. L. A. (1959) 'Scandinavian Realism', Cambridge Law Journal, vol. 17, no. 2, pp. 233-240.
+- Hart, H. L. A. (1961) The Concept of Law, Oxford: Clarendon Press.
+- Ross, A. (1968) Directives and Norms, London: Routledge & Kegan Paul.
+- 霍姆斯：〈法律之道〉，刘思达译、张芝梅校，收入《霍姆斯读本：论文与公共演讲选集》，上海：上海三联书店，2009 年。[^src-p12-original-sources]
+- 弗兰克：《法律与现代精神》，刘楠、王竹译，北京：法律出版社，2020 年。
+- Bjarup, J. (2005) 'The Philosophy of Scandinavian Legal Realism', Ratio Juris, vol. 18, no. 1, pp. 1-15.
+- Goldberg, J. C. P. (2012) 'Introduction: Pragmatism and Private Law', Harvard Law Review, vol. 125, p. 1640.
+- 'Naturalism in Legal Philosophy', Stanford Encyclopedia of Philosophy, Fall 2025 (eds. E. N. Zalta & U. Nodelman).[^src-p12-research-sources]
+
 ---
 
 ## 版权协议（Licence）
@@ -169,6 +186,12 @@ This chapter is authored by iLINGBIN. All rights reserved: without prior written
 © 2026 iLINGBIN. All Rights Reserved.
 
 ## 来源与待核说明
+
+<!-- source-notes:p12-bibliography:start sha256=d9688f71ac12cc06b864c7e8605c1667fb43bcce1b8dafed04a39d7eee408979 -->
+[^src-p12-original-sources]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮逐条回核核心原典的卷期页码与中译本版本信息。
+[^src-p12-research-sources]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮核实研究文献与开放来源的书目信息与访问版本。
+<!-- source-notes:p12-bibliography:end -->
+
 
 <!-- source-notes:p11-reading-path:start sha256=f6fbff81c5774e6aaf28e44e967e2657a7d46af4fab9c5405714189a9baf277e -->
 [^src-p11-ordering]: **依据等级 C：未据原文或二手文献核验。** 原因：secondary_strategies_exhausted；后续：在后续补证轮核实所开各文献书目信息并回核『自我界定→原典选读→当代研究』分层次序的表述。
