@@ -509,7 +509,6 @@ All components must be attempted to pass the course. Seminar participation devel
 *课前概览（Pre-class overview）：*
 - [PVI.1.a. 法律形式主义对法律现实主义（Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1.a.-Legal-Formalism-vs-Legal-Realism)
 - [PVI.1.b. 法律形式主义与法律现实主义的全球论战（Global Debates on Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1.b.-Global-Debates-on-Legal-Formalism-vs-Legal-Realism)
-- [PVI.2.b. 霍姆斯与法律现实主义（Holmes and Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.2.b.-Holmes-and-Legal-Realism)
 
 **PVI.2. 法律现实主义** —— 美国法律现实主义（霍姆斯、卢埃林、弗兰克）；斯堪的纳维亚现实主义（哈格斯特伦、奥利维克罗纳、罗斯）；行动中的法律与书本上的法律。
 
@@ -533,6 +532,7 @@ All components must be attempted to pass the course. Seminar participation devel
 
 *课前概览（Pre-class overview）：*
 - [PVI.2. 法律现实主义（Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.2.-Legal-Realism)
+- [PVI.2.b. 霍姆斯与法律现实主义（Holmes and Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.2.b.-Holmes-and-Legal-Realism)
 
 **PVI.3. 社会学法理学** —— 韦伯论法律理性；涂尔干论法律与社会连带；埃利希与庞德论法律与社会工程。
 
