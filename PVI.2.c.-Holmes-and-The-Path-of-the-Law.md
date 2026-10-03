@@ -50,6 +50,8 @@
 
 ## 七、逻辑形式的谬误与法理学的理想
 
+> **思考：** 原文论逻辑形式的谬误时，先承认形式之争的背后是取舍，而此类取舍并无永久有效之裁断手段：<!-- original:start -->Such matters really are battle grounds where the means do not exist for determinations that shall be good for all time, and where the decision can do no more than embody the preference of a given body in a given time and place.<!-- original:end -->（此类事项实为战场：在此并不存在可做出永久有效之裁断的手段；而判决所能为者，至多是表达某一群体在某一时地之偏好。）请循此追问：倘若判决的正当化说明总是事后构造，那么「依法裁判」与「以法之名裁判」之间还剩下多少差别？差别若在于说明与判决之间有无真实的推导关系，则当一套系统能够即时生成体例谨严、引证齐备的说明时，这一检验便失去分辨之力——凡有判决，即不难有理由；而理由之有无，恰是最不难满足的一项。请再进一步：判别两者的标准，究竟应当求诸说明本身（其形式是否完整、引证是否准确），还是求诸说明所表达的那份偏好能否被追认、能否被更替？若取前者，机器所生成的理由与法官所写的理由便无从分辨；若取后者，则被检验者不再是文本，而是制度——谁有权固定偏好，谁又能把它翻过来。
+
 ## 八、早期论争：霍姆斯是实证主义者吗
 
 ## 九、坏人隐喻之争：从特威宁到勒纳与巴尔金
