@@ -240,6 +240,8 @@
 | 现实主义法理学——下一步 | A Realistic Jurisprudence — The Next Step |
 | 为现实主义辩护 | Some Realism about Realism — Responding to Dean Pound |
 | 斯堪的纳维亚现实主义 | Scandinavian Realism |
+| 霍姆斯—波洛克书信集 | Holmes-Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock |
+| 霍姆斯法学论文集 | Collected Legal Papers |
 ## 人名
 
 | 中文 | 原文 |
@@ -279,6 +281,7 @@
 | 博登海默 | Edgar Bodenheimer |
 | 伯恩斯 | J. H. Burns |
 | 伯克 | Vernon Bourke |
+| 波洛克 | Frederick Pollock |
 | 波斯纳 | Richard A. Posner |
 | 波斯特玛 | Gerald J. Postema |
 | 波塔利斯 | Jean-Étienne-Marie Portalis |
@@ -325,6 +328,7 @@
 | 哈格斯特伦 | Axel Hägerström |
 | 哈特 | H. L. A. Hart |
 | 汉普希尔 | Stuart Hampshire |
+| 豪 | Mark DeWolfe Howe |
 | 赫尔姆霍兹 | R. H. Helmholz |
 | 荷兰德 | Thomas Erskine Holland |
 | 黑格尔 | G. W. F. Hegel |
@@ -872,6 +876,9 @@
 | 独立命令 | independent imperatives |
 | 法律虚无主义 | legal nihilism |
 | 回到黄铜图钉 | getting down to brass tacks |
+| 司法克制 | judicial restraint |
+| 司法能动 | judicial activism |
+| 实用主义 | pragmatism |
 ## 机构与地名
 
 | 中文 | 原文 |
