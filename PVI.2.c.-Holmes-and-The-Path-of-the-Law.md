@@ -22,6 +22,8 @@
 
 ## 四、法律是什么：预测论与「坏人」
 
+> **思考：** 原文把规则与教科书之所以被编为一般命题，径直说成是为了使预言「易于记忆、易于理解」：<!-- original:start -->It is to make the prophecies easier to be remembered and to be understood that the teachings of the decisions of the past are put into general propositions and gathered into text-books, or that statutes are passed in a general form.<!-- original:end -->（我们把既有判决的结论编为一般命题、收进教科书，或者把法律制定为一般条款，皆为的是使预言便于记忆与理解。）请设想：倘若以预测为业者自己也在制造被预测之物——他既是预言的读者，又是其成因之一——「预测」一词还剩下多少内容？具体地说，若法官判案时也依「同僚将如何判决」的预期行事，那么对某案的预言之所以成真，恰好是因为该案依此预期而判；预言与它所言之事互为因果。此类循环在从前只是逻辑上的可能，今日却因两事而可触：以预测为业之机器代人读规则，代为撰拟裁判理由之系统更把「预言的产出」与「裁判的形成」并入同一过程。由此，预测论还能自称「描述性」吗？抑或它自始并非一种描述，而是一种在描述与规范之间反复滑动的自我宣示？
+
 ## 五、义务与权利：预言说的展开
 
 ## 六、法律与历史：清算而非供奉
