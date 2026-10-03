@@ -11,5 +11,6 @@
 - [PVI.1.a. Legal Formalism vs Legal Realism](PVI.1.a.-Legal-Formalism-vs-Legal-Realism)
 - [PVI.1.b. Global Debates on Legal Formalism vs Legal Realism](PVI.1.b.-Global-Debates-on-Legal-Formalism-vs-Legal-Realism)
 - [PVI.2. Legal Realism](PVI.2.-Legal-Realism)
+- [PVI.2.b. Holmes and Legal Realism](PVI.2.b.-Holmes-and-Legal-Realism)
 - [Portrait Credits](Portrait-Credits)
 - [Glossary](Glossary)
