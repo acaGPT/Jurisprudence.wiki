@@ -28,11 +28,14 @@ if [ "$#" -eq 0 ]; then
 fi
 
 rc=0
+# 课程默认：Glossary 凡例的「原文栏末缀星号 = 已人工核校」不算强调（--allow-table-proof-mark），
+# 中文斜体只作体例提示不拦提交（--warn-cjk-italic）。两个开关都由这里显式传，子脚本默认关闭。
+EMPHASIS_FLAGS="--allow-table-proof-mark --warn-cjk-italic"
 echo "== 1/2 星号强调纪律 (markdown-emphasis-lint) =="
 if [ -n "$strict" ]; then
-  "$PY" tools/markdown-emphasis-lint.py --strict "$@" || rc=$?
+  "$PY" tools/markdown-emphasis-lint.py --strict $EMPHASIS_FLAGS "$@" || rc=$?
 else
-  "$PY" tools/markdown-emphasis-lint.py "$@" || rc=$?
+  "$PY" tools/markdown-emphasis-lint.py $EMPHASIS_FLAGS "$@" || rc=$?
 fi
 echo
 echo "== 2/2 块级语法 (markdown-syntax-lint) =="

@@ -165,7 +165,8 @@ def scan(lines):
         # ---------------- 原文保真块 ----------------
         # `<!-- original:start -->` 到 `<!-- original:end -->` 之间的行是逐句保真的
         # 引文块, 其中的方括号多为学术编辑插补(如 judge[s] / [English], 或删节标记
-        # [or everybody has]), 不是想写链接; 整块跳过方括号行内检查, 其余类目照常。
+        # [or everybody has]), 不是想写链接; 保真内容不应受 lint 指摘, 整块跳过
+        # 块级语法检查(原文块为独立引文行, 不可能是标题/表格/列表)。
         if '<!-- original:start -->' in ln:
             in_original = True
             i += 1
