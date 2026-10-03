@@ -397,7 +397,7 @@
 | 麦考密克 | Neil MacCormick |
 | 迈克尔·斯科特 | Michael Scott |
 | 麦克弗森 | C. B. Macpherson |
-| 梅因 | Henry Maine |
+| 梅因 | Henry Sumner Maine |
 | 孟德斯鸠 | Montesquieu |
 | 蒙塔古 | F. C. Montague |
 | 密尔 | John Stuart Mill |
@@ -876,6 +876,8 @@
 | 独立命令 | independent imperatives |
 | 法律虚无主义 | legal nihilism |
 | 回到黄铜图钉 | getting down to brass tacks |
+| 历史方法 | historical method |
+| 概念演绎 | conceptual deduction |
 | 司法克制 | judicial restraint |
 | 司法能动 | judicial activism |
 | 实用主义 | pragmatism |
