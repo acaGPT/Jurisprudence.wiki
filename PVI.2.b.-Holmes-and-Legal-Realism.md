@@ -39,7 +39,7 @@ very root and nerve of the whole proceeding.<!-- original:end -->裁判的语言
 
 ## 五、〈法律之道〉与预测论：坏人、权利即预测与法律之目的
 
-一八九七年一月八日，霍姆斯在波士顿大学法学院发表题为〈法律之道〉（The Path of the Law）的演讲，次年刊于《哈佛法律评论》第十卷（1897, 457–478）；这是一篇面向执业者的职业演讲，开篇即把法律学习的目的从学问引向实践。他先交代人们的真实关切：人们想知道在何种情形下、在多大程度上会与比自己强大得多的力量相撞，因此探明这一危险何时来临成为一门生意；于是霍姆斯给出预测论的首次表述：<!-- original:start -->The object of our study,
+一八九七年一月八日，霍姆斯在波士顿大学法学院发表题为〈法律之道〉（The Path of the Law）的演讲，同年刊于《哈佛法律评论》第十卷（1897, 457–478）；这是一篇面向执业者的职业演讲，开篇即把法律学习的目的从学问引向实践。他先交代人们的真实关切：人们想知道在何种情形下、在多大程度上会与比自己强大得多的力量相撞，因此探明这一危险何时来临成为一门生意；于是霍姆斯给出预测论的首次表述：<!-- original:start -->The object of our study,
 then, is prediction, the prediction of the incidence of the public force
 through the instrumentality of the courts.<!-- original:end -->法律研究的对象是预测——对公共强力经由法院之手的施加所作的预测。为使这一预测与道德语汇相分离，霍姆斯随后引入著名的「坏人」视角：如果要认识法律本身，就必须像一个只关心物质后果的坏人那样看待它，而不是像一个在良心的模糊制裁中寻找行为理由的好人；法律充满从道德借来的语汇，语言的力量不断诱使我们在两个领域之间不知不觉地滑移，除非始终把边界置于眼前。从坏人眼光看，他对演绎出来的公理与道德推论毫不在意，只想知道马萨诸塞或英格兰的法院事实上会做什么：<!-- original:start -->The prophecies of what the courts will do in fact, and
 nothing more pretentious, are what I mean by the law.<!-- original:end -->「对法院事实上将做什么的预言，此外别无虚饰，就是我所谓法律」——这句话后来成为预测论最著名的表述。预测论接着被推广到法律概念本身：公认最宽泛的「法律义务」概念，对坏人而言意味着什么：<!-- original:start -->Mainly, and in
