@@ -1,6 +1,6 @@
 # 译名词典（Glossary）
 
-> **凡例。** 本表统一《法理学》课程 wiki 各页使用的译名，供写作与核校对照：新增页面引入新译名时须追加本表；逐段核校时将「与词典一致」列为检查项。**第二栏列原文**——非英语原著的书名、篇名与术语以原文（拉丁语、法语、意大利语、希腊语、德语、荷兰语等）居首，通行的英语译名以圆括号附后；英语原著径列英文，故本栏已不再是「英文」栏。**收录范围**：凡各页正文括注原文者一律入表——术语与概念、人名、书名与篇名、外语法律用语（拉丁语、法语等），**机构与地名亦入表**（依括注原文录入第四组「机构与地名」；以地名命名的学派仍列术语组，如「维也纳法学派」），思考块亦在其中；不列者五类：大纲与页面自身的表格标签、板块与页面标题、整句引文、句中动词或形容词的对译。**一词一义**：同一原文术语恒以同一中文对译，一中文词条恒指同一概念；同一概念在不同作者处义项有别时，以括注标出义项（如「自然权利（霍布斯义）」），而不另造同词异译（right of nature 的字面对译「自然之权利」即因此不另立条目，以免同一原文出现两种译法）。**同姓异人**：同一姓氏的两位学者并存时，词典以「姓（名或名缩写）」并列，如「坎贝尔（A. C.）」与「坎贝尔（R.）」、「奥斯丁（John）」与「奥斯丁（Sarah）」；正文首现处仍括注英文全名以资分辨。**校对标记**：原文栏末缀星号（\*）者，表示该条译名与原文已经人工核校；未缀星号者尚待核校。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **凡例。** 本表统一《法理学》课程 wiki 各页使用的译名，供写作与核校对照：新增页面引入新译名时须追加本表；逐段核校时将「与词典一致」列为检查项。**第二栏列原文**——非英语原著的书名、篇名与术语以原文（拉丁语、法语、意大利语、希腊语、德语、荷兰语等）居首，通行的英语译名以圆括号附后；英语原著径列英文，故本栏已不再是「英文」栏。**收录范围**：凡各页正文括注原文者一律入表——术语与概念、人名、书名与篇名、外语法律用语（拉丁语、法语等），**机构与地名亦入表**（依括注原文录入第四组「机构与地名」；以地名命名的学派仍列术语组，如「维也纳法学派」），思考块亦在其中；不列者五类：大纲与页面自身的表格标签、板块与页面标题、整句引文、句中动词或形容词的对译。**一词一义**：同一原文术语恒以同一中文对译，一中文词条恒指同一概念；同一概念在不同作者处义项有别时，以括注标出义项（如「自然权利（霍布斯义）」），而不另造同词异译（right of nature 的字面对译「自然之权利」即因此不另立条目，以免同一原文出现两种译法）。**同姓异人**：同一姓氏的两位学者并存时，词典以「姓（名或名缩写）」并列，如「坎贝尔（A. C.）」与「坎贝尔（R.）」、「奥斯丁（John）」与「奥斯丁（Sarah）」；正文首现处仍括注英文全名以资分辨。**校对标记**：原文栏末缀星号（\*）者，表示该条译名与原文已经人工核校；未缀星号者尚待核校。**旧译对照（2026-10-02 体例规范化）**：Axel Hägerström 旧稿曾作「海格斯特伦」，本表统一作「哈格斯特伦」；Inquiries into the Nature of Law and Morals 旧稿曾作《法律与道德性质探究》、PIV.3 曾作《法律与道德之性质的探究》，本表统一作《法律与道德之性质探究》。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 ## 书名与篇名
 
@@ -235,6 +235,11 @@
 | 依规而行 | Playing by the Rules |
 | 为法律科学而斗争 | Der Kampf um die Rechtswissenschaft |
 | 美国宪法：当代的批准 | The Constitution of the United States: Contemporary Ratification |
+| 作为事实的法律 | Law as Fact |
+| 指令与规范 | Directives and Norms |
+| 现实主义法理学——下一步 | A Realistic Jurisprudence — The Next Step |
+| 为现实主义辩护 | Some Realism about Realism — Responding to Dean Pound |
+| 斯堪的纳维亚现实主义 | Scandinavian Realism |
 ## 人名
 
 | 中文 | 原文 |
@@ -256,6 +261,7 @@
 | 奥古斯丁 | Augustine |
 | 奥卡姆的威廉 | William of Ockham |
 | 奥莱霍夫斯基 | Thomas Olechowski |
+| 奥利维克罗纳 | Karl Olivecrona |
 | 奥诺尔 | Tony Honoré |
 | 奥斯蒂恩西斯 | Hostiensis |
 | 奥斯丁（J. L.） | J. L. Austin |
@@ -283,6 +289,7 @@
 | 布莱克斯通 | William Blackstone |
 | 布伦南 | William J. Brennan Jr. |
 | 布伦特 | Anthony Blunt |
+| 布罗德 | C. D. Broad |
 | 布洛克 | Penelope A. Bulloch |
 | 德弗林 | Patrick Devlin |
 | 德沃金 | Ronald Dworkin |
@@ -306,6 +313,7 @@
 | 富特 | Philippa Foot |
 | 盖尤斯 | Gaius |
 | 格奥尔格·耶利内克 | Georg Jellinek |
+| 戈德堡 | J. C. P. Goldberg |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
 | 格雷 | Thomas C. Grey |
@@ -858,6 +866,12 @@
 | 方法上的混合主义 | Synkretismus der Methoden |
 | 活宪法 | living constitution |
 | 原旨主义 | originalism |
+| 事实怀疑论 | fact-scepticism |
+| 价值虚无主义 | value nihilism |
+| 基本法律神话 | the basic legal myth |
+| 独立命令 | independent imperatives |
+| 法律虚无主义 | legal nihilism |
+| 回到黄铜图钉 | getting down to brass tacks |
 ## 机构与地名
 
 | 中文 | 原文 |
