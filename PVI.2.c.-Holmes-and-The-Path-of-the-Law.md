@@ -88,6 +88,8 @@
 
 ## 十、价值无涉批判：阿尔舒勒的「下降的轨迹」
 
+> **思考：** 阿尔舒勒在评估霍姆斯的接受状况时，记下一组现象，并视之为其影响衰退的征兆：<!-- original:start -->That many of Holmes' admirers now grasp at passing phrases, turn a deaf ear to much of his message, treat the central tenets of his jurisprudence as rhetorical gimmicks, and attribute views to him that he certainly would have mocked may be a sign that his influence is beginning to fade.<!-- original:end -->（如今霍姆斯的许多仰慕者抓住零散语句，对其大部分讯息充耳不闻，把他的法理学核心主张当作修辞噱头，并把一些他必定会加以嘲笑的看法归之于他——这或许是影响力开始衰退的征兆。）请循此追问：一位作者是否应当为其思想在后世的运用方式负责？倘若应当，界线划在哪里——划在思想本身，划在其表述方式，还是划在后人的取舍？该句所描述者落在接受一端，而非文本一端；然而倘若表述本身即具可被截取之性（格言式的警句最容易被摘出而失其语境），则作者是否也为后世的误读预留了门径？请再进一步：设有一种检索与生成工具，专事采集后世文献的引证而全不载其语境，其取材之便远过于任何一位读者；在这样的条件之下，变形的责任是否仍应归于作者？请一并追问：责任的界线若随取舍之便利而移动，则它究竟是一条关于文本的界线，还是一条关于制度的界线——谁有权决定一句话被怎样引用。
+
 ## 十一、「替代说」：波斯纳的重读
 
 ## 十二、百年纪念：场合、专题与文集
