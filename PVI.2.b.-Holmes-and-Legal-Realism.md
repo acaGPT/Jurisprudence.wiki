@@ -26,6 +26,8 @@
 
 ## 四、《普通法》与「法律的生命是经验」纲领
 
+从肯特《美国法释义》第十二版出版到《普通法》出版，中间隔了八年。1870 年代整整十年，霍姆斯都在为一部书做准备。1880 年冬，这部书相当一部分内容先在波士顿的洛厄尔学院 (Lowell Institute) 以系列讲座的形式讲出，他时年四十九岁；书本身于 1881 年出版，他拿到第一本样书是同年 3 月 3 日，距他 3 月 8 日的四十岁生日还有五天。到书出版时，他在波士顿执业已十四年，从 1870 年起住到河滨的比肯街 296 号与父母同住，那一年仍住在那所房子里。出版之后它的名声很快越出国境，《普通法》几乎同时被译成德文、法文与意大利文。这是他在退出执业之前写成的最后一部作品；讲完之后他没有再开过同类规模的课程。[^src-5c-03]
+
 一八八一年，《普通法》（The Common Law）出版，这是霍姆斯应洛厄尔学院邀请所作十二讲演的结果，也是他唯一一部系统著作。全书依次重述责任、刑法、侵权、契约、占有与继承等部门的历史起源，其方法不是从抽象原则演绎规则，而是追溯每一规则在历史中的成因。《普通法》第一讲开篇即点明全书的方法论立场：<!-- original:start -->The object of this book is to present a general view of the
 Common Law. To accomplish the task, other tools are needed
 besides logic. It is something to show that the consistency of a
@@ -132,6 +134,11 @@ This chapter is authored by iLINGBIN. All rights reserved: without prior written
 © 2026 iLINGBIN. All Rights Reserved.
 
 ## 来源与待核说明
+
+<!-- source-notes:p5c-03:start sha256=0540b44c42a4df1d31f94a1183442ea2097860076c17dae1d6457c802dcb8f23 -->
+[^src-5c-03]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："Throughout the seventies H…"）；章节 来源快照文本块（起首：""The Common Law" requires …"）；章节 来源快照文本块（起首："During this period Holmes …"）。
+<!-- source-notes:p5c-03:end -->
+
 
 <!-- source-notes:p5c-02:start sha256=c768800f78f0d1dcb12fab452fba30ccc25d1992a4f976d79345e0d6e7ff3d88 -->
 [^src-5c-02]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："Holmes entered the Harvard…"）；章节 来源快照文本块（起首："In the summer of 1866 Holm…"）；章节 来源快照文本块（起首："On his return from Europe …"）；章节 来源快照文本块（起首："From 1870-1873 he had edit…"）；章节 来源快照文本块（起首："In 1873 the firm of Shattu…"）。
