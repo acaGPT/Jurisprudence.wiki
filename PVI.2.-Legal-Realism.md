@@ -199,8 +199,6 @@ internal normative statement of a special kind”
 - Goldberg, J. C. P. (2012) 'Introduction: Pragmatism and Private Law', Harvard Law Review, vol. 125, p. 1640. [哈佛开放仓储](https://dash.harvard.edu/handle/1/11339419)
 - Leiter, B. & Etchemendy, M. X. (2021) 'Naturalism in Legal Philosophy', Stanford Encyclopedia of Philosophy, Fall 2021 edn, ed. E. N. Zalta. [存档版](https://plato.stanford.edu/archives/fall2021/entries/lawphil-naturalism/)
 
-> **思考：** 一份书目看起来最不像「思想」，却最像「承诺」：它默认所列的每一篇文献都真实存在、都可被追溯。生成式模型最擅长的，恰恰是编出一份格式工整、作者与年份一应俱全、却查无此文的书目——当「像真的」与「是真的」可以被轻易分开，本节这十几条文献的意义就变了：它不再只是检索入口，而是一份可核验的信用。请将这份书目当成一次练习：随手挑一条，去核实它的卷期页码是否属实；再使一个模型为本章「补全」几条它认为相关的文献，逐条查证其中有多少真的存在。做完这个练习，「参考文献」这四个字的分量自会显出不同。
-
 ---
 
 ## 版权协议（Licence）
