@@ -47,6 +47,8 @@ very root and nerve of the whole proceeding.<!-- original:end -->裁判的语言
 
 ## 五、〈法律之道〉与预测论：坏人、权利即预测与法律之目的
 
+从他离开哈佛的讲席转入州法院，到这一天已经十四年。1897 年 1 月 8 日，波士顿大学法学院新楼落成，校方举行落成典礼，霍姆斯以马萨诸塞州最高法院副大法官的身份出席并致辞；据该院一百周年时的追述，这栋楼此后被他们使用了六十七年，而这场致辞是美国法律史上发生在该校法学院的最重要的一件事。他讲话的这一年，距《普通法》出版十六年，距他进入哈佛法学院三十三年；他当时五十五岁，在这张法官席上已坐了十四年，三年多以后才升任首席。讲稿随即刊于《哈佛法律评论》第十卷第八期，篇名〈法律之道〉，页次 457 至 478, 此后以单篇之名流传；他本人没有再为这篇文字写过导读或后记。[^src-5c-05]
+
 一八九七年一月八日，霍姆斯在波士顿大学法学院发表题为〈法律之道〉（The Path of the Law）的演讲，同年刊于《哈佛法律评论》第十卷（1897, 457–478）；这是一篇面向执业者的职业演讲，开篇即把法律学习的目的从学问引向实践。他先交代人们的真实关切：人们想知道在何种情形下、在多大程度上会与比自己强大得多的力量相撞，因此探明这一危险何时来临成为一门生意；于是霍姆斯给出预测论的首次表述：<!-- original:start -->The object of our study,
 then, is prediction, the prediction of the incidence of the public force
 through the instrumentality of the courts.<!-- original:end -->法律研究的对象是预测——对公共强力经由法院之手的施加所作的预测。为使这一预测与道德语汇相分离，霍姆斯随后引入著名的「坏人」视角：如果要认识法律本身，就必须像一个只关心物质后果的坏人那样看待它，而不是像一个在良心的模糊制裁中寻找行为理由的好人；法律充满从道德借来的语汇，语言的力量不断诱使我们在两个领域之间不知不觉地滑移，除非始终把边界置于眼前。从坏人眼光看，他对演绎出来的公理与道德推论毫不在意，只想知道马萨诸塞或英格兰的法院事实上会做什么：<!-- original:start -->The prophecies of what the courts will do in fact, and
@@ -136,6 +138,11 @@ This chapter is authored by iLINGBIN. All rights reserved: without prior written
 © 2026 iLINGBIN. All Rights Reserved.
 
 ## 来源与待核说明
+
+<!-- source-notes:p5c-05:start sha256=be303518f6dfd23f0a93077f9e1c6f98ce191d1b309515de5ab0f1d7fc121398 -->
+[^src-5c-05]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：David J. Seipp, "Holmes's Path", 77 Boston University Law Review 515 (1997) — author abstract as deposited in Boston University School of Law Scholarly Commons（版本：scholarship.law.bu.edu 存档页（含论文摘要与推荐引证格式）），定位：章节 来源快照文本块（起首："The most important event i…"）；章节 来源快照文本块（起首："Holmes delivered the speec…"）；Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："On March 4, 1867, Holmes w…"）。
+<!-- source-notes:p5c-05:end -->
+
 
 <!-- source-notes:p5c-04:start sha256=c9ae7c4236bb47fe637a0ed20be8f10e7dae86df93395df4e92144ee2e52a07a -->
 [^src-5c-04]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Federal Judicial Center, Biographical Directory of Article III Federal Judges — "Holmes, Oliver Wendell, Jr."（版本：fjc.gov 法官传记条目全本（含联邦司法任职、就职宣誓、巡回区指派、教育、职业履历、其他提名/休会任命与手稿收藏清单）），定位：章节 来源快照文本块（起首："Weld professor of law, Har…"）；章节 来源快照文本块（起首："U.S. Army lieutenant, 20th…"）；Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："In 1882 Holmes was appoint…"）；章节 来源快照文本块（起首："In 1873 the firm of Shattu…"）。
