@@ -43,6 +43,8 @@ very root and nerve of the whole proceeding.<!-- original:end -->裁判的语言
 
 > **思考：** 「法律的生命不是逻辑，而是经验」常被读成反逻辑的宣言，霍姆斯实际主张的是逻辑不足以自足——规则的内容由历史、社会与政策塑造，逻辑只是表述与推导的形式。这一分辨在今天尤切：从海量判决中归纳出的规律，究竟是规则的内容，还是规则的影子？模型习得的是判决的分布，而分布背后那些「含混而不自觉的判断」——关于相互竞争的立法理由孰轻孰重——不落在它的语料之内。历史方法的要义在于：要知道规则是什么，先要知道它因何而生。倘若替一份智能摘要补上「因何而生」那一栏，该使它去看什么？
 
+书出版的第二年，他又换了一个身份。1882 年，霍姆斯受聘为哈佛法学院的 Weld 法理学教授，时年四十一岁；接受教职时他附了一个明确条件——若马萨诸塞州法官席位出现空缺，他应当可以自由接受任命。放弃执业意味着退出他与好友乔治·沙特克合开的律师事务所，而他对这位老搭档的推重一直持续到沙特克去世。这个条件在同年冬天就用上了：12 月 15 日，州长朗 (Long) 任命他为马萨诸塞州最高法院副大法官，补上辞职的奥蒂斯·洛德 (Otis P. Lord) 留下的席位。从 1867 年取得律师资格算起，他做了十五年律师；从受聘到离席，中间不到一年。此后二十年，他的职务名单上只有法院一项。[^src-5c-04]
+
 ## 五、〈法律之道〉与预测论：坏人、权利即预测与法律之目的
 
 一八九七年一月八日，霍姆斯在波士顿大学法学院发表题为〈法律之道〉（The Path of the Law）的演讲，同年刊于《哈佛法律评论》第十卷（1897, 457–478）；这是一篇面向执业者的职业演讲，开篇即把法律学习的目的从学问引向实践。他先交代人们的真实关切：人们想知道在何种情形下、在多大程度上会与比自己强大得多的力量相撞，因此探明这一危险何时来临成为一门生意；于是霍姆斯给出预测论的首次表述：<!-- original:start -->The object of our study,
@@ -134,6 +136,11 @@ This chapter is authored by iLINGBIN. All rights reserved: without prior written
 © 2026 iLINGBIN. All Rights Reserved.
 
 ## 来源与待核说明
+
+<!-- source-notes:p5c-04:start sha256=c9ae7c4236bb47fe637a0ed20be8f10e7dae86df93395df4e92144ee2e52a07a -->
+[^src-5c-04]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Federal Judicial Center, Biographical Directory of Article III Federal Judges — "Holmes, Oliver Wendell, Jr."（版本：fjc.gov 法官传记条目全本（含联邦司法任职、就职宣誓、巡回区指派、教育、职业履历、其他提名/休会任命与手稿收藏清单）），定位：章节 来源快照文本块（起首："Weld professor of law, Har…"）；章节 来源快照文本块（起首："U.S. Army lieutenant, 20th…"）；Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："In 1882 Holmes was appoint…"）；章节 来源快照文本块（起首："In 1873 the firm of Shattu…"）。
+<!-- source-notes:p5c-04:end -->
+
 
 <!-- source-notes:p5c-03:start sha256=0540b44c42a4df1d31f94a1183442ea2097860076c17dae1d6457c802dcb8f23 -->
 [^src-5c-03]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："Throughout the seventies H…"）；章节 来源快照文本块（起首：""The Common Law" requires …"）；章节 来源快照文本块（起首："During this period Holmes …"）。
