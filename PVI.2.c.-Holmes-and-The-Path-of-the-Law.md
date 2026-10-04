@@ -100,6 +100,8 @@
 
 ## 十一、「替代说」：波斯纳的重读
 
+> **思考：** 波斯纳在概述其重读之后答复预测论的批评者，该句最可见「替代说」的枢纽：<!-- original:start -->I think that this brief summary will show that critics of Holmes are wrong to argue that the prediction theory of law is incomplete or incoherent because the judges of the highest courts cannot use it to make their own decisions.<!-- original:end -->（我以为上述简要的概述将表明：批评霍姆斯的人以最高审级法官无从依据预测论作出自己的裁判为由，主张该理论不完备或不自洽，此论是错的。）此句所承认者，是预测论本不为裁判者立法，它只是一件供外部观察者使用的工具。请循此追问：一项纲领被后学实现之时，其实现者究竟是这一纲领的胜利，还是把纲领连同它所提出的问题一并取消？设有一套系统，既能预测裁判之结果，又能代撰裁判之理由，则上文所划的分工便不复存在——预测与说理皆已交出，而这恰是纲领自身所期待的方向。请再进一步：倘若纲领之实现以其目标之达成为准，则此类系统之出现便是胜利；倘若以其问题仍被提出为准，则问题一旦自法律人的事务中消失，纲领虽已实现而实已终结。请一并追问：判别胜利与终结的标准，应当由纲领的作者拟定，还是由接手其工具的后学拟定？
+
 ## 十二、百年纪念：场合、专题与文集
 
 ## 十三、影响的边界：与法律现实主义的关系
