@@ -70,6 +70,8 @@ if you do not keep it--and nothing else.<!-- original:end -->不履行则须赔�
 
 ## 七、书信与文集：法律观的自陈
 
+再往前几年。1895 年，五十四岁的霍姆斯第一次学骑自行车，那时还没有汽车；到 1897 年，他已经有一辆自己的车，仿效的对象是他的朋友弗雷德里克·波洛克，后者是位不倦的骑车人。这两年他正在州最高法院任上，夏天则在贝弗利农场度过，他的父亲早已在那里安顿。更早的几个夏天他是在马塔波伊塞特 (Mattapoisett) 的一所旧双宅里过的，八十年代末邻居家的一场野火把它烧成平地，他的夏季住处从此移到北岸；此后他几乎每个夏天都在这同一所房子里，只偶尔出国旅行。1908 年他把此前一直租用的那所房子买了下来，汽车多起来以后才把自行车搁下。他的书信与文稿后来散在几处：哈佛法学院藏有帕尔弗里 (John G. Palfrey) 收集的霍姆斯文献，起于 1715 年；纽约的哥伦比亚大学藏有他 1860 至 1946 年间的书信与文件；国会图书馆则藏有他与外交官刘易斯·爱因斯坦 (Lewis Einstein) 的一批通信。[^src-5c-07]
+
 霍姆斯的论文与演讲之外，还有两类文献为其法律观提供了自陈性的证据：与波洛克（Frederick Pollock）持续近六十年的通信，以及他亲自编定的论文集。前者由霍姆斯身后马克·迪恩·豪（Mark DeWolfe Howe）编辑，一九四一年以两卷本《霍姆斯—波洛克书信集》出版，收录一八七四年至一九三二年间的往来信件[^src-p07-pollock-letters]。这部书信集的价值不在于提供新的理论命题，而在于呈现理论在私人笔谈中的语气与分寸：霍姆斯在给波洛克的信中谈论自己刚作出的判决、对同僚推理的评价、对法学写作的自我掂量，其表达比正式文体更少修饰，因而更能见出其怀疑主义底色的稳定——他在公开场合以预言式的短句概括法律，在书信中则反复说明这些概括的限度。书信中也常见他对职业与时代的议论：他不掩饰对抽象体系的厌倦，也不掩饰对「宇宙」的那种近乎审美的接受——既然人无法掌握总体，那么能做之事便是在可理解的范围内把事情做清楚。这种气质与其法律观互为表里：预测论之所以可能，正因为它不要求对法律整体的形而上学说明，只要求在具体情境中估计官方强力将如何施加。另一类文献是霍姆斯自编的《霍姆斯法学论文集》（Collected Legal Papers，1920），他把散见于期刊的论文与演讲——包括〈法律之道〉、〈法律解释理论〉、〈法律中的科学及科学中的法律〉、〈观念与怀疑〉与〈自然法〉——汇为一编[^src-p07-collected-papers]。这部文集的意义在于版本：此后的引注与讨论多以它为据，〈法律之道〉等篇的稳定文本由此确立，不同期刊初刊本中的排印差异也借此得以校正。两类文献合观，可以补正仅据论文立论容易产生的偏差：论文给出的是论证的成品，书信给出的是论证者对其成品的态度。然而书信证据也有其限度——它是思想自陈，不是理论论证；信中对某案的即兴评语，其分量不能与经过推敲的判决意见或者正式论文相当。因此本章在前面各节以论文与判决意见为据展开霍姆斯的法律观，在此处引书信，只用于印证其怀疑主义气质与自我理解的一贯，而不据以提出新的理论命题。这一用法也规定了本节的边界：书信与文集是已有主张的补充证据，不是独立的思想来源。
 
 > **思考：** 书信中的霍姆斯比论文中的霍姆斯更少修饰，也更见出怀疑主义底色的稳定；然而本节划定的限度同样要紧——自陈是思想自陈，不是理论论证，信中对某案的即兴评语，其分量不能与经过推敲的判决意见相当。这一分寸适用于「可解释性」成为流行语的今天：系统对自己决策的说明，常被视为其决策正当性的证据；然而说明与理由并不是一回事，后者要求可争辩、可驳倒。分辨一份「自陈」究竟是理由，还是事后追加的修饰，凭据是什么？
@@ -140,6 +142,11 @@ This chapter is authored by iLINGBIN. All rights reserved: without prior written
 © 2026 iLINGBIN. All Rights Reserved.
 
 ## 来源与待核说明
+
+<!-- source-notes:p5c-07:start sha256=aedc5bbdf7fdb7b670a4923dfdb42b961d64335835da77aadc37f4cda2b1f740 -->
+[^src-5c-07]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Federal Judicial Center, Biographical Directory of Article III Federal Judges — "Holmes, Oliver Wendell, Jr."（版本：fjc.gov 法官传记条目全本（含联邦司法任职、就职宣誓、巡回区指派、教育、职业履历、其他提名/休会任命与手稿收藏清单）），定位：章节 来源快照文本块（起首："Stuart B. Schimmel collect…"）；章节 来源快照文本块（起首："John G. Palfrey collection…"）；章节 来源快照文本块（起首："Oliver Wendell Holmes, Jr.…"）；Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："Summers at Mattapoisett we…"）；章节 来源快照文本块（起首："Summers were always spent …"）。
+<!-- source-notes:p5c-07:end -->
+
 
 <!-- source-notes:p5c-06:start sha256=beff072bbabac2eaa57bd5d23aa3bfa6a4b52945a5e0c3589246ec4e98550760 -->
 [^src-5c-06]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Federal Judicial Center, Biographical Directory of Article III Federal Judges — "Holmes, Oliver Wendell, Jr."（版本：fjc.gov 法官传记条目全本（含联邦司法任职、就职宣誓、巡回区指派、教育、职业履历、其他提名/休会任命与手稿收藏清单）），定位：章节 来源快照文本块（起首："Nominated by Theodore Roos…"）；章节 来源快照文本块（起首："President issued recess ap…"）；章节 来源快照文本块（起首："First Circuit, December 8,…"）；Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："For nearly twenty years he…"）；章节 来源快照文本块（起首："Photo of Chief Justice Hol…"）；章节 来源快照文本块（起首："During these twenty years …"）。
