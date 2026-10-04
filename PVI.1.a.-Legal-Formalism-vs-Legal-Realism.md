@@ -89,8 +89,6 @@
 - Pound, R. (1910) 'Law in Books and Law in Action', *American Law Review*, vol. 44, pp. 12–36.
 - Schauer, F. (1988) 'Formalism', *Yale Law Journal*, vol. 97, pp. 509–548. [→ Yale open repository](https://openyls.law.yale.edu/bitstream/handle/20.500.13051/17231/31_97YaleLJ509_March1988_.pdf)
 
-> **思考：** 一份参考文献，其实就是一张「本章站在谁的肩膀上」的地图。请别急着跳过它：把它与本章正文对照着看——哪几部文献被反复征引、构成了论证的骨架（兰代尔、霍姆斯、庞德、卢埃林、肖尔），哪几部只是点到为止？再留意另一件事：这份书目里，哪些著作你随手就能在网上读到全文，哪些必须走进图书馆？可获取性的差异，悄悄地决定了我们多数人最终读到的是哪一种「形式主义—现实主义」之争。
-
 ---
 
 ## 版权协议（Licence）
