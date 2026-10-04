@@ -508,15 +508,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 *课前概览（Pre-class overview）：*
 - [PVI.1.a. 法律形式主义对法律现实主义（Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1.a.-Legal-Formalism-vs-Legal-Realism)
-
-**PVI.1.b. 法律形式主义与法律现实主义的全球论战** —— 形式主义与现实主义之争跨出美国一国的场域：柯克对詹姆斯一世、布莱克斯通的发现说、法国法典化与蒂堡对萨维尼，依次把解释权威安放在法官、立法者与法律科学的不同位置（权威之争）；概念法学、兰代尔对霍姆斯与庞德、耶林的转向、热尼的自由科学研究与利益法学次第登场，最后由卢埃林与弗兰克的现实主义高潮收束（方法之争）；凯尔森对施米特、哈特对富勒、现代法教义学的存续、哈特对德沃金，以及格雷与肖尔的重估，逐次追问解释者能走多远（约束之争）；末节收于四方对照式的全球比较与中文语境的译介。
-
-**PVI.1.b. Global Debates on Legal Formalism vs Legal Realism** — The same dispute conducted beyond the American case: Coke against James I, Blackstone's discovery thesis, French codification and Thibault against Savigny each settle interpretive authority in a different place — the courts, the legislator, or legal science; conceptual jurisprudence, Langdell against Holmes and Pound, Jhering's turn, Gény's free scientific research and the interest jurisprudence succeed one another, closing with the realist flourish of Llewellyn and Frank; Kelsen against Schmitt, Hart against Fuller, the survival of modern dogmatics, Hart against Dworkin, and the reassessments of Grey and Schauer each press the further question of how far an interpreter may go; the chapter closes with a four-fold comparative survey and the Chinese reception.
-
-*课前概览（Pre-class overview）：*
 - [PVI.1.b. 法律形式主义与法律现实主义的全球论战（Global Debates on Legal Formalism vs Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.1.b.-Global-Debates-on-Legal-Formalism-vs-Legal-Realism)
 
-**PVI.2. 法律现实主义** —— 美国法律现实主义（霍姆斯、卢埃林、弗兰克）；斯堪的纳维亚现实主义（海格斯特伦、奥利维克罗纳、罗斯）；行动中的法律与书本上的法律。
+**PVI.2. 法律现实主义** —— 美国法律现实主义（霍姆斯、卢埃林、弗兰克）；斯堪的纳维亚现实主义（哈格斯特伦、奥利维克罗纳、罗斯）；行动中的法律与书本上的法律。
 
 **PVI.2. Legal Realism** — American Legal Realism (Holmes, Llewellyn, Frank); the Scandinavian realists (Hägerström, Olivecrona, Ross); law in action versus law in books.
 
@@ -535,6 +529,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/hagerstrom.png" alt="阿克塞尔·哈格斯特伦" width="48" height="48"> [Axel Hägerström (Wikipedia)](https://en.wikipedia.org/wiki/Axel_H%C3%A4gerstr%C3%B6m)
 - [Naturalism in Legal Philosophy (SEP)](https://plato.stanford.edu/entries/lawphil-naturalism/)
 - [Legal Realism (Wex, Cornell LII)](https://www.law.cornell.edu/wex/legal_realism)
+
+*课前概览（Pre-class overview）：*
+- [PVI.2. 法律现实主义（Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.2.-Legal-Realism)
 
 **PVI.3. 社会学法理学** —— 韦伯论法律理性；涂尔干论法律与社会连带；埃利希与庞德论法律与社会工程。
 

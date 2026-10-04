@@ -86,6 +86,7 @@ def scan(lines):
     n = len(lines)
     prev_head = 0
     tbl_head = None
+    in_original = False
     i = 0
     while i < n:
         ln = lines[i]
@@ -139,7 +140,7 @@ def scan(lines):
                         out.append((r + 1, u"A",
                                     u"表格单元格数与表头不一致(%d vs %d)" % (cn, head)))
             else:
-                # 整块找不到分隔行: GFM 不认, 竖线会原样输出(2026-09-26 Glossary 实测 131 行)
+                # 整块找不到分隔行: GFM 不认, 竖线会原样输出
                 out.append((no, u"A" if len(run) >= 2 else u"B",
                             u"表格缺少分隔行, GFM 不会解析成表格, 竖线将原样输出"
                             u"(块内 %d 行)" % len(run)))
@@ -161,9 +162,28 @@ def scan(lines):
             i = k
             continue
 
+        # ---------------- 原文保真块 ----------------
+        # `<!-- original:start -->` 到 `<!-- original:end -->` 之间的行是逐句保真的
+        # 引文块, 其中的方括号多为学术编辑插补(如 judge[s] / [English], 或删节标记
+        # [or everybody has]), 不是想写链接; 保真内容不应受 lint 指摘, 整块跳过
+        # 块级语法检查(原文块为独立引文行, 不可能是标题/表格/列表)。
+        if '<!-- original:start -->' in ln:
+            in_original = True
+            i += 1
+            continue
+        if '<!-- original:end -->' in ln:
+            in_original = False
+            i += 1
+            continue
+        if in_original:
+            i += 1
+            continue
+
         # ---------------- 行内 ----------------
         for seg in re.finditer(r"!?\[[^\]]*\](?:\([^)]*\)|\[[^\]]*\])?", s):
             t = seg.group(0)
+            if re.fullmatch(r"\[\^[^\]]+\]", t) or re.match(r"\[\^[^\]]+\]:", t):
+                continue
             if t.endswith(u")"):
                 url = t[:-1].split(u"(", 1)[1]
                 if url.strip() == u"":
@@ -239,16 +259,67 @@ def scan_whole(text, lines):
                 out.append((i, u"B", u"锚点链接无对应标题: #%s" % mm.group(1)))
 
     used = set()
-    for mm in re.finditer(r"(?<!!)\[([^\]]+)\](?:\[\]|\[[^\]]*\])", joined):
+    # 引用式链接的 label 不跨行(CommonMark): 字符类须排除 \n, 否则行内的方括号示例
+    # (如「以 `- [` 开头」)会与数十行外的另一个 ] 配成假链接
+    for mm in re.finditer(r"(?<!!)\[([^\]\n]+)\](?:\[\]|\[[^\]\n]*\])", joined):
         used.add(mm.group(1))
     defined = set(re.findall(r"^\[([^\]^]+)\]:\s", joined, re.M))
     for u in sorted(used - defined):
         out.append((0, u"B", u"参考式链接未定义, 将按字面输出: [%s]" % u))
     for d in sorted(defined - used):
         out.append((0, u"C", u"参考式链接定义了却未使用: [%s]" % d))
-    for r in sorted(set(re.findall(r"\[\^([^\]]+)\](?!:)", joined))):
-        if not re.search(r"^\{\.footnote\}\n\[\^%s\]:" % re.escape(r), joined, re.M):
-            out.append((0, u"B", u"脚注被引用但未定义: [^%s]" % r))
+    def without_inline_code(line):
+        chars = list(line)
+        i = 0
+        while i < len(line):
+            if line[i] != u"`":
+                i += 1
+                continue
+            run_end = i + 1
+            while run_end < len(line) and line[run_end] == u"`":
+                run_end += 1
+            marker = line[i:run_end]
+            search_at = run_end
+            close_at = -1
+            while True:
+                candidate = line.find(marker, search_at)
+                if candidate < 0:
+                    break
+                before_is_tick = candidate > 0 and line[candidate - 1] == u"`"
+                after_at = candidate + len(marker)
+                after_is_tick = after_at < len(line) and line[after_at] == u"`"
+                if not before_is_tick and not after_is_tick:
+                    close_at = candidate
+                    break
+                search_at = candidate + len(marker)
+            if close_at < 0:
+                i = run_end
+                continue
+            for index in range(i, close_at + len(marker)):
+                chars[index] = u" "
+            i = close_at + len(marker)
+        return u"".join(chars)
+
+    fence_mask = code_mask(lines)
+    footnote_definitions = {}
+    footnote_references = []
+    for line_index, line in enumerate(lines):
+        if fence_mask[line_index] or FENCE.match(line):
+            continue
+        clean = without_inline_code(line)
+        definition = re.match(r"^\s*\[\^([^\]\s]+)\]:", clean)
+        if definition:
+            label = definition.group(1)
+            footnote_definitions.setdefault(label, []).append(line_index + 1)
+        for match in re.finditer(r"\[\^([^\]\s]+)\](?!:)", clean):
+            footnote_references.append((match.group(1), line_index + 1))
+
+    for label, definition_lines in sorted(footnote_definitions.items()):
+        if len(definition_lines) > 1:
+            out.append((definition_lines[1], u"B", u"脚注定义重复: [^%s]" % label))
+    for label, line_number in footnote_references:
+        if label not in footnote_definitions:
+            out.append((line_number, u"B", u"脚注被引用但未定义: [^%s]" % label))
 
     if u"\r" in text:
         out.append((0, u"C", u"含 CRLF 行尾"))
