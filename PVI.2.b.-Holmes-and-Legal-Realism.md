@@ -82,9 +82,40 @@ if you do not keep it--and nothing else.<!-- original:end -->不履行则须赔�
 
 ## 参考文献
 
-本章所引文献的版本信息如下。核心原典（霍姆斯一手文献）：Holmes, Oliver Wendell Holmes Jr. (ed.), *Commentaries on American Law* (12th edn of James Kent), Boston: Little, Brown，1873；Holmes, *The Common Law*, Boston: Little, Brown，1881；Holmes, "The Path of the Law"，*Harvard Law Review* 10(8) (1897) 457–478；Holmes, "The Theory of Legal Interpretation"，*Harvard Law Review* 12(6) (1899) 417–420；Holmes, "Law in Science and Science in Law"，*Harvard Law Review* 12(7) (1899) 443–463；Holmes, "Ideals and Doubts"，*Illinois Law Review* 10 (1915) 1–4；Holmes, "Natural Law"，*Harvard Law Review* 32(1) (1918) 40–44；Holmes, *Collected Legal Papers*, New York: Harcourt, Brace，1920；Lochner v. New York，198 U.S. 45 (1905) (Holmes, J., dissenting)；Schenck v. United States，249 U.S. 47 (1919)；Abrams v. United States，250 U.S. 616 (1919) (Holmes, J., dissenting)；Pennsylvania Coal Co. v. Mahon，260 U.S. 393 (1922)；Gitlow v. New York，268 U.S. 652 (1925) (Holmes, J., dissenting)；*Holmes-Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock*, 1874–1932, ed. M. D. Howe，2 vols., Cambridge, MA: Harvard University Press，1941；*Touched with Fire: Civil War Letters and Diary of Oliver Wendell Holmes, Jr.*, ed. M. D. Howe, Cambridge, MA: Harvard University Press，1946。支撑文献与交叉引用文献：Maine, Henry Sumner, *Ancient Law*, London: John Murray，1861；Pound, Roscoe, "Mechanical Jurisprudence"，*Columbia Law Review* 8(8) (1908) 605–623；Pound, *The Spirit of the Common Law*, Boston: Marshall Jones，1921；Frank, Jerome, *Law and the Modern Mind*, New York: Brentano's，1930；Llewellyn, Karl N., "Some Realism about Realism: Responding to Dean Pound"，*Harvard Law Review* 44 (1931) 1222–1264；Hart, H. L. A., "Scandinavian Realism"，*Cambridge Law Journal* 17(2) (1959) 233–240；Grey, Thomas C., "Langdell's Orthodoxy"，*University of Pittsburgh Law Review* 45 (1983) 1–53；Schauer, Frederick, "Formalism"，*Yale Law Journal* 97(4) (1988) 509–548；Novick, Sheldon M., *Honorable Justice: The Life of Oliver Wendell Holmes*, Boston: Little, Brown，1989；Posner, Richard A., *The Problems of Jurisprudence*, Cambridge, MA: Harvard University Press，1990；White, G. Edward, *Justice Oliver Wendell Holmes: Law and the Inner Self*, New York: Oxford University Press，1993；Alschuler, Albert W., *Law without Values: The Life, Work, and Legacy of Justice Holmes*, Chicago: University of Chicago Press，2000；Leiter, Brian, *Naturalizing Jurisprudence: Essays on American Legal Realism and Naturalism in Legal Philosophy*, Oxford: Oxford University Press，2007。中译本：霍姆斯：《普通法》，冉昊、姚中秋译，北京：中国政法大学出版社，2006；霍姆斯：《法律的生命在于经验——霍姆斯法学文集》，明辉译，北京：清华大学出版社，2007；霍姆斯：《霍姆斯读本：论文与公共演讲选集》，刘思达译，张芝梅校，上海：上海三联书店，2009；霍姆斯：《普通法》，明辉译，北京：北京大学出版社，2023；霍姆斯：《法律的道路》，明辉编译，北京：北京大学出版社，2023[^src-p11-bibliography]。
-
-> **思考：** 这份书目的每一条都指向一个可被他人找到、核对与反驳的位置：卷期、页码、版本、年份。学术写作的可信，很大程度上系于这种可核性——读者不必相信作者，只需按图索骥。今天，生成工具能在片刻间给出一段流畅的引证，其中却常有查无实据的条目；格式越是规整，越难据以判断它是否真有其书。核验的成本并未消失，只是从作者转移到读者。在引用之前，你愿意为每一条书目付出一次「按图索骥」的时间吗？
+本章所引文献的版本信息如下。
+- Holmes, O. W. (ed.) (1873) *Commentaries on American Law* (12th edn of James Kent), Boston: Little, Brown.
+- Holmes, O. W. (1881) *The Common Law*, Boston: Little, Brown.
+- Holmes, O. W. (1897) 'The Path of the Law', *Harvard Law Review*, vol. 10, no. 8, pp. 457–478.
+- Holmes, O. W. (1899) 'The Theory of Legal Interpretation', *Harvard Law Review*, vol. 12, no. 6, pp. 417–420.
+- Holmes, O. W. (1899) 'Law in Science and Science in Law', *Harvard Law Review*, vol. 12, no. 7, pp. 443–463.
+- Holmes, O. W. (1915) 'Ideals and Doubts', *Illinois Law Review*, vol. 10, pp. 1–4.
+- Holmes, O. W. (1918) 'Natural Law', *Harvard Law Review*, vol. 32, no. 1, pp. 40–44.
+- Holmes, O. W. (1920) *Collected Legal Papers*, New York: Harcourt, Brace.
+- Lochner v. New York, 198 U.S. 45 (1905) (Holmes, J., dissenting).
+- Schenck v. United States, 249 U.S. 47 (1919).
+- Abrams v. United States, 250 U.S. 616 (1919) (Holmes, J., dissenting).
+- Pennsylvania Coal Co. v. Mahon, 260 U.S. 393 (1922).
+- Gitlow v. New York, 268 U.S. 652 (1925) (Holmes, J., dissenting).
+- Holmes, O. W. and Pollock, F. (1941) *Holmes-Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock, 1874–1932*, ed. M. D. Howe, 2 vols., Cambridge, MA: Harvard University Press.
+- Holmes, O. W. (1946) *Touched with Fire: Civil War Letters and Diary of Oliver Wendell Holmes, Jr.*, ed. M. D. Howe, Cambridge, MA: Harvard University Press.
+- Maine, H. S. (1861) *Ancient Law*, London: John Murray.
+- Pound, R. (1908) 'Mechanical Jurisprudence', *Columbia Law Review*, vol. 8, no. 8, pp. 605–623.
+- Pound, R. (1921) *The Spirit of the Common Law*, Boston: Marshall Jones.
+- Frank, J. (1930) *Law and the Modern Mind*, New York: Brentano's.
+- Llewellyn, K. N. (1931) 'Some Realism about Realism: Responding to Dean Pound', *Harvard Law Review*, vol. 44, no. 8, pp. 1222–1264.
+- Hart, H. L. A. (1959) 'Scandinavian Realism', *Cambridge Law Journal*, vol. 17, no. 2, pp. 233–240.
+- Grey, T. C. (1983) 'Langdell's Orthodoxy', *University of Pittsburgh Law Review*, vol. 45, pp. 1–53.
+- Schauer, F. (1988) 'Formalism', *Yale Law Journal*, vol. 97, no. 4, pp. 509–548.
+- Novick, S. M. (1989) *Honorable Justice: The Life of Oliver Wendell Holmes*, Boston: Little, Brown.
+- Posner, R. A. (1990) *The Problems of Jurisprudence*, Cambridge, MA: Harvard University Press.
+- White, G. E. (1993) *Justice Oliver Wendell Holmes: Law and the Inner Self*, New York: Oxford University Press.
+- Alschuler, A. W. (2000) *Law without Values: The Life, Work, and Legacy of Justice Holmes*, Chicago: University of Chicago Press.
+- Leiter, B. (2007) *Naturalizing Jurisprudence: Essays on American Legal Realism and Naturalism in Legal Philosophy*, Oxford: Oxford University Press.
+- 霍姆斯：《普通法》，冉昊、姚中秋译，北京：中国政法大学出版社，2006 年。
+- 霍姆斯：《法律的生命在于经验——霍姆斯法学文集》，明辉译，北京：清华大学出版社，2007 年。
+- 霍姆斯：《霍姆斯读本：论文与公共演讲选集》，刘思达译，张芝梅校，上海：上海三联书店，2009 年。
+- 霍姆斯：《普通法》，明辉译，北京：北京大学出版社，2023 年。
+- 霍姆斯：《法律的道路》，明辉编译，北京：北京大学出版社，2023 年[^src-p11-bibliography]。
 
 ## 版权协议（Licence）
 
