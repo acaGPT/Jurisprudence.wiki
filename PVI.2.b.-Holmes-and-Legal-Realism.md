@@ -84,6 +84,8 @@ if you do not keep it--and nothing else.<!-- original:end -->不履行则须赔�
 
 > **思考：** 霍姆斯提供了语汇，却没有提供纲领；弗兰克走向事实怀疑，庞德走向社会利益，卢埃林走向官员行为研究，各自都不是霍姆斯本人的主张。追认因此是一种发明——后人借先行者的权威，为自己真正想做的事开路。这一机制并不只发生在二十世纪：今天也有人以「回归某种经典」为名，推出经典并未主张的纲领。源头与后继的分道，正是思想史中最有张力的部分。下一次听到某人被追认为某思潮的先声，可检验的是：他倘若在场，会认领其中哪几条，又会拒绝哪几条？
 
+1932 年 1 月退休之后，他仍在华盛顿与贝弗利农场两地住，只是往来不再拘于季节：他重新看到新英格兰春天的苹果花与丁香，以及秋天的红叶。他仍旧读很多书，或由人读给他听，只是严肃的书比从前少了；1933 年 9 月的一场病让他大伤元气。身边常伴的是他历年从哈佛法学院选来的秘书与旧友，他很少独处。此前在波士顿，他在比肯街 10 号的一间小公寓里住过十二年，1883 至 1884 年的冬天才迁到切斯纳特街一所更宽敞的房子；1894 年父亲去世后，比肯街的那所宅子归了他，他一直住到迁往华盛顿；到华盛顿之后他先在拉法耶特广场租屋，四年后才在 I 街买下自己的房子。1935 年 3 月 6 日，他在华盛顿去世，距九十四岁生日还有两天，病因是一场短暂的疾病；此前六年，妻子范妮 (Fanny Dixwell Holmes) 已于 1929 年 4 月 30 日去世。他葬在阿灵顿国家公墓的士兵墓区，与妻子并排；从波尔悬崖那一枪到这一天，中间隔了七十三年。一九三七年十月九日，州最高法院全体庭为他举行特别庭，把这篇文章列入法院记录。[^src-5c-09]
+
 ## 九、中文语境：霍姆斯著作的译介与接受
 
 霍姆斯著作进入中文法学语境，始于世纪之交对「现实主义先驱」的引介，其后逐渐转向对其普通法理论的整体翻译。最早译入的是《普通法》：冉昊、姚中秋译本二〇〇六年由中国政法大学出版社出版[^src-p09-commonlaw-2006]，把这部一八八一年的讲演汇编以「普通法」之名完整呈现给中文读者；二〇二三年，明辉译本由北京大学出版社再出《普通法》，在译者前言中更强调霍姆斯作为普通法理论家的面向[^src-p09-commonlaw-2023]。《普通法》的两个译本前后相隔十七年，恰好映出汉语学界接受重心的转移——从把霍姆斯当作形式主义论战中的「经验」旗手，到把他放回普通法历史与裁判理论的谱系中细读。论文与演讲的译介则更为密集。二〇〇七年，明辉编译《法律的生命在于经验——霍姆斯法学文集》由清华大学出版社出版，书名即取《普通法》开篇名句，汇集霍姆斯的主要论文与演讲[^src-p09-experience-2007]；二〇〇九年，刘思达译、张芝梅校的《霍姆斯读本：论文与公共演讲选集》由上海三联书店出版，选目兼顾经典论文与公共演讲[^src-p09-reader-2009]；二〇二三年，明辉编译《法律的道路》由北京大学出版社出版，以〈法律之道〉为题收录六十六篇合集，引用时以篇目标示出处[^src-p09-path-2023]。三个论文译本层层递进：文集侧重思想的代表性，读本侧重文本的可读性，单行本则把〈法律之道〉这篇纲领性演讲独立出来，凸显其在霍姆斯思想中的核心地位。伴随翻译而来的是关键概念的中文定译。「法律的生命在于经验」（The life of the law has been experience）成为通行表述，「预测」（prediction）与「坏人」（bad man）等术语亦在译本中趋于稳定；这些定译反过来塑造了汉语法学讨论的基本语汇。就接受轨迹而言，早期中译常把霍姆斯置于美国法律现实主义谱系之首，强调其反形式主义的面向；近年学界则更多回到《普通法》的文本，讨论其历史方法与裁判理论，这一从「先驱」到「理论家」的重心转移，与英语世界对霍姆斯的当代重估大体同步。五个译本合观，霍姆斯著作的汉译已经覆盖其主要原典（《普通法》）与核心论文（〈法律之道〉等），为汉语法学界提供了相对完整的文本基础；而译本之外的二手研究译介仍属零散，霍姆斯思想在汉语语境中的深入讨论，尚有赖于研究性文献的跟进。
@@ -144,6 +146,11 @@ This chapter is authored by iLINGBIN. All rights reserved: without prior written
 © 2026 iLINGBIN. All Rights Reserved.
 
 ## 来源与待核说明
+
+<!-- source-notes:p5c-09:start sha256=3645bea8ed15a9d1792efd2458574d3fe4f0c9b21a0ccf27f7d5a7efe9db7c3b -->
+[^src-5c-09]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Federal Judicial Center, Biographical Directory of Article III Federal Judges — "Holmes, Oliver Wendell, Jr."（版本：fjc.gov 法官传记条目全本（含联邦司法任职、就职宣誓、巡回区指派、教育、职业履历、其他提名/休会任命与手稿收藏清单）），定位：章节 来源快照文本块（起首："Born March 8, 1841, in Bos…"）；Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："A sense of failing powers …"）；章节 来源快照文本块（起首："In the winter of 1883-1884…"）；章节 来源快照文本块（起首："On June 17, 1873, Holmes m…"）；章节 来源快照文本块（起首："His wife died on April 30,…"）；章节 来源快照文本块（起首："He died March 6, 1935, two…"）；章节 来源快照文本块（起首："298 Mass. 575 (1937)…"）。
+<!-- source-notes:p5c-09:end -->
+
 
 <!-- source-notes:p5c-08:start sha256=30f0c61c8090bbaf14ee38295a3784be9869cdc17090c6e6e2eeab92c0134a08 -->
 [^src-5c-08]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："The justice's secretaries …"）；章节 来源快照文本块（起首："Mr. Justice Holmes enjoyed…"）；章节 来源快照文本块（起首："For many years while court…"）；章节 来源快照文本块（起首："His honorary degrees began…"）；章节 来源快照文本块（起首："He also maintained in long…"）；章节 来源快照文本块（起首："In 1922, in his eighty-sec…"）；章节 来源快照文本块（起首："A sense of failing powers …"）；章节 来源快照文本块（起首："The years brought increasi…"）。
