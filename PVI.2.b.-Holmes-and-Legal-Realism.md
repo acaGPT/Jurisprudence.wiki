@@ -22,6 +22,8 @@
 
 > **思考：** 内战给霍姆斯的不是一套信念，而是对信念本身可朽的体认；这份怀疑倘若只停在否定，便什么也留不下。他随后的工作是建设性的——把法律的根据从永恒理性移到人们实际承受的经验之上。这一转向有所放弃也有所换取：放弃了形而上学的确定性，换来的是可观察、可争辩、可修正的根据。今天，算法常以极高的置信度给出结论，其确定性从统计中来，却未必经得起「根据何在」的追问。一份确定的输出与一个可辩驳的根据，何者更可倚靠？
 
+从波尔悬崖那一枪到他在波士顿取得律师资格，中间隔了五年多。战后他的路是从法庭后排走到前排。1864 年霍姆斯进入哈佛法学院，1866 年获法学士 (LL.B.) 学位；在校期间他与威廉·詹姆斯 (William James) 结成密友，此后多年每周共度一个晚上。那年夏天他第一次赴欧，在伦敦与莱斯利·斯蒂芬共进早餐、同弗雷德里克·波洛克 (Frederick Pollock) 午餐，两段终身交谊自此开始。回国后他进波士顿法院街 4 号的钱德勒、沙特克与塞耶事务所 (Chandler, Shattuck and Thayer)，1867 年 3 月 4 日取得马萨诸塞州律师资格。1870 至 1873 年，他在执业之外同时开着三支笔：主讲哈佛学院宪法与校级法理学、主编《美国法律评论》第五至七卷、逐卷校注肯特《美国法释义》第十二版。1873 年，他与好友乔治·沙特克组建 Shattuck, Holmes and Munroe 事务所。[^src-5c-02]
+
 ## 四、《普通法》与「法律的生命是经验」纲领
 
 一八八一年，《普通法》（The Common Law）出版，这是霍姆斯应洛厄尔学院邀请所作十二讲演的结果，也是他唯一一部系统著作。全书依次重述责任、刑法、侵权、契约、占有与继承等部门的历史起源，其方法不是从抽象原则演绎规则，而是追溯每一规则在历史中的成因。《普通法》第一讲开篇即点明全书的方法论立场：<!-- original:start -->The object of this book is to present a general view of the
@@ -130,6 +132,11 @@ This chapter is authored by iLINGBIN. All rights reserved: without prior written
 © 2026 iLINGBIN. All Rights Reserved.
 
 ## 来源与待核说明
+
+<!-- source-notes:p5c-02:start sha256=c768800f78f0d1dcb12fab452fba30ccc25d1992a4f976d79345e0d6e7ff3d88 -->
+[^src-5c-02]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："Holmes entered the Harvard…"）；章节 来源快照文本块（起首："In the summer of 1866 Holm…"）；章节 来源快照文本块（起首："On his return from Europe …"）；章节 来源快照文本块（起首："From 1870-1873 he had edit…"）；章节 来源快照文本块（起首："In 1873 the firm of Shattu…"）。
+<!-- source-notes:p5c-02:end -->
+
 
 <!-- source-notes:p5c-01:start sha256=e728ae28d6c7d795a63e3befafc65e5c3fec1ae8a4831d1187133b558c5d154a -->
 [^src-5c-01]: **依据等级 B：实际所读为二手文献正文，原始文献尚未核读。** 实际所读来源：Supreme Judicial Court of Massachusetts, "Oliver Wendell Holmes, Jr." — memorial proceedings of the special sitting of the full court, October 9, 1937 (reported at 298 Mass. 575; text published on the Massachusetts Courts person page)（版本：mass.gov 州法院人物页所载纪念文全本（含 1937-10-09 特别庭记录、代理总检察长 James J. Ronan 与 Herbert Parker 两篇陈述、所附 1902-12-05 便条影印说明）），定位：章节 来源快照文本块（起首："In April, 1861, Holmes joi…"）；章节 来源快照文本块（起首："His baptism of fire was at…"）；章节 来源快照文本块（起首："Lieutenant Holmes joined h…"）。
