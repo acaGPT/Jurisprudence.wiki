@@ -120,6 +120,8 @@
 
 ## 十三、影响的边界：与法律现实主义的关系
 
+> **思考：** 莱特一章的提要述其分析之用意，最可见这场归属之争的形状：<!-- original:start -->Leiter's analysis is designed for the Holmes and Nietzsche scholar, carefully marshaling the resources necessary to uncover the essence of classical realism in the work of both figures and forcefully arguing against the alternative reading of their common ground offered by Richard Posner and David Luban.<!-- original:end -->（莱特的这一分析是为研究霍姆斯与尼采的学者而作，它审慎地调动必要的资源，以揭示古典现实主义在两人著作中的实质，并有力地反驳波斯纳与卢班就二人共同立场所提出的另一种读法。）请循此追问：若一位作者被后世的运动奉为先驱，他本人是否应当被读作该运动的一员？该提要所示者，是「实质」须由后学去揭示：古典现实主义之为何物既由这一章界定，则霍姆斯是否被归入其中，便取决于界定者所用的语汇，而不取决于文本自身的异同。请再进一步：倘若归类的凭据是后世的语汇而非作者本人的主张，那么「先驱」一名既立，文本便被反向读作先驱之证据——先立其名，后证其实，而追认之链既成，便难以再由文本推翻。设今日有一种知识组织的方式，依后世之语汇自动归类作者与文本，则此种归位将愈发顺滑：作者被安放于谱系之中，其代价则是文本自身的异质被语汇抹平。请一并追问：判断一位作者是否属于某一运动的判准，究竟应当由运动的界定者给出，还是应当由文本中那些与该运动不合之处给出？
+
 ## 十四、阐释史：三条读法的谱系
 
 ## 十五、中文语境：三部中译与汉语学界的讨论
