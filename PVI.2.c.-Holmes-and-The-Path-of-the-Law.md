@@ -132,16 +132,6 @@
 
 ## 十四、阐释史：三条读法的谱系
 
-三条读法并非互斥的标签，而是三个时期分别形成的三种问题框架。实证主义读法以哈特为线索：《法律的概念》开篇即把「法律即法院将如何行事之预测」一类说法列为待审之主张，其判语是：<!-- original:start -->For, understood in their context, such statements are both illuminating and puzzling: they are more like great exaggerations of some truths about law unduly neglected, than cool definitions.<!-- original:end -->（因为这类陈述若置于其语境中来看，既启人思又令人困惑：它们与其说是冷静的定义，不如说是对某些久被忽视之真理的大幅夸张。）同页且以「医学即医生之所为」之比点明此类还原之失：没有人会以为坚持「医学就是医生对疾病所做之事」或「医学就是对医生将做什么的预测」有何启发或重要。由此可见实证主义读法的要义：本文被读成一份分离命题的早期宣言，而其缺憾（预测论之不足）则被读成理论尚不成熟之证据。此一读法所关心者，是文本在分析法学谱系中的位置。
-
-职业读法以戈登为线索。他把本文放回十九世纪的职业讲演这一文类：此类讲演数以百计，其辞于今日之耳已属隔膜，其自矜与虚伪有时令人反感，却也显出可敬的一面——一个行业在崇高理想与其往往沉闷、琐屑乃至龌龊的日常之间挣扎着架桥。本文亦属此文类，只是霍姆斯明言他是来清扫屋子的：<!-- original:start -->The Path of the Law is also a vocational address, but one in which Holmes makes it clear he has come to clean house.<!-- original:end -->（〈法律之道〉也是一篇职业讲演，只是霍姆斯在其中明言，他是来清扫屋子的。）「法律之道」的双关由此显明：既指法律这门行业，也指法律人当走的那条路。戈登且提醒，不可径把霍姆斯等同于今日业界中那种私有化与商业化的伦理——开篇的硬话意在戳破修辞传统的气球，而不在为法律人的志业祛魅。此一读法所关心者，是文本对法律人的要求。
-
-实用主义读法以哈克为线索，她借古典实用主义之强弱之辨立论。霍姆斯从未正式与实用主义结盟——《普通法》与〈法律之道〉皆在詹姆斯把该词投入其专门的哲学用法之前发表——然而：<!-- original:start -->In short: Holmes may not be officially on the team, but there is certainly much of the spirit of classical pragmatism in his thinking.<!-- original:end -->（简而言之：霍姆斯也许并非正式在队，但其思想中确有相当多的古典实用主义精神。）她并指出，其问题不在自相矛盾，而在把一项弱的、可成立的命题——法律体系之成长映照道德观念之演进——与一项强的命题混同起来。故其科学观宜称为旧式实证主义式的，而不宜径称实用主义：<!-- original:start -->Holmes's philosophy of law eschews free-floating abstractions, and disavows the search for necessary and sufficent conditions that specify the essence of all law; but, like the philosophy of the classical pragmatist tradition, it is deeply theoretical.<!-- original:end -->（霍姆斯的法哲学避开悬空的抽象，并否认应当寻求规定一切法律之本质的充要条件；然而与古典实用主义传统的哲学一样，它是深具理论性的。）此一读法所问者，是文本所承诺的科学纲领是否成立。
-
-三条读法的证据基础各不相同：一者以分离命题与预测论为据，一者以文类与「所缺」为据，一者以科学观与方法论为据；其所问之问题亦不相同，故可以并存而不必择一。真正的分歧落在方法论一层——一份纲领性文本究竟应当怎样读：取其所明言之命题，取其所处之文类与其所缺，抑或验其所承诺之纲领。三者各以其判准成立，而并存之理由正在于：凡有所读，必有所遗，而所遗者与所有者同为证据。所遗者为何，本节思考块另有设问。
-
-> **思考：** 戈登在把本文与标准的职业讲演对读时，给出一句可作判别之用的判语：<!-- original:start -->But the most dramatic contrast between The Path of the Law and the standard vocational speech is not in what is mocked but what is missing.<!-- original:end -->（然而〈法律之道〉与标准职业讲演之间最触目的对照，不在它讥讽了什么，而在它缺少了什么。）请循此追问：同一份文本能否同时被读成实证主义宣言、职业训诫与科学纲领？三种读法所取者并不在一处——一者取其分离之命题，一者据其「所缺」而立论，一者验其所承诺的科学纲领是否成立；而它们是否互斥，取决于判别之标准落在哪里。请再进一步：倘若标准落在文本之上，则以文本本有之义为准，三者终须择一；倘若落在读者之上，则读法随读者之需要而定，三者可以并存而各得其所；倘若落在所问之问题上，则每一读法各自成其问题框架，而判别之标准遂转为「此问是否值得一问」。设今日有一套生成系统，同一份文本在不同的任务提示之下读出不同的面貌——其所讥讽者随提示而变，其所缺者亦随提示而隐；则文本之为一，究竟是被读出之物，还是提示所造之物？请一并追问：戈登这句判语之所以可用，是否正因它检验的是「所缺」——凡有所读，必有所遗，而所遗者恰是判别读法的凭据。
-
 ## 十五、中文语境：三部中译与汉语学界的讨论
 
 ## 十六、阅读路径
