@@ -6,13 +6,30 @@
 
 | 中文 | 原文 |
 | --- | --- |
+| 被引最多的法律评论论文（再探） | The Most-Cited Law Review Articles Revisited |
+| 波士顿法学院杂志 | Boston Law School Magazine |
+| 法律的道路及其影响：小奥利弗·温德尔·霍姆斯的遗产 | The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr. |
+| 法律及其影响 | The Path of the Law and Its Influence |
+| 法律文集 | Collected Legal Papers |
 | 法律之道 | The Path of the Law |
 | 法理学中的定义与理论 | Definition and Theory in Jurisprudence |
+| 法律之道百年之后 | The Path of the Law After One Hundred Years |
+| 法律中的价值：霍姆斯大法官的生平、工作与遗产 | Law Without Values: The Life, Work, and Legacy of Justice Holmes |
+| 哈佛法律评论 | Harvard Law Review |
+| 坏人与好律师 | The Bad Man and the Good Lawyer: A Centennial Essay on Holmes's The Path of the Law |
+| 坏人重探 | Bad Man Revisited |
+| 环球法律评论 | Global Law Review |
+| 霍姆斯的失败 | Holmes' Failure |
+| 霍姆斯读本：论文与公共演讲选集 | The Holmes Reader |
+| 霍姆斯实证主义：简短答辩 | Holmes' Positivism — An Addendum |
+| 讲演集 | Speeches |
 | 普通法 | The Common Law |
 | 法律的概念 | The Concept of Law |
 | 法理学的范围 | The Province of Jurisprudence Determined |
 | 法与国家的一般理论 | General Theory of Law and State |
 | 法律的道德性 | The Morality of Law |
+| 上海法治报 | Shanghai Law Journal |
+| 下降的轨迹 | The Descending Trail: Holmes' Path of the Law One Hundred Years Later |
 | 自然法与自然权利 | Natural Law and Natural Rights |
 | 什么是法理学？ | What is Jurisprudence? |
 | 法律哲学 | Legal Philosophies |
@@ -235,10 +252,12 @@
 | 依规而行 | Playing by the Rules |
 | 为法律科学而斗争 | Der Kampf um die Rechtswissenschaft |
 | 美国宪法：当代的批准 | The Constitution of the United States: Contemporary Ratification |
+| 「坏人」、好人与自我依赖者 | The 'Bad Man,' the Good, and the Self-Reliant |
 ## 人名
 
 | 中文 | 原文 |
 | --- | --- |
+| 阿尔舒勒 | Albert W. Alschuler |
 | 阿奎那 | Thomas Aquinas |
 | 阿拉里克 | Alaric |
 | 阿里·布托 | Zulfiqar Ali Bhutto |
@@ -248,6 +267,7 @@
 | 埃伏第乌斯 | Evodius |
 | 埃弗雷特 | Charles Warren Everett |
 | 埃利希 | Eugen Ehrlich |
+| 爱默生 | Ralph Waldo Emerson |
 | 埃塞尔 | Josef Esser |
 | 埃因格 | Karl Engisch |
 | 安布罗斯 | Ambrose |
@@ -261,6 +281,7 @@
 | 奥斯丁（J. L.） | J. L. Austin |
 | 奥斯丁（John） | John Austin |
 | 奥斯丁（Sarah） | Sarah Austin |
+| 巴尔金 | Jack M. Balkin |
 | 鲍林 | John Bowring |
 | 保罗森 | Stanley L. Paulson |
 | 贝卡里亚 | Cesare Beccaria |
@@ -271,8 +292,10 @@
 | 宾德赖特 | Uta Bindreiter |
 | 博丹 | Jean Bodin |
 | 博登海默 | Edgar Bodenheimer |
+| 伯顿 | Steven J. Burton |
 | 伯恩斯 | J. H. Burns |
 | 伯克 | Vernon Bourke |
+| 波洛克 | Frederick Pollock |
 | 波斯纳 | Richard A. Posner |
 | 波斯特玛 | Gerald J. Postema |
 | 波塔利斯 | Jean-Étienne-Marie Portalis |
@@ -281,6 +304,7 @@
 | 布克斯鲍姆 | Richard Buxbaum |
 | 布拉特曼 | Michael Bratman |
 | 布莱克斯通 | William Blackstone |
+| 布鲁尔 | Scott Brewer |
 | 布伦南 | William J. Brennan Jr. |
 | 布伦特 | Anthony Blunt |
 | 布洛克 | Penelope A. Bulloch |
@@ -292,6 +316,7 @@
 | 狄克逊 | Julie Dickson |
 | 第欧根尼·拉尔修 | Diogenes Laertius |
 | 杜阿尔特·德阿尔梅达 | Luís Duarte d'Almeida |
+| 多林科 | Mitchell N. Dolinko |
 | 恩迪科特 | T. A. O. Endicott |
 | 法伊欣格 | Hans Vaihinger |
 | 菲德罗斯 | Alfred Verdross |
@@ -306,6 +331,8 @@
 | 富特 | Philippa Foot |
 | 盖尤斯 | Gaius |
 | 格奥尔格·耶利内克 | Georg Jellinek |
+| 戈德利 | James Gordley |
+| 戈登 | Robert W. Gordon |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
 | 格雷 | Thomas C. Grey |
@@ -315,8 +342,10 @@
 | 古德哈特 | A. L. Goodhart |
 | 古特雷斯 | António Guterres |
 | 哈格斯特伦 | Axel Hägerström |
+| 哈克 | Susan Haack |
 | 哈特 | H. L. A. Hart |
 | 汉普希尔 | Stuart Hampshire |
+| 豪 | Mark DeWolfe Howe |
 | 赫尔姆霍兹 | R. H. Helmholz |
 | 荷兰德 | Thomas Erskine Holland |
 | 黑格尔 | G. W. F. Hegel |
@@ -324,10 +353,12 @@
 | 霍布斯 | Thomas Hobbes |
 | 霍菲尔德 | Wesley N. Hohfeld |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
+| 霍维茨 | Morton J. Horwitz |
 | 吉尔松 | Étienne Gilson |
 | 加德纳 | John Gardner |
 | 卡尔内阿德斯 | Carneades |
 | 卡尔·伦纳 | Karl Renner |
+| 卡汉 | Daniel M. Kahan |
 | 卡利克勒斯 | Callicles |
 | 卡纳里斯 | Claus-Wilhelm Canaris |
 | 凯尔森 | Hans Kelsen |
@@ -341,7 +372,9 @@
 | 柯克 | Edward Coke |
 | 克拉克 | Samuel Clarke |
 | 克莱默 | Matthew H. Kramer |
+| 克劳斯 | J. S. Kraus |
 | 克勒安忒斯 | Cleanthes |
+| 克里尔 | James E. Krier |
 | 克卢格 | Ulrich Klug |
 | 克罗 | Michael Bertram Crowe |
 | 克律西波斯 | Chrysippus |
@@ -352,6 +385,7 @@
 | 拉德布鲁赫 | Gustav Radbruch |
 | 拉克坦提乌斯 | Lactantius |
 | 拉伦茨 | Karl Larenz |
+| 拉斯基 | Harold J. Laski |
 | 拉兹 | Joseph Raz |
 | 莱昂斯 | David Lyons |
 | 赖尔 | Gilbert Ryle |
@@ -362,10 +396,12 @@
 | 兰代尔 | Christopher Columbus Langdell |
 | 朗 | A. A. Long |
 | 朗尼根 | Bernard Lonergan |
+| 勒纳 | Sanford Levinson |
 | 利斯卡 | Anthony J. Lisska |
 | 良十三世 | Leo XIII |
 | 刘易斯 | David Lewis |
 | 卢埃林 | Karl N. Llewellyn |
+| 卢班 | David Luban |
 | 鲁菲努斯 | Rufinus |
 | 卢梭 | Jean-Jacques Rousseau |
 | 罗伯特·塔克 | Robert W. Tucker |
@@ -395,10 +431,12 @@
 | 默克尔 | Adolf Julius Merkl |
 | 莫里森 | W. L. Morison |
 | 莫里斯·菲尼斯 | Maurice Stericker Finnis |
+| 纳根 | W. P. Nagan |
 | 奈特 | Max Knight |
 | 涅尔 | W. B. Kneale |
 | 纽拉特 | Otto Neurath |
 | 纽曼 | John Henry Newman |
+| 努斯鲍姆 | Martha C. Nussbaum |
 | 诺齐克 | Robert Nozick |
 | 帕特森 | Dennis Patterson |
 | 潘卡尔 | Servais Pinckaers |
@@ -423,6 +461,7 @@
 | 石里克 | Moritz Schlick |
 | 施米特 | Carl Schmitt |
 | 施特劳斯 | Leo Strauss |
+| 施瓦布 | Stewart J. Schwab |
 | 斯宾诺莎 | Baruch de Spinoza |
 | 司各脱 | John Duns Scotus |
 | 斯卡利亚 | Antonin Scalia |
@@ -440,10 +479,12 @@
 | 韦伯 | Max Weber |
 | 维多利亚 | Francisco de Vitoria |
 | 韦尔 | František Weyr |
+| 韦尔斯 | C. P. Wells |
 | 维莱 | Michel Villey |
 | 韦奇 | Henry Veatch |
 | 韦斯曼 | Friedrich Waismann |
 | 维特根斯坦 | Ludwig Wittgenstein |
+| 温伯格 | Louise Weinberg |
 | 温德沙伊得 | Bernhard Windscheid |
 | 温克斯 | Lars Vinx |
 | 沃尔德伦 | Jeremy Waldron |
@@ -451,9 +492,11 @@
 | 乌尔比安 | Ulpian |
 | 希玛 | Kenneth Einar Himma |
 | 西姆蒙兹 | N. E. Simmonds |
+| 西普 | David J. Seipp |
 | 西塞罗 | Marcus Tullius Cicero |
 | 希廷格 | Russell Hittinger |
 | 夏皮罗 | Scott J. Shapiro |
+| 夏皮罗（Fred R.） | Fred R. Shapiro |
 | 肖尔 | Frederick Schauer |
 | 小西庇阿 | P. Cornelius Scipio Aemilianus |
 | 休谟 | David Hume |
@@ -463,6 +506,7 @@
 | 耶林 | Rudolf von Jhering |
 | 耶罗米 | Jerome |
 | 约翰·麦凯勒·斯图尔特 | John McKellar Stewart |
+| 詹姆斯 | William James |
 | 詹姆斯一世 | James I |
 | 珍妮弗 | Jenifer Hart |
 | 芝诺 | Zeno of Citium |
@@ -470,7 +514,12 @@
 
 | 中文 | 原文 |
 | --- | --- |
+| 价值无涉 | value-free |
+| 路径依赖 | path dependence |
 | 命令说 | command theory |
+| 斯堪的纳维亚现实主义 | Scandinavian legal realism |
+| 替代说 | supersession thesis |
+| 预测 | prediction |
 | 预测论 | prediction theory |
 | 纯粹法学 | Reine Rechtslehre (pure theory of law) |
 | 规则体系 | a system of rules |
