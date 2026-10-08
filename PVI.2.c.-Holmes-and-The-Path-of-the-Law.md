@@ -4,7 +4,7 @@
 
 ## 一、引言：一篇演讲何以成为分水岭
 
-1897 年 1 月 8 日，霍姆斯（Oliver Wendell Holmes, Jr.）在波士顿大学法学院新讲堂落成典礼上发表讲演，同年三月以《法律之道》为题刊于 ***《哈佛法律评论》（Harvard Law Review）*** 第十卷。课程大纲以一句话划定第六单元「法律现实主义」的范围——美国法律现实主义（霍姆斯、卢埃林（Karl N. Llewellyn）、弗兰克（Jerome Frank））、斯堪的纳维亚现实主义（Scandinavian legal realism），以及「行动中的法律与书本上的法律」之争——又把该条目经典文献的首位留给这篇讲演。这条谱系为何必须从一篇一百二十多年前的讲演读起？答案在于，它换了一种方式提出那个最古老的问题。讲演开篇即宣告：<!-- original:start -->When we study law we are not studying a mystery but a well known profession.<!-- original:end -->（我们研究法律，并非研究神秘之物，而是研究一个人所共知的职业。）紧接着，霍姆斯把这门职业的研究对象归结为预测（prediction）：<!-- original:start -->The object of our study, then, is prediction, the prediction of the incidence of the public force through the instrumentality of the courts.<!-- original:end -->（我们研究的对象因而是预测，即公共强制经由法院而发生的预测。）「法律是什么」由此被重提为一个可以经验检验的问题：不问体系如何演绎，而看法院实际上将如何。这一转向规定了本讲的读法。全章依四重问题层次展开：先看文本（text），考订讲演的来历与论证次序；再看阐释（interpretation），梳理后人归纳的三条读法；继而看论辩（debate），追述围绕「坏人」（the bad man）隐喻、价值无涉（value-free）批判与「替代说」（supersession thesis）的百年争点；最后看遗产（legacy），辨明这篇讲演同法律现实主义运动的边界。章末附中文译介与阅读路径，供进一步研读。
+1897 年 1 月 8 日，霍姆斯（Oliver Wendell Holmes, Jr.）在波士顿大学法学院新讲堂落成典礼上发表讲演，同年三月以《法律之道》为题刊于 ***《哈佛法律评论》（Harvard Law Review）*** 第十卷。课程大纲以一句话划定第六单元「法律现实主义」的范围——美国法律现实主义（霍姆斯、卢埃林（Karl N. Llewellyn）、弗兰克（Jerome Frank））、斯堪的纳维亚现实主义（Scandinavian legal realism），以及「行动中的法律与书本上的法律」之争——又把该条目经典文献的首位留给这篇讲演。这条谱系为何必须从一篇一百二十多年前的讲演读起？答案在于，它换了一种方式提出那个最古老的问题。讲演开篇即宣告：<!-- original:start -->When we study law we are not studying a mystery but a well known profession.<!-- original:end -->（我们研究法律，并非研究神秘之物，而是研究一个人所共知的职业。）紧接着，霍姆斯把这门职业的研究对象归结为预测（prediction）：<!-- original:start -->The object of our study, then, is prediction, the prediction of the incidence of the public force through the instrumentality of the courts.<!-- original:end -->（我们研究的对象因而是预测，即公共强制经由法院而发生的预测。）「法律是什么」由此被重提为一个可以经验检验的问题：不问体系如何演绎，而看法院实际上将如何。这一转向规定了本讲的读法。全章依四重问题层次展开：先看文本（text），考订讲演的来历与论证次序；再看阐释（interpretation），梳理后人归纳的三条读法；继而看论辩（debate），追述围绕「坏人」（the bad man）隐喻、价值无涉（value-free）批判与「替代说」（supersession thesis）的百年争点；最后看遗产（legacy），辨明这篇讲演同法律现实主义运动的边界。章末附阅读路径，供进一步研读。
 
 > **思考：** 引言说，霍姆斯把「法律是什么」从体系的演绎转成对法院实际所为的预言，其重要性不在给出完整学说，而在使这一问题可以接受经验检验。这一转向的分量，不妨用一个当代情境来掂量：设想一部机器，能够穷举全部判例与制定法，对任何案件的结局作出与资深法官同样可靠的预言。霍姆斯在重提根本问题时并未预设答案：<!-- original:start -->Take the fundamental question, What constitutes the law?<!-- original:end -->（试取这一根本问题：法律由什么构成？）提问的形式尚未变，判准却已经由「体系之演绎」移向「法院实际之所为」。倘若机器的预言与法官的预言同样算数，「对法院实际所为的预测」这一法律观仍然缺少什么？倘若你认为所余者不过是速度与规模之差，预测论便已经近乎穷尽法律的要义；倘若你觉得所失者正是规则之所以约束人的东西，那么被移走的判准又是什么？请带着这一问进入本章，读完各节之后再回看：你的回答是否动摇，又是在哪一节动摇的。
 
@@ -142,19 +142,7 @@
 
 > **思考：** 戈登在把本文与标准的职业讲演对读时，给出一句可作判别之用的判语：<!-- original:start -->But the most dramatic contrast between The Path of the Law and the standard vocational speech is not in what is mocked but what is missing.<!-- original:end -->（然而《法律之道》与标准职业讲演之间最触目的对照，不在它讥讽了什么，而在它缺少了什么。）请循此追问：同一份文本能否同时被读成实证主义宣言、职业训诫与科学纲领？三种读法所取者并不在一处——一者取其分离之命题，一者据其「所缺」而立论，一者验其所承诺的科学纲领是否成立；而它们是否互斥，取决于判别之标准落在哪里。请再进一步：倘若标准落在文本之上，则以文本本有之义为准，三者终须择一；倘若落在读者之上，则读法随读者之需要而定，三者可以并存而各得其所；倘若落在所问之问题上，则每一读法各自成其问题框架，而判别之标准遂转为「此问是否值得一问」。设今日有一套生成系统，同一份文本在不同的任务提示之下读出不同的面貌——其所讥讽者随提示而变，其所缺者亦随提示而隐；则文本之为一，究竟是被读出之物，还是提示所造之物？请一并追问：戈登这句判语之所以可用，是否正因为它检验的是「所缺」——凡有所读，必有所遗，而所遗者恰是判别读法的凭据。
 
-## 十五、中文语境：三部中译与汉语学界的讨论
-
-汉语学界认识本篇，所据不止一种文本。译本之数，中文文献所记者已经两度增加：王岩云 2011 年称<!-- original:start -->目前国内至少有六个中译本<!-- original:end -->，周欣 2023 年则记<!-- original:start -->公开发表的译本，不下十种<!-- original:end -->，并比较其中九种。因此节题之「三部」，宜读作载体之三类而非数量之三：期刊译文随刊流通而便于引证，如<!-- original:start -->许章润译，法律之道，《环球法律评论》，2001，（3）<!-- original:end -->，此亦题名译作《法律之道》之一例；文集与选本中的译文附于编纂而提供上下文，如<!-- original:start -->张芝梅，陈绪刚译，《法律的道路及其影响》，北京大学出版社，2005<!-- original:end -->，又如刘思达译、张芝梅校 ***《霍姆斯读本：论文与公共演讲选集》（The Holmes Reader）*** （上海三联书店 2009 年）——该本中英对照，收论文与演讲十六篇，***《法律的道路》（The Path of the Law）*** 只居其一，其长处在使读者看到该篇与其余诸篇的同异，其限度则在选本只能给出并置之位置，不能替代围绕该篇的百年论辩；中英对照单行本便于逐句对读，如<!-- original:start -->李俊晔译，《法律的道路》，中国法制出版社，2018<!-- original:end -->。
-
-译本之别不止于体例，亦及于读法。王岩云论同一句之诸译时说得明白：<!-- original:start -->对于这句话，有着多种翻译。不同的译法既反映了译者的语言转换能力，也体现了译者对霍姆斯法律思想的不同理解。<!-- original:end -->试举一端：霍姆斯设问中的征用权一语，诸译或者作「土地征用权」，或者作「地产征用权」，汪庆华译本则作<!-- original:start -->依据工厂条例或法规授权取得一块有名的领地所引起的责任<!-- original:end -->——「有名的领地」系由字面求解而生之讹译。一名之差，所涉者是权利之性质而非措辞之雅俗；读者倘若由此入手，便无从把该句读作关于征用权之设问。因此译文的选择本身已经是一种阐释；各译本之高下，本节不作评断。
-
-中文书刊与机构网站上另有两处流传之误必须予以校正。其一，谓本篇「首次发表于 1898 年」。此说随 2018 年中译本的出版说明进入中文报刊：***《上海法治报》（Shanghai Law Journal）*** 书讯栏即作<!-- original:start -->霍姆斯的论文 《法律的道路》 首次发表于1898年<!-- original:end -->，铁岭市中级人民法院网站的荐书页所载为同一段说明；其正解已见本篇第三节——讲演作于 1897 年 1 月 8 日，同年三月刊于《哈佛法律评论》第十卷——此处只记流传，不复征引原刊刊头。其二，谓该文在引证率研究中「排名第二」。此说并非无据，其失在省去年份与出处：芝加哥-肯特法学院的夏皮罗（Fred R. Shapiro）***《被引最多的法律评论论文（再探）》（The Most-Cited Law Review Articles Revisited）*** （1996 年）据社会科学引证索引所计者（1956 年 5 月至 1995 年 5 月）列该文第五，计 719 次，表一行作<!-- original:start -->5. 719 Oliver Wendell Holmes, Jr., The Path of the Law, 10 HARV. L. REV. 457 (1897).<!-- original:end -->；克里尔与施瓦布（James E. Krier、Stewart J. Schwab）1997 年另据 Westlaw 之期刊与法律评论（JLR）数据库复查，列该文第二，计 848 次，其附录一行并置两组数字：<!-- original:start -->2 O.W. Holmes, The Path of the Law, 10 848 719 5 HARV. L. REV. 457 (1897).<!-- original:end -->。可见「第二」与「第五」各有所本，差别在数据库与年份；凡单举其一而不注所据者，皆不足为凭。
-
-由此可得中文读者的读法：初读宜取中英对照单行本，逐句核对关键句之译名，尤以「坏人的视角」「预测」「征用权」一类术语为要；既读之后欲知该篇在论辩史中的位置，则宜取文集译本与专题论文——译本给出的是文本，论辩史给出的才是问题。凡引原文，仍以 1897 年刊本为准；本节所举各译只作对照，不得以译文充当原文。
-
-> **思考：** 周欣论法律翻译之难，其结语句正落在定名一事上：<!-- original:start -->法律文本的语言向来繁复，又加之我国为大陆法系，常用之术语名词和英美法系内涵和外延多有不同，如何定夺，实非易事，所谓“一名之立，旬月踟蹰”。<!-- original:end -->她所说者是术语：两个法系常用之名，其内涵与外延并不相合，故为一名定夺，往往旬月难决。请循此追问：定名既然是决断，那么译文的选择本身是否已经是一种阐释——译者所取之名即是他所认之义，而读者既由名入义，便已经随译者之取舍而读书？请再进一步：以「法律之道」还是《法律的道路》为题，会带来什么差别？「道」兼门径与义理，「道路」则偏途径与行程；一名之差，所引出的读法并不相同——前者许人问「法律人当走哪一条路」，后者只把篇题读作一条已然铺就的路径。设今日有一部以单一语料训成、只以流通度为判准的自动翻译系统，遇此等无从对应之名，便取流通最广者以实之；则「旬月踟蹰」一类的决断，究竟是被省去的工夫，还是被移走的责任？请一并追问：倘若译名的择取已经属于阐释，那么读者所读到的，究竟是原文之义，还是译者所定之义？
-
-## 十六、阅读路径
+## 十五、阅读路径
 
 阅读次序要服务于问题，不服务于文献的多少。本篇原文连同上百年的评论读来是一大堆；倘若无次序，读者只依引证频次或者名家推荐去取，结果是每篇都读过而问题尚未立。次序之正当性不在省时，而在它回答了「为何先读这一篇」。第一读是原文，宜配中英对照本逐句对读两遍。霍姆斯开篇自定其对象，谓所研究者非神秘之物而为人所共知的职业（其原文已见第一节，此处不复引）。此语必须自原文读出而不能自评论转述，因为全篇的自我限制皆在此语之下：凡自谓「研究法律」之作，皆必须先受此语检验。
 
@@ -242,3 +230,4 @@
 This chapter is authored by iLINGBIN. All rights reserved: without prior written permission, the material may not be reproduced, adapted, compiled, translated, uploaded online, made into derivative teaching materials, or used commercially. Lecturing, projection and photocopying for teaching purposes within the classroom fall within the permitted scope; public publication, online disclosure, commercial training or secondary adaptation require prior written consent. See the [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE) file at the repository root.
 
 © 2026 iLINGBIN. All Rights Reserved.
+
