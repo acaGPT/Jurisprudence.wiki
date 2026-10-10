@@ -144,15 +144,15 @@
 
 ## 十五、阅读路径
 
-阅读次序要服务于问题，不服务于文献的多少。本篇原文连同上百年的评论读来是一大堆；倘若无次序，读者只依引证频次或者名家推荐去取，结果是每篇都读过而问题尚未立。次序的正当性不在省时，而在它回答了「为何先读这一篇」。第一读是原文，宜配中英对照本逐句对读两遍。霍姆斯开篇自定其对象，谓所研究的不是神秘的东西，而是人所共知的职业（原文已见第一节，此处不再引）。此语必须自原文读出而不能自评论转述，因为全篇的自我限制都在此语之下：凡是自谓「研究法律」之作，都必须先受此语检验。
+阅读次序要服务于问题，不服务于文献的多少。本篇原文连同上百年的评论读来是一大堆；倘若无次序，读者只依引证频次或者名家推荐去取，结果是每篇都读过，问题却尚未立。次序的正当性不在省时，而在它回答了「为何先读这一篇」。第一读是原文，宜配中英对照本逐句对读两遍。霍姆斯开篇自定对象，谓所研究的不是神秘的东西，而是人所共知的职业（原文已见第一节，这里不再引）。这句话必须自原文读出而不能自评论转述，因为全篇的自我限制都在这句话之下：凡是自谓「研究法律」的著作，都必须先受这句话检验。
 
-第二读是一篇讲演史考证。西普考证该文的来历：<!-- original:start -->Holmes delivered the speech on January 8, 1897, one hundred years ago. The speech was first published by Boston University in pamphlet form2 and appeared again, under the title The Path of the Law, in the shortlived Boston Law School Magazine in February 1897.<!-- original:end -->（霍姆斯于一百年前的 1897 年 1 月 8 日发表此讲演。该讲演先由波士顿大学印为单行本，旋于 1897 年 2 月以《法律之道》为题重刊于短命的 ***《波士顿法学院杂志》（Boston Law School Magazine）*** 。）又记当日典礼：<!-- original:start -->At 2:00 p.m., the formal dedication ceremonies were to commence for Isaac Rich Hall, the former Mt. Vernon Church and new home of Boston University School of Law, at 11 Ashburton Place.<!-- original:end -->（下午二时，艾萨克·里奇堂——原为弗农山教堂、今为波士顿大学法学院新址——的正式落成典礼即将开始，地点在阿什伯顿坊十一号。）读者由此知道所读的不是一篇投稿，而是一篇在旧教堂改作讲堂的典礼上说出的话；其「职业致辞」的文类，非自文字风格可以辨认。
+第二读是一篇讲演史考证。西普考证该文的来历：<!-- original:start -->Holmes delivered the speech on January 8, 1897, one hundred years ago. The speech was first published by Boston University in pamphlet form2 and appeared again, under the title The Path of the Law, in the shortlived Boston Law School Magazine in February 1897.<!-- original:end -->（霍姆斯于一百年前的 1897 年 1 月 8 日发表此讲演。该讲演先由波士顿大学印为单行本，旋于 1897 年 2 月以《法律之道》为题重刊于短命的 ***《波士顿法学院杂志》（Boston Law School Magazine）*** 。）又记当日典礼：<!-- original:start -->At 2:00 p.m., the formal dedication ceremonies were to commence for Isaac Rich Hall, the former Mt. Vernon Church and new home of Boston University School of Law, at 11 Ashburton Place.<!-- original:end -->（下午二时，艾萨克·里奇堂——原为弗农山教堂、今为波士顿大学法学院新址——的正式落成典礼即将开始，地点在阿什伯顿坊十一号。）读者由此知道所读的不是一篇投稿，而是一篇在旧教堂改作讲堂的典礼上说出的话；它那「职业致辞」的文类，非自文字风格可以辨认。
 
-第三读是一篇伦理批评。卢班于百年纪念文中把该文读作好律师的隐含定义，并自陈此读法之功用：<!-- original:start -->In short, reading Path as an implicit definition of the good lawyer helps us distinguish the sound from the specious in the essay's jurisprudence.<!-- original:end -->（简言之，把《法律之道》读作好律师的隐含定义，有助于在该文的法理学中区分扎实的部分与似是而非的部分。）此读法使读者进入争论：所争者不是该文说了什么，而是它对律师提出的要求能否成立。
+第三读是一篇伦理批评。卢班于百年纪念文中把该文读作好律师的隐含定义，并自陈这一读法的功用：<!-- original:start -->In short, reading Path as an implicit definition of the good lawyer helps us distinguish the sound from the specious in the essay's jurisprudence.<!-- original:end -->（简言之，把《法律之道》读作好律师的隐含定义，有助于在该文的法理学中区分扎实的部分与似是而非的部分。）这一读法使读者进入争论：所争的不是该文说了什么，而是它对律师提出的要求能否成立。
 
-末读是一篇重估。哈克自问二句起手：<!-- original:start -->This all started with a deceptively simple-sounding pair of questions: "What is legal pragmatism, and is there anything worthwhile in it?"<!-- original:end -->（这一切始于一对听来简单的问题：何谓法律实用主义，其中有何值得保留者？）此问不是「霍姆斯对否」，而是「此一传统中何者值得保留」，所以它给读者的不是结论而是一副衡量的尺子——置于末位，读罢前几篇才能拿得起它。原典选读可取全篇原文、《普通法》开篇（见第三、六节）与霍姆斯致波洛克（Frederick Pollock）通信集中和科学观相关的段落（见第四节）；可选延伸为剑桥文集全部篇章（第十二节）、价值无涉批判诸篇及其成书形态（第十节）、替代说与哈特的规则理论（第十一、十四节）。此两栏只作指向，各条的实质见其所在之节。
+末读是一篇重估。哈克自问二句起手：<!-- original:start -->This all started with a deceptively simple-sounding pair of questions: "What is legal pragmatism, and is there anything worthwhile in it?"<!-- original:end -->（这一切始于一对听来简单的问题：何谓法律实用主义，其中有何值得保留者？）这一问不是「霍姆斯对否」，而是「此一传统中何者值得保留」，所以它给读者的不是结论而是一副衡量的尺子——置于末位，读罢前几篇才能拿得起它。原典选读可取全篇原文、《普通法》开篇（见第三、六节）与霍姆斯致波洛克（Frederick Pollock）通信集中和科学观相关的段落（见第四节）；可选延伸为剑桥文集全部篇章（第十二节）、价值无涉批判诸篇及其成书形态（第十节）、替代说与哈特的规则理论（第十一、十四节）。这两栏只作指向，各条的实质见它所在的章节。
 
-> **思考：** 霍姆斯在论研习罗马法之利病时，插入一句对年轻人的告诫：<!-- original:start -->The advice of the elders to young men is very apt to be as unreal as a list of the hundred best books.<!-- original:end -->（长辈对年轻人的建议，极易流于不切实际，如同一份「百佳书目」。）他这句讥语的锋刃原指向研习罗马法的劝告，本节把它推及一般书单。请循此追问：一份阅读路径与它所取代的那种「百佳书目」，区别究竟何在？路径安排次序，书单罗列名目；而次序倘若只为省时，其正当性便不在自身——它必须回答「为何先读这一篇」，而「因为它重要」并不足以作答。请再进一步：设今日有一种推荐系统，能按主题为读者排出「必读」的次序，其依据或为引证频次、或为名家的推荐、抑或为课程的既有安排；那么它所排的次序，与本节所排的次序，差别何在？前者的次序随统计口径与流行风尚而变，后者的次序则以「先立文本、次定场合、再入争论、末得判准」为骨架——前者问「哪一篇更被众人所读」，后者问「读完哪一篇之后，方能读得懂下一篇」。请一并追问：倘若一套系统所排的次序完全依据读者已读与未读的距离来安排，那么它能提供的，只是最短路径，而非通向问题的道路；此时「读完」与「读懂」之间的距离，究竟由谁来丈量？
+> **思考：** 霍姆斯在论研习罗马法的利弊时，插入一句对年轻人的告诫：<!-- original:start -->The advice of the elders to young men is very apt to be as unreal as a list of the hundred best books.<!-- original:end -->（长辈对年轻人的建议，极易流于不切实际，如同一份「百佳书目」。）他这句讥语的锋刃原指向研习罗马法的劝告，本节把它推及一般书单。请循这一点追问：一份阅读路径与它所取代的那种「百佳书目」，区别究竟在哪里？路径安排次序，书单罗列名目；而次序倘若只为省时，它的正当性便不在自身——它必须回答「为何先读这一篇」，而「因为它重要」并不足以作答。请再进一步：设今日有一种推荐系统，能按主题为读者排出「必读」的次序，它的依据或为引证频次、或为名家的推荐、抑或为课程的既有安排；那么它所排的次序，与本节所排的次序，差别在哪里？前者的次序随统计口径与流行风尚而变，后者的次序就以「先立文本、次定场合、再入争论、末得判准」为骨架——前者问「哪一篇更被众人所读」，后者问「读完哪一篇之后，方能读得懂下一篇」。请一并追问：倘若一套系统所排的次序完全依据读者已读与未读的距离来安排，那么它能提供的，只是最短路径，而非通向问题的道路；此时「读完」与「读懂」之间的距离，究竟由谁来丈量？
 
 ## 参考文献
 
@@ -167,7 +167,7 @@
 - Howe, M. D. (1951) ‘Holmes’ Positivism: A Brief Rejoinder’, *Harvard Law Review*, vol. 64, p. 937。DOI 10.2307/1336625
 - Rogat, Y. (1964) ‘The Judge as Spectator’, *University of Chicago Law Review*, vol. 31, p. 213。
 - White, G. E. (1971) ‘The Rise and Fall of Justice Holmes’, *University of Chicago Law Review*, vol. 39, p. 51。
-- Twining, W. (1973) ‘Bad Man Revisited’, *Cornell Law Review*, vol. 58, p. 275；另收入其论文集（Routledge, 2002）。
+- Twining, W. (1973) ‘Bad Man Revisited’, *Cornell Law Review*, vol. 58, p. 275；另收入他的论文集（Routledge, 2002）。
 - Hantzis, C. W. (1988) ‘Legal Innovation Within the Wider Intellectual Tradition: The Pragmatism of Oliver Wendell Holmes, Jr.’, *Northwestern University Law Review*, vol. 82, p. 541。
 - Shapiro, F. R. (1996) ‘The Most-Cited Law Review Articles Revisited’, *Chicago-Kent Law Review*, vol. 71, p. 751。
 - Alschuler, A. W. (1997) ‘The Descending Trail: Holmes’ Path of the Law One Hundred Years Later’, *Florida Law Review*, vol. 49, p. 353。
@@ -205,7 +205,7 @@
 - Perry, S. R. (2000) ‘Holmes versus Hart: The Bad Man in Legal Theory’, pp. 158–196。
 - Shapiro, S. J. (2000) ‘The Bad Man and the Internal Point of View’, pp. 197–210。
 - Wells, C. P. (2000) ‘Oliver Wendell Holmes, Jr., and William James: The Bad Man and the Moral Life’, pp. 211–230。
-- **其他正文各节实际征引之文献**
+- **其他正文各节实际征引的文献**
 - Touster, S. (1981–82) ‘Holmes a Hundred Years Ago: The Common Law and Legal Theory’, *Hofstra Law Review*, vol. 10, pp. 673–717。
 - Krier, J. E. & Schwab, S. J. (1997) ‘The Cathedral at Twenty-Five: Citations and Impressions’, *Yale Law Journal*, vol. 106, pp. 2121–2147。
 - Burton, S. J. (ed.) (2000) *The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr.*, Cambridge: Cambridge University Press。
