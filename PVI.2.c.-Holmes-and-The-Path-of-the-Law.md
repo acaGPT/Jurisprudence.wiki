@@ -205,11 +205,6 @@
 - Perry, S. R. (2000) ‘Holmes versus Hart: The Bad Man in Legal Theory’, pp. 158–196。
 - Shapiro, S. J. (2000) ‘The Bad Man and the Internal Point of View’, pp. 197–210。
 - Wells, C. P. (2000) ‘Oliver Wendell Holmes, Jr., and William James: The Bad Man and the Moral Life’, pp. 211–230。
-- **中译本**
-- 霍姆斯：《法律之道》，许章润译，载 ***《环球法律评论》（Global Law Review）*** 2001 年第 3 期。
-- 霍姆斯：***《法律的道路及其影响：小奥利弗·温德尔·霍姆斯的遗产》（The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr.）*** ，斯蒂文·J. 伯顿编，张芝梅、陈绪刚译，北京：北京大学出版社，2012 年（重排本；初版 2005 年；ISBN 9787301203750）。
-- 霍姆斯：《霍姆斯读本：论文与公共演讲选集》，刘思达译、张芝梅校，上海：上海三联书店，2009 年。
-- 霍姆斯：《法律的道路》，李俊晔译，北京：中国法制出版社，2018 年（中英文对照·全新译本；ISBN 978-7-5093-9233-1）。
 - **其他正文各节实际征引之文献**
 - Touster, S. (1981–82) ‘Holmes a Hundred Years Ago: The Common Law and Legal Theory’, *Hofstra Law Review*, vol. 10, pp. 673–717。
 - Krier, J. E. & Schwab, S. J. (1997) ‘The Cathedral at Twenty-Five: Citations and Impressions’, *Yale Law Journal*, vol. 106, pp. 2121–2147。
@@ -219,7 +214,6 @@
 - 王岩云：〈霍姆斯的法律预测理论〉，《国家检察官学院学报》2011 年第 4 期，第 46–52 页。
 - 〈书架〉，《上海法治报》2018 年 7 月 18 日 B02 版「非常阅读」栏目。
 - 〈【好书推荐】《法律的道路》〉，辽宁省铁岭市中级人民法院网站，2018 年 11 月。
-- 周欣：〈法律文本翻译的难点与对策——以《法律的道路》译本比较为例〉，《双语媒体号》2023 年第 28 期。
 
 ## 版权协议（Licence）
 
