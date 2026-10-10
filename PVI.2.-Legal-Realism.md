@@ -184,8 +184,8 @@ internal normative statement of a special kind”
 - Pound, R. (1910) 'Law in Books and Law in Action', American Law Review, vol. 44, no. 1, pp. 12-36.
 - Llewellyn, K. N. (1930) 'A Realistic Jurisprudence: The Next Step', Columbia Law Review, vol. 30, pp. 431-465.[^oa-6b0d107bdee510dc]
 - Llewellyn, K. N. (1931) 'Some Realism about Realism: Responding to Dean Pound', Harvard Law Review, vol. 44, no. 8, pp. 1222-1264.[^oa-9a484f793c2c48a1]
-- Frank, J. (1930) Law and the Modern Mind, New York: Coward-McCann; 2nd edn 1949.
-- Olivecrona, K. (1939) Law as Fact, Copenhagen: Einar Munksgaard; London: Oxford University Press.
+- Frank, J. (1930) Law and the Modern Mind, New York: Coward-McCann; 2nd edn 1949. [Archive.org](https://archive.org/details/in.ernet.dli.2015.275269)
+- Olivecrona, K. (1939) Law as Fact, Copenhagen: Einar Munksgaard; London: Oxford University Press. [Archive.org](https://archive.org/details/in.ernet.dli.2015.275271)
 - Hägerström, A. (1953) Inquiries into the Nature of Law and Morals, ed. K. Olivecrona, trans. C. D. Broad, Stockholm: Almqvist & Wiksell.
 - Ross, A. (1958) On Law and Justice, trans. M. Dutton, London: Stevens & Sons (Danish original 1953).
 - Hart, H. L. A. (1959) 'Scandinavian Realism', Cambridge Law Journal, vol. 17, no. 2, pp. 233-240.[^oa-e0cc77692eaf4c05]
