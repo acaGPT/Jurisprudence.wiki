@@ -18,9 +18,7 @@
 | 哈佛法律评论 | Harvard Law Review |
 | 坏人与好律师 | The Bad Man and the Good Lawyer: A Centennial Essay on Holmes's The Path of the Law |
 | 坏人重探 | Bad Man Revisited |
-| 环球法律评论 | Global Law Review |
 | 霍姆斯的失败 | Holmes' Failure |
-| 霍姆斯读本：论文与公共演讲选集 | The Holmes Reader |
 | 霍姆斯实证主义：简短答辩 | Holmes' Positivism — An Addendum |
 | 讲演集 | Speeches |
 | 普通法 | The Common Law |
