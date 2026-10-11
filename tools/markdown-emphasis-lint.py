@@ -45,6 +45,8 @@
     --json          以 JSON 输出, 供其他脚本消费
     --fix           就地修复 E001(去掉内侧空白)与 E003(在标记外侧插一个空格)
     --auto / --yes  与 --fix 同义, 用于非交互式批量执行
+    --allow-table-proof-mark  允许表格末格校对星号(默认关闭)
+    --warn-cjk-italic         启用 W001 中文斜体风格提示(默认关闭)
     --strict        W 级也计入失败(默认仅 E 级使退出码非 0)
     --quiet         只打印汇总行
     --show-fix      打印修复前后的对应行, 便于人工复核
@@ -77,21 +79,27 @@ FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 RUN_RE = re.compile(r"\*{1,}")
 # 行首 "* " 与 "* 内容 *" 是无序列表项, 不是失效的强调, 整行排除
 BULLET_RE = re.compile(r"^ {0,3}\*(?=[ \t]|$)")
-# 校对标记: Glossary 凡例明写「原文栏末缀星号(*)者, 表示该条译名与原文已经人工核校」。
-# 它是紧跟单元格内容、夹在最后一个 | 之前的那个星号, 不是强调标记(2026-09-26 实测
-# Glossary 28 处, 全部落在此形态上)。判定顺序: 行首是表格行 -> 取行内最后一个
-# 「非空白字符 + 星号 + 空白*|」-> 把它摘掉再数奇偶。
-PROOF_MARK_RE = re.compile(r"^ *(?:\|.*?)?\S\*(?= *\|? *$)")
+# 可选的文档体例：最后一个表格单元格以星号表示校对完成。
+# 仅忽略那个星号，其他单元格中的未闭合强调仍须检查。
+PROOF_MARK_RE = re.compile(r"(?<=\S)\*(?= *\| *$)")
 
 
-def proof_mark(masked):
-    """若本行带校对标记(Glossary 凡例: 原文栏末缀星号 = 已人工核校), 返回
-    (摘掉该星号后的文本, 标记); 否则原样返回。判定须与 scan_line 一致。"""
-    pm = PROOF_MARK_RE.match(masked)
+def proof_mark(masked, allow_table_proof_mark=False):
+    """调用者显式启用时，屏蔽最后一格的校对星号，保持列号不变。"""
+    pm = PROOF_MARK_RE.search(masked) if allow_table_proof_mark and masked.lstrip().startswith("|") else None
     if pm:
-        return masked[:pm.start()] + masked[pm.end():], pm.group(0)
+        delims = build_delims(masked)
+        for open_index, close_index in pair_emphasis(delims):
+            opener = delims[open_index]
+            closer = delims[close_index]
+            if (opener["can_open"]
+                    and "|" not in masked[opener["end"]:closer["pos"]]
+                    and closer["pos"] <= pm.start() < closer["end"]):
+                return masked, None
+        return masked[:pm.start()] + " " + masked[pm.end():], pm.group(0)
     return masked, None
-# 中文判定范围一律用 chr() 拼接, 不手写 CJK 字符(见本仓库记忆: 手写全角标点会退化)
+
+# 中文判定范围一律用 chr() 拼接, 不手写 CJK 字符(避免编辑器替换全角字符)
 CJK_RE = re.compile("[" + chr(0x3000) + "-" + chr(0x303F) +
                     chr(0x4E00) + "-" + chr(0x9FFF) +
                     chr(0xFF00) + "-" + chr(0xFFEF) + "]")
@@ -267,16 +275,16 @@ def make_issue(rule, line, lineno, start, end, frag, fixes):
     }
 
 
-def scan_line(line, lineno, path):
+def scan_line(line, lineno, path, allow_table_proof_mark=False, warn_cjk_italic=False):
     """扫描单行, 返回去重后的问题字典列表."""
     masked = mask_line(line)
     issues = []
 
-    # 先摘掉校对标记再数奇偶, 否则 Glossary 里缀星号核校过的条目会被当成未闭合
-    probe, _proof = proof_mark(masked)
+    probe, _proof = proof_mark(masked, allow_table_proof_mark)
     if probe.count("*") % 2 == 1:
         issues.append(make_issue("E002", line, lineno, None, None,
                                  line[:80], None))
+    masked = probe
     if BULLET_RE.match(masked):
         return issues
 
@@ -309,7 +317,7 @@ def scan_line(line, lineno, path):
             issues.append(make_issue(
                 rule, line, lineno, start, end,
                 line[start:end], fixes or None))
-        elif op["len"] == 1 and CJK_RE.search(gap):
+        elif warn_cjk_italic and op["len"] == 1 and CJK_RE.search(gap):
             # 单星号斜体包住中文: 内侧无空白, 强调本身成立, 只是语体不合习惯
             issues.append(make_issue(
                 "W001", line, lineno, start, end, line[start:end], None))
@@ -333,6 +341,7 @@ def scan_line(line, lineno, path):
             continue                       # 乘法字面, 两个星号本来就该分开
         lead = leading_ws(masked[op["end"]:cl["pos"]])
         trail = trailing_ws(masked[op["end"]:cl["pos"]])
+        reported.update((i, i + 1))
         issues.append(make_issue(
             "E001", line, lineno, op["pos"], cl["end"],
             line[op["pos"]:cl["end"]],
@@ -383,7 +392,7 @@ def scan_line(line, lineno, path):
     # 内侧的定义按 run 的角色走 —— opener 朝右, closer 朝左; 两侧都不能开合的
     # run(如"【** 内侧空格 **】")两侧都算内侧, 因为它想开开不了、想合也合不上
     for i, d in enumerate(delims):
-        if i in used:
+        if i in used or i in reported:
             continue
         fixes = []
         if d["can_open"] or not d["can_close"]:
@@ -416,7 +425,7 @@ def scan_line(line, lineno, path):
     return uniq
 
 
-def scan_file(path):
+def scan_file(path, allow_table_proof_mark=False, warn_cjk_italic=False):
     """扫描单文件(跳过围栏代码块), 返回问题列表与原始文本."""
     try:
         raw = open(path, encoding="utf-8").read()
@@ -431,7 +440,7 @@ def scan_file(path):
             continue
         if in_fence:
             continue
-        for it in scan_line(line, lineno, path):
+        for it in scan_line(line, lineno, path, allow_table_proof_mark, warn_cjk_italic):
             it["file"] = path
             issues.append(it)
     return issues, raw
@@ -526,7 +535,7 @@ def selftest():
         ("*** 内侧空格 *** 后接", False, "三连星号内侧空格同样失效", "E001"),
         ("** 未闭合的强调", False, "未配对 run 的内侧空白 -> E001", "E001"),
         ("*未闭合的强调", False, "奇数星号 -> E002", "E002"),
-        # 校对标记(Glossary 凡例: 原文栏末缀星号 = 已人工核校), 不是未闭合的强调
+        # 显式启用表格末格校对星号；独立默认行为由 CLI 回归覆盖
         ("| 法典编纂建议书 | Codification Proposal* |", True,
          "末单元格缀星号是校对标记, 不报"),
         ("| 书名 | An English Title* |", True, "同上, 表格行形态"),
@@ -542,11 +551,11 @@ def selftest():
     for case in cases:
         text, expect_ok, note = case[0], case[1], case[2]
         expect_rule = case[3] if len(case) > 3 else None
-        masked, _proof = proof_mark(mask_line(text))   # 与 scan_line 同一口径
+        masked, _proof = proof_mark(mask_line(text), True)   # 与 scan_line 同一口径
         rules = set()
         if masked.count("*") % 2 == 1:
             rules.add("E002")
-        for it in scan_line(text, 1, "<selftest>"):
+        for it in scan_line(text, 1, "<selftest>", True, True):
             rules.add(it["rule"])
         got_ok = not rules
         ok = got_ok == expect_ok
@@ -579,10 +588,10 @@ def selftest():
         ("的**「A」**作品", "的 **「A」** 作品"),
     ]
     for text, want in fix_cases:
-        issues = [it for it in scan_line(text, 1, "<selftest>")
+        issues = [it for it in scan_line(text, 1, "<selftest>", True, True)
                   if it["rule"] == "E003"]
         got = line_fixes(text, issues).get(1, (text, text))[1]
-        rules = {it["rule"] for it in scan_line(got, 1, "<selftest>")}
+        rules = {it["rule"] for it in scan_line(got, 1, "<selftest>", True, True)}
         ok = got == want and not rules
         print("  %s %-24r -> %-24r %s" % ("PASS" if ok else "FAIL",
                                           text, got, "修后干净" if not rules
@@ -618,7 +627,7 @@ def selftest():
             "A的 **「B」 **，D",
         ]
         for text in must_form:
-            issues = [it for it in scan_line(text, 1, "<selftest>")
+            issues = [it for it in scan_line(text, 1, "<selftest>", True, True)
                       if it["rule"] == "E003"]
             got = line_fixes(text, issues).get(1, (text, text))[1]
             html = _cm(got)
@@ -648,13 +657,15 @@ def main():
         description="Markdown 强调标记 lint:检查星号强调是否符合 CommonMark 判定")
     ap.add_argument("files", nargs="*", help="待检查的 Markdown 文件")
     ap.add_argument("--json", action="store_true", help="以 JSON 输出")
-    ap.add_argument("--fix", action="store_true", help="就地修复 E001")
+    ap.add_argument("--fix", action="store_true", help="就地修复 E001 与 E003；修改后须重跑检查")
     ap.add_argument("--auto", "--yes", action="store_true",
                     dest="auto", help="与 --fix 同义, 供非交互式批量执行")
     ap.add_argument("--strict", action="store_true", help="W 级也计入失败")
     ap.add_argument("--quiet", action="store_true", help="只打印汇总行")
     ap.add_argument("--show-fix", action="store_true", help="打印修复前后的行")
     ap.add_argument("--selftest", action="store_true", help="运行内置用例集")
+    ap.add_argument("--allow-table-proof-mark", action="store_true", help="显式允许表格末格的校对星号")
+    ap.add_argument("--warn-cjk-italic", action="store_true", help="启用中文单星号斜体的 W001 体例提示")
     args = ap.parse_args()
 
     if args.selftest:
@@ -666,7 +677,7 @@ def main():
     do_fix = args.fix or args.auto
     all_issues, total_fixed = [], 0
     for path in args.files:
-        issues, raw = scan_file(path)
+        issues, raw = scan_file(path, args.allow_table_proof_mark, args.warn_cjk_italic)
         all_issues.extend(issues)
         if do_fix:
             fixes = collect_fixes(raw, issues)
