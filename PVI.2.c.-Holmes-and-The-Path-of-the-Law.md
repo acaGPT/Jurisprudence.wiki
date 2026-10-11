@@ -159,55 +159,55 @@
 - **原典**
 - Holmes, O. W., Jr. (1881) *The Common Law*, Boston: Little, Brown；Mark DeWolfe Howe 编校本，London, 1968。
 - Holmes, O. W., Jr. (1891) *Speeches*, Boston: Little, Brown。
-- Holmes, O. W., Jr. (1897) ‘The Path of the Law’, *Harvard Law Review*, vol. 10, pp. 457–478（1897 年 3 月 25 日刊出；1897 年 1 月 8 日波士顿大学法学院新讲堂落成典礼演讲）。
+- Holmes, O. W., Jr. (1897) ‘The Path of the Law’, *Harvard Law Review*, vol. 10, pp. 457–478（1897 年 3 月 25 日刊出；1897 年 1 月 8 日波士顿大学法学院新讲堂落成典礼演讲）。[^oa-7f3ec306da433a25]
 - Holmes, O. W., Jr. (1920) *Collected Legal Papers*, ed. Harold J. Laski, New York: Harcourt, Brace。
 - Holmes, O. W., Jr. & Pollock, F. (1941) *Holmes–Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock, 1874–1932*, ed. Mark DeWolfe Howe, Cambridge, MA: Harvard University Press。
 - **期刊论文**
-- Hart, H. M., Jr. (1951) ‘Holmes’ Positivism — An Addendum’, *Harvard Law Review*, vol. 64, p. 929。DOI 10.2307/1336624
-- Howe, M. D. (1951) ‘Holmes’ Positivism: A Brief Rejoinder’, *Harvard Law Review*, vol. 64, p. 937。DOI 10.2307/1336625
-- Rogat, Y. (1964) ‘The Judge as Spectator’, *University of Chicago Law Review*, vol. 31, p. 213。
-- White, G. E. (1971) ‘The Rise and Fall of Justice Holmes’, *University of Chicago Law Review*, vol. 39, p. 51。
+- Hart, H. M., Jr. (1951) ‘Holmes’ Positivism — An Addendum’, *Harvard Law Review*, vol. 64, p. 929。DOI 10.2307/1336624[^oa-709b778f0fe176ba]
+- Howe, M. D. (1951) ‘Holmes’ Positivism: A Brief Rejoinder’, *Harvard Law Review*, vol. 64, p. 937。DOI 10.2307/1336625[^oa-fb17212b22b6e75a]
+- Rogat, Y. (1964) ‘The Judge as Spectator’, *University of Chicago Law Review*, vol. 31, p. 213。[^oa-977c83ef9dc1cf32]
+- White, G. E. (1971) ‘The Rise and Fall of Justice Holmes’, *University of Chicago Law Review*, vol. 39, p. 51。[^oa-e51089ee91daad60]
 - Twining, W. (1973) ‘Bad Man Revisited’, *Cornell Law Review*, vol. 58, p. 275；另收入他的论文集（Routledge, 2002）。
 - Hantzis, C. W. (1988) ‘Legal Innovation Within the Wider Intellectual Tradition: The Pragmatism of Oliver Wendell Holmes, Jr.’, *Northwestern University Law Review*, vol. 82, p. 541。
 - Shapiro, F. R. (1996) ‘The Most-Cited Law Review Articles Revisited’, *Chicago-Kent Law Review*, vol. 71, p. 751。
 - Alschuler, A. W. (1997) ‘The Descending Trail: Holmes’ Path of the Law One Hundred Years Later’, *Florida Law Review*, vol. 49, p. 353。
 - Dolinko, D. (1997) ‘Alschuler’s ‘Path’’, *Florida Law Review*, vol. 49, p. 421。
 - Gordley, J. (1997) ‘When Paths Diverge: A Response to Albert Alschuler on Oliver Wendell Holmes’, *Florida Law Review*, vol. 49, p. 441。
-- Haack, S. (2005) ‘On Legal Pragmatism: Where Does ‘The Path of the Law’ Lead Us?’, *American Journal of Jurisprudence*, vol. 50, pp. 71–105。DOI 10.1093/ajj/50.1.71
-- Haack, S. (2007) ‘On Logic in the Law: ‘Something, but not All’’, *Ratio Juris*, vol. 20, pp. 1–31。DOI 10.1111/j.1467-9337.2007.00330.x
+- Haack, S. (2005) ‘On Legal Pragmatism: Where Does ‘The Path of the Law’ Lead Us?’, *American Journal of Jurisprudence*, vol. 50, pp. 71–105。DOI 10.1093/ajj/50.1.71[^oa-ad818e8f998e0160]
+- Haack, S. (2007) ‘On Logic in the Law: ‘Something, but not All’’, *Ratio Juris*, vol. 20, pp. 1–31。DOI 10.1111/j.1467-9337.2007.00330.x[^oa-4613b7bf75f1a822]
 - Levinson, S. & Balkin, J. M. (1998) ‘The ‘Bad Man,’ the Good, and the Self-Reliant’, *Boston University Law Review*, vol. 78, p. 885。
 - Beermann, J. M. (1998) ‘Holmes’s Good Man: A Comment on Levinson and Balkin’, *Boston University Law Review*, vol. 78, p. 937。
 - Luban, D. (1997) ‘The Bad Man and the Good Lawyer: A Centennial Essay on Holmes’s ‘The Path of the Law’’, *New York University Law Review*, vol. 72, p. 1547；另载 Burton 编文集 pp. 33–49。
 - Nagan, W. P. (1997) ‘Not Just a Descending Trail: Traversing Holmes’ Many Paths of the Law’, *Florida Law Review*, vol. 49, p. 463。
-- Posner, R. A. (1997) ‘The Path Away from the Law’, *Harvard Law Review*, vol. 110, p. 1039。DOI 10.2307/1342115
+- Posner, R. A. (1997) ‘The Path Away from the Law’, *Harvard Law Review*, vol. 110, p. 1039。DOI 10.2307/1342115[^oa-5ca6b0388585cc1c]
 - Seipp, D. J. (1997) ‘Holmes’s Path’, *Boston University Law Review*, vol. 77, p. 515。
 - Twining, W. (1997) ‘Other People’s Power: The Bad Man and English Positivism, 1897–1997’, *Brooklyn Law Review*, vol. 63, p. 189。
-- Weinberg, L. (1997) ‘Holmes’ Failure’, *Michigan Law Review*, vol. 96, p. 691。
+- Weinberg, L. (1997) ‘Holmes’ Failure’, *Michigan Law Review*, vol. 96, p. 691。[^oa-99460202d5c30545]
 - Wells, C. P. (1997) ‘Old-Fashioned Postmodernism and the Legal Theories of Oliver Wendell Holmes, Jr.’, *Brooklyn Law Review*, vol. 63, p. 63。
 - **专著**
 - Howe, M. D. (1957) *Justice Oliver Wendell Holmes: The Shaping Years, 1841–1870*, Cambridge, MA: Belknap Press of Harvard University Press。
 - Hart, H. L. A. (1961) *The Concept of Law*, Oxford: Clarendon Press；第 2 版（Bulloch & Raz 编，附 Postscript），1994；本章所引相关论述见该版 pp. 39–40。
-- Hart, H. L. A. (1983) *Essays in Jurisprudence and Philosophy*, Oxford: Clarendon Press；其中 ‘Diamonds and String: Holmes on the Common Law’ 一篇论《普通法》。
+- Hart, H. L. A. (1983) *Essays in Jurisprudence and Philosophy*, Oxford: Clarendon Press；其中 ‘Diamonds and String: Holmes on the Common Law’ 一篇论《普通法》。[^oa-1854ab31c2c22347]
 - Horwitz, M. J. (1992) *The Transformation of American Law, 1870–1960: The Crisis of Legal Orthodoxy*, New York: Oxford University Press。
 - Alschuler, A. W. (2000) *Law Without Values: The Life, Work, and Legacy of Justice Holmes*, Chicago: University of Chicago Press；第 7 章即 ‘The Descending Trail’, pp. 132–180。
 - Postema, G. J. (2011) *Legal Philosophy in the Twentieth Century: The Common Law World*, Dordrecht: Springer。
 - **文集篇章（均载 Steven J. Burton 编，*The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr.*，剑桥大学出版社，2000 年）**
-- Brewer, S. (2000) ‘Traversing Holmes’s Path toward a Jurisprudence of Logical Form’, pp. 94–132。
-- Gillette, C. P. (2000) ‘The Path Dependence of the Law’, pp. 245–277。
-- Gordon, R. W. (2000) ‘Law as a Vocation: Holmes and the Lawyer’s Path’, pp. 7–32。
-- Grey, T. C. (2000) ‘Holmes on the Logic of the Law’, pp. 133–157。
-- Hadfield, G. K. (2000) ‘Changing the Path of the Law’, pp. 278–284。
-- Kahan, D. M. (2000) ‘Theories, Anti-Theories, and Norms: Comment on Nussbaum’, pp. 87–93。
-- Kraus, J. S. (2000) ‘Comment on Brian Leiter’s ‘Holmes, Economics, and Classical Realism’’, pp. 326–332。
-- Leiter, B. (2000) ‘Holmes, Economics, and Classical Realism’, pp. 285–325。
-- Levinson, S. (2000) ‘Emerson and Holmes: Serene Skeptics’, pp. 231–244。
-- Nussbaum, M. C. (2000) ‘Why Practice Needs Ethical Theory: Particularism, Principle, and Bad Behavior’, pp. 50–86。
-- Perry, S. R. (2000) ‘Holmes versus Hart: The Bad Man in Legal Theory’, pp. 158–196。
-- Shapiro, S. J. (2000) ‘The Bad Man and the Internal Point of View’, pp. 197–210。
-- Wells, C. P. (2000) ‘Oliver Wendell Holmes, Jr., and William James: The Bad Man and the Moral Life’, pp. 211–230。
+- Brewer, S. (2000) ‘Traversing Holmes’s Path toward a Jurisprudence of Logical Form’, pp. 94–132。[^oa-57137ba3a08b2b28]
+- Gillette, C. P. (2000) ‘The Path Dependence of the Law’, pp. 245–277。[^oa-8547a1cb80d54dd0]
+- Gordon, R. W. (2000) ‘Law as a Vocation: Holmes and the Lawyer’s Path’, pp. 7–32。[^oa-165bc4e773821cde]
+- Grey, T. C. (2000) ‘Holmes on the Logic of the Law’, pp. 133–157。[^oa-864e69822116c9b8]
+- Hadfield, G. K. (2000) ‘Changing the Path of the Law’, pp. 278–284。[^oa-3d807e18d35da7ca]
+- Kahan, D. M. (2000) ‘Theories, Anti-Theories, and Norms: Comment on Nussbaum’, pp. 87–93。[^oa-39ff279163314226]
+- Kraus, J. S. (2000) ‘Comment on Brian Leiter’s ‘Holmes, Economics, and Classical Realism’’, pp. 326–332。[^oa-8f7bd8c467f6a096]
+- Leiter, B. (2000) ‘Holmes, Economics, and Classical Realism’, pp. 285–325。[^oa-19cece2f43f20df1]
+- Levinson, S. (2000) ‘Emerson and Holmes: Serene Skeptics’, pp. 231–244。[^oa-34d4b2e5a13a8e54]
+- Nussbaum, M. C. (2000) ‘Why Practice Needs Ethical Theory: Particularism, Principle, and Bad Behavior’, pp. 50–86。[^oa-781ece5a236882d1]
+- Perry, S. R. (2000) ‘Holmes versus Hart: The Bad Man in Legal Theory’, pp. 158–196。[^oa-cffc8b10c1a822f4]
+- Shapiro, S. J. (2000) ‘The Bad Man and the Internal Point of View’, pp. 197–210。[^oa-7d847d190490d1c4]
+- Wells, C. P. (2000) ‘Oliver Wendell Holmes, Jr., and William James: The Bad Man and the Moral Life’, pp. 211–230。[^oa-61badfe12828f46f]
 - **其他正文各节实际征引的文献**
 - Touster, S. (1981–82) ‘Holmes a Hundred Years Ago: The Common Law and Legal Theory’, *Hofstra Law Review*, vol. 10, pp. 673–717。
-- Krier, J. E. & Schwab, S. J. (1997) ‘The Cathedral at Twenty-Five: Citations and Impressions’, *Yale Law Journal*, vol. 106, pp. 2121–2147。
+- Krier, J. E. & Schwab, S. J. (1997) ‘The Cathedral at Twenty-Five: Citations and Impressions’, *Yale Law Journal*, vol. 106, pp. 2121–2147。[^oa-c36de119462b7cc4]
 - Burton, S. J. (ed.) (2000) *The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr.*, Cambridge: Cambridge University Press。
 - Perry, S. R. (2006) ‘Hart on Social Rules and the Foundations of Law: Liberating the Internal Point of View’, *Fordham Law Review*, vol. 75, pp. 1171–1209。
 - Shapiro, S. J. (2006) ‘What Is the Internal Point of View?’, *Fordham Law Review*, vol. 75, pp. 1157–1170。
@@ -225,3 +225,51 @@ This chapter is authored by iLINGBIN. All rights reserved: without prior written
 
 © 2026 iLINGBIN. All Rights Reserved.
 
+
+[^oa-7f3ec306da433a25]: 1897; The Path of the Law [DOI](https://doi.org/10.2307/1322028)
+
+[^oa-709b778f0fe176ba]: Henry M. Hart; 1951; Holmes' Positivism. An Addendum [DOI](https://doi.org/10.2307/1336624)
+
+[^oa-fb17212b22b6e75a]: Mark DeWolfe Howe; 1951; Holmes' Positivism. A Brief Rejoinder [DOI](https://doi.org/10.2307/1336625)
+
+[^oa-977c83ef9dc1cf32]: Yosal Rogat; 1964; The Judge as Spectator [DOI](https://doi.org/10.2307/1598530)
+
+[^oa-e51089ee91daad60]: G. Edward White; 1971; The Rise and Fall of Justice Holmes [DOI](https://doi.org/10.2307/1598926)
+
+[^oa-ad818e8f998e0160]: S. Haack; 2005; On Legal Pragmatism: Where Does "The Path of the Law" Lead Us? [DOI](https://doi.org/10.1093/ajj/50.1.71)
+
+[^oa-4613b7bf75f1a822]: SUSAN HAACK; 2007; On Logic in the Law: “Something, but not All” [DOI](https://doi.org/10.1111/j.1467-9337.2007.00330.x)
+
+[^oa-5ca6b0388585cc1c]: Richard A. Posner; 1997; The Path Away from the Law [DOI](https://doi.org/10.2307/1342115)
+
+[^oa-99460202d5c30545]: Louise Weinberg; 1997; Holmes' Failure [DOI](https://doi.org/10.2307/1290147)
+
+[^oa-1854ab31c2c22347]: H. L. A. Hart; 1983; Essays in Jurisprudence and Philosophy [DOI](https://doi.org/10.1093/acprof:oso/9780198253884.001.0001)
+
+[^oa-57137ba3a08b2b28]: Scott Brewer; 2000; Traversing Holmes's Path toward a Jurisprudence of Logical Form [DOI](https://doi.org/10.1017/cbo9780511527432.007)
+
+[^oa-8547a1cb80d54dd0]: Clayton P. Gillette; 2000; The Path Dependence of the Law [DOI](https://doi.org/10.1017/cbo9780511527432.013)
+
+[^oa-165bc4e773821cde]: Robert W. Gordon; 2000; Law as a Vocation: Holmes and the Lawyer's Path [DOI](https://doi.org/10.1017/cbo9780511527432.003)
+
+[^oa-864e69822116c9b8]: Thomas C. Grey; 2000; Holmes on the Logic of the Law [DOI](https://doi.org/10.1017/cbo9780511527432.008)
+
+[^oa-3d807e18d35da7ca]: Gillian K. Hadfield; 2000; Changing the Path of the Law [DOI](https://doi.org/10.1017/cbo9780511527432.014)
+
+[^oa-39ff279163314226]: Dan M. Kahan; 2000; Theories, Anti-Theories, and Norms: Comment on Nussbaum [DOI](https://doi.org/10.1017/cbo9780511527432.006)
+
+[^oa-8f7bd8c467f6a096]: Jody S. Kraus; 2000; Comment on Brian Leiter's “Holmes, Economics, and Classical Realism” [DOI](https://doi.org/10.1017/cbo9780511527432.016)
+
+[^oa-19cece2f43f20df1]: Brian Leiter; 2000; Holmes, Economics, and Classical Realism [DOI](https://doi.org/10.1017/cbo9780511527432.015)
+
+[^oa-34d4b2e5a13a8e54]: Sanford Levinson; 2000; Emerson and Holmes: Serene Skeptics [DOI](https://doi.org/10.1017/cbo9780511527432.012)
+
+[^oa-781ece5a236882d1]: Martha C. Nussbaum; 2000; Why Practice Needs Ethical Theory: Particularism, Principle, and Bad Behavior [DOI](https://doi.org/10.1017/cbo9780511527432.005)
+
+[^oa-cffc8b10c1a822f4]: Stephen R. Perry; 2000; Holmes versus Hart: The Bad Man in Legal Theory [DOI](https://doi.org/10.1017/cbo9780511527432.009)
+
+[^oa-7d847d190490d1c4]: Scott J. Shapiro; 2000; The Bad Man and the Internal Point of View [DOI](https://doi.org/10.1017/cbo9780511527432.010)
+
+[^oa-61badfe12828f46f]: Catharine Peirce Wells; 2000; Oliver Wendell Holmes, Jr., and William James: The Bad Man and the Moral Life [DOI](https://doi.org/10.1017/cbo9780511527432.011)
+
+[^oa-c36de119462b7cc4]: James E. Krier, Stewart J. Schwab; 1997; The Cathedral at Twenty-Five: Citations and Impressions [DOI](https://doi.org/10.2307/797163)
