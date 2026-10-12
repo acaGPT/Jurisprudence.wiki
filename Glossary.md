@@ -9,7 +9,7 @@
 | 被引最多的法律评论论文（再探） | The Most-Cited Law Review Articles Revisited |
 | 波士顿法学院杂志 | Boston Law School Magazine |
 | 法律的道路及其影响：小奥利弗·温德尔·霍姆斯的遗产 | The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr. |
-| 法律及其影响 | The Path of the Law and Its Influence |
+| 法律之道及其影响 | The Path of the Law and Its Influence |
 | 法律文集 | Collected Legal Papers |
 | 法律之道 | The Path of the Law |
 | 法理学中的定义与理论 | Definition and Theory in Jurisprudence |
