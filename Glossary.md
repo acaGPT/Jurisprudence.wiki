@@ -19,6 +19,7 @@
 | 坏人与好律师 | The Bad Man and the Good Lawyer: A Centennial Essay on Holmes's The Path of the Law |
 | 坏人重探 | Bad Man Revisited |
 | 霍姆斯的失败 | Holmes' Failure |
+| 霍姆斯致波洛克通信集 | Holmes–Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock, 1874–1932 |
 | 霍姆斯实证主义：简短答辩 | Holmes' Positivism — An Addendum |
 | 讲演集 | Speeches |
 | 普通法 | The Common Law |
