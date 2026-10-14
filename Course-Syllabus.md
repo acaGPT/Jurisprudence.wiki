@@ -532,6 +532,7 @@ All components must be attempted to pass the course. Seminar participation devel
 
 *课前概览（Pre-class overview）：*
 - [PVI.2. 法律现实主义（Legal Realism）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.2.-Legal-Realism)
+- [PVI.2.c. 霍姆斯与法律之道（Holmes and The Path of the Law）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.2.c.-Holmes-and-The-Path-of-the-Law)
 
 **PVI.3. 社会学法理学** —— 韦伯论法律理性；涂尔干论法律与社会连带；埃利希与庞德论法律与社会工程。
 
