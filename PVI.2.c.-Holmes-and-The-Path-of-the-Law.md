@@ -5,7 +5,9 @@
 ## 一、引言：一篇演讲为何成为分水岭
 
 1897 年 1 月 8 日，霍姆斯（Oliver Wendell Holmes, Jr.）在波士顿大学法学院新讲堂落成典礼上发表讲演，同年三月以《法律之道》为题刊于 ***《哈佛法律评论》（Harvard Law Review）*** 第十卷。课程大纲以一句话划定第六单元「法律现实主义」的范围——美国法律现实主义（霍姆斯、卢埃林（Karl N. Llewellyn）、弗兰克（Jerome Frank））、斯堪的纳维亚现实主义（Scandinavian legal realism），以及「行动中的法律与书本上的法律」之争——又把该条目经典文献的首位留给这篇讲演。这条谱系为何必须从一篇一百二十多年前的讲演读起？答案在于，它换了一种方式提出那个最古老的问题。
+
 讲演开篇即宣告：<!-- original:start -->When we study law we are not studying a mystery but a well-known profession.<!-- original:end -->（我们研究法律，并非研究神秘之物，而是研究一个人所共知的职业。）紧接着，霍姆斯把这门职业的研究对象归结为预测（prediction）：<!-- original:start -->The object of our study, then, is prediction, the prediction of the incidence of the public force through the instrumentality of the courts.<!-- original:end -->（我们研究的对象因而是预测，即公共强制经由法院而发生的预测。）「法律是什么」由此被重提为一个可以经验检验的问题：不问体系如何演绎，而是看法院实际上将如何。
+
 这一转向规定了本讲的读法。全章依四重问题层次展开：先看文本（text），考订讲演的来历与论证次序；再看阐释（interpretation），梳理后人归纳的三条读法；继而看论辩（debate），追述围绕「坏人」（the bad man）隐喻、价值无涉（value-free）批判与「替代说」（supersession thesis）的百年争点；最后看遗产（legacy），辨明这篇讲演同法律现实主义运动的边界。章末附阅读路径，供进一步研读。
 
 > **思考：** 引言说，霍姆斯把「法律是什么」从体系的演绎转成对法院实际所为的预言，它的重要性不在给出完整学说，而在使这一问题可以接受经验检验。这种转向的分量，借一个当代情境便能见出：设想一部机器，能够穷举全部判例与制定法，对任何案件的结局作出与资深法官同样可靠的预言。霍姆斯在重提根本问题时并未预设答案：<!-- original:start -->Take the fundamental question, What constitutes the law?<!-- original:end -->（试取这一根本问题：法律由什么构成？）提问的形式尚未变，判准却已经由「体系之演绎」移向「法院实际之所为」。倘若机器的预言与法官的预言同样算数，「对法院实际所为的预测」这一法律观仍然缺少什么？倘若你认为剩下的不过是速度与规模的差别，预测论便已经近乎穷尽法律的要义；倘若你觉得失掉的正是规则之所以约束人的东西，那么被移走的判准又是什么？请带着这一问进入本章，读完各节之后再回看：你的回答是否动摇，又是在哪一节动摇的。
@@ -13,10 +15,15 @@
 ## 二、概念辨析：五组彼此相近的概念
 
 本篇有五组彼此相近的术语。其一，预测论与法律现实主义：本文所谓法律，是对法院实际将做什么的预言——<!-- original:start -->The prophecies of what the courts will do in fact, and nothing more pretentious, are what I mean by the law.<!-- original:end -->这是 1897 年文本内的一项命题；法律现实主义则是二十世纪三十年代兴起的运动，兼含规则怀疑与事实怀疑。以运动的主张回读文本的命题，即本章所拒的倒灌。
+
 其二，坏人与好人：原文以假设句式立坏人为判准人物，<!-- original:start -->If you want to know the law and nothing else, you must look at it as a bad man, who cares only for the material consequences which such knowledge enables him to predict, not as a good one, who finds his reasons for conduct, whether inside the law or outside of it, in the vaguer sanctions of conscience.<!-- original:end -->好人仅见于同一句，只为反衬。二者都是分析装置，不是关于人性的主张。
+
 其三，逻辑形式的谬误与一般意义上的反对逻辑：<!-- original:start -->So much for the fallacy of logical form.<!-- original:end -->所批评的是把判决的实际动因藏在形式化说明背后的做法，并非否定逻辑在检验一致性与推论正当性上的作用。
+
 其四，法律与道德的分离与「恶法非法」：分离命题是描述性的，不要求人们无视道德；「恶法非法」则直接否定不义规范的法律效力。
+
 其五，法律实用主义与通俗意义上的「实用」：前者以古典实用主义的真理观为基，要求以经验与后果检验命题；后者只是权宜态度，不含理论承诺。
+
 五组误解来源各异——或望文生训，或跨语境挪用，或后期学派倒灌，不能并为一种错误。至于各组的落点：预测论见第四节，坏人隐喻之争见第九节，逻辑形式的谬误见第七节，分离命题见第八与第十四节，法律实用主义见第十四节；细读未至之前，暂且搁置不谈。
 
 > **思考：** 概念辨析说，五组术语各有稳定的误解形态，来源也不相同——有的望文生训，有的跨语境挪用，有的后期学派倒灌。霍姆斯当年已经指认其中一路，而且是语词层面的滑动，不是立场层面的分歧：<!-- original:start -->The law talks about rights, and duties, and malice, and intent, and negligence, and so forth, and nothing is easier, or, I may say, more common in legal reasoning, than to take these words in their moral sense, at some stage of the argument, and so to drop into fallacy.<!-- original:end -->（法律谈论权利、义务、恶意、意图、过失等等，而在法律推理中，最易犯也最常见的毛病，莫过于在论证的某一处把这些词作道德意义解，从而滑入谬误。）如今试想另一种来源：机器所生成的通俗法律解释，正以最平易的语言向最多的人复述这五组术语。请就五组术语各作一次判断：哪一组最可能被望文生训，哪一组最可能被跨语境挪用，哪一组最可能被后期学派倒灌？再进一层：这类解释会标出「语词改义」的地方，还是以整齐的格式把它掩盖起来？倘若误解与澄清被同时成倍放大，那么辨名实这件事，最终该由写作者承担，还是由读者承担？
@@ -24,8 +31,11 @@
 ## 三、讲演与刊出：一篇文本的来历
 
 本篇的来历可以从原刊的刊头与篇首脚注读出来。刊头一行记明它之所以成为定本：<!-- original:start -->HARVARD LAW REVIEW. Vol. X.  MARCH 25, 1897. No. 8.<!-- original:end -->篇首脚注也记明了讲演的场合：<!-- original:start -->An Address delivered by Mr. Justice Holmes, of the Supreme Judicial Court of Massachusetts, at the dedication of the new hall of the Boston University School of Law, on January 8, 1897. Copyrighted by O. W. Holmes, 1897.<!-- original:end -->这是一八九七年一月八日在波士顿大学法学院新讲堂落成典礼上的讲演，讲演者当时是马萨诸塞州最高法院大法官。听众是即将执业的法律人，而非学院中的同行；正文首句也正以此自道——研究法律所研究的，是一个人尽皆知的职业。所以本篇是一份面向法律职业的纲领性训诫，不是一篇学院论文。
+
 定本正文起于该刊印刷第 457 页，止于第 478 页；后世通行的引注则多本一九二〇年拉斯基（Harold J. Laski）所辑 ***《法律文集》（Collected Legal Papers）*** ，该集目录按照年代编次，本篇列于一八九七年项下，起于第 167 页。
+
 这种文体并非偶发：早在 1881 年 ***《普通法》（The Common Law）*** 第一讲，作者已经写下<!-- original:start -->The life of the law has not been logic: it has been experience.<!-- original:end -->（法律的生命不在于逻辑，而在于经验。）；1891 年结集的 ***《讲演集》（Speeches）*** 又收有一八八五年萨福克律师协会晚宴的讲词，该篇篇名之下另起一行记明场合的体例，与本篇篇首脚注同属一类。可见本篇短句、训诫、面向职业的语调，在此前十余年的著作与讲演中已有前身。
+
 流俗的说法有两处错误：其一，出版方简介常记本篇首次发表于一八九八年，但据原刊刊头，刊出的日期为一八九七年三月二十五日；其二，「法律的生命在于经验」出自《普通法》（1881），并非本篇的话，凡是用这句话概括本篇的，都属张冠李戴。
 
 > **思考：** 篇首脚注所记的场合（新讲堂落成典礼，讲演者与听众同处一室），正是本篇体裁与语调的根据。霍姆斯交代全篇宗旨时，把说者与听者一并说破：<!-- original:start -->I wish, if I can, to lay down some first principles for the study of this body of dogma or systematized prediction which we call the law, for men who want to use it as the instrument of their business to enable them to prophesy in their turn, and, as bearing upon the study, I wish to point out an ideal which as yet our law has not attained.<!-- original:end -->（我愿为那些将以法律为业、借此预言结果的人，立下研究这套教义——或曰体系化的预测——的若干第一原理；并就此指出一项我们的法律尚未达到的理想。）请设想：倘若这类文本不再由人于某一场合一次写成，而是按照「为将要执业者说法」这一目的随时生成，那么「训诫」还能剩下什么？讲演者与听众同处一室，究竟是这一体裁的构成部分，还是它当时偶然披上的外衣？倘若你答以后者，那么开篇所谓「研究的是一个人所共知的职业」，无须在场的听众也能成立；倘若你答以前者，那么一份随时随地生成、无人说出口的「纲领」，与本篇究竟还算不算同一类文本？
@@ -33,11 +43,17 @@
 ## 四、法律是什么：预测论与「坏人」
 
 本篇的落点是著名的一句界说：法律即关于法院实际将做什么的预言，此外并无更堂皇的东西；该原文已在前一节辨析名实时征引，这里不再引，以免重复。真正为这一命题奠基的，是紧接开篇的两句。其一界定研究的对象：<!-- original:start -->The object of our study, then, is prediction, the prediction of the incidence of the public force through the instrumentality of the courts.<!-- original:end -->（那么我们研究的对象便是预测，即预测公共强制经由法院而施加的情形。）这是方法论的自我界定，而非对「法律」一词的语义学断言。
+
 其二交代支撑这一界定者：<!-- original:start -->The reason why it is a profession, why people will pay lawyers to argue for them or to advise them, is that in societies like ours the command of the public force is intrusted to the judges in certain cases, and the whole power of the state will be put forth, if necessary, to carry out their judgments and decrees.<!-- original:end -->（法律之所以成为一门职业、人们之所以愿意付费请律师代为辩护或提供意见，是因为在我们这样的社会中，公共强制的支配权在特定案件上被交托给法官，并且国家全部的力量在必要时将用以执行其判决与裁定。）这句话是预测论的制度前提，其中有两项限定：支配权所交托的是法官而非其他官员；交托发生于特定案件之上。正因如此，预言所指向的是法院将如何裁判，命题的适用范围也由这一制度安排划定，不可当作无边界的普遍定义。
+
 由此再及判准人物：原文先把观察位置移于一个虚拟的坏人，再以好人为否定的一端，随后道出为何必须如此——<!-- original:start -->You can see very plainly that a bad man has as much reason as a good one for wishing to avoid an encounter with the public force, and therefore you can see the practical importance of the distinction between morality and law.<!-- original:end -->（你便可清楚地看见，坏人与好人在避免与公共强制相遇这一点上理由相同，因而也便看见法律与道德之别的实践意义。）二人并非两派对立的主张，而是同一处境下的两种动机说明：坏人是观察所必需的装置，好人只据否定的一端站立，只作陪衬。与作者同时的一位评论者把这一位置径称为手法：<!-- original:start -->He suggested that we lift ourselves up by our own malevolence, and look at the law through the eyes of the "bad man."<!-- original:end -->所以坏人是一套观察器具，不是一句关于人性的论断。
+
 此外尚有后出的旁证材料一种：作者与波洛克（Frederick Pollock）的往来书信，后来由马克·德沃尔夫·豪（Mark DeWolfe Howe）编为 ***《霍姆斯致波洛克通信集》（Holmes–Pollock Letters）*** ，一九四一年出版；这批书信晚于本文四十余年，本节不据以立论，其中与科学观相关的部分另见第十四节。
+
 代价随之而来，并且有两重。其一在语汇：法律既被界定为预言，「义务」一词便不再指可以请求的应当，而是指可以预料的困顿。以古典实用主义重述这一说法者如此转译义务的界说：<!-- original:start -->To say that a person has a legal duty is merely to say "that if he does certain things he will be subjected to disagreeable consequences by way of imprisonment or compulsory payment of money."<!-- original:end -->（说某人负有一项法律义务，只是说：倘若他如此行事，他便会因监禁或强制付款而陷于不快。）道德的面向在这里被有意抽离，义务于是成为一笔可计算的安危。
+
 其二在对象本身：预言所指向的是官员的实际行为，而一旦一种界说被接受，它本身便可能改变那些行为——早年的评议已经指出这种奇特的关系，并指出该说倘若获得普遍采纳，恰可能消解它所要理解的那个制度。
+
 本节所确立的不过一端：预测论不是「法律」一词的定义，而是研究方法论的一项宣示，它的制度前提是公共权力必须经法院方能作用于个人；至于这种宣示在义务与权利上如何全面展开、抽离道德的代价究竟应当记在哪里，留待下一节。
 
 > **思考：** 原文把规则与教科书之所以被编为一般命题，径直说成是为了使预言「易于记忆、易于理解」：<!-- original:start -->It is to make the prophecies easier to be remembered and to be understood that the teachings of the decisions of the past are put into general propositions and gathered into text-books, or that statutes are passed in a general form.<!-- original:end -->（我们把既有判决的结论编为一般命题、收进教科书，或者把法律制定为一般条款，皆为的是使预言便于记忆与理解。）请设想：倘若以预测为业的人自己也在制造被预测的东西（他既是预言的读者，又是它的成因之一），「预测」一词仍然剩下多少内容？具体地说，倘若法官判案时也依「同僚将如何判决」的预期行事，那么对某案的预言之所以成真，恰好是因为该案依照这一预期判出；预言与它所说的事互为因果。这类循环在从前只是逻辑上的可能，今日却因为两事而变得可触：以预测为业的机器代人读规则，代为撰拟裁判理由的系统更把「预言的产出」与「裁判的形成」并入同一过程。由此，预测论还能自称「描述性」吗？抑或它自始并非一种描述，而是在描述与规范之间反复滑动的自我宣示？
