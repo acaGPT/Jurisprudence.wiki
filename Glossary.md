@@ -22,6 +22,8 @@
 | 霍姆斯的失败 | Holmes' Failure |
 | 霍姆斯致波洛克通信集 | Holmes–Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock, 1874–1932 |
 | 霍姆斯实证主义：简短答辩 | Holmes' Positivism — An Addendum |
+| 霍姆斯—波洛克书信集 | Holmes-Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock |
+| 霍姆斯法学论文集 | Collected Legal Papers |
 | 讲演集 | Speeches |
 | 普通法 | The Common Law |
 | 法律的概念 | The Concept of Law |
@@ -429,7 +431,7 @@
 | 麦考密克 | Neil MacCormick |
 | 迈克尔·斯科特 | Michael Scott |
 | 麦克弗森 | C. B. Macpherson |
-| 梅因 | Henry Maine |
+| 梅因 | Henry Sumner Maine |
 | 孟德斯鸠 | Montesquieu |
 | 蒙塔古 | F. C. Montague |
 | 密尔 | John Stuart Mill |
@@ -921,6 +923,11 @@
 | 独立命令 | independent imperatives |
 | 法律虚无主义 | legal nihilism |
 | 回到黄铜图钉 | getting down to brass tacks |
+| 历史方法 | historical method |
+| 概念演绎 | conceptual deduction |
+| 司法克制 | judicial restraint |
+| 司法能动 | judicial activism |
+| 实用主义 | pragmatism |
 ## 机构与地名
 
 | 中文 | 原文 |
