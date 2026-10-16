@@ -12,9 +12,27 @@ W001/W002), 这个是更外一层的**块级语法**——标题、围栏、表�
   A 结构性错误: 渲染必定与作者意图不符(围栏未闭合与错配、标题缺空格、表格行列数
     不符、列表续行缩进不足、`]` 与 `(` 之间夹空格)。
   B 语法可疑: 链接目标为空或缺失、行内 HTML、不可见字符、同页标题重复致锚点重名、
-    页内锚点指不到对应标题、压在正文行上的 `---`(会被当成二级标题)。
-  C 体例提示: 行尾空白、制表符、文件末行无换行、CRLF、定义了却没用的参考式链接。
+    页内锚点指不到对应标题、压在正文行上的 `---`(会被当成二级标题),以及
+    **连续多行并入同一段**(段间缺空行)。
+  C 体例提示: 行尾空白、制表符、文件末行无换行、CRLF、定义了却没用的参考式链接,
+    以及**单段正文超阈值**(默认 800 字)。
   不加 `--strict` 时 A/B 计入退出码 1,C 只提示。
+
+段落边界(渲染级)
+----------------
+Markdown/GFM 里**连续的非空行属于同一段**,空行才是段落边界。作者只把长行拆成
+多行、不在行间插空行,渲染结果与拆分前完全一样,段落并没有分开——本检查按渲染
+语义(空行分隔)切段,报两类:
+  * B —— 一个渲染段落里以中日韩字符开头的正文行 >= 2,且该段合计超过
+    `--max-paragraph-chars` 字(默认 800):多半是把本应分段的若干中文段写成
+    了连续多行而未插空行;
+  * C —— 其余超阈值的情形:多行小段(行数 >= 2 但未超阈值,提示核实是否要分段)
+    与单个长段(一段一行但超过阈值),均为体例提示。
+块级起始行(标题/列表/表格/引用/围栏/独立 HTML 注释/链接定义)不计入正文;
+`<!-- original:start -->` 与 `<!-- original:end -->` 之间的保真引文整块不计。
+以非中日韩字符开头的正文行(如英文引文续行)不计入 B 的行数,以免把「中文正文
+嵌入跨行英文引文」误判为并段。
+**验收要看渲染后的段数(如 `<p>` 计数),不能拿源码行数变多当分段生效的证据。**
 
 两个已知的正常现象, 脚本不报:
   * 引号(「『"“(<【《)后紧跟的方括号, 多半是引文里的学术删节标记, 不是链接;
@@ -48,6 +66,11 @@ TAG = re.compile(r"<\s*(/?\s*(br|b|i|u|div|span|p|hr|center|table|font)([^a-zA-Z
 QUOTE_BEFORE = u"「『\"“(<【《"
 # 不可见字符: 全角空格与零宽字符混在正文里很难肉眼发现
 INVISIBLE = u"\u00a0\u3000\u200b\u2009\ufeff"
+
+# 单段正文超此字数报 C 级(渲染级; 中文段落常见 150–500 字, 800 只拦明显超长)
+MAX_PARAGRAPH_CHARS = 800
+# 以中日韩字符(含全角标点)开头的行: 用于识别「若干中文段被写成连续多行」
+CJK_LINE = re.compile(u"^[\u3400-\u4dbf\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]")
 
 
 def cells(line):
@@ -328,6 +351,85 @@ def scan_whole(text, lines):
     return out
 
 
+# ---------------------------------------------------------- 段落边界(渲染级)
+def is_block_start(ln):
+    """行是否开启一个块级结构——这类行不作为正文行并入段落."""
+    s = ln.strip()
+    if not s:
+        return True
+    if HEAD.match(ln) or FENCE.match(ln) or LIST.match(ln):
+        return True
+    if s.startswith(u"|") or s.startswith(u">") or s.startswith(u"<!--"):
+        return True
+    if re.match(r"^\[[^\]]+\]:", s):        # 链接定义 / 脚注定义
+        return True
+    return False
+
+
+def scan_paragraphs(lines, max_chars=MAX_PARAGRAPH_CHARS):
+    """按 GFM 渲染语义(空行分隔)切段, 报段落边界缺陷.
+
+    Markdown 里连续的非空行并入**同一段**, 空行才是段落边界; 只换行不插空行
+    不会产生新段. 本函数返回:
+      B —— 段落内以中日韩字符开头的正文行 >= 2, 且合计超过 max_chars 字
+           (多半是把本应分段的中文段写成连续多行而未插空行);
+      C —— 其余超阈值情形: 多行小段(行数>=2 但未超阈值)与单个长段。
+    max_chars 传 0 关闭按字数判定。块级起始行与
+    `<!-- original:start/end -->` 之间的保真引文不计入正文。
+    """
+    out = []
+    cur = []            # 当前渲染段落的正文行号
+
+    def flush():
+        if not cur:
+            return
+        text = u"".join(lines[i] for i in cur)
+        n = len(re.sub(r"\s", u"", text))
+        cjk = sum(1 for i in cur if CJK_LINE.match(lines[i].lstrip()))
+        first = cur[0] + 1
+        head = lines[cur[0]].strip()[:32]
+        if cjk >= 2 and max_chars and n > max_chars:
+            out.append((first, u"B",
+                        u"%d 个中文行并入同一段、合计 %d 字(段间缺空行; "
+                        u"Markdown 里换行不等于分段): %s" % (cjk, n, head)))
+        elif cjk >= 2:
+            out.append((first, u"C",
+                        u"%d 个中文行并入同一段(合计 %d 字), 请确认是否应分段: %s"
+                        % (cjk, n, head)))
+        elif max_chars and n > max_chars:
+            out.append((first, u"C",
+                        u"单段正文 %d 字, 超过阈值 %d" % (n, max_chars)))
+        del cur[:]
+
+    fence = False
+    in_original = False
+    for i, ln in enumerate(lines):
+        if in_original:
+            if u"<!-- original:end -->" in ln:
+                in_original = False
+            continue
+        if FENCE.match(ln):
+            fence = not fence
+            flush()
+            continue
+        if fence:
+            continue
+        if u"<!-- original:start -->" in ln and u"<!-- original:end -->" not in ln:
+            in_original = True
+            # 注释嵌在句中时, 本行仍是正文行; 独立成行的注释是 HTML 块(块级)
+            if ln.strip() and not ln.strip().startswith(u"<!--"):
+                cur.append(i)
+            else:
+                flush()
+            continue
+        if is_block_start(ln):
+            flush()
+            continue
+        cur.append(i)
+    flush()
+    return out
+
+
 # ---------------------------------------------------------------- 埋错自检
 SEED = [
     (u"列表续行缩进", [u"- 第一项", u"这是没缩进的续行", u"- 第二项"]),
@@ -338,6 +440,7 @@ SEED = [
     (u"标题缺空格", [u"##没有空格"]),
     (u"同页标题重复", [u"## 纲要", u"", u"## 纲要"]),
     (u"链接目标为空", [u"见[这里]()"]),
+    (u"多行并成一段", [u"第一句到此为止。", u"第二句另起一个意思。", u"第三句收束。"]),
 ]
 GOOD = [u"# 标题", u"", u"- 第一项", u"  正确缩进的续行", u"- 第二项", u"",
         u"| a | b |", u"| --- | --- |", u"| 1 | 2 |", u"",
@@ -347,13 +450,13 @@ GOOD = [u"# 标题", u"", u"- 第一项", u"  正确缩进的续行", u"- 第二
 def selftest():
     hit = 0
     for name, body in SEED:
-        got = scan(body) + scan_whole(u"\n".join(body) + u"\n", body)
+        got = scan(body) + scan_whole(u"\n".join(body) + u"\n", body) + scan_paragraphs(body)
         if got:
             hit += 1
             print(u"  PASS 埋错 %-16s -> %s" % (name, got[0][2].split(u":")[0]))
         else:
             print(u"  FAIL 埋错 %-16s -> 未抓到" % name)
-    got = scan(GOOD) + scan_whole(u"\n".join(GOOD) + u"\n", GOOD)
+    got = scan(GOOD) + scan_whole(u"\n".join(GOOD) + u"\n", GOOD) + scan_paragraphs(GOOD)
     if got:
         print(u"  FAIL 正常文本误报 %d 处: %s" % (len(got), got[:2]))
     else:
@@ -369,6 +472,8 @@ def main():
     ap.add_argument(u"--selftest", action=u"store_true", help=u"跑埋错自检")
     ap.add_argument(u"--strict", action=u"store_true", help=u"C 级也计入失败")
     ap.add_argument(u"--quiet", action=u"store_true", help=u"只打印汇总行")
+    ap.add_argument(u"--max-paragraph-chars", type=int, default=MAX_PARAGRAPH_CHARS,
+                    help=u"单段正文超此字数报 C 级(默认 %d; 传 0 关闭)" % MAX_PARAGRAPH_CHARS)
     a = ap.parse_args()
 
     if a.selftest:
@@ -385,7 +490,9 @@ def main():
             continue
         lines, text = read_lines(path)
         mask = code_mask(lines)
-        ps = [p for p in scan(lines) + scan_whole(text, lines) if not mask[p[0] - 1]]
+        ps = [p for p in (scan(lines) + scan_whole(text, lines)
+                          + scan_paragraphs(lines, a.max_paragraph_chars))
+              if not mask[p[0] - 1]]
         if not ps:
             continue
         for no, lvl, msg in ps:
