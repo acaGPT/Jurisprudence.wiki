@@ -260,6 +260,28 @@
 | 为现实主义辩护 | Some Realism about Realism — Responding to Dean Pound |
 | 斯堪的纳维亚现实主义 | Scandinavian Realism |
 | 「坏人」、好人与自我依赖者 | The 'Bad Man,' the Good, and the Self-Reliant |
+| 贝希摩斯 | Behemoth, or The Long Parliament |
+| 伯罗奔尼撒战争史（霍布斯译本） | Eight Bookes of the Peloponnesian Warre |
+| 法律要义 | The Elements of Law, Natural and Politic |
+| 第一哲学沉思集 | Meditationes de Prima Philosophia (Meditations on First Philosophy) |
+| 峰区奇观 | De Mirabilibus Pecci |
+| 霍布斯传 | Hobbes: A Biography |
+| 霍布斯其人 | Mr. Hobbes Considered |
+| 几何原本 | Elements (Euclid) |
+| 论人 | De Homine |
+| 论物体 | De Corpore |
+| 论人性 | Human Nature |
+| 论政治体 | De Corpore Politico |
+| 美狄亚 | Medea |
+| 名人小传 | Brief Lives |
+| 十日谈（霍布斯） | Decameron Physiologicum |
+| 随笔（培根） | Essays (Francis Bacon) |
+| 物理对话 | Dialogus Physicus |
+| 异端考 | An Historical Narration concerning Heresy |
+| 一位哲学家与一位英格兰普通法学生的对话 | A Dialogue between a Philosopher and a Student of the Common Laws of England |
+| 哲学全集（霍布斯） | Opera Philosophica |
+| 政府与社会之哲学原理 | Philosophicall Rudiments Concerning Government and Society |
+| 自传（霍布斯） | Thomae Hobbes Malmesburiensis Vita |
 ## 人名
 
 | 中文 | 原文 |
@@ -520,6 +542,26 @@
 | 詹姆斯一世 | James I |
 | 珍妮弗 | Jenifer Hart |
 | 芝诺 | Zeno of Citium |
+| 奥布里 | John Aubrey |
+| 布兰霍尔 | John Bramhall |
+| 波义耳 | Robert Boyle |
+| 查理二世 | Charles II |
+| 笛卡尔 | René Descartes |
+| 伽利略 | Galileo Galilei |
+| 伽桑狄 | Pierre Gassendi |
+| 戈多尔芬（F.） | Francis Godolphin |
+| 戈多尔芬（S.） | Sidney Godolphin |
+| 哈维 | William Harvey |
+| 赫西 | James Hussey |
+| 荷马 | Homer |
+| 卡文迪许 | Cavendish |
+| 克鲁克 | Andrew Crooke |
+| 拉蒂默 | Robert Latimer |
+| 梅森 | Marin Mersenne |
+| 欧里庇得斯 | Euripides |
+| 培根 | Francis Bacon |
+| 沃利斯 | John Wallis |
+| 修昔底德 | Thucydides |
 ## 术语
 
 | 中文 | 原文 |
@@ -937,6 +979,17 @@
 | 日内瓦国际高等研究学院 | Institut universitaire de hautes études internationales |
 | 伦敦大学学院 | University College London |
 | 维也纳 | Vienna |
+| 奥尔特哈克纳尔 | Ault Hucknall |
+| 查茨沃斯 | Chatsworth |
+| 德比郡 | Derbyshire |
+| 费特巷 | Fetter Lane |
+| 哈德威克 | Hardwick Hall |
+| 皇家学会 | Royal Society |
+| 马姆斯伯里 | Malmesbury |
+| 莫德林学堂 | Magdalen Hall |
+| 斯特兰德街 | Strand |
+| 威尔特郡 | Wiltshire |
+| 韦斯特波特 | Westport |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。

@@ -15,3 +15,7 @@
 - [PVI.2.b. Holmes and Legal Realism](PVI.2.b.-Holmes-and-Legal-Realism)
 - [Portrait Credits](Portrait-Credits)
 - [Glossary](Glossary)
+
+人物百科
+
+- [Hobbes. Life and Works（霍布斯：生平及其作品）](Hobbes.-Life-and-Works)
