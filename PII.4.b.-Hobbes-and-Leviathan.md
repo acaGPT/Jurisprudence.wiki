@@ -182,6 +182,20 @@ made.<!-- original:end -->（明白与其说在于法条的文字，不如说在
 
 ## 八、教会与国家：第三、四部分的论战旨趣
 
+这一部分的旨趣与代价，可以在两个日期上看得最清楚。1666 年，下院<!-- original:start -->introduced a bill against atheism and profaneness<!-- original:end -->（提出一项反无神论与亵渎的法案），同年 10 月 17 日又下令，该法案所属的委员会「应有权收集关于倾向于无神论、亵渎与不敬的书籍的信息，尤其是霍布斯先生所著《利维坦》一书」；查理二世出面保护了他。1668 年，拉丁文版《利维坦》在阿姆斯特丹随《哲学全集》刊行，<!-- original:start -->1989). He also published a Latin edition of Leviathan in
+1668, in which there were some significant changes and additions
+relating to controversial topics, such as the Trinity and the nature
+of God. But Hobbes’s attention was not on philosophy alone. In<!-- original:end -->（其中对三一论、上帝本性等争议问题有重要增改），并附三篇对话体附录。版本的变化与风波的时间相邻，不必强行因果，但可以并读：在一个已开始追究「倾向于无神论」的出版环境里，作者对最易招祸的段落作了调整。至于如何理解整场宗教论证，学界至今没有定论：<!-- original:start -->There is no settled consensus on how Hobbes understands the
+significance of religion within his political theory. Some
+commentators have argued that Hobbes is trying to demonstrate to his
+readers the compatibility of his political theory with core Christian
+commitments, since it may seem that Christians’ religious duties
+forbid their affording the sort of absolute obedience to their
+governors which Hobbes’s theory requires of them. Others have
+doubted the sincerity of his professed Christianity, arguing that by
+the use of irony or other subtle rhetorical devices, Hobbes sought to
+undermine his readers’ religious beliefs. Howsoever his<!-- original:end -->（一派认为他在向基督徒读者证明其理论与核心信仰相容，因为若基督徒的宗教义务禁止他们给予主权者那种绝对服从，其理论便无法成立；另一派则怀疑他的诚意，认为他以反讽与微妙的修辞手段瓦解读者的信仰。）此外还有一种引申的读法——把宗教视为维持和平的公民宗教——它更接近后世的解释而非霍布斯的自述。三种读法各有文本依据，本节不作裁定；可以确定的只有一点：宗教处理不是《利维坦》的软肋或赘余，而是主权统一论证不可省略的一环——若「上帝之国」被解释为现存教会，主权就必然一分为二。
+
 > **思考：** 一部政治哲学著作必须用将近一半篇幅处理圣经，这本身说明了十七世纪政治论争的什么性质？它说明：在那个语境中，最高权力的归属问题无法只在世俗语汇里解决，因为对手的主张正是以圣经为据的。霍布斯因此必须进入对方的文本，用对方的权威来拆解对方的法权要求——这是一种极高成本的论证方式，也是他不同于后世世俗化理论家的地方。请把问题移到当下：今天的政治理论有没有类似的「不可不处理」的文本？当一场关于规制权的争论必须以平台的服务条款、模型的训练数据或技术标准为文本依据时，论者是否也被迫进入对方的语汇？再进一步：霍布斯用圣经解释学换来了主权统一，代价是教会独立的自我治理被取消。当一种论证必须牺牲一个制度领域才能自洽时，我们应当追问的是它的逻辑，还是它的代价？
 
 ## 九、批评与影响：从「马尔姆斯伯里的怪兽」到法实证主义
