@@ -288,6 +288,10 @@
 | 修辞术（霍布斯） | The Art of Rhetoric, with a Discourse of the Laws of England |
 | 伊利亚特 | Iliad |
 | 尤利西斯的游历 | The Travels of Ulysses |
+| 艾克斯拉沙佩勒和约 | Peace of Aix-la-Chapelle (1668) |
+| 布雷达宣言 | Declaration of Breda |
+| 权利请愿书 | Petition of Right (1628) |
+| 威斯特伐利亚和约 | Peace of Westphalia (1648) |
 ## 人名
 
 | 中文 | 原文 |
@@ -571,6 +575,24 @@
 | 加斯金 | J. C. A. Gaskin |
 | 克鲁克（W.） | William Crooke |
 | 滕尼斯 | Ferdinand Tönnies |
+| 爱德华·柯克 | Edward Coke |
+| 奥朗则布 | Aurangzeb |
+| 查理一世 | Charles I |
+| 崇祯帝 | Chongzhen Emperor |
+| 德川家康 | Tokugawa Ieyasu |
+| 古斯塔夫二世·阿道夫 | Gustav II Adolf |
+| 皇太极 | Hong Taiji |
+| 康熙帝 | Kangxi Emperor |
+| 克伦威尔（O.） | Oliver Cromwell |
+| 理查·克伦威尔 | Richard Cromwell |
+| 李自成 | Li Zicheng |
+| 路易十四 | Louis XIV |
+| 努尔哈赤 | Nurhaci |
+| 顺治帝 | Shunzhi Emperor |
+| 吴三桂 | Wu Sangui |
+| 詹姆斯一世 | James I |
+| 郑成功 | Koxinga (Zheng Chenggong) |
+| 施琅 | Shi Lang |
 ## 术语
 
 | 中文 | 原文 |
@@ -979,6 +1001,7 @@
 | 司法克制 | judicial restraint |
 | 司法能动 | judicial activism |
 | 实用主义 | pragmatism |
+| 锁国 | Sakoku |
 ## 机构与地名
 
 | 中文 | 原文 |
@@ -1000,6 +1023,21 @@
 | 威尔特郡 | Wiltshire |
 | 韦斯特波特 | Westport |
 | 格雷沙姆学院 | Gresham College |
+| 巴达维亚 | Batavia |
+| 长期议会 | Long Parliament |
+| 东宁王国 | Kingdom of Tungning |
+| 后金 | Later Jin |
+| 护国公时期 | The Protectorate |
+| 荷兰东印度公司 | Dutch East India Company (VOC) |
+| 江户幕府 | Tokugawa shogunate |
+| 明朝 | Ming dynasty |
+| 普利茅斯殖民地 | Plymouth Colony |
+| 清朝 | Qing dynasty |
+| 三十年战争 | Thirty Years' War |
+| 投石党 | Fronde |
+| 五月花号 | Mayflower |
+| 西班牙无敌舰队 | Spanish Armada |
+| 詹姆斯敦 | Jamestown |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。
