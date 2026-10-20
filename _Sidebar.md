@@ -3,6 +3,7 @@
 - [PI.2. What is Jurisprudence](PI.2.-What-is-Jurisprudence)
 - [PII.3. Classical Natural Law](PII.3.-Classical-Natural-Law)
 - [PII.4. Modern Natural Law and Social Contract Theory](PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)
+- [PII.4.b. Hobbes and Leviathan](PII.4.b.-Hobbes-and-Leviathan)
 - [PIII.3. Finnis and Neo-Thomism](PIII.3.-Finnis-and-Neo-Thomism)
 - [PIV.2. Classical Positivism](PIV.2.-Classical-Positivism)
 - [PIV.3. Kelsen and the Pure Theory of Law](PIV.3.-Kelsen-and-the-Pure-Theory-of-Law)
