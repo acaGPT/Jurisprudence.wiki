@@ -282,6 +282,8 @@
 | 哲学全集（霍布斯） | Opera Philosophica |
 | 政府与社会之哲学原理 | Philosophicall Rudiments Concerning Government and Society |
 | 自传（霍布斯） | Thomae Hobbes Malmesburiensis Vita |
+| 霍布斯政治哲学 | The Political Philosophy of Hobbes: His Theory of Obligation |
+| 霍布斯政治哲学中的理性与修辞 | Reason and Rhetoric in the Philosophy of Hobbes |
 ## 人名
 
 | 中文 | 原文 |
@@ -302,8 +304,10 @@
 | 安布罗斯 | Ambrose |
 | 安斯康姆 | G. E. M. Anscombe |
 | 安提丰 | Antiphon |
+| 奥布里 | John Aubrey |
 | 奥古斯丁 | Augustine |
 | 奥卡姆的威廉 | William of Ockham |
+| 奥克肖特 | Michael Oakeshott |
 | 奥莱霍夫斯基 | Thomas Olechowski |
 | 奥利维克罗纳 | Karl Olivecrona |
 | 奥诺尔 | Tony Honoré |
@@ -326,24 +330,29 @@
 | 伯恩斯 | J. H. Burns |
 | 伯克 | Vernon Bourke |
 | 波洛克 | Frederick Pollock |
+| 波瑟 | Abraham Bosse |
 | 波斯纳 | Richard A. Posner |
 | 波斯特玛 | Gerald J. Postema |
 | 波塔利斯 | Jean-Étienne-Marie Portalis |
 | 波特 | Jean Porter |
 | 博伊尔 | Joseph Boyle |
+| 波义耳 | Robert Boyle |
 | 布克斯鲍姆 | Richard Buxbaum |
 | 布拉特曼 | Michael Bratman |
 | 布莱克斯通 | William Blackstone |
+| 布兰霍尔 | John Bramhall |
 | 布鲁尔 | Scott Brewer |
 | 布伦南 | William J. Brennan Jr. |
 | 布伦特 | Anthony Blunt |
 | 布罗德 | C. D. Broad |
 | 布洛克 | Penelope A. Bulloch |
+| 查理二世 | Charles II |
 | 德弗林 | Patrick Devlin |
 | 德沃金 | Ronald Dworkin |
 | 登特列夫 | A. P. d'Entrèves |
 | 蒂堡 | Anton Friedrich Justus Thibaut |
 | 蒂尔尼 | Brian Tierney |
+| 笛卡尔 | René Descartes |
 | 狄克逊 | Julie Dickson |
 | 第欧根尼·拉尔修 | Diogenes Laertius |
 | 杜阿尔特·德阿尔梅达 | Luís Duarte d'Almeida |
@@ -360,11 +369,14 @@
 | 弗洛伦提努斯 | Florentinus |
 | 弗洛伊德 | Sigmund Freud |
 | 富特 | Philippa Foot |
+| 伽桑狄 | Pierre Gassendi |
 | 盖尤斯 | Gaius |
 | 格奥尔格·耶利内克 | Georg Jellinek |
 | 戈德堡 | J. C. P. Goldberg |
 | 戈德利 | James Gordley |
 | 戈登 | Robert W. Gordon |
+| 戈多尔芬（F.） | Francis Godolphin |
+| 戈多尔芬（S.） | Sidney Godolphin |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
 | 格雷 | Thomas C. Grey |
@@ -376,10 +388,14 @@
 | 哈格斯特伦 | Axel Hägerström |
 | 哈克 | Susan Haack |
 | 哈特 | H. L. A. Hart |
+| 哈维 | William Harvey |
+| 汉普顿 | Jean Hampton |
 | 汉普希尔 | Stuart Hampshire |
 | 豪 | Mark DeWolfe Howe |
 | 赫尔姆霍兹 | R. H. Helmholz |
 | 荷兰德 | Thomas Erskine Holland |
+| 荷马 | Homer |
+| 赫西 | James Hussey |
 | 黑格尔 | G. W. F. Hegel |
 | 黑克 | Philipp Heck |
 | 霍布斯 | Thomas Hobbes |
@@ -388,11 +404,14 @@
 | 霍维茨 | Morton J. Horwitz |
 | 吉尔松 | Étienne Gilson |
 | 加德纳 | John Gardner |
+| 伽利略 | Galileo Galilei |
 | 卡尔内阿德斯 | Carneades |
 | 卡尔·伦纳 | Karl Renner |
 | 卡汉 | Daniel M. Kahan |
 | 卡利克勒斯 | Callicles |
 | 卡纳里斯 | Claus-Wilhelm Canaris |
+| 卡文迪什（Margaret） | Margaret Cavendish |
+| 卡文迪许 | Cavendish |
 | 凯尔森 | Hans Kelsen |
 | 凯利 | J. M. Kelly |
 | 坎贝尔（A. C.） | A. C. Campbell |
@@ -408,13 +427,16 @@
 | 克勒安忒斯 | Cleanthes |
 | 克里尔 | James E. Krier |
 | 克卢格 | Ulrich Klug |
+| 克鲁克 | Andrew Crooke |
 | 克罗 | Michael Bertram Crowe |
 | 克律西波斯 | Chrysippus |
 | 科斯 | Ronald Coase |
 | 孔茨 | Josef L. Kunz |
 | 孔德 | Auguste Comte |
+| 库德沃斯 | Ralph Cudworth |
 | 奎因 | W. V. O. Quine |
 | 拉德布鲁赫 | Gustav Radbruch |
+| 拉蒂默 | Robert Latimer |
 | 拉克坦提乌斯 | Lactantius |
 | 拉伦茨 | Karl Larenz |
 | 拉斯基 | Harold J. Laski |
@@ -453,12 +475,14 @@
 | 麦考密克 | Neil MacCormick |
 | 迈克尔·斯科特 | Michael Scott |
 | 麦克弗森 | C. B. Macpherson |
+| 梅森 | Marin Mersenne |
 | 梅因 | Henry Sumner Maine |
 | 孟德斯鸠 | Montesquieu |
 | 蒙塔古 | F. C. Montague |
 | 密尔 | John Stuart Mill |
 | 摩尔 | Michael S. Moore |
 | 莫尔斯 | Robert N. Moles |
+| 莫尔（Henry） | Henry More |
 | 墨菲 | Mark C. Murphy |
 | 默克尔 | Adolf Julius Merkl |
 | 莫里森 | W. L. Morison |
@@ -470,9 +494,11 @@
 | 纽曼 | John Henry Newman |
 | 努斯鲍姆 | Martha C. Nussbaum |
 | 诺齐克 | Robert Nozick |
+| 欧里庇得斯 | Euripides |
 | 帕特森 | Dennis Patterson |
 | 潘卡尔 | Servais Pinckaers |
 | 庞德 | Roscoe Pound |
+| 培根 | Francis Bacon |
 | 佩利 | William Paley |
 | 佩里 | Stephen R. Perry |
 | 普芬道夫 | Samuel Pufendorf |
@@ -496,6 +522,7 @@
 | 施瓦布 | Stewart J. Schwab |
 | 斯宾诺莎 | Baruch de Spinoza |
 | 司各脱 | John Duns Scotus |
+| 斯金纳 | Quentin Skinner |
 | 斯卡利亚 | Antonin Scalia |
 | 斯科菲尔德 | Philip Schofield |
 | 斯特劳森 | Peter Strawson |
@@ -521,6 +548,8 @@
 | 温克斯 | Lars Vinx |
 | 沃尔德伦 | Jeremy Waldron |
 | 沃尔夫 | Christian Wolff |
+| 沃利斯 | John Wallis |
+| 沃伦德 | Howard Warrender |
 | 乌尔比安 | Ulpian |
 | 希玛 | Kenneth Einar Himma |
 | 西姆蒙兹 | N. E. Simmonds |
@@ -532,6 +561,7 @@
 | 肖尔 | Frederick Schauer |
 | 小西庇阿 | P. Cornelius Scipio Aemilianus |
 | 休谟 | David Hume |
+| 修昔底德 | Thucydides |
 | 雅布隆纳 | Clemens Jabloner |
 | 亚历山大 | Alexander the Great |
 | 亚里士多德 | Aristotle |
@@ -542,26 +572,6 @@
 | 詹姆斯一世 | James I |
 | 珍妮弗 | Jenifer Hart |
 | 芝诺 | Zeno of Citium |
-| 奥布里 | John Aubrey |
-| 布兰霍尔 | John Bramhall |
-| 波义耳 | Robert Boyle |
-| 查理二世 | Charles II |
-| 笛卡尔 | René Descartes |
-| 伽利略 | Galileo Galilei |
-| 伽桑狄 | Pierre Gassendi |
-| 戈多尔芬（F.） | Francis Godolphin |
-| 戈多尔芬（S.） | Sidney Godolphin |
-| 哈维 | William Harvey |
-| 赫西 | James Hussey |
-| 荷马 | Homer |
-| 卡文迪许 | Cavendish |
-| 克鲁克 | Andrew Crooke |
-| 拉蒂默 | Robert Latimer |
-| 梅森 | Marin Mersenne |
-| 欧里庇得斯 | Euripides |
-| 培根 | Francis Bacon |
-| 沃利斯 | John Wallis |
-| 修昔底德 | Thucydides |
 ## 术语
 
 | 中文 | 原文 |
@@ -970,6 +980,12 @@
 | 司法克制 | judicial restraint |
 | 司法能动 | judicial activism |
 | 实用主义 | pragmatism |
+| 人造的人 | artificial man |
+| 代表 | representation |
+| 演员 | actor |
+| 国法 | civil law |
+| 法律的沉默 | liberty in the silence of the law |
+| 分解—组合 | analysis and synthesis |
 ## 机构与地名
 
 | 中文 | 原文 |
