@@ -110,6 +110,10 @@
 
 ## 六、契约、授权与主权（第 16–18 章）
 
+第 16 章篇幅不长，却是全书构造的枢纽。它先给出一个几乎可以当作定义句的命题：<!-- original:start -->A PERSON, is he "whose words or actions are considered, either as his
+own, or as representing the words or actions of an other man, or of any
+other thing to whom they are attributed, whether Truly or by Fiction."<!-- original:end -->（所谓人格，是其言辞或行为被视作属于自己、或被视作代表他人或他物的言辞或行为的人——无论这种归属是真实的还是拟制的。）由此分出两种：言行归于自己的是自然人，言行被视为代表他人的是拟制人。霍布斯随即补上一段词源学：persona 在拉丁语中指舞台上伪装面容的面具，希腊语作 prosopon，意为「面孔」；「人格」一词从舞台移入法庭与日常，所以「一个人格」就是「一个演员」，「扮演」就是「代表」。这不是修辞上的点缀——它把国家问题改写成了舞台问题：谁在演，谁授权他演，演出所得算谁的。
+
 紧接着是全书的第二个技术装置：<!-- original:start -->Of Persons Artificiall, some have their words and actions Owned by
 those whom they represent. And then the Person is the Actor; and he that
 owneth his words and actions, is the AUTHOR: In which case the<!-- original:end -->（在拟制人格中，有些人的言行被他们所代表的人所认领；此时该人格是「演员」，而认领其言行的人是「作者」，演员依授权而行动。）作者与演员的区分，配上一个更根本的定义：<!-- original:start -->possession, is called Dominion; so the Right of doing any Action, is
