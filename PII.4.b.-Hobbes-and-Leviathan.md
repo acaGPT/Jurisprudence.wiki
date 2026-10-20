@@ -155,6 +155,12 @@ from him whose right it is.<!-- original:end -->（正如占有之权称为所�
 
 ## 七、法律思想：国法、自由与良法
 
+国法定义之后，霍布斯提出一个在法哲学史上极为重要的命题：<!-- original:start -->The Law of Nature, and the Civill Law, contain each other, and are
+of equall extent.<!-- original:end -->（自然法与国法互相包含，范围相等。）论证是两个方向的。一向：自然法在纯粹自然状态中「不是严格意义上的法律，而是使人倾向和平与服从的性质」；国家一旦建立，它们就成为实际的法律，因为那时它们是国家的命令，因而也是国法。另一向：服从国法是自然法的命令，因为每一臣民都已立约服从（无论是相互立约建立代表者，还是被剑征服后许诺服从而得活命）。结论因此不是「国法从属于自然法」，而是更强的一句话：<!-- original:start -->Civill, and Naturall Law are not different kinds, but
+different parts of Law; whereof one part being written, is called
+Civill, the other unwritten, Naturall.<!-- original:end -->（国法与自然法不是不同的种类，而是法律的不同部分：一部分成文，称为国法；另一部分不成文，称为自然法。）这句话有两种读法，须辨。实证主义读法：自然法的道德内容只有经主权者命令才成为法律，故其法律效力完全依赖国法。自然法读法：国法因参与自然法而受其约束，故恶法非法。文本对前者的支持更强——霍布斯反复说自然法「在国家建立后才成为实际的法律」；但他同时保留了一个不可消除的缺口：主权者受自然法约束，只是这种约束由上帝而非臣民执行。同章末尾还有一句关于自由的话，读来近乎冷酷：<!-- original:start -->the end of making Lawes, is no other, but such
+Restraint<!-- original:end -->（制定法律的目的不是别的，正是这种限制。）在霍布斯的语法里，法律与自由不是可以平衡的两极，而是相互界定的：法律划出边界，边界之内才是自由。
+
 第 21 章给自由下了一个几乎是物理学的定义：<!-- original:start -->Liberty, or FREEDOME, signifieth (properly) the absence of Opposition<!-- original:end -->（自由或自由权，严格说来指障碍的不存在——所谓障碍，指外部的运动阻碍。）定义的作用是去道德化：自由不是「不受支配」，也不是「按理性行事」，而是「不被挡住」。石头被挡住不叫不自由而叫不能动，人被墙挡住才叫不自由。由此推出一个反直觉的结论：<!-- original:start -->Feare and Liberty are consistent<!-- original:end -->（恐惧与自由是相容的。）他举的例子是：为怕船沉而把货物抛入海中，抛货者仍是很自愿地这样做，本可以不抛——因而是自由人的行为；同理，因怕监禁而还债，因怕法律而纳税，都是自由人的行为，而非被强制者的行为。这一步排除了「受胁迫即不自由」的读法，也为第六节那桩难事铺路：因恐惧而立的约仍然有效，因为立约者在定义上仍是自由的。臣民自由的实际领域随即被界定：<!-- original:start -->As for other Lyberties, they depend on the silence of the Law. In cases
 where the Soveraign has prescribed no rule, there the Subject hath
 the liberty to do, or forbeare, according to his own discretion.<!-- original:end -->（至于其余的自由，则系于法律的沉默：在主权者未规定规则之处，臣民有依自己的裁量去为或不为的自由。）这句话常被误读为「法律未禁止即被允许」，但它更准确的意思是「法律未规定处不存在法律问题」：自由不是法律授予的许可，而是法律未及之处的空白。空白的大小由主权者裁量，故霍布斯说同一自由在有些地方多、有些地方少；但他同时列出一份不可让与的清单——防卫自身、拒绝自伤自证其罪、拒绝杀害无辜——这些不在空白之内，而在授权之外。
