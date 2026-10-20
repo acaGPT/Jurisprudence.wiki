@@ -46,6 +46,30 @@
 
 ## 五、自然状态与自然法（第 13–15 章）
 
+第 14 章的任务是把自然状态中的「一切人对一切物的权利」切成两半：一半留作自由，一半让给法律。先看权利：<!-- original:start -->The RIGHT OF NATURE, which Writers commonly call Jus Naturale, is the<!-- original:end -->
+<!-- original:start -->Liberty each man hath, to use his own power, as he will himselfe, for<!-- original:end -->
+<!-- original:start -->the preservation of his own Nature; that is to say, of his own Life<!-- original:end -->（自然权利——著作家通常称之为 Jus Naturale——是每人依自己的意志运用自身力量以保全自身本性即生命的自由），并由此及于「依自己的判断与理性认为最适宜的一切手段」。再看法律：<!-- original:start -->A LAW OF NATURE, (Lex Naturalis,) is a Precept, or generall Rule,<!-- original:end -->
+<!-- original:start -->found out by Reason, by which a man is forbidden to do, that, which<!-- original:end -->
+<!-- original:start -->is destructive of his life, or taketh away the means of preserving the<!-- original:end -->
+<!-- original:start -->same<!-- original:end -->（自然法即 Lex Naturalis，是由理性发现的箴规或通则，禁止人做毁灭自己生命或除去保全生命之手段的事）。两条定义的动词不同：权利是「许可」，法律是「禁止」。霍布斯特意点出时人把二者混为一谈：<!-- original:start -->For though they that speak of this subject, use to confound Jus, and<!-- original:end -->
+<!-- original:start -->Lex, Right and Law; yet they ought to be distinguished; because RIGHT,<!-- original:end -->
+<!-- original:start -->consisteth in liberty to do, or to forbeare; Whereas LAW, determineth,<!-- original:end -->
+<!-- original:start -->and bindeth to one of them: so that Law, and Right, differ as much,<!-- original:end -->
+<!-- original:start -->as Obligation, and Liberty; which in one and the same matter are<!-- original:end -->
+<!-- original:start -->inconsistent.<!-- original:end -->（论此题者常把 Jus 与 Lex、权利与法律混为一谈，但二者应当区分：权利在于为或不为的自由，法律则限定并约束其一；故法律与权利之别，正如义务与自由之别，二者在同一事上不能并存。）这一区分的后果贯穿全书：谈权利时说的是自由的范围，谈法律时说的是义务的根据，两者增长的方向相反。
+
+在此基础上，自然法以「寻求和平」为第一法则：<!-- original:start -->And consequently it is a precept, or generall rule of Reason, "That<!-- original:end -->
+<!-- original:start -->every man, ought to endeavour Peace, as farre as he has hope of<!-- original:end -->
+<!-- original:start -->obtaining it; and when he cannot obtain it, that he may seek, and use,<!-- original:end -->
+<!-- original:start -->all helps, and advantages of Warre."<!-- original:end -->（因此，理性有一条箴规或通则：「每人应当致力于和平，只要有获得和平的希望；当其不能获得时，他可以寻求并运用战争的一切帮助与便利。」）这一条包含两支：前一支是「寻求和平并追随和平」，即第一且根本的自然法；后一支是自然权利的总和——「尽一切手段保卫自己」。同一条文里既有义务也有权利，这正是霍布斯式自然法的结构：义务以保全为目的，权利亦以保全为目的，二者在目的上同一，在手段上方向相反。
+
+第二自然法随即给出走出困境的技术方案：<!-- original:start -->From this Fundamentall Law of Nature, by which men are commanded to<!-- original:end -->
+<!-- original:start -->endeavour Peace, is derived this second Law; "That a man be willing,<!-- original:end -->
+<!-- original:start -->when others are so too, as farre-forth, as for Peace, and defence of<!-- original:end -->
+<!-- original:start -->himselfe he shall think it necessary, to lay down this right to all<!-- original:end -->
+<!-- original:start -->things; and be contented with so much liberty against other men, as<!-- original:end -->
+<!-- original:start -->he would allow other men against himselfe."<!-- original:end -->（由这一命令人致力于和平的根本自然法，推出第二自然法：「当他人亦愿如此时，人为和平与自卫计，应愿意放弃对一切事物的权利，并满足于对自己同胞享有如同他允许同胞对自己享有的同等自由。」）请注意句中那个条件从句——「当他人亦愿如此时」。放弃权利不是无条件的美德，而是一次交换；若他人不放弃，放弃者只是把自己交给掠夺，而「没有人有义务这样做」。正是这个条件从句把自然法从道德劝告变成了契约论：和平要由相互的放弃来购买。
+
 第三自然法是把第二自然法的交换钉牢的钉子：<!-- original:start -->there followeth a Third; which is this, That Men Performe Their<!-- original:end -->
 <!-- original:start -->Covenants Made: without which, Covenants are in vain, and but Empty<!-- original:end -->
 <!-- original:start -->words; and the Right of all men to all things remaining, wee are still<!-- original:end -->
