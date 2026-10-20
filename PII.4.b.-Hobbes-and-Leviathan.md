@@ -155,6 +155,10 @@ from him whose right it is.<!-- original:end -->（正如占有之权称为所�
 
 ## 七、法律思想：国法、自由与良法
 
+第 21 章给自由下了一个几乎是物理学的定义：<!-- original:start -->Liberty, or FREEDOME, signifieth (properly) the absence of Opposition<!-- original:end -->（自由或自由权，严格说来指障碍的不存在——所谓障碍，指外部的运动阻碍。）定义的作用是去道德化：自由不是「不受支配」，也不是「按理性行事」，而是「不被挡住」。石头被挡住不叫不自由而叫不能动，人被墙挡住才叫不自由。由此推出一个反直觉的结论：<!-- original:start -->Feare and Liberty are consistent<!-- original:end -->（恐惧与自由是相容的。）他举的例子是：为怕船沉而把货物抛入海中，抛货者仍是很自愿地这样做，本可以不抛——因而是自由人的行为；同理，因怕监禁而还债，因怕法律而纳税，都是自由人的行为，而非被强制者的行为。这一步排除了「受胁迫即不自由」的读法，也为第六节那桩难事铺路：因恐惧而立的约仍然有效，因为立约者在定义上仍是自由的。臣民自由的实际领域随即被界定：<!-- original:start -->As for other Lyberties, they depend on the silence of the Law. In cases
+where the Soveraign has prescribed no rule, there the Subject hath
+the liberty to do, or forbeare, according to his own discretion.<!-- original:end -->（至于其余的自由，则系于法律的沉默：在主权者未规定规则之处，臣民有依自己的裁量去为或不为的自由。）这句话常被误读为「法律未禁止即被允许」，但它更准确的意思是「法律未规定处不存在法律问题」：自由不是法律授予的许可，而是法律未及之处的空白。空白的大小由主权者裁量，故霍布斯说同一自由在有些地方多、有些地方少；但他同时列出一份不可让与的清单——防卫自身、拒绝自伤自证其罪、拒绝杀害无辜——这些不在空白之内，而在授权之外。
+
 第 30 章有一段常被忽略的法的品质论。霍布斯先切断「正当」与「优良」：没有不义的法律，因为法律由主权权力制定，而主权者的行为被每一臣民认领，凡人人愿其如此者，无人能称之为不义——他用赌局的类比：赌客们一致同意的规则，对谁都不是不义。但正当不等于优良，于是他给出良法的标准：<!-- original:start -->A good Law
 is that, which is Needfull, for the Good Of The People, and withall
 Perspicuous.<!-- original:end -->（良法即于人民有益且必要、并且明白易懂之法。）两个条件都被单独解释。必要性：法律的用处不是把人民束缚于一切自愿行为之外，而是像树篱一样，不为阻挡行人，只为使人不偏离道路；因此<!-- original:start -->Unnecessary Lawes are not good Lawes; but trapps
