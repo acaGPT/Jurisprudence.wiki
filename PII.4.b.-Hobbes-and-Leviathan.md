@@ -46,6 +46,20 @@
 
 ## 五、自然状态与自然法（第 13–15 章）
 
+第三自然法是把第二自然法的交换钉牢的钉子：<!-- original:start -->there followeth a Third; which is this, That Men Performe Their<!-- original:end -->
+<!-- original:start -->Covenants Made: without which, Covenants are in vain, and but Empty<!-- original:end -->
+<!-- original:start -->words; and the Right of all men to all things remaining, wee are still<!-- original:end -->
+<!-- original:start -->in the condition of Warre.<!-- original:end -->（由此推出第三条：人应当履行所立之约；否则契约徒为空言，而一切人对一切物的权利仍然存在，人们依旧处在战争状态。）正义的定义就此落地：<!-- original:start -->no action can be Unjust. But when a Covenant is made, then to break it<!-- original:end -->
+<!-- original:start -->is Unjust: And the definition of INJUSTICE, is no other than The Not<!-- original:end -->
+<!-- original:start -->Performance Of Covenant. And whatsoever is not Unjust, is Just.<!-- original:end -->（在契约订立之前，任何行为都不能是不义的；契约一经订立，破坏它即为不义。不义的定义不是别的，就是不履行契约；凡不属不义的，即为义。）这个定义有两个特征值得记住：其一，正义不是分配的比例，而是守约——亚里士多德式的分配正义在此被替换为契约的履行；其二，正义是关系性的，它以先前的自愿行为为前提，因此一个从未立约的人无法行不义。
+
+但霍布斯立刻加了一道限定，这道限定把第 15 章与第 17 章接了起来：<!-- original:start -->Therefore before the names of Just, and Unjust can have<!-- original:end -->
+<!-- original:start -->place, there must be some coercive Power, to compell men equally to<!-- original:end -->
+<!-- original:start -->the performance of their Covenants, by the terrour of some punishment,<!-- original:end -->
+<!-- original:start -->greater than the benefit they expect by the breach of their Covenant<!-- original:end -->（因此，在正义与非义之名能够成立之前，必须有某种强制权力，以大于违约所得的刑罚之恐惧，迫使人们平等地履行契约）。于是同一章里出现了两个看似冲突的论断：正义随契约而生，而正义的实际存在又要等国家成立。霍布斯的解法是区分「正义的起源」与「不义的实际可能」：契约使正义有了定义，强制权力使不义有了代价。前者是概念秩序，后者是事实秩序。
+
+第 15 章并没有停在定义上。它以「愚人」的反诘自我盘问：<!-- original:start -->The Foole hath sayd in his heart, there is no such thing as Justice;<!-- original:end -->（愚人在心里说：世上并无正义这回事。）愚人的理由是：既然各人的保全托付于各人自己，那么守约或违约全看是否有利于己。霍布斯不诉诸良心，而诉诸计算——违约者所依靠的，是他人不会同样违约这一假设；而一旦违约成为可预期的常规，结社即不可能，违约者最终被排除于一切联合之外，其处境比守约者更坏。这一反驳的性质是策略性的而非道德性的：正义被证明为理性的长期策略，而不是被证明为无条件的义务。自然法究竟是审慎的箴规、上帝的命令，还是独立的道德命令，学界至今未有定论；可以确定的是，十九条自然法的清单在霍布斯笔下并非道德诫命的汇编，而是一份通向国家的技术方案——清单的最后一条，是把判断善恶的权利交给主权者（第六节）。
+
 > **思考：** 霍布斯说自然状态中「没有法律、没有不义」——这究竟是描述（那里碰巧没有立法者），还是主张（正当与否本身由共同权力构成）？两种读法的后果大不相同：若只是描述，那么只要事实上出现了某种规范秩序，正义就可以在没有主权者的情况下存在，霍布斯的国家学说便只是诸多方案之一；若是主张，那么「正义」在概念上就依赖于一个决定何为法律的力量，任何绕开它的道德批评都将在起点上失效。请带着这个区分重读第 15 章那句「不义的定义不是别的，就是不履行契约」。再把它移到当下：当平台以算法自动判定何为违规、何为失信，并据此分配资源与惩罚时，它已经在行使霍布斯笔下主权者的功能之一；而当它自称「只是执行规则」时，用的正是「正义即守约」这一支的语汇。问题在于，与它立约的是谁？如果你从未同意过那些条款，霍布斯会说你还留在自然状态里，而平台会说你已经点击了同意。
 
 ## 六、契约、授权与主权（第 16–18 章）
