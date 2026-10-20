@@ -48,63 +48,65 @@
 
 ## 五、自然状态与自然法（第 13–15 章）
 
-第 13 章从一句看起来温和的命题开始：<!-- original:start -->Nature hath made men so equall, in the faculties of body, and mind<!-- original:end -->（自然使人在身心两方面的能力上如此平等）。平等的证据不是力量相当，而是「最弱者也有足够的力量杀死最强者」——或借密谋，或借联合。心智一面，霍布斯先把「科学」排除在比较之外（那是少数人在少数事上才具备的能力，非与生俱来），只留下慎思；而慎思无非经验，经验由同等的时间平等地给予所有认真投入的人。他由此得出一条颇为锋利的观察：人人都自认比旁人更有智慧，这恰恰证明心智是平等分配的——「再没有比人人都满足于自己那一份更能证明分配平等的迹象了」。由能力平等推出希望的平等：两人欲求同一物而不能共享，即成仇敌，各自在通往自己目标的路上力图毁灭或制服对方。于是有了三种致争原因：<!-- original:start -->So that in the nature of man, we find three principall causes of<!-- original:end -->
-<!-- original:start -->quarrel. First, Competition; Secondly, Diffidence; Thirdly, Glory.<!-- original:end -->（人性中有三种主要的争执原因：第一竞争，第二猜疑，第三荣誉。）三者分别以利得、安全与名声为目标：竞争用暴力把人变成自己的所有物，猜疑为自保而先发，荣誉为一句闲话、一个微笑、一点轻蔑而动武。三者之中，前两者可随权力关系的稳定而消退，第三者不能——因为它要的不是物，而是他人的承认。
+第 13 章从一句看起来温和的命题开始：<!-- original:start -->Nature hath made men so equall, in the faculties of body, and mind<!-- original:end -->（自然使人在身心两方面的能力上如此平等）。平等的证据不是力量相当，而是「最弱者也有足够的力量杀死最强者」——或借密谋，或借联合。心智一面，霍布斯先把「科学」排除在比较之外（那是少数人在少数事上才具备的能力，非与生俱来），只留下慎思；而慎思无非经验，经验由同等的时间平等地给予所有认真投入的人。他由此得出一条颇为锋利的观察：人人都自认比旁人更有智慧，这恰恰证明心智是平等分配的——「再没有比人人都满足于自己那一份更能证明分配平等的迹象了」。由能力平等推出希望的平等：两人欲求同一物而不能共享，即成仇敌，各自在通往自己目标的路上力图毁灭或制服对方。于是有了三种致争原因：<!-- original:start -->So that in the nature of man, we find three principall causes of
+quarrel. First, Competition; Secondly, Diffidence; Thirdly, Glory.<!-- original:end -->（人性中有三种主要的争执原因：第一竞争，第二猜疑，第三荣誉。）三者分别以利得、安全与名声为目标：竞争用暴力把人变成自己的所有物，猜疑为自保而先发，荣誉为一句闲话、一个微笑、一点轻蔑而动武。三者之中，前两者可随权力关系的稳定而消退，第三者不能——因为它要的不是物，而是他人的承认。
 
-接下来是全书最要紧的一句：<!-- original:start -->Hereby it is manifest, that during the time men live without a common<!-- original:end -->
-<!-- original:start -->Power to keep them all in awe, they are in that condition which is<!-- original:end -->
-<!-- original:start -->called Warre; and such a warre, as is of every man, against every man.<!-- original:end -->（由此显然可见：只要人们生活于没有共同权力使其畏服的时期，他们就处在所谓战争的状态，且是一切人反对一切人的战争。）霍布斯随即限定「战争」一词：<!-- original:start -->For WARRE, consisteth not in Battell onely, or the act of fighting; but<!-- original:end -->
-<!-- original:start -->in a tract of time, wherein the Will to contend by Battell is<!-- original:end -->
-<!-- original:start -->sufficiently known<!-- original:end -->（战争不在于实际的战斗或交战行为，而在于一段时间内以战斗相争的意志已充分为人所知）。他用的类比是天气：坏天气不在某一两场阵雨，而在连日阴雨的倾向；同理，战争状态不在厮杀，而在没有相反保证的持续敌意。这一限定很要紧——战争状态是一种关系结构，不是事件。也正因如此，「和平」在这个体系里并非战争的对立面，而是「无战争」的时间，其充足条件只有一个：足以使众人畏服的共同权力。把这一条与格劳秀斯、洛克、卢梭的同题论述并置来看，见[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第四节的比较视野；本节只做单书细读。
+接下来是全书最要紧的一句：<!-- original:start -->Hereby it is manifest, that during the time men live without a common
+Power to keep them all in awe, they are in that condition which is
+called Warre; and such a warre, as is of every man, against every man.<!-- original:end -->（由此显然可见：只要人们生活于没有共同权力使其畏服的时期，他们就处在所谓战争的状态，且是一切人反对一切人的战争。）霍布斯随即限定「战争」一词：<!-- original:start -->For WARRE, consisteth not in Battell onely, or the act of fighting; but
+in a tract of time, wherein the Will to contend by Battell is
+sufficiently known<!-- original:end -->（战争不在于实际的战斗或交战行为，而在于一段时间内以战斗相争的意志已充分为人所知）。他用的类比是天气：坏天气不在某一两场阵雨，而在连日阴雨的倾向；同理，战争状态不在厮杀，而在没有相反保证的持续敌意。这一限定很要紧——战争状态是一种关系结构，不是事件。也正因如此，「和平」在这个体系里并非战争的对立面，而是「无战争」的时间，其充足条件只有一个：足以使众人畏服的共同权力。把这一条与格劳秀斯、洛克、卢梭的同题论述并置来看，见[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第四节的比较视野；本节只做单书细读。
 
-战争状态的具体内容，霍布斯用一段排比给出：没有产业（因为成果不确定），没有航业，没有建筑，没有工具，没有地理知识，没有时间记载，没有艺术，没有文字，没有社会；<!-- original:start -->and which is worst of all, continuall feare, and<!-- original:end -->
-<!-- original:start -->danger of violent death; And the life of man, solitary, poore, nasty,<!-- original:end -->
-<!-- original:start -->brutish, and short.<!-- original:end -->（而最坏的是持续的恐惧与暴力死亡的危险；人的生活孤独、贫困、污秽、野蛮而短暂。）这段话常被当作霍布斯对人性的悲观判断来引用，但它在书中的功能要窄得多：它描述的是一种制度条件的后果，而不是人的天性。霍布斯紧接着就否认人性本恶——欲望与激情本身不是罪，罪要待到有了禁止它的法律才可能出现，而法律又要待到人们商定了立法者才可能产生。
+战争状态的具体内容，霍布斯用一段排比给出：没有产业（因为成果不确定），没有航业，没有建筑，没有工具，没有地理知识，没有时间记载，没有艺术，没有文字，没有社会；<!-- original:start -->and which is worst of all, continuall feare, and
+danger of violent death; And the life of man, solitary, poore, nasty,
+brutish, and short.<!-- original:end -->（而最坏的是持续的恐惧与暴力死亡的危险；人的生活孤独、贫困、污秽、野蛮而短暂。）这段话常被当作霍布斯对人性的悲观判断来引用，但它在书中的功能要窄得多：它描述的是一种制度条件的后果，而不是人的天性。霍布斯紧接着就否认人性本恶——欲望与激情本身不是罪，罪要待到有了禁止它的法律才可能出现，而法律又要待到人们商定了立法者才可能产生。
 
-他知道读者不会相信这种推理，于是补上三条经验类比。第一条最妙：<!-- original:start -->taking a journey, he armes himselfe, and seeks to go well accompanied;<!-- original:end -->
-<!-- original:start -->when going to sleep, he locks his dores; when even in his house he<!-- original:end -->
-<!-- original:start -->locks his chests<!-- original:end -->（出门远行时带上武器并结伴而行，就寝时锁门，即便在家中也锁上箱柜）——而这一切都发生在已有法律与武装官吏的和平时期。你锁门时对同胞作何估计？霍布斯说，你的行为已经替我说了话。第二条承认「从未有过全世界皆如此的时期」，但坚称「今日仍有许多地方如此」：美洲许多地方的「野蛮人」除小家族的治理外并无政府。第三条最锋利：即便从未有过个人之间的战争状态，一切时代的君主与主权者因其相互独立，始终处于猜疑之中与角斗士的姿态——武器指向对方，眼睛盯着对方，边境上筑堡垒、设驻军、架火炮，邻里之间互派间谍。这三条类比的地位不同：第一条是行为证据，第二条是经验例证，第三条是结构性同构。它们合起来要说明的不是「历史上曾经如此」，而是「一旦撤去共同权力，这就是必然的结构」。
+他知道读者不会相信这种推理，于是补上三条经验类比。第一条最妙：<!-- original:start -->taking a journey, he armes himselfe, and seeks to go well accompanied;
+when going to sleep, he locks his dores; when even in his house he
+locks his chests<!-- original:end -->（出门远行时带上武器并结伴而行，就寝时锁门，即便在家中也锁上箱柜）——而这一切都发生在已有法律与武装官吏的和平时期。你锁门时对同胞作何估计？霍布斯说，你的行为已经替我说了话。第二条承认「从未有过全世界皆如此的时期」，但坚称「今日仍有许多地方如此」：美洲许多地方的「野蛮人」除小家族的治理外并无政府。第三条最锋利：即便从未有过个人之间的战争状态，一切时代的君主与主权者因其相互独立，始终处于猜疑之中与角斗士的姿态——武器指向对方，眼睛盯着对方，边境上筑堡垒、设驻军、架火炮，邻里之间互派间谍。这三条类比的地位不同：第一条是行为证据，第二条是经验例证，第三条是结构性同构。它们合起来要说明的不是「历史上曾经如此」，而是「一旦撤去共同权力，这就是必然的结构」。
 
-由此得出第 13 章最后的规范命题：<!-- original:start -->To this warre of every man against every man, this also is consequent;<!-- original:end -->
-<!-- original:start -->that nothing can be Unjust. The notions of Right and Wrong, Justice and<!-- original:end -->
-<!-- original:start -->Injustice have there no place. Where there is no common Power, there is<!-- original:end -->
-<!-- original:start -->no Law: where no Law, no Injustice.<!-- original:end -->（这种一切人反对一切人的战争还有一层后果：没有什么能是不义的。对与错、正义与非义的概念在那里没有位置。没有共同权力之处没有法律，没有法律之处没有不义。）这一段是第五节与第七节之间的伏线：正义不是先于制度而存在的道德性质，而是随制度出现的关系性质；霍布斯甚至说，正义与非义不是身心的能力——若它们是，那么一个独处世间的人也可以有正义，如同他有感觉与激情一样，但它们其实是「涉及社会中的人、而非独处之人的性质」。同一段还取消了所有权：在那种状态里，只有「人人能取得且能保住的东西属于他」。
+由此得出第 13 章最后的规范命题：<!-- original:start -->To this warre of every man against every man, this also is consequent;
+that nothing can be Unjust. The notions of Right and Wrong, Justice and
+Injustice have there no place. Where there is no common Power, there is
+no Law: where no Law, no Injustice.<!-- original:end -->（这种一切人反对一切人的战争还有一层后果：没有什么能是不义的。对与错、正义与非义的概念在那里没有位置。没有共同权力之处没有法律，没有法律之处没有不义。）这一段是第五节与第七节之间的伏线：正义不是先于制度而存在的道德性质，而是随制度出现的关系性质；霍布斯甚至说，正义与非义不是身心的能力——若它们是，那么一个独处世间的人也可以有正义，如同他有感觉与激情一样，但它们其实是「涉及社会中的人、而非独处之人的性质」。同一段还取消了所有权：在那种状态里，只有「人人能取得且能保住的东西属于他」。
 
-第 14 章的任务是把自然状态中的「一切人对一切物的权利」切成两半：一半留作自由，一半让给法律。先看权利：<!-- original:start -->The RIGHT OF NATURE, which Writers commonly call Jus Naturale, is the<!-- original:end -->
-<!-- original:start -->Liberty each man hath, to use his own power, as he will himselfe, for<!-- original:end -->
-<!-- original:start -->the preservation of his own Nature; that is to say, of his own Life<!-- original:end -->（自然权利——著作家通常称之为 Jus Naturale——是每人依自己的意志运用自身力量以保全自身本性即生命的自由），并由此及于「依自己的判断与理性认为最适宜的一切手段」。再看法律：<!-- original:start -->A LAW OF NATURE, (Lex Naturalis,) is a Precept, or generall Rule,<!-- original:end -->
-<!-- original:start -->found out by Reason, by which a man is forbidden to do, that, which<!-- original:end -->
-<!-- original:start -->is destructive of his life, or taketh away the means of preserving the<!-- original:end -->
-<!-- original:start -->same<!-- original:end -->（自然法即 Lex Naturalis，是由理性发现的箴规或通则，禁止人做毁灭自己生命或除去保全生命之手段的事）。两条定义的动词不同：权利是「许可」，法律是「禁止」。霍布斯特意点出时人把二者混为一谈：<!-- original:start -->For though they that speak of this subject, use to confound Jus, and<!-- original:end -->
-<!-- original:start -->Lex, Right and Law; yet they ought to be distinguished; because RIGHT,<!-- original:end -->
-<!-- original:start -->consisteth in liberty to do, or to forbeare; Whereas LAW, determineth,<!-- original:end -->
-<!-- original:start -->and bindeth to one of them: so that Law, and Right, differ as much,<!-- original:end -->
-<!-- original:start -->as Obligation, and Liberty; which in one and the same matter are<!-- original:end -->
-<!-- original:start -->inconsistent.<!-- original:end -->（论此题者常把 Jus 与 Lex、权利与法律混为一谈，但二者有别：权利在于为或不为的自由，法律则限定并约束其一；故法律与权利之别，正如义务与自由之别，二者在同一事上不能并存。）这一区分的后果贯穿全书：谈权利时说的是自由的范围，谈法律时说的是义务的根据，两者增长的方向相反。
+第 14 章的任务是把自然状态中的「一切人对一切物的权利」切成两半：一半留作自由，一半让给法律。先看权利：<!-- original:start -->The RIGHT OF NATURE, which Writers commonly call Jus Naturale, is the
+Liberty each man hath, to use his own power, as he will himselfe, for
+the preservation of his own Nature; that is to say, of his own Life<!-- original:end -->（自然权利——著作家通常称之为 Jus Naturale——是每人依自己的意志运用自身力量以保全自身本性即生命的自由），并由此及于「依自己的判断与理性认为最适宜的一切手段」。
 
-在此基础上，自然法以「寻求和平」为第一法则：<!-- original:start -->And consequently it is a precept, or generall rule of Reason, "That<!-- original:end -->
-<!-- original:start -->every man, ought to endeavour Peace, as farre as he has hope of<!-- original:end -->
-<!-- original:start -->obtaining it; and when he cannot obtain it, that he may seek, and use,<!-- original:end -->
-<!-- original:start -->all helps, and advantages of Warre."<!-- original:end -->（因此，理性有一条箴规或通则：「每人应当致力于和平，只要有获得和平的希望；当其不能获得时，他可以寻求并运用战争的一切帮助与便利。」）这一条包含两支：前一支是「寻求和平并追随和平」，即第一且根本的自然法；后一支是自然权利的总和——「尽一切手段保卫自己」。同一条文里既有义务也有权利，这正是霍布斯式自然法的结构：义务以保全为目的，权利也以保全为目的，二者在目的上同一，在手段上方向相反。
+再看法律：<!-- original:start -->A LAW OF NATURE, (Lex Naturalis,) is a Precept, or generall Rule,
+found out by Reason, by which a man is forbidden to do, that, which
+is destructive of his life, or taketh away the means of preserving the
+same<!-- original:end -->（自然法即 Lex Naturalis，是由理性发现的箴规或通则，禁止人做毁灭自己生命或除去保全生命之手段的事）。两条定义的动词不同：权利是「许可」，法律是「禁止」。霍布斯特意点出时人把二者混为一谈：<!-- original:start -->For though they that speak of this subject, use to confound Jus, and
+Lex, Right and Law; yet they ought to be distinguished; because RIGHT,
+consisteth in liberty to do, or to forbeare; Whereas LAW, determineth,
+and bindeth to one of them: so that Law, and Right, differ as much,
+as Obligation, and Liberty; which in one and the same matter are
+inconsistent.<!-- original:end -->（论此题者常把 Jus 与 Lex、权利与法律混为一谈，但二者有别：权利在于为或不为的自由，法律则限定并约束其一；故法律与权利之别，正如义务与自由之别，二者在同一事上不能并存。）这一区分的后果贯穿全书：谈权利时说的是自由的范围，谈法律时说的是义务的根据，两者增长的方向相反。
 
-第二自然法随即给出走出困境的技术方案：<!-- original:start -->From this Fundamentall Law of Nature, by which men are commanded to<!-- original:end -->
-<!-- original:start -->endeavour Peace, is derived this second Law; "That a man be willing,<!-- original:end -->
-<!-- original:start -->when others are so too, as farre-forth, as for Peace, and defence of<!-- original:end -->
-<!-- original:start -->himselfe he shall think it necessary, to lay down this right to all<!-- original:end -->
-<!-- original:start -->things; and be contented with so much liberty against other men, as<!-- original:end -->
-<!-- original:start -->he would allow other men against himselfe."<!-- original:end -->（由这一命令人致力于和平的根本自然法，推出第二自然法：「当他人亦愿如此时，人为和平与自卫计，应愿意放弃对一切事物的权利，并满足于对自己同胞享有如同他允许同胞对自己享有的同等自由。」）句中那个条件从句是全句的关节——「当他人亦愿如此时」。放弃权利不是无条件的美德，而是一次交换；若他人不放弃，放弃者只是把自己交给掠夺，而「没有人有义务这样做」。正是这个条件从句把自然法从道德劝告变成了契约论：和平要由相互的放弃来购买。
+在此基础上，自然法以「寻求和平」为第一法则：<!-- original:start -->And consequently it is a precept, or generall rule of Reason, "That
+every man, ought to endeavour Peace, as farre as he has hope of
+obtaining it; and when he cannot obtain it, that he may seek, and use,
+all helps, and advantages of Warre."<!-- original:end -->（因此，理性有一条箴规或通则：「每人应当致力于和平，只要有获得和平的希望；当其不能获得时，他可以寻求并运用战争的一切帮助与便利。」）这一条包含两支：前一支是「寻求和平并追随和平」，即第一且根本的自然法；后一支是自然权利的总和——「尽一切手段保卫自己」。同一条文里既有义务也有权利，这正是霍布斯式自然法的结构：义务以保全为目的，权利也以保全为目的，二者在目的上同一，在手段上方向相反。
 
-第三自然法是把第二自然法的交换钉牢的钉子：<!-- original:start -->there followeth a Third; which is this, That Men Performe Their<!-- original:end -->
-<!-- original:start -->Covenants Made: without which, Covenants are in vain, and but Empty<!-- original:end -->
-<!-- original:start -->words; and the Right of all men to all things remaining, wee are still<!-- original:end -->
-<!-- original:start -->in the condition of Warre.<!-- original:end -->（由此推出第三条：人应当履行所立之约；否则契约徒为空言，而一切人对一切物的权利仍然存在，人们依旧处在战争状态。）正义的定义就此落地：<!-- original:start -->no action can be Unjust. But when a Covenant is made, then to break it<!-- original:end -->
-<!-- original:start -->is Unjust: And the definition of INJUSTICE, is no other than The Not<!-- original:end -->
-<!-- original:start -->Performance Of Covenant. And whatsoever is not Unjust, is Just.<!-- original:end -->（在契约订立之前，任何行为都不能是不义的；契约一经订立，破坏它即为不义。不义的定义不是别的，就是不履行契约；凡不属不义的，即为义。）这个定义有两个特征：其一，正义不是分配的比例，而是守约——亚里士多德式的分配正义在此被替换为契约的履行；其二，正义是关系性的，它以先前的自愿行为为前提，因此一个从未立约的人无法行不义。
+第二自然法随即给出走出困境的技术方案：<!-- original:start -->From this Fundamentall Law of Nature, by which men are commanded to
+endeavour Peace, is derived this second Law; "That a man be willing,
+when others are so too, as farre-forth, as for Peace, and defence of
+himselfe he shall think it necessary, to lay down this right to all
+things; and be contented with so much liberty against other men, as
+he would allow other men against himselfe."<!-- original:end -->（由这一命令人致力于和平的根本自然法，推出第二自然法：「当他人亦愿如此时，人为和平与自卫计，应愿意放弃对一切事物的权利，并满足于对自己同胞享有如同他允许同胞对自己享有的同等自由。」）句中那个条件从句是全句的关节——「当他人亦愿如此时」。放弃权利不是无条件的美德，而是一次交换；若他人不放弃，放弃者只是把自己交给掠夺，而「没有人有义务这样做」。正是这个条件从句把自然法从道德劝告变成了契约论：和平要由相互的放弃来购买。
 
-但霍布斯立刻加了一道限定，这道限定把第 15 章与第 17 章接了起来：<!-- original:start -->Therefore before the names of Just, and Unjust can have<!-- original:end -->
-<!-- original:start -->place, there must be some coercive Power, to compell men equally to<!-- original:end -->
-<!-- original:start -->the performance of their Covenants, by the terrour of some punishment,<!-- original:end -->
-<!-- original:start -->greater than the benefit they expect by the breach of their Covenant<!-- original:end -->（因此，在正义与非义之名能够成立之前，必须有某种强制权力，以大于违约所得的刑罚之恐惧，迫使人们平等地履行契约）。于是同一章里出现了两个看似冲突的论断：正义随契约而生，而正义的实际存在又要等国家成立。霍布斯的解法是区分「正义的起源」与「不义的实际可能」：契约使正义有了定义，强制权力使不义有了代价。前者是概念秩序，后者是事实秩序。
+第三自然法是把第二自然法的交换钉牢的钉子：<!-- original:start -->there followeth a Third; which is this, That Men Performe Their
+Covenants Made: without which, Covenants are in vain, and but Empty
+words; and the Right of all men to all things remaining, wee are still
+in the condition of Warre.<!-- original:end -->（由此推出第三条：人应当履行所立之约；否则契约徒为空言，而一切人对一切物的权利仍然存在，人们依旧处在战争状态。）正义的定义就此落地：<!-- original:start -->no action can be Unjust. But when a Covenant is made, then to break it
+is Unjust: And the definition of INJUSTICE, is no other than The Not
+Performance Of Covenant. And whatsoever is not Unjust, is Just.<!-- original:end -->（在契约订立之前，任何行为都不能是不义的；契约一经订立，破坏它即为不义。不义的定义不是别的，就是不履行契约；凡不属不义的，即为义。）这个定义有两个特征：其一，正义不是分配的比例，而是守约——亚里士多德式的分配正义在此被替换为契约的履行；其二，正义是关系性的，它以先前的自愿行为为前提，因此一个从未立约的人无法行不义。
+
+但霍布斯立刻加了一道限定，这道限定把第 15 章与第 17 章接了起来：<!-- original:start -->Therefore before the names of Just, and Unjust can have
+place, there must be some coercive Power, to compell men equally to
+the performance of their Covenants, by the terrour of some punishment,
+greater than the benefit they expect by the breach of their Covenant<!-- original:end -->（因此，在正义与非义之名能够成立之前，必须有某种强制权力，以大于违约所得的刑罚之恐惧，迫使人们平等地履行契约）。于是同一章里出现了两个看似冲突的论断：正义随契约而生，而正义的实际存在又要等国家成立。霍布斯的解法是区分「正义的起源」与「不义的实际可能」：契约使正义有了定义，强制权力使不义有了代价。前者是概念秩序，后者是事实秩序。
 
 第 15 章并没有停在定义上。它以「愚人」的反诘自我盘问：<!-- original:start -->The Foole hath sayd in his heart, there is no such thing as Justice;<!-- original:end -->（愚人在心里说：世上并无正义这回事。）愚人的理由是：既然各人的保全托付于各人自己，那么守约或违约全看是否有利于己。霍布斯不诉诸良心，而诉诸计算——违约者所依靠的，是他人不会同样违约这一假设；而一旦违约成为可预期的常规，结社即不可能，违约者最终被排除于一切联合之外，其处境比守约者更坏。这一反驳的性质是策略性的而非道德性的：正义被证明为理性的长期策略，而不是被证明为无条件的义务。自然法究竟是审慎的箴规、上帝的命令，还是独立的道德命令，学界至今未有定论；可以确定的是，十九条自然法的清单在霍布斯笔下并非道德诫命的汇编，而是一份通向国家的技术方案——清单的最后一条，是把判断善恶的权利交给主权者（第六节）。
 
@@ -125,31 +127,33 @@ from him whose right it is.<!-- original:end -->（正如占有之权称为所�
 
 这套装置的分量，要等它与「代表」概念分开来看才显现。现代代议制中的代表是可问责、可撤回的：选民授权，代表行事，做得不好可以换人；洛克的信托（trust）也是如此——受托而治，违背信托即可撤除。霍布斯的授权不是这样：授权一旦作出，行为即算作者自己的行为，而作者不能因自己的行为控告自己。这一步转换把「谁来做主」的问题变成了「谁的行为」的问题，而后者没有留下撤回的余地。正因如此，第 16 章表面上是术语清理，实质上已经决定了第 18 章的全部结论：主权的绝对性不是后来加上的强度，而是授权结构本身的性质。
 
-第 17 章从自然法的不足开始。自然法固然是理性的箴规，但<!-- original:start -->the like. And Covenants, without the Sword, are but Words, and of no<!-- original:end -->
-<!-- original:start -->strength to secure a man at all.<!-- original:end -->（而离开剑的契约只是空言，全然不足以保障人。）这句常被简化为「契约无剑则为空言」，其论证却比格言细密：自然法要求人守约，而人性中的偏私、骄傲与复仇之心使人只有在畏惧某种力量时才肯守约；若没有一种足以使众人畏服的力量，每个人仍可正当地依靠自己的力量与机巧来防备他人。霍布斯还专门用蜂蚁之喻排除「无需强制亦能共处」的可能，列出六条差别：人争荣誉与尊荣，蜂蚁不争；人的共同福利与私人福利可以分离；人有理性因而自以为比旁人更宜于治理公共事务；人有语言，能把恶说成像善；人不能区分损害与侵害；人的结合是契约的、人造的，而非自然的。
+第 17 章从自然法的不足开始。自然法固然是理性的箴规，但<!-- original:start -->the like. And Covenants, without the Sword, are but Words, and of no
+strength to secure a man at all.<!-- original:end -->（而离开剑的契约只是空言，全然不足以保障人。）这句常被简化为「契约无剑则为空言」，其论证却比格言细密：自然法要求人守约，而人性中的偏私、骄傲与复仇之心使人只有在畏惧某种力量时才肯守约；若没有一种足以使众人畏服的力量，每个人仍可正当地依靠自己的力量与机巧来防备他人。霍布斯还专门用蜂蚁之喻排除「无需强制亦能共处」的可能，列出六条差别：人争荣誉与尊荣，蜂蚁不争；人的共同福利与私人福利可以分离；人有理性因而自以为比旁人更宜于治理公共事务；人有语言，能把恶说成像善；人不能区分损害与侵害；人的结合是契约的、人造的，而非自然的。
 
-于是有了全书最著名的那一段构造：<!-- original:start -->them all, in one and the same Person, made by Covenant of every man with<!-- original:end -->
-<!-- original:start -->every man, in such manner, as if every man should say to every man, "I<!-- original:end -->
-<!-- original:start -->Authorise and give up my Right of Governing my selfe, to this Man, or to<!-- original:end -->
-<!-- original:start -->this Assembly of men, on this condition, that thou give up thy Right<!-- original:end -->
-<!-- original:start -->to him, and Authorise all his Actions in like manner."<!-- original:end -->（全体人结合于同一个人格，其方式是每人同每人立约，仿佛每人对每人都说：「我把治理我自己的权利授权并让与这个人或这个合议体，条件是你也把你的权利让与他，并以同样方式授权他的一切行为。」）注意这句拟制台词的三个特征：它是每人同每人的约，不是众人同主权者的约；它以对方的让与为条件；它让与的是「治理自己的权利」，而保留的是生命与自卫。三者合起来，构成了霍布斯式主权的全部法律特征。
+于是有了全书最著名的那一段构造：<!-- original:start -->them all, in one and the same Person, made by Covenant of every man with
+every man, in such manner, as if every man should say to every man, "I
+Authorise and give up my Right of Governing my selfe, to this Man, or to
+this Assembly of men, on this condition, that thou give up thy Right
+to him, and Authorise all his Actions in like manner."<!-- original:end -->（全体人结合于同一个人格，其方式是每人同每人立约，仿佛每人对每人都说：「我把治理我自己的权利授权并让与这个人或这个合议体，条件是你也把你的权利让与他，并以同样方式授权他的一切行为。」）注意这句拟制台词的三个特征：它是每人同每人的约，不是众人同主权者的约；它以对方的让与为条件；它让与的是「治理自己的权利」，而保留的是生命与自卫。三者合起来，构成了霍布斯式主权的全部法律特征。
 
-由此产生的实体有两个名字：<!-- original:start -->CIVITAS. This is the Generation of that great LEVIATHAN, or rather (to<!-- original:end -->
-<!-- original:start -->speake more reverently) of that Mortall God, to which wee owe under the<!-- original:end -->
-<!-- original:start -->Immortall God, our peace and defence.<!-- original:end -->（这就是那个伟大的利维坦——或者更恭敬地说，那个有死的上帝——的生成；在不死的上帝之下，我们的和平与防卫都欠于它。）定义随即给出：<!-- original:start -->And in him consisteth the Essence of the Common-wealth; which (to<!-- original:end -->
-<!-- original:start -->define it,) is "One Person, of whose Acts a great Multitude, by mutuall<!-- original:end -->
-<!-- original:start -->Covenants one with another, have made themselves every one the Author,<!-- original:end -->
-<!-- original:start -->to the end he may use the strength and means of them all, as he shall<!-- original:end -->
-<!-- original:start -->think expedient, for their Peace and Common Defence."<!-- original:end -->（国家的本质在于这个人格：一大群人经相互立约，各自使自己成为其行为的作者，以便他得以为他们的和平与共同防卫，运用全体的力量与手段。）末句还有一个不易察觉的分配：主权权力的取得只有两条路——<!-- original:start -->themselves, to submit to some Man, or Assembly of men, voluntarily, on<!-- original:end -->
-<!-- original:start -->confidence to be protected by him against all others. This later, may be<!-- original:end -->
-<!-- original:start -->called a Politicall Common-wealth, or Common-wealth by Institution; and<!-- original:end -->
-<!-- original:start -->the former, a Common-wealth by Acquisition.<!-- original:end -->（自愿服从某人或某个合议体，信其能保护自己免受一切他人侵害——此即政治的或按约建立的国家；而以自然之力取得者，即以力取得的国家。）霍布斯坚持二者在法理上等效：正当性不取决于权力如何到手，而取决于它是否有效地保护了同意服从的人。这条等同是全书最受争议的一步，也是「恐惧」在体系中的位置所在——按约建立出于对同胞的恐惧，以力取得出于对征服者的恐惧，而恐惧并不使契约无效（第 14 章）。
+由此产生的实体有两个名字：<!-- original:start -->CIVITAS. This is the Generation of that great LEVIATHAN, or rather (to
+speake more reverently) of that Mortall God, to which wee owe under the
+Immortall God, our peace and defence.<!-- original:end -->（这就是那个伟大的利维坦——或者更恭敬地说，那个有死的上帝——的生成；在不死的上帝之下，我们的和平与防卫都欠于它。）
 
-第 18 章把第 17 章的构造展开为一份权利清单。第一条：既已立约把主权者认作自己行为的作者，臣民便不能合法地另立新约、另奉他人——<!-- original:start -->cannot lawfully make a new Covenant, amongst themselves, to be obedient<!-- original:end -->
-<!-- original:start -->to any other, in any thing whatsoever, without his permission.<!-- original:end -->（未经其许可，不得合法地在彼此之间另立新约，在任何事上服从他人。）第二条：主权者不是立约的一方，故不可能违约，臣民也就无从以违约为由解除服从。第三条：多数已宣告主权者，少数异议者也要认可，否则仍留在先前的战争状态中，可被正当地毁灭。第四条最彻底：<!-- original:start -->Fourthly, because every Subject is by this Institution Author of all the<!-- original:end -->
-<!-- original:start -->Actions, and Judgements of the Soveraigne Instituted; it followes, that<!-- original:end -->
-<!-- original:start -->whatsoever he doth, it can be no injury to any of his Subjects; nor<!-- original:end -->
-<!-- original:start -->ought he to be by any of them accused of Injustice.<!-- original:end -->（第四，每一臣民因这一建制而成为所建主权者一切行为与判断的作者；故主权者无论做什么，都不能对任何臣民构成侵害，臣民也不得以不义控告他。）后文说得更直白：主权者可以行不义（Iniquity），但不能行不正（Injustice）——因为「对不义」是以权利为尺度的判断，而主权者的行为在归属上就是臣民自己的行为，人不能侵害自己。此外还有主权者不受惩罚、判断何种学说宜于教民、裁定何为和平与防卫之必要手段等项。清单的要旨不在数目，而在这份权利不可分割：分离其中任何一项，其余各项的行使都会受阻。
+定义随即给出：<!-- original:start -->And in him consisteth the Essence of the Common-wealth; which (to
+define it,) is "One Person, of whose Acts a great Multitude, by mutuall
+Covenants one with another, have made themselves every one the Author,
+to the end he may use the strength and means of them all, as he shall
+think expedient, for their Peace and Common Defence."<!-- original:end -->（国家的本质在于这个人格：一大群人经相互立约，各自使自己成为其行为的作者，以便他得以为他们的和平与共同防卫，运用全体的力量与手段。）末句还有一个不易察觉的分配：主权权力的取得只有两条路——<!-- original:start -->themselves, to submit to some Man, or Assembly of men, voluntarily, on
+confidence to be protected by him against all others. This later, may be
+called a Politicall Common-wealth, or Common-wealth by Institution; and
+the former, a Common-wealth by Acquisition.<!-- original:end -->（自愿服从某人或某个合议体，信其能保护自己免受一切他人侵害——此即政治的或按约建立的国家；而以自然之力取得者，即以力取得的国家。）霍布斯坚持二者在法理上等效：正当性不取决于权力如何到手，而取决于它是否有效地保护了同意服从的人。这条等同是全书最受争议的一步，也是「恐惧」在体系中的位置所在——按约建立出于对同胞的恐惧，以力取得出于对征服者的恐惧，而恐惧并不使契约无效（第 14 章）。
+
+第 18 章把第 17 章的构造展开为一份权利清单。第一条：既已立约把主权者认作自己行为的作者，臣民便不能合法地另立新约、另奉他人——<!-- original:start -->cannot lawfully make a new Covenant, amongst themselves, to be obedient
+to any other, in any thing whatsoever, without his permission.<!-- original:end -->（未经其许可，不得合法地在彼此之间另立新约，在任何事上服从他人。）第二条：主权者不是立约的一方，故不可能违约，臣民也就无从以违约为由解除服从。第三条：多数已宣告主权者，少数异议者也要认可，否则仍留在先前的战争状态中，可被正当地毁灭。第四条最彻底：<!-- original:start -->Fourthly, because every Subject is by this Institution Author of all the
+Actions, and Judgements of the Soveraigne Instituted; it followes, that
+whatsoever he doth, it can be no injury to any of his Subjects; nor
+ought he to be by any of them accused of Injustice.<!-- original:end -->（第四，每一臣民因这一建制而成为所建主权者一切行为与判断的作者；故主权者无论做什么，都不能对任何臣民构成侵害，臣民也不得以不义控告他。）后文说得更直白：主权者可以行不义（Iniquity），但不能行不正（Injustice）——因为「对不义」是以权利为尺度的判断，而主权者的行为在归属上就是臣民自己的行为，人不能侵害自己。此外还有主权者不受惩罚、判断何种学说宜于教民、裁定何为和平与防卫之必要手段等项。清单的要旨不在数目，而在这份权利不可分割：分离其中任何一项，其余各项的行使都会受阻。
 
 这套构造的代价，也就此写明。抵抗权在法理上没有位置：当主权者的行为在归属上是你自己的行为，「主权者伤害了我」这句话就无法被说出——你能说的只是「我伤害了我自己」，而这在霍布斯看来是不可能的。但代价不止于此，还有几处构造上的紧张，后来成了批评的入口。其一，霍布斯把通常分为「结合契约」（众人相互结合）与「统治契约」（众人与统治者立约）的两步压缩为一步：只有前者，没有后者，主权者因此不在契约之内。其二，恐惧下所立之约有效，使「以力取得」与「按约建立」等效——征服者的统治因此与同意的统治具有同等正当性。其三，授权不可撤回，使任何制度化的纠错机制都失去法理基础：定期选举、分权、司法审查，在他的框架里都是把主权切成两半的尝试。学界对这套构造的解读至今分歧：它可以被读作绝对主义的辩辞，也可以被读作对「秩序何以可能」这一问题的严格回答——霍布斯自己的说法介于两者之间，他反复强调的是效力：不能保护人的权力，也就没有服从的义务。
 
