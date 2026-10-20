@@ -155,6 +155,13 @@ from him whose right it is.<!-- original:end -->（正如占有之权称为所�
 
 ## 七、法律思想：国法、自由与良法
 
+第 30 章有一段常被忽略的法的品质论。霍布斯先切断「正当」与「优良」：没有不义的法律，因为法律由主权权力制定，而主权者的行为被每一臣民认领，凡人人愿其如此者，无人能称之为不义——他用赌局的类比：赌客们一致同意的规则，对谁都不是不义。但正当不等于优良，于是他给出良法的标准：<!-- original:start -->A good Law
+is that, which is Needfull, for the Good Of The People, and withall
+Perspicuous.<!-- original:end -->（良法即于人民有益且必要、并且明白易懂之法。）两个条件都被单独解释。必要性：法律的用处不是把人民束缚于一切自愿行为之外，而是像树篱一样，不为阻挡行人，只为使人不偏离道路；因此<!-- original:start -->Unnecessary Lawes are not good Lawes; but trapps
+for Mony<!-- original:end -->（不必要的法律不是良法，而是敛钱的陷阱。）他还补了一句政治算术：主权者之利与人民之利不可分离，弱主权者必有弱臣民。明白性：<!-- original:start -->The Perspicuity, consisteth not so much in the words of the Law it
+selfe, as in a Declaration of the Causes, and Motives, for which it was
+made.<!-- original:end -->（明白与其说在于法条的文字，不如说在于说明立法所依据的原因与动机——那才向我们显示立法者的意思。）这两条与第 26 章的「互相包含」合起来，划出了霍布斯与后世命令说的距离：「法律是主权者的命令」只是他的一半；另一半是法律须必要、须明白、且以自然法为内容。十九世纪的[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)继承了前者而剥离了后者，这一谱系的展开归该章，本节只记录文本的原貌。
+
 > **思考：** 「法律的沉默之处即自由」——在规制密度空前提高的当代法律体系中，这一自由观的解释力与限度各是什么？它的解释力在于，它准确描述了自由的法律形式：凡未被规定者，皆为空白，空白之内无法律问题。它的限度在于，它把自由完全交给立法的密度：当许可、备案、标准、指引、平台规则层层覆盖，法律并未禁止任何事，空白却已被填满。霍布斯本人对此并不悲观，因为他相信主权者的利益与人民的利益不可分离，且良法须必要、须明白；但这两条只是政治德性，不是法律约束。请把问题推到眼前：当一份用户协议以「本公司有权随时调整」覆盖了所有未规定之处时，那是法律的沉默，还是沉默被买断了？
 
 ## 八、教会与国家：第三、四部分的论战旨趣
