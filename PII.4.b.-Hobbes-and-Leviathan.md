@@ -110,6 +110,12 @@
 
 ## 六、契约、授权与主权（第 16–18 章）
 
+于是有了全书最著名的那一段构造：<!-- original:start -->them all, in one and the same Person, made by Covenant of every man with<!-- original:end -->
+<!-- original:start -->every man, in such manner, as if every man should say to every man, "I<!-- original:end -->
+<!-- original:start -->Authorise and give up my Right of Governing my selfe, to this Man, or to<!-- original:end -->
+<!-- original:start -->this Assembly of men, on this condition, that thou give up thy Right<!-- original:end -->
+<!-- original:start -->to him, and Authorise all his Actions in like manner."<!-- original:end -->（全体人结合于同一个人格，其方式是每人同每人立约，仿佛每人对每人都说：「我把治理我自己的权利授权并让与这个人或这个合议体，条件是你也把你的权利让与他，并以同样方式授权他的一切行为。」）注意这句拟制台词的三个特征：它是每人同每人的约，不是众人同主权者的约；它以对方的让与为条件；它让与的是「治理自己的权利」，而保留的是生命与自卫。三者合起来，构成了霍布斯式主权的全部法律特征。
+
 由此产生的实体有两个名字：<!-- original:start -->CIVITAS. This is the Generation of that great LEVIATHAN, or rather (to<!-- original:end -->
 <!-- original:start -->speake more reverently) of that Mortall God, to which wee owe under the<!-- original:end -->
 <!-- original:start -->Immortall God, our peace and defence.<!-- original:end -->（这就是那个伟大的利维坦——或者更恭敬地说，那个有死的上帝——的生成；在不死的上帝之下，我们的和平与防卫都欠于它。）定义随即给出：<!-- original:start -->And in him consisteth the Essence of the Common-wealth; which (to<!-- original:end -->
