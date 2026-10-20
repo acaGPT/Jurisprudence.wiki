@@ -110,6 +110,17 @@
 
 ## 六、契约、授权与主权（第 16–18 章）
 
+由此产生的实体有两个名字：<!-- original:start -->CIVITAS. This is the Generation of that great LEVIATHAN, or rather (to<!-- original:end -->
+<!-- original:start -->speake more reverently) of that Mortall God, to which wee owe under the<!-- original:end -->
+<!-- original:start -->Immortall God, our peace and defence.<!-- original:end -->（这就是那个伟大的利维坦——或者更恭敬地说，那个有死的上帝——的生成；在不死的上帝之下，我们的和平与防卫都欠于它。）定义随即给出：<!-- original:start -->And in him consisteth the Essence of the Common-wealth; which (to<!-- original:end -->
+<!-- original:start -->define it,) is "One Person, of whose Acts a great Multitude, by mutuall<!-- original:end -->
+<!-- original:start -->Covenants one with another, have made themselves every one the Author,<!-- original:end -->
+<!-- original:start -->to the end he may use the strength and means of them all, as he shall<!-- original:end -->
+<!-- original:start -->think expedient, for their Peace and Common Defence."<!-- original:end -->（国家的本质在于这个人格：一大群人经相互立约，各自使自己成为其行为的作者，以便他得以为他们的和平与共同防卫，运用全体的力量与手段。）末句还有一个不易察觉的分配：主权权力的取得只有两条路——<!-- original:start -->themselves, to submit to some Man, or Assembly of men, voluntarily, on<!-- original:end -->
+<!-- original:start -->confidence to be protected by him against all others. This later, may be<!-- original:end -->
+<!-- original:start -->called a Politicall Common-wealth, or Common-wealth by Institution; and<!-- original:end -->
+<!-- original:start -->the former, a Common-wealth by Acquisition.<!-- original:end -->（自愿服从某人或某个合议体，信其能保护自己免受一切他人侵害——此即政治的或按约建立的国家；而以自然之力取得者，即以力取得的国家。）霍布斯坚持二者在法理上等效：正当性不取决于权力如何到手，而取决于它是否有效地保护了同意服从的人。这条等同是全书最受争议的一步，也是「恐惧」在体系中的位置所在——按约建立出于对同胞的恐惧，以力取得出于对征服者的恐惧，而恐惧并不使契约无效（第 14 章）。
+
 第 18 章把第 17 章的构造展开为一份权利清单。第一条：既已立约把主权者认作自己行为的作者，臣民便不能合法地另立新约、另奉他人——<!-- original:start -->cannot lawfully make a new Covenant, amongst themselves, to be obedient<!-- original:end -->
 <!-- original:start -->to any other, in any thing whatsoever, without his permission.<!-- original:end -->（未经其许可，不得合法地在彼此之间另立新约，在任何事上服从他人。）第二条：主权者不是立约的一方，故不可能违约，臣民也就无从以违约为由解除服从。第三条：多数已宣告主权者，少数异议者亦须认可，否则仍留在先前的战争状态中，可被正当地毁灭。第四条最彻底：<!-- original:start -->Fourthly, because every Subject is by this Institution Author of all the<!-- original:end -->
 <!-- original:start -->Actions, and Judgements of the Soveraigne Instituted; it followes, that<!-- original:end -->
