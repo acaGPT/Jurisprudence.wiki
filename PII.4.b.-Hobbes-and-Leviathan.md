@@ -46,6 +46,19 @@
 
 ## 五、自然状态与自然法（第 13–15 章）
 
+战争状态的具体内容，霍布斯用一段排比给出：没有产业（因为成果不确定），没有航业，没有建筑，没有工具，没有地理知识，没有时间记载，没有艺术，没有文字，没有社会；<!-- original:start -->and which is worst of all, continuall feare, and<!-- original:end -->
+<!-- original:start -->danger of violent death; And the life of man, solitary, poore, nasty,<!-- original:end -->
+<!-- original:start -->brutish, and short.<!-- original:end -->（而最坏的是持续的恐惧与暴力死亡的危险；人的生活孤独、贫困、污秽、野蛮而短暂。）这段话常被当作霍布斯对人性的悲观判断来引用，但它在书中的功能要窄得多：它描述的是一种制度条件的后果，而不是人的天性。霍布斯紧接着就否认人性本恶——欲望与激情本身不是罪，罪要待到有了禁止它的法律才可能出现，而法律又要待到人们商定了立法者才可能产生。
+
+他知道读者不会相信这种推理，于是补上三条经验类比。第一条最妙：<!-- original:start -->taking a journey, he armes himselfe, and seeks to go well accompanied;<!-- original:end -->
+<!-- original:start -->when going to sleep, he locks his dores; when even in his house he<!-- original:end -->
+<!-- original:start -->locks his chests<!-- original:end -->（出门远行时带上武器并结伴而行，就寝时锁门，即便在家中也锁上箱柜）——而这一切都发生在已有法律与武装官吏的和平时期。你锁门时对同胞作何估计？霍布斯说，你的行为已经替我说了话。第二条承认「从未有过全世界皆如此的时期」，但坚称「今日仍有许多地方如此」：美洲许多地方的「野蛮人」除小家族的治理外并无政府。第三条最锋利：即便从未有过个人之间的战争状态，一切时代的君主与主权者因其相互独立，始终处于猜疑之中与角斗士的姿态——武器指向对方，眼睛盯着对方，边境上筑堡垒、设驻军、架火炮，邻里之间互派间谍。这三条类比的地位不同：第一条是行为证据，第二条是经验例证，第三条是结构性同构。它们合起来要说明的不是「历史上曾经如此」，而是「一旦撤去共同权力，这就是必然的结构」。
+
+由此得出第 13 章最后的规范命题：<!-- original:start -->To this warre of every man against every man, this also is consequent;<!-- original:end -->
+<!-- original:start -->that nothing can be Unjust. The notions of Right and Wrong, Justice and<!-- original:end -->
+<!-- original:start -->Injustice have there no place. Where there is no common Power, there is<!-- original:end -->
+<!-- original:start -->no Law: where no Law, no Injustice.<!-- original:end -->（这种一切人反对一切人的战争还有一层后果：没有什么能是不义的。对与错、正义与非义的概念在那里没有位置。没有共同权力之处没有法律，没有法律之处没有不义。）这一段是第五节与第七节之间的伏线：正义不是先于制度而存在的道德性质，而是随制度出现的关系性质；霍布斯甚至说，正义与非义不是身心的能力——若它们是，那么一个独处世间的人也可以有正义，如同他有感觉与激情一样，但事实上它们是「涉及社会中的人、而非独处之人的性质」。同一段还取消了所有权：在那种状态里，只有「人人能取得且能保住的东西属于他」。
+
 第 14 章的任务是把自然状态中的「一切人对一切物的权利」切成两半：一半留作自由，一半让给法律。先看权利：<!-- original:start -->The RIGHT OF NATURE, which Writers commonly call Jus Naturale, is the<!-- original:end -->
 <!-- original:start -->Liberty each man hath, to use his own power, as he will himselfe, for<!-- original:end -->
 <!-- original:start -->the preservation of his own Nature; that is to say, of his own Life<!-- original:end -->（自然权利——著作家通常称之为 Jus Naturale——是每人依自己的意志运用自身力量以保全自身本性即生命的自由），并由此及于「依自己的判断与理性认为最适宜的一切手段」。再看法律：<!-- original:start -->A LAW OF NATURE, (Lex Naturalis,) is a Precept, or generall Rule,<!-- original:end -->
