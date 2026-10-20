@@ -110,6 +110,13 @@
 
 ## 六、契约、授权与主权（第 16–18 章）
 
+紧接着是全书的第二个技术装置：<!-- original:start -->Of Persons Artificiall, some have their words and actions Owned by
+those whom they represent. And then the Person is the Actor; and he that
+owneth his words and actions, is the AUTHOR: In which case the<!-- original:end -->（在拟制人格中，有些人的言行被他们所代表的人所认领；此时该人格是「演员」，而认领其言行的人是「作者」，演员依授权而行动。）作者与演员的区分，配上一个更根本的定义：<!-- original:start -->possession, is called Dominion; so the Right of doing any Action, is
+called AUTHORITY. So that by Authority, is alwayes understood a Right
+of doing any act: and Done By Authority, done by Commission, or Licence
+from him whose right it is.<!-- original:end -->（正如占有之权称为所有权，行动之权称为授权；故授权总是指做某事的权利，而「依授权而做」即依权利人委托或许可而做。）区分一旦成立，两个推论随之而来：演员依授权所立之约约束作者，如同作者自己所立；而演员依作者命令所做的违反自然法之事，违法的不是演员而是作者——因为那行为在归属上不是他的。
+
 这套装置的分量，要等它与「代表」概念分开来看才显现。现代代议制中的代表是可问责、可撤回的：选民授权，代表行事，做得不好可以换人；洛克的信托（trust）亦然——受托而治，违背信托即可撤除。霍布斯的授权不是这样：授权一旦作出，行为即算作者自己的行为，而作者不能因自己的行为控告自己。这一步转换把「谁来做主」的问题变成了「谁的行为」的问题，而后者没有留下撤回的余地。正因如此，第 16 章表面上是术语清理，实质上已经决定了第 18 章的全部结论：主权的绝对性不是后来加上的强度，而是授权结构本身的性质。
 
 第 17 章从自然法的不足开始。自然法固然是理性的箴规，但<!-- original:start -->the like. And Covenants, without the Sword, are but Words, and of no<!-- original:end -->
