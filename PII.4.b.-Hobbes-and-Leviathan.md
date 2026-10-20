@@ -250,6 +250,27 @@ putative states of nature.<!-- original:end -->（霍布斯给出三种「准自
 
 ## 参考文献
 
+- **原典与译本**：Hobbes, T. (1651) *Leviathan, or The Matter, Forme, & Power of a Common-Wealth Ecclesiasticall and Civill*, London: Andrew Crooke（本章引文据 1651 首版；电子文本用 [Project Gutenberg #3207](https://www.gutenberg.org/ebooks/3207)，校本参 Tuck 编 Cambridge 1996 版）。
+- Hobbes, T. (1668) *Leviathan*（拉丁文版）, in *Opera Philosophica*, Amsterdam: Joan Blaeu（对三一论与上帝本性等有重要增改，附三篇对话体附录）。
+- 霍布斯（1985）《利维坦》，黎思复、黎廷弼译，杨昌裕校，北京：商务印书馆（据 1651 年英文首版系统，第三、四部分一并译出）。
+- Hobbes, T. (1640/1650) *The Elements of Law, Natural and Politic*（1640 年手稿流传，1650 年分《论人性》《论政治体》刊行）。
+- Hobbes, T. (1642) *Elementorum Philosophiae Sectio Tertia De Cive*, Paris（1647 年阿姆斯特丹增注第二版）。
+- Hobbes, T. (1681) *A Dialogue between a Philosopher and a Student of the Common Laws of England*（身后刊行）。
+- **一手记载**：Aubrey, J. (1898) *Brief Lives*, ed. A. Clark, Vol. I, Oxford: Clarendon Press（[Project Gutenberg #47787](https://www.gutenberg.org/ebooks/47787)）。
+- *Mr. Hobbes Considered in his Loyalty, Religion, Reputation, and Manners*, London，1662（匿名小册）。
+- **研究文献**：Lloyd, S. A., 'Hobbes's Moral and Political Philosophy', *Stanford Encyclopedia of Philosophy*（[条目](https://plato.stanford.edu/entries/hobbes-moral/)）。
+- Martinich, A. P., 'Thomas Hobbes', *Stanford Encyclopedia of Philosophy*（[条目](https://plato.stanford.edu/entries/hobbes/)）。
+- Tuck, R., 'Introduction', in Hobbes, *Leviathan*, Cambridge: Cambridge University Press, 1996。
+- Skinner, Q. (1996) *Reason and Rhetoric in the Philosophy of Hobbes*, Cambridge: Cambridge University Press。
+- Oakeshott, M., 'Introduction' to Hobbes, *Leviathan*, Oxford: Blackwell, 1946。
+- Warrender, H. (1957) *The Political Philosophy of Hobbes: His Theory of Obligation*, Oxford: Clarendon Press。
+- Strauss, L. (1936) *The Political Philosophy of Hobbes: Its Basis and Its Genesis*, Oxford: Clarendon Press。
+- Macpherson, C. B. (1962) *The Political Theory of Possessive Individualism: Hobbes to Locke*, Oxford: Clarendon Press。
+- Hampton, J. (1986) *Hobbes and the Social Contract Tradition*, Cambridge: Cambridge University Press。
+- Martinich, A. P. (1999) *Hobbes: A Biography*, Cambridge: Cambridge University Press。
+- **相关著作**：Hobbes, T. (1629) *Eight Bookes of the Peloponnesian Warre*；（1655） *Elementorum Philosophiae Sectio Prima De Corpore*；（1658） *De Homine*；（1675–1677） *The Iliads and Odysses of Homer*；（1679） *Thomae Hobbes Malmesburiensis Vita*；（1682） *Behemoth, or The Long Parliament*（约 1668 年写成）。
+- **核验说明**：本章所引 Gutenberg 与 SEP 链接于 2026 年 10 月 19–20 日取用（HTTP 200）；付费墙专著（Tuck、Skinner、Oakeshott、Warrender、Strauss、Hampton）未取全文，其读法要点按学界通行表述转述，并在相应段落标明为 C 级待补证。
+
 ---
 
 ## 版权协议（Licence）
