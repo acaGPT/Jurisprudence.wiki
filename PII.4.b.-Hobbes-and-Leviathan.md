@@ -155,6 +155,12 @@ from him whose right it is.<!-- original:end -->（正如占有之权称为所�
 
 ## 七、法律思想：国法、自由与良法
 
+第 26 章是全书法律思想的正门。霍布斯先做一次切割：法律不是劝告——<!-- original:start -->is not Counsell, but
+Command; nor a Command of any man to any man; but only of him, whose
+Command is addressed to one formerly obliged to obey him.<!-- original:end -->（法律通则不是劝告，而是命令；并且不是任何人对任何人的命令，而只是对先前即有义务服从他的人的命令）。这句补语常被忽略，却正是第五节与第六节的接榫：命令之所以是命令，不因为说话的人有权，而因为听的人先已负有服从的义务；而这一义务来自第六节的授权。紧接着是全书的国法定义：<!-- original:start -->those Rules, which the Common-wealth hath Commanded him,
+by Word, Writing, or other sufficient Sign of the Will, to make use
+of, for the Distinction of Right, and Wrong<!-- original:end -->（国法，是主权者以言词、文字或其他充分的意志表示命令每一臣民、用以区分正误的规则——即何为违背规则、何为不违背规则。）定义可以拆成四项：立法者是国家（其人格由主权者承载）、对象是臣民、形式是充分的意志表示、用途是区分正误。第一项随即被单独提出：<!-- original:start -->The Legislator in all Common-wealths, is only the Soveraign<!-- original:end -->（一切国家中的立法者只有主权者。）理由是同义反复式的：立法者即制定法律者，而只有国家颁布并命令遵守法律，国家又只能通过其代表者行动。这一句是十九世纪命令说的直系祖本，但它在此处还带着两个部件——「先前义务」与后文的「自然法包含于国法」——这两个部件在后世的继承中被丢掉了（见本节末段）。
+
 国法定义之后，霍布斯提出一个在法哲学史上极为重要的命题：<!-- original:start -->The Law of Nature, and the Civill Law, contain each other, and are
 of equall extent.<!-- original:end -->（自然法与国法互相包含，范围相等。）论证是两个方向的。一向：自然法在纯粹自然状态中「不是严格意义上的法律，而是使人倾向和平与服从的性质」；国家一旦建立，它们就成为实际的法律，因为那时它们是国家的命令，因而也是国法。另一向：服从国法是自然法的命令，因为每一臣民都已立约服从（无论是相互立约建立代表者，还是被剑征服后许诺服从而得活命）。结论因此不是「国法从属于自然法」，而是更强的一句话：<!-- original:start -->Civill, and Naturall Law are not different kinds, but
 different parts of Law; whereof one part being written, is called
