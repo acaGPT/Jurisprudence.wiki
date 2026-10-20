@@ -182,6 +182,13 @@ made.<!-- original:end -->（明白与其说在于法条的文字，不如说在
 
 ## 八、教会与国家：第三、四部分的论战旨趣
 
+《利维坦》将近一半的篇幅处理宗教，这一事实本身就是论证的一部分。霍布斯在每一次修订政治哲学时都扩充宗教讨论，到本书时已占全书约一半——第三部分「论基督教国家」与第四部分「论黑暗王国」不是政治理论的附录，而是它的延长线。延长线的枢纽是第 39 章的教会定义：<!-- original:start -->A company of men professing Christian Religion,
+united in the person of one Soveraign; at whose command they ought to
+assemble, and without whose authority they ought not to assemble.<!-- original:end -->（教会是信奉基督教的众人，结合于一个主权者的人格；他们应当依其命令集会，无其授权则不应当集会。）定义含三个要素：信徒的团体、一个人格、主权者的命令。第三个要素是全部争论所在——教会不是一个自有法权的团体，而是一群人以主权者为「人格」的结合；它的集会权来自主权者，而非与之并列。由此立刻得到一个否定性的结论：<!-- original:start -->there is on Earth, no such universall Church as
+all Christians are bound to obey<!-- original:end -->（地上没有这样一个普世教会，即一切基督徒都有义务服从的教会），理由不是神学的，而是法权的：地上没有一个一切国家都服从的权力，而每一基督徒都只服从他所属国家的那个主权者。于是「教会」与「基督教国家」成为同一批人的两个名称：就臣民是人而言称国家，就臣民是基督徒而言称教会。结论句写得近乎刻薄：<!-- original:start -->Temporall and Spirituall Government,
+are but two words brought into the world, to make men see double, and
+mistake their Lawfull Soveraign.<!-- original:end -->（属灵政府与属世政府，只是两个被造出来的词，使人看双影，并认错自己合法的君主。）
+
 第 42 章处理「教权」在谁手上。霍布斯的做法是先分段：自基督升天到君主皈依之前，教权在使徒及其所按立者手中；君主皈依之后，情形改变。改变到什么程度，他给了一句几乎不加掩饰的话：<!-- original:start -->if every Christian Soveraign be the Supreme Pastor of his own
 Subjects<!-- original:end -->（如果每一基督教君主都是其臣民的最高牧者，那么他似乎也有权施洗、主持圣餐、祝圣教堂与牧者。）他随即解释为何君主通常不做这些事：不是因为无权，而是因为无暇——正如国王有权亲自审理一切案件，却把审判委托给法官。论证的策略在这里很清楚：他不否认教职的存在与职能，而是把教职的来源整个收归主权——牧者由主权者设立或认可，其管辖范围由国法划定，其裁决的执行依赖国家的强制力。前文那句「两个词」因此不是修辞上的夸张，而是法理上的结论：所谓「属灵权力」若意味着一种独立的、可与主权并行甚至高于主权的强制权，那它就是无根据的；若它只是主权者委托的行政职能，那它就不成其为「权力」，只是职务。这一收束的代价是：教会作为独立团体的自我治理，在原则上被取消了。
 
