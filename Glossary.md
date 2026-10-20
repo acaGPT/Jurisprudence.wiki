@@ -282,6 +282,12 @@
 | 哲学全集（霍布斯） | Opera Philosophica |
 | 政府与社会之哲学原理 | Philosophicall Rudiments Concerning Government and Society |
 | 自传（霍布斯） | Thomae Hobbes Malmesburiensis Vita |
+| 《1640 至 1660 年英格兰内战史》 | The History of the Civil Wars of England from the Year 1640, to 1660 |
+| 奥德赛 | Odyssey |
+| 六课 | Six Lessons to the Professors of Mathematicks |
+| 修辞术（霍布斯） | The Art of Rhetoric, with a Discourse of the Laws of England |
+| 伊利亚特 | Iliad |
+| 尤利西斯的游历 | The Travels of Ulysses |
 ## 人名
 
 | 中文 | 原文 |
@@ -562,6 +568,9 @@
 | 培根 | Francis Bacon |
 | 沃利斯 | John Wallis |
 | 修昔底德 | Thucydides |
+| 加斯金 | J. C. A. Gaskin |
+| 克鲁克（W.） | William Crooke |
+| 滕尼斯 | Ferdinand Tönnies |
 ## 术语
 
 | 中文 | 原文 |
@@ -990,6 +999,7 @@
 | 斯特兰德街 | Strand |
 | 威尔特郡 | Wiltshire |
 | 韦斯特波特 | Westport |
+| 格雷沙姆学院 | Gresham College |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。
