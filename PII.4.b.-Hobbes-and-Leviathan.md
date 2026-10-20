@@ -110,6 +110,9 @@
 
 ## 六、契约、授权与主权（第 16–18 章）
 
+第 17 章从自然法的不足开始。自然法固然是理性的箴规，但<!-- original:start -->the like. And Covenants, without the Sword, are but Words, and of no<!-- original:end -->
+<!-- original:start -->strength to secure a man at all.<!-- original:end -->（而离开剑的契约只是空言，全然不足以保障人。）这句常被简化为「契约无剑则为空言」，其论证却比格言细密：自然法要求人守约，而人性中的偏私、骄傲与复仇之心使人只有在畏惧某种力量时才肯守约；若没有一种足以使众人畏服的力量，每个人仍可正当地依靠自己的力量与机巧来防备他人。霍布斯还专门用蜂蚁之喻排除「无需强制亦能共处」的可能，列出六条差别：人争荣誉与尊荣，蜂蚁不争；人的共同福利与私人福利可以分离；人有理性因而自以为比旁人更宜于治理公共事务；人有语言，能把恶说成像善；人不能区分损害与侵害；人的结合是契约的、人造的，而非自然的。
+
 于是有了全书最著名的那一段构造：<!-- original:start -->them all, in one and the same Person, made by Covenant of every man with<!-- original:end -->
 <!-- original:start -->every man, in such manner, as if every man should say to every man, "I<!-- original:end -->
 <!-- original:start -->Authorise and give up my Right of Governing my selfe, to this Man, or to<!-- original:end -->
