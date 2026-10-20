@@ -582,20 +582,11 @@
 | 爱德华·柯克 | Edward Coke |
 | 奥朗则布 | Aurangzeb |
 | 查理一世 | Charles I |
-| 崇祯帝 | Chongzhen Emperor |
 | 德川家康 | Tokugawa Ieyasu |
 | 古斯塔夫二世·阿道夫 | Gustav II Adolf |
-| 皇太极 | Hong Taiji |
-| 康熙帝 | Kangxi Emperor |
 | 克伦威尔（O.） | Oliver Cromwell |
 | 理查·克伦威尔 | Richard Cromwell |
-| 李自成 | Li Zicheng |
 | 路易十四 | Louis XIV |
-| 努尔哈赤 | Nurhaci |
-| 顺治帝 | Shunzhi Emperor |
-| 吴三桂 | Wu Sangui |
-| 郑成功 | Koxinga (Zheng Chenggong) |
-| 施琅 | Shi Lang |
 | 奥克肖特 | Michael Oakeshott |
 | 波瑟 | Abraham Bosse |
 | 汉普顿 | Jean Hampton |
@@ -1046,14 +1037,10 @@
 | 格雷沙姆学院 | Gresham College |
 | 巴达维亚 | Batavia |
 | 长期议会 | Long Parliament |
-| 东宁王国 | Kingdom of Tungning |
-| 后金 | Later Jin |
 | 护国公时期 | The Protectorate |
 | 荷兰东印度公司 | Dutch East India Company (VOC) |
 | 江户幕府 | Tokugawa shogunate |
-| 明朝 | Ming dynasty |
 | 普利茅斯殖民地 | Plymouth Colony |
-| 清朝 | Qing dynasty |
 | 三十年战争 | Thirty Years' War |
 | 投石党 | Fronde |
 | 五月花号 | Mayflower |
