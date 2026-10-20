@@ -46,6 +46,15 @@
 
 ## 五、自然状态与自然法（第 13–15 章）
 
+第 13 章从一句看起来温和的命题开始：<!-- original:start -->Nature hath made men so equall, in the faculties of body, and mind<!-- original:end -->（自然使人在身心两方面的能力上如此平等）。平等的证据不是力量相当，而是「最弱者也有足够的力量杀死最强者」——或借密谋，或借联合。心智一面，霍布斯先把「科学」排除在比较之外（那是少数人在少数事上才有的能力，非与生俱来），只留下慎思；而慎思无非经验，经验由同等的时间平等地给予所有认真投入的人。他由此得出一条颇为锋利的观察：人人都自认比旁人更有智慧，这恰恰证明心智是平等分配的——「再没有比人人都满足于自己那一份更能证明分配平等的迹象了」。由能力平等推出希望的平等：两人欲求同一物而不能共享，即成仇敌，各自在通往自己目标的路上力图毁灭或制服对方。于是有了三种致争原因：<!-- original:start -->So that in the nature of man, we find three principall causes of<!-- original:end -->
+<!-- original:start -->quarrel. First, Competition; Secondly, Diffidence; Thirdly, Glory.<!-- original:end -->（人性中有三种主要的争执原因：第一竞争，第二猜疑，第三荣誉。）三者分别以利得、安全与名声为目标：竞争用暴力把人变成自己的所有物，猜疑为自保而先发，荣誉为一句闲话、一个微笑、一点轻蔑而动武。三者之中，前两者可随权力关系的稳定而消退，第三者不能——因为它要的不是物，而是他人的承认。
+
+接下来是全书的枢纽句：<!-- original:start -->Hereby it is manifest, that during the time men live without a common<!-- original:end -->
+<!-- original:start -->Power to keep them all in awe, they are in that condition which is<!-- original:end -->
+<!-- original:start -->called Warre; and such a warre, as is of every man, against every man.<!-- original:end -->（由此显然可见：只要人们生活于没有共同权力使其畏服的时期，他们就处在所谓战争的状态，且是一切人反对一切人的战争。）霍布斯随即限定「战争」一词：<!-- original:start -->For WARRE, consisteth not in Battell onely, or the act of fighting; but<!-- original:end -->
+<!-- original:start -->in a tract of time, wherein the Will to contend by Battell is<!-- original:end -->
+<!-- original:start -->sufficiently known<!-- original:end -->（战争不在于实际的战斗或交战行为，而在于一段时间内以战斗相争的意志已充分为人所知）。他用的类比是天气：坏天气不在某一两场阵雨，而在连日阴雨的倾向；同理，战争状态不在厮杀，而在没有相反保证的持续敌意。这一限定很要紧——战争状态是一种关系结构，不是事件。也正因如此，「和平」在这个体系里并非战争的对立面，而是「无战争」的时间，其充足条件只有一个：足以使众人畏服的共同权力。把这一条与格劳秀斯、洛克、卢梭的同题论述并置来看，见[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第四节的比较视野；本节只做单书细读。
+
 战争状态的具体内容，霍布斯用一段排比给出：没有产业（因为成果不确定），没有航业，没有建筑，没有工具，没有地理知识，没有时间记载，没有艺术，没有文字，没有社会；<!-- original:start -->and which is worst of all, continuall feare, and<!-- original:end -->
 <!-- original:start -->danger of violent death; And the life of man, solitary, poore, nasty,<!-- original:end -->
 <!-- original:start -->brutish, and short.<!-- original:end -->（而最坏的是持续的恐惧与暴力死亡的危险；人的生活孤独、贫困、污秽、野蛮而短暂。）这段话常被当作霍布斯对人性的悲观判断来引用，但它在书中的功能要窄得多：它描述的是一种制度条件的后果，而不是人的天性。霍布斯紧接着就否认人性本恶——欲望与激情本身不是罪，罪要待到有了禁止它的法律才可能出现，而法律又要待到人们商定了立法者才可能产生。
