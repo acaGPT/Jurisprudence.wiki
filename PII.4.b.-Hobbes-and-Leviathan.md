@@ -182,6 +182,11 @@ made.<!-- original:end -->（明白与其说在于法条的文字，不如说在
 
 ## 八、教会与国家：第三、四部分的论战旨趣
 
+第四部分「论黑暗王国」是全书最容易被跳过的部分，也是方法上最特别的部分。霍布斯借西塞罗记载的一位罗马法官的做法开场：遇到证据不足的刑案，就问原告「谁得益」——<!-- original:start -->Cui Bono; that is to say, what Profit, Honor, or other Contentment, the
+accused obtained, or expected by the Fact.<!-- original:end -->（Cui Bono，即被告从该行为中获得或期望何种利益、荣誉或满足。）他声明要用同一条规则来查究：是谁用这些与人类和平相悖的教义占据了基督教世界的人心。答案的第一条是「现世教会即上帝之国」这一错误，其收益在于：<!-- original:start -->the Pastors,
+and Teachers of the Church, are entitled thereby, as Gods Publique
+Ministers, to a Right of Governing the Church<!-- original:end -->（教士由此被称为上帝的公开仆人，取得治理教会的权利，并因教会与国家是同一批人而取得治理国家的权利。）他接着补了一句更重的判断：教皇正是凭这个名号，使基督教君主的臣民相信不听命于他就是不听命于基督，从而在与君主的每一次争执中把臣民从合法的君主身边拉走——「这在效果上就是对整个基督教世界的普遍君主权」。第 44 至 46 章随即分述黑暗的三种来源：对圣经的曲解、异教的残余（魔鬼学与精灵崇拜）、虚妄的哲学与荒诞的传说。读这三章要注意它的性质：它不是神学辩论，而是一次法权溯源——把一套看起来属灵的权力主张，还原为可指认的制度利益。
+
 这一部分的旨趣与代价，可以在两个日期上看得最清楚。1666 年，下院<!-- original:start -->introduced a bill against atheism and profaneness<!-- original:end -->（提出一项反无神论与亵渎的法案），同年 10 月 17 日又下令，该法案所属的委员会「应有权收集关于倾向于无神论、亵渎与不敬的书籍的信息，尤其是霍布斯先生所著《利维坦》一书」；查理二世出面保护了他。1668 年，拉丁文版《利维坦》在阿姆斯特丹随《哲学全集》刊行，<!-- original:start -->1989). He also published a Latin edition of Leviathan in
 1668, in which there were some significant changes and additions
 relating to controversial topics, such as the Trinity and the nature
