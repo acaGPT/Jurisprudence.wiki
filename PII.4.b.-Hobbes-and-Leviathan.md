@@ -12,6 +12,8 @@
 
 ## 二、概念辨析：《利维坦》的术语装置
 
+**第二组：人格（person）、授权（authorisation）、代表（representation）。** 第 16 章从剧场语汇入手：<!-- original:start -->A PERSON, is he "whose words or actions are considered, either as his<!-- original:end -->（所谓人格，是其言辞或行为被视作属于自己——或代表他人——的人）；词根是拉丁语 persona（面具、舞台角色）。由此分出自然人（言行归于自己）与拟制人（言行归于他人）。授权（authorisation）是使他人之言行算作自己之言行的行为：被授权行事者是「演员」（actor），授权者是「作者」（author）——国家行为的「作者」由此是每一个臣民。易混对象有二：现代代议制中的「代表」（选民可问责、可撤回委托）与洛克式的「信托」（trust，受托而治、违则可撤）；霍布斯的授权一经作出即不可撤回，这是两种构造的技术分界，也是抵抗权问题在本书中无解的原因（第六节）。
+
 **第三组：契约（covenant）与相互转让（mutual transferring of right）。** 第 14 章的定义极简：<!-- original:start -->The mutuall transferring of Right, is that which men call CONTRACT.<!-- original:end -->（权利的相互转让，即人们所谓契约。）要点在「相互」与「转让」：契约不是共同宣告，而是各方把权利交付对方；它与即时买卖的区别在于一方或双方延期履行，与赠与的区别在于以对方的转让为条件。易混对象是日常民事契约观念：后者预设了使契约可执行的既有法律秩序，而霍布斯的契约恰恰要产生那个秩序本身——「契约无剑为空言」的循环困难即由此来，本书的解法在第 17 章（第六节）。另须注意：自然状态下出于恐惧的契约并非无效——恐惧与自由在本书中相容（第 14 章），这一点是「以力取得的主权」与「按约建立的主权」等效的支点。
 
 **第四组：自然状态（state of nature）与战争状态（state of war）。** 本书中二者同一：凡无共同权力使人畏惧的处境即战争状态——<!-- original:start -->called Warre; and such a warre, as is of every man, against every man.<!-- original:end -->（所谓战争，即一切人反对一切人的战争。）战争在此不指实际的厮杀，而指持续的敌意倾向与无安全保障；霍布斯著名的写生是 <!-- original:start -->And the life of man, solitary, poore, nasty,<!-- original:end --> <!-- original:start -->brutish, and short.<!-- original:end -->（人的生活孤独、贫困、污秽、野蛮而短暂。）两组易混须辨：其一，把它读成人类学的原始社会描述——霍布斯自己只给出三条经验类比（锁门、夜行、藏财的现代人，美洲的原住民，相互对峙的国家），装置的性质是分析的而非历史的；其二，与洛克的区分相混——洛克把自然状态与战争状态严格分开，霍布斯则认定二者同一。母章[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第二节已作三人对比，此处只立本书用法。落点：第五节。
