@@ -269,7 +269,7 @@ putative states of nature.<!-- original:end -->（霍布斯给出三种「准自
 - **研究文献**：Lloyd, S. A., 'Hobbes's Moral and Political Philosophy', *Stanford Encyclopedia of Philosophy*（[条目](https://plato.stanford.edu/entries/hobbes-moral/)）。
 - Martinich, A. P., 'Thomas Hobbes', *Stanford Encyclopedia of Philosophy*（[条目](https://plato.stanford.edu/entries/hobbes/)）。
 - Tuck, R., 'Introduction', in Hobbes, *Leviathan*, Cambridge: Cambridge University Press, 1996。
-- Skinner, Q. (1996) *Reason and Rhetoric in the Philosophy of Hobbes*, Cambridge: Cambridge University Press。
+- Skinner, Q. (1996) *Reason and Rhetoric in the Philosophy of Hobbes* ([DOI](https://doi.org/10.1017/cbo9780511598579)), Cambridge: Cambridge University Press。
 - Oakeshott, M., 'Introduction' to Hobbes, *Leviathan*, Oxford: Blackwell, 1946。
 - Warrender, H. (1957) *The Political Philosophy of Hobbes: His Theory of Obligation*, Oxford: Clarendon Press。
 - Strauss, L. (1936) *The Political Philosophy of Hobbes: Its Basis and Its Genesis*, Oxford: Clarendon Press。
