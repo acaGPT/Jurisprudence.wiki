@@ -12,6 +12,8 @@
 
 ## 二、概念辨析：《利维坦》的术语装置
 
+**第三组：契约（covenant）与相互转让（mutual transferring of right）。** 第 14 章的定义极简：<!-- original:start -->The mutuall transferring of Right, is that which men call CONTRACT.<!-- original:end -->（权利的相互转让，即人们所谓契约。）要点在「相互」与「转让」：契约不是共同宣告，而是各方把权利交付对方；它与即时买卖的区别在于一方或双方延期履行，与赠与的区别在于以对方的转让为条件。易混对象是日常民事契约观念：后者预设了使契约可执行的既有法律秩序，而霍布斯的契约恰恰要产生那个秩序本身——「契约无剑为空言」的循环困难即由此来，本书的解法在第 17 章（第六节）。另须注意：自然状态下出于恐惧的契约并非无效——恐惧与自由在本书中相容（第 14 章），这一点是「以力取得的主权」与「按约建立的主权」等效的支点。
+
 **第四组：自然状态（state of nature）与战争状态（state of war）。** 本书中二者同一：凡无共同权力使人畏惧的处境即战争状态——<!-- original:start -->called Warre; and such a warre, as is of every man, against every man.<!-- original:end -->（所谓战争，即一切人反对一切人的战争。）战争在此不指实际的厮杀，而指持续的敌意倾向与无安全保障；霍布斯著名的写生是 <!-- original:start -->And the life of man, solitary, poore, nasty,<!-- original:end --> <!-- original:start -->brutish, and short.<!-- original:end -->（人的生活孤独、贫困、污秽、野蛮而短暂。）两组易混须辨：其一，把它读成人类学的原始社会描述——霍布斯自己只给出三条经验类比（锁门、夜行、藏财的现代人，美洲的原住民，相互对峙的国家），装置的性质是分析的而非历史的；其二，与洛克的区分相混——洛克把自然状态与战争状态严格分开，霍布斯则认定二者同一。母章[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第二节已作三人对比，此处只立本书用法。落点：第五节。
 
 **第五组：国法（civil law）与法律沉默之处的自由（liberty in the silence of the law）。** 第 26 章界定：法律不是劝告而是命令——且 <!-- original:start -->Command is addressed to one formerly obliged to obey him.<!-- original:end -->（命令所针对的对象，是先前即有义务服从的人。）这一「先前义务」正是第六节授权构造的产物：国法的效力不来自命令的内容，而来自臣民自己的授权。第 21 章则界定臣民自由的实际领域：<!-- original:start -->As for other Lyberties, they depend on the silence of the Law.<!-- original:end -->（其余自由，系于法律的沉默。）易混对象是十九世纪奥斯丁式的命令说：它继承了「命令」一翼，却丢掉了本书的另一半——「自然法与国法互相包含」（第七节）与良法须为人民利益所需的条件。把霍布斯读成单纯的命令论者，是把本书读掉了一半。
