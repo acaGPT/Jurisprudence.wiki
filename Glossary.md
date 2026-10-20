@@ -292,6 +292,10 @@
 | 布雷达宣言 | Declaration of Breda |
 | 权利请愿书 | Petition of Right (1628) |
 | 威斯特伐利亚和约 | Peace of Westphalia (1648) |
+| 霍布斯政治哲学 | The Political Philosophy of Hobbes: His Theory of Obligation |
+| 霍布斯政治哲学中的理性与修辞 | Reason and Rhetoric in the Philosophy of Hobbes |
+
+
 ## 人名
 
 | 中文 | 原文 |
@@ -590,9 +594,18 @@
 | 努尔哈赤 | Nurhaci |
 | 顺治帝 | Shunzhi Emperor |
 | 吴三桂 | Wu Sangui |
-| 詹姆斯一世 | James I |
 | 郑成功 | Koxinga (Zheng Chenggong) |
 | 施琅 | Shi Lang |
+| 奥克肖特 | Michael Oakeshott |
+| 波瑟 | Abraham Bosse |
+| 汉普顿 | Jean Hampton |
+| 卡文迪什（Margaret） | Margaret Cavendish |
+| 库德沃斯 | Ralph Cudworth |
+| 莫尔（Henry） | Henry More |
+| 斯金纳 | Quentin Skinner |
+| 沃伦德 | Howard Warrender |
+
+
 ## 术语
 
 | 中文 | 原文 |
@@ -1002,6 +1015,14 @@
 | 司法能动 | judicial activism |
 | 实用主义 | pragmatism |
 | 锁国 | Sakoku |
+| 人造的人 | artificial man |
+| 代表 | representation |
+| 演员 | actor |
+| 国法 | civil law |
+| 法律的沉默 | liberty in the silence of the law |
+| 分解—组合 | analysis and synthesis |
+
+
 ## 机构与地名
 
 | 中文 | 原文 |
