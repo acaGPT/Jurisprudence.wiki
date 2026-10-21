@@ -1,6 +1,6 @@
 # 霍布斯：生平及其作品（Hobbes: Life and Works）
 
-> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为霍布斯（Thomas Hobbes，1588–1679），面向法学院一年级学生；本页只负责生平与作品的事实陈述，他的理论——自然状态、自然权利与自然法、授权与主权、法律命令说——分别在[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第四节与[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)中展开，本页不再复述。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为霍布斯（Thomas Hobbes，1588–1679），面向法学院一年级学生。他的理论——自然状态、自然权利与自然法、授权与主权、法律命令说——见[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第四节与[古典实证主义](https://github.com/acaGPT/Jurisprudence/wiki/PIV.2.-Classical-Positivism)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 <img src="images/hobbes.png" alt="托马斯·霍布斯肖像（John Michael Wright 绘，公有领域）" width="200">
 
