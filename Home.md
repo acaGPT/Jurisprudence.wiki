@@ -25,8 +25,6 @@
 
 ## 说明
 
-- 本地编辑方式：`git clone https://github.com/acaGPT/Jurisprudence.wiki.git`，改 `.md` 页面后推送到默认分支 `master`。
-- 各章延伸阅读链接均已核验可访问（HTTP 200）。
 - 版权：本站内容依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用；课堂内为教学目的之讲授、投影、复印属许可范围内之使用，公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。各章「延伸阅读」所引作者肖像按其各自标注的许可使用（详见 [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits)）。© 2026 iLINGBIN. 保留所有权利。
 
 ---
