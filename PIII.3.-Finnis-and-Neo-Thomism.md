@@ -336,19 +336,11 @@
 
 **以参与课堂研讨为目标的读者**：先读 SEP 的三条——[The Natural Law Tradition in Ethics](https://plato.stanford.edu/entries/natural-law-ethics/)、[Natural Law Theories](https://plato.stanford.edu/entries/natural-law-theories/) 与 [Practical Reason](https://plato.stanford.edu/entries/practical-reason/)——建立全景（合计约两小时）；再精读《自然法与自然权利》第 3、4、5 章——这三章是「基本善」与「实践理性」两个议题的原产地，约一百五十页，足以支撑一场有内容的讨论。第 1 章与第 12 章按照本章第四、六节的选段查阅即可。
 
-> **思考：** 用 AI 概括这三章，极易得到一份「看起来正确」的清单；而本章的争点恰在论证的顺序——倘若不先确立「基本善不可通约」，第七项要求（在每一行为中尊重每一基本善）就失去前提。请逐条用原文核对 AI 给出的每一步，并标出它跳过了哪一环。
-
 **以准备期末论文为目标的读者**：在研讨路径之上，加三组对读。其一，格里塞 1965 对希廷格 1987——起点与内部批评，训练文本细读；其二，拉兹 1985 对菲尼斯 1989——权威之争，训练论战辨析；其三，菲尼斯 1996 对科尔曼 1982——方法论与「实践差异」，训练命题重构。三组对读分别对应本章第三节与第九节、第八节、第八节。另可加第四组：取文集中作于 1967 年与作于 2010 年的两篇，对照阅读，看他在四十余年间改变了什么、留下了什么。
-
-> **思考：** 论文写作中最容易得出的结论是「某位作者前后矛盾」。在以矛盾作结之前，请先检验：那是文本自身的矛盾，还是你的解释框架造成的矛盾？以本章第九节为例，麦金纳尼、希廷格、潘卡尔对同一理论的三种读法，看似各自指向不同的「偏离」，实为同一处困难的三处表现——请先辨认困难所在，再判断谁是误读。
 
 **需要系统教科书的读者**：本章的通史位置可参凯利 ***《西方法律理论简史》*** 与莫中森 ***《法理学：从希腊到后现代》*** 的相关章节；英文教材可取西姆蒙兹 ***《法理学的核心问题》*** 与比克斯 ***《法理学：理论与语境》*** 中的自然法部分。倘若仅仅读一本，建议读凯利：他将自然法的世俗化放在法律思想的连续叙事中，便于看清本课各单元之间的接续关系。
 
-> **思考：** 教科书给予你的是地图，不是地形。请任选其中一处关于「自然法」的概括，用本章的原始文献检验它是否过度简化——特别注意它是否将「基本善清单」当作自然法理论的核心主张，从而错过了本章第三节所标示的「实践理性的第一性原理」这一更加根本的起点。
-
 **对中文语境与译名问题有兴趣的读者**：从两部中译的对读入手——先读 2005 年本（依据第一版），再读 2025 年本的第二版后记，观察同一作者在二十五年间的自我修正；再回到第十节提示的三组译名问题：*basic goods* 与 *basic values* 之分、*practical reasonableness* 与 *practical reason* 之分，以及「新托马斯主义」一词的两波用法。
-
-> **思考：** 译名不是技术问题，而是接受史问题。请以「基本善」为例追问：这一译法在汉语中携带何种预设——它是否暗示这些善共享一个「善性」，从而预设了被否定的通约性？倘若改译「基本价值」，又掩盖了什么？
 
 ## 参考文献
 
@@ -364,7 +356,7 @@
 - Finnis, J. (2011) ***《自然法与自然权利》（[Natural Law and Natural Rights](https://openlibrary.org/works/OL15961985W)）***, 2nd edn, Oxford: Oxford University Press. [→ archive.org（开放全文）](https://archive.org/details/natural-law-and-natural-rights-john-finnis)
 - Finnis, J. (1983) *Fundamentals of Ethics*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL2752915W)
 - Finnis, J. (1991) *Moral Absolutes: Tradition, Revision, and Truth*, Washington, DC: Catholic University of America Press. [→ Open Library](https://openlibrary.org/works/OL2752911W)
-- Finnis, J. (1998) *Aquinas: Moral, Political, and Legal Theory*, Oxford: Oxford University Press.（Open Library 尚未收录，仅列引注）
+- Finnis, J. (1998) *Aquinas: Moral, Political, and Legal Theory*, Oxford: Oxford University Press.
 - Grisez, G. (1965) 'The First Principle of Practical Reason: A Commentary on the Summa Theologiae, 1-2, Question 94, Article 2', *Natural Law Forum* 10, 168-201.
 - Grisez, G. (1983) *The Way of the Lord Jesus*, vol. 1: *Christian Moral Principles*, Chicago: Franciscan Herald Press. [→ Open Library](https://openlibrary.org/works/OL4482965W)
 - Grisez, G., Boyle, J., and Finnis, J. (1987) 'Practical Principles, Moral Truth, and Ultimate Ends', *American Journal of Jurisprudence* 32, 99-151. [→ DOI](https://doi.org/10.1093/ajj/32.1.99)
@@ -399,10 +391,6 @@
 - 菲尼斯（2025）《自然法与自然权利》，田夫译，北京：商务印书馆（依据 2011 年第二版译出，含第二版后记）。
 - 马里旦（1964）《人和国家》，霍宗彦译，北京：商务印书馆（内部发行）。
 - 麦金太尔（1995）《德性之后》，龚群、戴扬毅等译，北京：中国社会科学出版社（另有宋继杰译本《追寻美德》，南京：译林出版社，2003）。
-
----
-
-> 链接核验说明：Open Library、archive.org、SEP、IEP 与 DOI 链接均经 HTTP 200 实测（2026 年 9 月 23 日）。
 
 ---
 
