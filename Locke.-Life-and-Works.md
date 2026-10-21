@@ -103,8 +103,6 @@
 - **原典**：《政府论》下篇英文原文用 [Project Gutenberg 本](https://www.gutenberg.org/ebooks/7370)，配合商务中译本对读；《人类理解论》有 [Gutenberg 首版文本](https://www.gutenberg.org/ebooks/10615)（据 1690 年书名页）可查卷首《致读者书》。
 - **传记**：最早的传记是勒克莱尔据马沙姆夫人等人来函写成的《洛克生平与品格》（1706 年英译，[Internet Archive](https://archive.org/details/lifecharacterofm00lecluoft)）；十九世纪的福勒（Thomas Fowler）小传（[Gutenberg #46130](https://www.gutenberg.org/ebooks/46130)）大量移录书信原文，至今好用；现代标准传记为克兰斯顿（Maurice Cranston，1957），最新的学术传记为伍尔豪斯（Roger Woolhouse，2007）。
 
-> **思考：** 洛克的生平材料有一个罕见的层次结构：他自己几乎不留自述，最早的传记出自朋友的来函，而最详的十九世纪传记依赖的是同一批书信的抄存。请思考：当一位思想家的生平证据几乎全部来自其友朋圈的内部记述时，传记的中立性应当如何评估？相比奥布里笔下轶事丛生的霍布斯，这种「朋友圈传记」里的洛克是被保护得太好，还是被呈现得太巧？
-
 ## 参考文献
 
 **百科条目（开放获取）**
