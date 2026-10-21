@@ -184,19 +184,11 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 
 **以参与课堂研讨为目标的读者**：先读 SEP 与 IEP 两条百科条目建立全景，再精读哈特 1954 年演讲与 Tur 1978 年短文——两者合计约三十页，即可覆盖本章的大部分讨论点；教科书部分按需查阅。
 
-> **思考：** 用 AI 准备研讨未尝不可，但请按 *Mata v. Avianca* 的教训核验每一条引文——本课的文献链接均可一键直达，核验成本已经很低。
-
 **以准备期末论文为目标的读者**：在研讨路径之上，补方法论三角——Raz（2009）、Dickson（2001）、Leiter（2007），再加 Shapiro（2011）作为「方法驱动理论」的样本。这五份文献足以支撑一篇有当代问题意识的课程论文。
-
-> **思考：** 用 AI 辅助研究时，方法论三角正好是你的自检清单：模型替你做了哪一步？那一步里的评价判断是否由你本人作出？并请按课程政策的学术诚信要求声明 AI 使用。
 
 **需要系统教科书的读者**：本章列目的教科书各有分工——Simmonds 以问题为纲、篇幅最简；Freeman 的 ***《劳埃德法理学导论》（[Lloyd's Introduction to Jurisprudence](https://openlibrary.org/works/OL2712362W)）*** 是百科式的全；Cotterrell 是学科批判史；Kelly 是思想通史；Harris 按进路组织；此外 Bix 的 ***《法理学：理论与语境》（[Jurisprudence: Theory and Context](https://openlibrary.org/works/OL13612229W)）*** 重理论争点、Wacks 的 ***《理解法理学》（[Understanding Jurisprudence](https://openlibrary.org/works/OL4643422W)）*** 重可读性、Morrison 的 ***《法理学：从希腊到后现代》（[Jurisprudence: From the Greeks to Post-Modernism](https://openlibrary.org/works/OL2875813W)）*** 贯通古今且覆盖后现代——按自己的缺口选一本精读即可，不必全读。
 
-> **思考：** AI 摘要不能替代精读：本章的方法论之争已经说明，任何「总结」都内嵌立场——让模型替你选重点，等于把评价权拱手让人。
-
 **对跨学科有兴趣的读者**：从 Posner（1987）与 Pound（1910）入手，一今一昔、一个诊断一个奠基，再按兴趣预告本课[现实主义与社会学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与[批判性与跨学科进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的相关文献。
-
-> **思考：** 跨学科的最新接口就是「法律与计算」：从波斯纳与庞德出发，再进一步便是 computational law 与 AI & Law（国际会议 ICAIL 自 1987 年延续至今）——这条线索将贯穿本课的[现实主义与社会学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与[批判性与跨学科进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)两讲。
 
 ## 参考文献
 
@@ -243,10 +235,6 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 - 博登海默（2004）***《法理学：法律哲学与法律方法》（[Jurisprudence: The Philosophy and Method of the Law](https://openlibrary.org/works/OL5094777W)）***，邓正来译，北京：中国政法大学出版社。[→ Open Library（英文原著）](https://openlibrary.org/works/OL5094777W)
 - 刘星（1997）《法律是什么：二十世纪英美法理学批判阅读》，广州：广东旅游出版社。[→ Open Library](https://openlibrary.org/works/OL44670311W)
 - 张文显 主编（2018）《法理学》，第 5 版，北京：高等教育出版社、北京大学出版社。
-
----
-
-> 链接核验说明：doi.org 链接以 302 跳转为准；Open Library 与 HeinOnline 链接均经 HTTP 200 实测（2026 年 9 月 22 日）。
 
 ---
 

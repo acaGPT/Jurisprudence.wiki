@@ -258,8 +258,6 @@ putative states of nature.<!-- original:end -->（霍布斯给出三种「准自
 
 **第三层，专题研究**：三条线索各有一部绕不开的书。文体与修辞：斯金纳 ***《霍布斯政治哲学中的理性与修辞》（Reason and Rhetoric in the Philosophy of Hobbes）***（1996）。义务论之争：奥克肖特 1946 年的导言与沃伦德 1957 年的《霍布斯政治哲学》构成对立的两极，两篇的分歧集中在第 15 章与第 21 章所论的问题上。当代重构：汉普顿 1986 年以理性选择重述社会契约，麦克弗森 1962 年则把它放回十七世纪的市场社会。三者读法互不相容，但都以同一个问题为轴：授权究竟解决了什么。
 
-> **思考：** 用大模型概括《利维坦》的每一章，几分钟就能得到一份看起来完整的清单：自然状态、自然法、契约、主权、自由、国法——名词一个不缺。本章的争点恰恰不在名词，而在因果顺序：平等推出猜疑，猜疑推出先发，先发推出战争状态；契约因无剑而无效，无剑之困推出国家，国家推出国法，国法推出自由的边界。顺序一乱，理论就散。请做一次实测：让模型给出第 13 至 18 章的论证链，然后逐条用原文核对每一步的「因为」是否真的成立——哪一步被跳过了，哪一步被替换成了一个更熟悉的说法？最后请判断：如果一份概括在名词上完全正确、在因果上完全错位，它算不算读懂了一本书？
-
 ## 参考文献
 
 - **原典与译本**：Hobbes, T. (1651) *Leviathan, or The Matter, Forme, & Power of a Common-Wealth Ecclesiasticall and Civill*, London: Andrew Crooke（本章引文据 1651 首版；电子文本用 [Project Gutenberg #3207](https://www.gutenberg.org/ebooks/3207)，校本参 Tuck 编 Cambridge 1996 版）。
@@ -281,7 +279,6 @@ putative states of nature.<!-- original:end -->（霍布斯给出三种「准自
 - Hampton, J. (1986) *Hobbes and the Social Contract Tradition*, Cambridge: Cambridge University Press。
 - Martinich, A. P. (1999) *Hobbes: A Biography*, Cambridge: Cambridge University Press。
 - **相关著作**：Hobbes, T. (1629) *Eight Bookes of the Peloponnesian Warre*；（1655） *Elementorum Philosophiae Sectio Prima De Corpore*；（1658） *De Homine*；（1675–1677） *The Iliads and Odysses of Homer*；（1679） *Thomae Hobbes Malmesburiensis Vita*；（1682） *Behemoth, or The Long Parliament*（约 1668 年写成）。
-- **链接核验说明**：本章所引 Gutenberg 与 SEP 链接于 2026 年 10 月 19–20 日取用（HTTP 200）；付费墙专著（Tuck、Skinner、Oakeshott、Warrender、Strauss、Hampton）未取全文，其论点按学界通行表述转述。
 
 ---
 

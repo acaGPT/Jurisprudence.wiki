@@ -118,8 +118,6 @@
 - **原典**：《利维坦》英文原文用 [Project Gutenberg 本](https://www.gutenberg.org/ebooks/3207)（据 1651 年首版），配合商务 1985 年中译本对读；第 13–18 章的精读导读见课程[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)章。
 - **传记**：奥布里的霍布斯传（[Brief Lives，卷一](https://www.gutenberg.org/ebooks/47787)，Clark 编本）是全部现代传记的源头，篇幅不长而趣味盎然；现代标准传记为 Martinich（1999）。
 
-> **思考：** 奥布里的传记几乎全部由轶事构成——出生时的惊恐、几何学的顿悟、晚年夜半唱歌自疗。请思考：轶事式的传记与体系式的传记（如 Martinich），哪一种更接近「一个人如何形成其思想」的真相？你在什么意义上能从一个故事推断一套哲学？
-
 ## 参考文献
 
 **百科条目（开放获取）**
