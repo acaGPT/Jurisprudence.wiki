@@ -138,14 +138,6 @@
 **中文文献**
 - 霍布斯（1985）《利维坦》，黎思复、黎廷弼译，杨昌裕校，北京：商务印书馆。
 
-**历史背景（通史年表，开放获取）**
-本节生平叙述中的历史背景事实（英国史、欧洲史、世界史、中国史）据以下年表核销：
-- [Timeline of English history（Wikipedia）](https://en.wikipedia.org/wiki/Timeline_of_English_history) —— 英国史：1588 年无敌舰队、1603 年詹姆斯一世、1605 年火药阴谋、1640 年长期议会、1642 年内战、1649 年处死查理一世、1653–1659 年护国公、1660 年复辟、1666 年伦敦大火、1688 年光荣革命。
-- [Petition of Right（Wikipedia）](https://en.wikipedia.org/wiki/Petition_of_Right) —— 1628 年 6 月 7 日御准，由爱德华·柯克提出。
-- [Great Plague of London（Wikipedia）](https://en.wikipedia.org/wiki/Great_Plague_of_London) —— 1665–1666 年伦敦大瘟疫，约十万人死亡。
-- [17th century（Wikipedia）](https://en.wikipedia.org/wiki/17th_century) —— 欧洲史与世界史：三十年战争、威斯特伐利亚和约、投石党、伽利略受审、荷兰东印度公司、江户开府、锁国、五月花号。
-- [Transition from Ming to Qing（Wikipedia）](https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing) —— 中国史：1616 年后金、1618 年七大恨、1636 年改号清、1644 年北京陷落、1661 年康熙即位、1662 年郑成功据台湾、1673 年三藩之乱、1683 年台湾纳入清版图。
-
 ---
 
 ## 版权协议（Licence）
