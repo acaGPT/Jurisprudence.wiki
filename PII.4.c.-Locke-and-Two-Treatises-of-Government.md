@@ -78,6 +78,8 @@
 
 ## 七、同意、多数决与政府的起源（下篇第 7–8 章）
 
+同意产生社会；信托（trust）产生政府——这是洛克全部政治结构的枢纽。§149：立法权只是<!-- original:start -->the legislative being only a fiduciary power to act for certain ends, there remains still in the people a supreme power to remove or alter the legislative, when they find the legislative act contrary to the trust reposed in them: for all power given with trust for the attaining an end, being limited by that end, whenever that end is manifestly neglected, or opposed, the trust must necessarily be forfeited, and the power devolve into the hands of those that gave it<!-- original:end -->（立法权只是为特定目的而行使的受托权力；当人们发现立法机关的行为背弃了托付给它的信托，人民始终保留着撤换或改设立法机关的最高权力：因为一切为实现某一目的而托付的权力都为该目的所限定，一旦该目的被明文忽视或反对，信托就必然丧失，权力复归托付它的人之手）。信托的双层结构意味着：社会（the people）是权力的最终拥有者，政府只是受托人；受托人违约，权力不是消失，而是「复归」——回到授权者手中。这使政府解体（第九节）成为结构性可能而非革命意外。与霍布斯的对照在此最为刺眼：在[霍布斯与《利维坦》](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.b.-Hobbes-and-Leviathan)那里，授权一经作成即不可撤回，主权者不在契约之内，臣民无权以违约为由作废主权；在洛克这里，人民永远没有把自救的权力让渡出去，立法机关违约之日即是其权力失效之时。针对同意说的历史反驳，洛克借 §100 预先转述并回应：<!-- original:start -->there are no instances to be found in story, of a company of men independent, and equal one amongst another, that met together, and in this way began and set up a government<!-- original:end -->（历史上找不到这样的实例：一群独立平等的人聚会开会，以这种方式建立政府）——他的回答是：历史记载的只是国家的「权力篡夺史」，而不是它们的「正当性来源史」；即便所有现实国家都起于征服与暴力，也不等于同意不是唯一正当的开端（§100 以下）。同意说的力量因此在规范层面，不在史学层面。
+
 > **思考：** 在洛克的意义上，长期居住即构成默示同意。那么今天的你——出生、成长、纳税、服役或免役于某个国家，对它的法律「同意」过吗？「不同意就离开」（exit）是一个可辩护的答案吗？当国籍、语言、家庭与职业都把一个人焊死在疆域之内，退出权的成本使默示同意接近于虚构。再进一步：数字时代的「平台—用户」关系正是洛克式默示同意的当代翻版——注册即同意、使用即接受条款。请在阅读中比较：洛克对「退出」的乐观与我们对「关闭账户」的怀疑，是同一种论证结构在两种资源处境下的不同命运吗？
 
 ## 八、法律思想：立法权、法治与特权（下篇第 9–14 章）
