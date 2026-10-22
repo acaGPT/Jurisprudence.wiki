@@ -66,6 +66,8 @@
 
 ## 六、财产权：劳动掺入及其限制（下篇第 5 章）
 
+腐坏限制在货币面前让步，而这让步经「同意」完成。§50：金银对生活用处甚微，其价值只来自人的同意，于是——<!-- original:start -->it is plain, that men have agreed to a disproportionate and unequal possession of the earth, they having, by a tacit and voluntary consent, found out, a way how a man may fairly possess more land than he himself can use the product of, by receiving in exchange for the overplus gold and silver, which may be hoarded up without injury to any one; these metals not spoiling or decaying in the hands of the possessor<!-- original:end -->（显然，人们同意了对大地的比例失衡而不平等的占有：他们凭默示而自愿的同意，找到了一条路，使一个人可以正当地占有超过他自己能用其产出的大地，办法是把盈余换成金银——这些金属可以囤积起来而不损害任何人，因为它们在占有者手中不腐坏、不衰败）。同意的第二种功能在此显现：第一种同意（进入政治社会）在第七节，货币所凭的默示同意则在不平等产生之先、且无须政治组织。至此，劳动论证完成了一个惊人的转向——它为「不平等」而非「平等」提供正当性。还需澄清财产一词的广狭义：§27 处财产指狭义的产业与所有；到下篇 §123，洛克追问：若自然状态中人是自己人身与所有的绝对主人，为何要放弃自由——这里的财产已是<!-- original:start -->if he be absolute lord of his own person and possessions, equal to the greatest, and subject to no body, why will he part with his freedom<!-- original:end -->（若他是自己人身与所有的绝对主人，与最伟大者平等、不受任何人支配，他为何要放弃自由）中的人生、自由与产业的总称（§87 亦作「his property, that is, his life, liberty and estate」）。二十世纪对这段论证的重估——麦克弗森（C. B. Macpherson）斥之为「占有性个人主义」（possessive individualism）的样板——属母章第九节的论域（参[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)），本节只呈现文本自身的论证。
+
 > **思考：** 「够多且同样好」（enough and as good）这个条件在今天的地球上还成立吗？洛克用它为占用辩护：只要我的占有不使你的处境变糟，占有就是正当的。可当土地、频谱、算法、乃至语言模型训练过的语料都已被人圈占，「够多且同样好」是否只剩下反事实的招魂术？若条件不再成立，劳动财产权论证是自动失效，还是需要改写——例如把「同样好」从实质份额改写为「机会的等价物」（你虽不再能圈地，但可以凭同样的劳动获得同等报酬）？请思考：一种以「稀缺」为前提的论证，在「人为稀缺」成为常态的时代，还能承担多少规范重量？
 
 ## 七、同意、多数决与政府的起源（下篇第 7–8 章）
