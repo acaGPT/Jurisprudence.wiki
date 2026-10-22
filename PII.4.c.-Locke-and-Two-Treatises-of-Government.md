@@ -12,6 +12,8 @@
 
 ## 二、概念辨析：《政府论》的术语装置
 
+洛克把霍布斯（Thomas Hobbes）那里合一的两个词拆开了。下篇 §4 定义自然状态（state of nature）：<!-- original:start -->a state of perfect freedom to order their actions, and dispose of their possessions and persons, as they think fit, within the bounds of the law of nature<!-- original:end -->（一种完备的自由的境况，人们可以在自然法的界限之内处置自己的行动与所有）——是自由而非放任。§19 随即划出另一极：战争状态（state of war）是「强力而无权利」的非常态，它与自然状态<!-- original:start -->as far distant, as a state of peace, good will, mutual assistance and preservation, and a state of enmity, malice, violence and mutual destruction, are one from another<!-- original:end -->（相距之远，一如和平、善意、互助与保全之于敌意、恶意、暴力与相互毁灭）。易混对象正是霍布斯口径——在[霍布斯与《利维坦》](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.b.-Hobbes-and-Leviathan)那里，自然状态即战争状态；在本书中二者「截然相反」，这一区分替「离开国家的权力」留出了位置。落点第五节。
+
 §6 说：<!-- original:start -->The state of nature has a law of nature to govern it, which obliges every one: and reason, which is that law<!-- original:end -->（自然状态有一种治理它的自然法，约束每一个人；而理性正是这一法律）。自然法（law of nature）在洛克这里不是一张成文戒律清单，而是理性本身的规范力量——它先于一切政府，也不随进入社会而失效（第八节将看到它如何约束立法者）。自然权利（natural right）是自然法在个体身上的对应：§6 禁令的宾语即<!-- original:start -->his life, health, liberty, or possessions<!-- original:end -->（他人的生命、健康、自由或所有）。母章第二节已作「自然法与自然权利」的总辨析（参[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)），本组只立本书用法。易混对象有二：把自然法读成成文规范大全，或把自然权利读成主观任意的主张；在洛克处，法与权利互为表里——法说「不得伤害」，权利即是「不受伤害」。落点第五、八节。
 
 「财产」（property）在本书有广狭二义，不辨则读不通下篇。狭义指地产与外物（estate）；广义则把生命与自由一并包入：§87 说人生而有一种权力保全<!-- original:start -->his property, that is, his life, liberty and estate<!-- original:end -->（他的财产，即他的生命、自由与产业）。广义财产是政治社会所保护的总对象——洛克笔下「保护财产」就是「保护生命、自由与产业」的缩写法。易混对象是现代产权观：一束排除他人的法律权利。洛克的财产首先是「自我所有」（每个人对自身有财产）与劳动的延伸，法律上的排他权是其后的事。落点第六节；该节的全部论证须在这一广义上读。
