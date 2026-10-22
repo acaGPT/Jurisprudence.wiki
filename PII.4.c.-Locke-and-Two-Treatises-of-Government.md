@@ -12,6 +12,8 @@
 
 ## 二、概念辨析：《政府论》的术语装置
 
+§6 说：<!-- original:start -->The state of nature has a law of nature to govern it, which obliges every one: and reason, which is that law<!-- original:end -->（自然状态有一种治理它的自然法，约束每一个人；而理性正是这一法律）。自然法（law of nature）在洛克这里不是一张成文戒律清单，而是理性本身的规范力量——它先于一切政府，也不随进入社会而失效（第八节将看到它如何约束立法者）。自然权利（natural right）是自然法在个体身上的对应：§6 禁令的宾语即<!-- original:start -->his life, health, liberty, or possessions<!-- original:end -->（他人的生命、健康、自由或所有）。母章第二节已作「自然法与自然权利」的总辨析（参[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)），本组只立本书用法。易混对象有二：把自然法读成成文规范大全，或把自然权利读成主观任意的主张；在洛克处，法与权利互为表里——法说「不得伤害」，权利即是「不受伤害」。落点第五、八节。
+
 「财产」（property）在本书有广狭二义，不辨则读不通下篇。狭义指地产与外物（estate）；广义则把生命与自由一并包入：§87 说人生而有一种权力保全<!-- original:start -->his property, that is, his life, liberty and estate<!-- original:end -->（他的财产，即他的生命、自由与产业）。广义财产是政治社会所保护的总对象——洛克笔下「保护财产」就是「保护生命、自由与产业」的缩写法。易混对象是现代产权观：一束排除他人的法律权利。洛克的财产首先是「自我所有」（每个人对自身有财产）与劳动的延伸，法律上的排他权是其后的事。落点第六节；该节的全部论证须在这一广义上读。
 
 同意（consent）分两种取得方式。§119 立下区分：明示同意（express consent）使人成为社会的正式成员；难处在默示同意（tacit consent）的范围。洛克的限定值得逐字读：§122 说<!-- original:start -->living quietly, and enjoying privileges and protection under them, makes not a man a member of that society<!-- original:end -->（在一国法律之下安居并享有保护，并不使人成为该社会的成员）——默示同意产生的是居留期间的服从义务，而非成员身份，其边界是退出权：离开领土，义务随之解除。易混对象是「投票即同意」的现代民主观：洛克的同意先于一切制度，是个别作出的，而不是周期性集体行使的。落点第七节；它也是后世对洛克最密集的攻击点之一。
