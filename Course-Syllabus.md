@@ -68,10 +68,10 @@ Students are expected to complete the assigned reading before each session. Indi
 
 | 组成（Component） | 占比（Weight） | 说明（Description） |
 | --- | --- | --- |
-| 研讨参与（Seminar participation） | 20% | 在研讨中有积极、持续地贡献意见（Informed, consistent contribution to seminar discussion） |
+| 研讨参与（Seminar participation） | 20% | 在研讨中积极、持续地提出有依据的意见（Informed, consistent contribution to seminar discussion） |
 | 期末考核（Final assessment） | 80% | 写作一篇学术论文，字数建议 5,000–10,000 字，具体要求另行发布（Write an academic paper; suggested length 5,000–10,000 words; specific requirements to be announced separately） |
 
-所有考核环节均须参加方可通过本课。研讨参与训练分析与表达、运用与扩展的能力。期末论文考核检有力的建构与论证、独立的批判与反思能力。
+所有考核环节均须参加方可通过本课。研讨参与训练分析与表达、运用与扩展的能力。期末论文考核建构有力论证、开展独立批判与反思的能力。
 
 All components must be attempted to pass the course. Seminar participation develops the abilities of analysis and expression, and application and extension. The final paper assesses the capacities of sound construction and argumentation, and independent critique and reflection.
 
@@ -128,8 +128,6 @@ All components must be attempted to pass the course. Seminar participation devel
 *经典文献（Classic references）：*
 - Dickson, J. (2001) *Evaluation and Legal Theory*, Oxford: Hart Publishing. [→ Open Library](https://openlibrary.org/works/OL9010826W)
 - Leiter, B. (2007) *Naturalizing Jurisprudence: Essays on American Legal Realism and Naturalism in Legal Philosophy*, Oxford: Oxford University Press, ch. 1. [→ Open Library](https://openlibrary.org/works/OL8015986W)
-
-*延伸阅读（Further reading）：*
 
 **PI.4. 法律的渊源与分类** —— 法律的主要渊源：立法与法典编纂、习惯与先例；判决理由（*ratio decidendi*）、附带意见（*obiter dicta*）与遵循先例（*stare decisis*）；法律的分类（民事与刑事、实体与程序、国内与国际、公法与私法）。
 
@@ -279,10 +277,8 @@ All components must be attempted to pass the course. Seminar participation devel
 
 *经典文献（Classic references）：*
 - Hart, H. L. A. (1958) 'Positivism and the Separation of Law and Morals', *Harvard Law Review*, vol. 71, pp. 593-629. [→ doi.org](https://doi.org/10.2307/1338225)
-- Fuller, L. L. (1958) 'Positivism and Fidelity to Law, A Reply to Professor Hart', *Harvard Law Review*, vol. 71, pp. 630-672. [→ doi.org](https://doi.org/10.2307/797561)
+- Fuller, L. L. (1958) 'Positivism and Fidelity to Law, A Reply to Professor Hart', *Harvard Law Review*, vol. 71, pp. 630-672. [→ doi.org](https://doi.org/10.2307/1338226)
 - Dyzenhaus, D. (1999) *Legality and Legitimacy: The Hart-Fuller Debate and the Rule of Law*, Oxford: Clarendon Press. [→ Open Library](https://openlibrary.org/works/OL2650747W)
-
-*延伸阅读（Further reading）：*
 
 **PIII.2. 富勒与法律的道德性** —— “法律的内在道德性”；八项要件；哈特与富勒之争。
 
@@ -432,8 +428,6 @@ All components must be attempted to pass the course. Seminar participation devel
 - Kelsen, H. (1967) *Pure Theory of Law*, trans. M. Knight, Berkeley: University of California Press. [→ Open Library](https://openlibrary.org/works/OL498029W)
 - Kelsen, H. (1934) 'The Pure Theory of Law', *Law Quarterly Review*, vol. 50, pp. 474-498. [→ HeinOnline](https://heinonline.org/HOL/Page?handle=hein.journals/lqr50&start_page=474&collection=journals)
 
-*延伸阅读（Further reading）：*
-
 ### 第五单元 · 解释主义与裁判（Part V — Interpretivism and Adjudication）
 
 **PV.1. 解释法律：德沃金与费什对伽达默尔与利科** —— 德沃金与费什把法律理解为解释的主张，对伽达默尔与利科的哲学诠释学；客观正确的答案对法律解释中的视域融合与文本—行动辩证法。
@@ -554,7 +548,7 @@ All components must be attempted to pass the course. Seminar participation devel
 **PVI.4. Llewellyn and Pound: Formalism versus Realism** — Llewellyn's realism against Pound's socio-legal formalism; 'law in books and law in action'; rule-scepticism and the focus on what courts actually do.
 
 *经典文献（Classic references）：*
-- Llewellyn, K. N. (1931) 'Some Realism about Realism: Responding to Dean Pound', *Harvard Law Review*, vol. 44, pp. 1222-1264. [→ doi.org](https://doi.org/10.2307/1334702)
+- Llewellyn, K. N. (1931) 'Some Realism about Realism: Responding to Dean Pound', *Harvard Law Review*, vol. 44, pp. 1222-1264. [→ doi.org](https://doi.org/10.2307/1332182)
 - Pound, R. (1910) 'Law in Books and Law in Action', *Harvard Law Review*, vol. 23, pp. 211-224. [→ HeinOnline](https://heinonline.org/HOL/Page?handle=hein.journals/hlr23&start_page=211&collection=journals)
 - Cardozo, B. N. (1921) *The Nature of the Judicial Process*, New Haven: Yale University Press. [→ Internet Archive](https://archive.org/details/natureofjudicial00card_0)
 - Pound, R. (1931) 'The Call for a Realist Jurisprudence', *Harvard Law Review*, vol. 44, pp. 697-711. [→ doi.org](https://doi.org/10.2307/1331791)
@@ -677,9 +671,6 @@ All components must be attempted to pass the course. Seminar participation devel
 - Dworkin, R. (2000) *Sovereign Virtue: The Theory and Practice of Equality*, Cambridge, MA: Harvard University Press. [→ Open Library](https://openlibrary.org/works/OL8011689W)
 - Sen, A. (1980) 'Equality of What?', in S. McMurrin (ed.) *The Tanner Lectures on Human Values*, vol. I, Salt Lake City: University of Utah Press, pp. 195-220. [→ Tanner Lectures](https://tannerlectures.utah.edu/equality-of-what/)
 
-*延伸阅读（Further reading）：*
-
-
 **PVII.8. 哈特与德弗林之争** —— 关于以法律强制执行道德的争论：哈特的伤害原则与自由主义对德弗林为强制执行共同公共道德所作的辩护，其导火索为《沃尔芬登报告》。
 
 **PVII.8. The Hart-Devlin Debate** — The debate over the legal enforcement of morality: Hart's harm principle and liberalism against Devlin's defence of enforcing a shared public morality, prompted by the Wolfenden Report.
@@ -696,7 +687,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/stephen.png" alt="詹姆斯·菲茨詹姆斯·斯蒂芬" width="48" height="48"> [James Fitzjames Stephen (Wikipedia)](https://en.wikipedia.org/wiki/James_Fitzjames_Stephen)
 - [The Limits of Law (SEP)](https://plato.stanford.edu/entries/law-limits/)
 - [The Wolfenden Report (British Medical Journal, 1959)](https://www.ncbi.nlm.nih.gov/pmc/articles/1991459/)
-- [Patrick Devlin, Baron Devlin (Wikipedia; no institutional page available)](https://en.wikipedia.org/wiki/Patrick_Devlin,_Baron_Devlin)
+- [Patrick Devlin, Baron Devlin (Wikipedia)](https://en.wikipedia.org/wiki/Patrick_Devlin,_Baron_Devlin)
 
 ### 第八单元 · 批判性与跨学科进路（Part VIII — Critical and Interdisciplinary Approaches）
 
@@ -874,7 +865,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - **迟交。** 除事先获批延期外，迟交作业依本校处罚规定处理。
 
   **Late submission.** Late work is subject to the institutional penalty scheme unless an extension has been granted in advance.
-- **引注。** 书面作业须采用统一且获认可的法学引注格式（如 OSCOLA，或任课教师指定之格式）。
+- **引注。** 书面作业须采用统一且获认可的法学引注格式（如 OSCOLA，或任课教师指定的格式）。
 
   **Referencing.** Written work must use a consistent, recognised legal citation style (e.g. OSCOLA or the style prescribed by the instructor).
 
@@ -886,9 +877,9 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ---
 
-*「延伸阅读」中所用作者肖像分两类：多数取自 Wikimedia Commons 的自由许可作品（公有领域 / CC BY / CC BY-SA / GFDL / OGL）；少数取自作者所属院校官网的官方照片（权利由原机构保留，仅作教学引用）。逐条的作者、授权与原始文件见 [肖像图片来源](Portrait-Credits)。未找到可用图片的作者不配图。*
+*「延伸阅读」中所用作者肖像分两类：多数取自 Wikimedia Commons 的自由许可作品（公有领域 / CC BY / CC BY-SA / GFDL / OGL）；少数取自作者所属院校官网的官方照片（权利由原机构保留，仅作教学引用）。逐条的作者、授权与原始文件见 [肖像图片来源](Portrait-Credits)。*
 
-*Portraits shown beside the Further reading entries are of two kinds: most are free-licence images from Wikimedia Commons (public domain / CC BY / CC BY-SA / GFDL / OGL); a few are official photographs from the author's home institution (all rights reserved, reproduced here for teaching purposes only). Per-image credits and licences are listed at [Portrait Credits](Portrait-Credits). Authors without an available image are shown without one.*
+*Portraits shown beside the Further reading entries are of two kinds: most are free-licence images from Wikimedia Commons (public domain / CC BY / CC BY-SA / GFDL / OGL); a few are official photographs from the author's home institution (all rights reserved, reproduced here for teaching purposes only). Per-image credits and licences are listed at [Portrait Credits](Portrait-Credits).*
 
 ---
 
