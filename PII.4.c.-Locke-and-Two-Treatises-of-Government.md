@@ -38,6 +38,14 @@
 
 ## 四、第一篇：反菲尔默的父权制批判
 
+菲尔默（Robert Filmer，约 1588–1653）的《父权制》（Patriarcha）写于内战前后，却迟至 1680 年——排斥危机正酣时——才由保王党人刊行，立刻成为君权神授论的旗舰文本；[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)一章第五节在介绍洛克时，正是以这篇《父权制》为标靶预告了本篇的批判。它的论证装置极小，洛克一眼看穿并替它总结：<!-- original:start -->His system lies in a little compass, it is no more but this,
+
+ “That all government is absolute monarchy.”
+
+ And the ground he builds on is this,
+
+ “That no man is born free.”<!-- original:end -->（「他的体系方寸之间而已，不过是说：一切政府都是绝对君主制。他所依据的地基是：没有人生而自由。」）菲尔默的策略是把矛头对准「人类生而自由平等」这一经院与议会派共享的前提：他在《父权制》开篇即把<!-- original:start -->Mankind is naturally endowed and born with freedom from all subjection<!-- original:end -->（「人类天生被赋予并生来享有免于一切服从的自由」）这一主张宣布为新颖、动听而危险的学说，然后从《创世记》出发，主张亚当因父权而拥有对全人类的主权，后世诸王皆为亚当的继承人。命题小，赌注大：若地基成立，一切有限政府论即刻崩塌。
+
 洛克的驳难分三线推进。其一是圣经解释学：第一篇第二至五章逐节检查菲尔默引以为据的经文——《创世记》1:28 的「治理这地」是上帝对全人类的赐福而非对亚当一人的授权，「管理海里的鱼、空中的鸟」的宾语是受造物而非同类；即便承认亚当曾被授予什么，被授予的也不是对其后裔的政治主权。其二是概念切割：第六章直指菲尔默最得意的环节——<!-- original:start -->a natural right of dominion over his children, by being their father<!-- original:end -->（「因身为父亲而对子女享有主宰的自然权利」）——父权是生养之恩对应的家庭义务，与政治权力在来源、范围、目的上皆不同；把二者混一是菲尔默全部体系的枢纽，也是它最脆弱的地方。其三是谱系追问：第十一章<!-- original:start -->Who heir?<!-- original:end -->（谁是继承人？）一句标题即是致命一问——就算亚当确有主权，三千年后无人能证明自己比亚当的其他后裔更有资格；谱系在洪水与迁徙中早已不可考。三线的共同结论是退一步也不成立：承认菲尔默的全部前提，也推不出任何现实国王的正当性。
 
 第一篇不止于否定。它的末章把问题本身改写了：菲尔默问「权力从谁那里传来」，洛克把问题换成「什么使权力正当」。谱系学一旦失效，正当性就只能在同意、目的与限制中寻找——这正是第二篇的起点。两篇的接缝在下篇 §2–3：洛克先给出政治权力的定义，把它同父权、主仆之权、夫权、主人对奴隶之权一一划开——<!-- original:start -->the power of a MAGISTRATE over a subject may be distinguished from that of a FATHER over his children, a MASTER over his servant, a HUSBAND over his wife, and a LORD over his slave<!-- original:end -->（「长官对臣民的权力，须区别于父亲对子女、主人对仆役、丈夫对妻子、领主对奴隶的权力」）——然后宣布：政治权力只是「为公共善而立法定刑、并动用共同体之力执行」的权利（§3）。驳论负责清场，立论从定义开始；没有这个接缝，第二篇会被误读为空中楼阁。还需记一笔文本的伤口：今天的第一篇断在第十一章的半句上，洛克自己也不打算补齐——他在序言里明说，散失的部分比留下的还多，而残篇已足以定罪菲尔默。读者当据此调整期待：第一篇是驳难的样本，不是驳难的全集。
