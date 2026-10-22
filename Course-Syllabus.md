@@ -253,6 +253,7 @@ All components must be attempted to pass the course. Seminar participation devel
 *课前概览（Pre-class overview）：*
 - [PII.4. 近代自然法与社会契约论（Modern Natural Law and Social Contract Theory）](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)
 - [PII.4.b. 霍布斯与《利维坦》（Hobbes and Leviathan）](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.b.-Hobbes-and-Leviathan)
+- [PII.4.c. 洛克与《政府论两篇》（Locke and Two Treatises of Government）](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.c.-Locke-and-Two-Treatises-of-Government)
 
 **PII.5. 近代哲学：笛卡尔、休谟与康德** —— 笛卡尔理性主义与向主体的转向；休谟的经验论与“是—应当”之分；康德的批判哲学与道德法则的自律。
 

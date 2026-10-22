@@ -4,6 +4,7 @@
 - [PII.3. Classical Natural Law](PII.3.-Classical-Natural-Law)
 - [PII.4. Modern Natural Law and Social Contract Theory](PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)
 - [PII.4.b. Hobbes and Leviathan](PII.4.b.-Hobbes-and-Leviathan)
+- [PII.4.c. Locke and Two Treatises of Government](PII.4.c.-Locke-and-Two-Treatises-of-Government)
 - [PIII.3. Finnis and Neo-Thomism](PIII.3.-Finnis-and-Neo-Thomism)
 - [PIV.2. Classical Positivism](PIV.2.-Classical-Positivism)
 - [PIV.3. Kelsen and the Pure Theory of Law](PIV.3.-Kelsen-and-the-Pure-Theory-of-Law)
