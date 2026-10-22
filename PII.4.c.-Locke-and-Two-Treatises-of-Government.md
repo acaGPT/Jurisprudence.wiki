@@ -54,6 +54,8 @@
 
 ## 五、自然状态、自然法与战争状态（下篇第 2–3 章）
 
+自然状态的论证并非 1689 年突降。洛克在 1663–1664 年的牛津拉丁文讲义（死后二百五十年才由冯莱登于 1954 年辑刊为《自然法论文集》，Essays on the Law of Nature）中已立起自然法的基本框架：理性可以认识自然法，自然法约束一切人，即使没有成文制度它依然有效。下篇的 §4–6 正是这批早年讲义的政治化展开。洛克还为这一立场安排了传统的证人：§5 转引胡克（Richard Hooker）的《教会政制的法律》，称他为「明智的胡克」（the judicious Hooker）——<!-- original:start -->This equality of men by nature, the judicious Hooker looks upon as so evident in itself, and beyond all question, that he makes it the foundation of that obligation to mutual love amongst men, on which he builds the duties they owe one another, and from whence he derives the great maxims of justice and charity<!-- original:end -->（人的自然平等，明智的胡克视之为不言自明、毋庸置疑，并以此为人与人相互之爱这一义务的根基，在上面建立彼此应尽的职责，进而推出正义与仁爱的伟大箴言）。胡克本人的话是：<!-- original:start -->The like natural inducement hath brought men to know that it is no less their duty, to love others than themselves; for seeing those things which are equal, must needs all have one measure; if I cannot but wish to receive good, even as much at every man’s hands, as any man can wish unto his own soul, how should I look to have any part of my desire herein satisfied, unless myself be careful to satisfy the like desire, which is undoubtedly in other men, being of one and the same nature<!-- original:end -->（同样的自然推引使人们知道，爱别人如同爱自己不亚于自己的本分；因为相等的事物必然只有同一尺度；若我免不了希望从每人手中得到善意，如同任何人希望于自己灵魂所得的，那么除非我留心满足那无疑存在于他人身上、与我一类同性的相同愿望，我凭什么指望我的欲望有部分得到满足呢）。引胡克是有意为之的体面策略：胡克是伊丽莎白时代的国教神学权威，洛克的自然法立场借他的口说出，便既是理性的发现、又是英格兰正统的延续——这也是全书少有的几次亮出「传统」的场合。
+
 > **思考：** 洛克笔下的自然状态里居然有自然法、有财产、有家庭义务——那它还「自然」吗？若它从未作为一个历史阶段存在过（洛克自己也不曾断言它真实发生过），它的地位究竟是历史假说、分析装置，还是某种神学图景——上帝在《创世记》里设定的人类原初秩序？请思考：一种「从未存在、却规定着现实」的规范性状态，在今天的政治理论中还有等价物吗？比如赛博空间的无主状态、国际关系的无政府状态、或大语言模型训练前的「原始语料」——我们是不是也在用同样的方式，为某种当下秩序构造一个想象中的原初形态？
 
 ## 六、财产权：劳动掺入及其限制（下篇第 5 章）
