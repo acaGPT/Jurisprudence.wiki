@@ -90,6 +90,8 @@
 
 ## 八、法律思想：立法权、法治与特权（下篇第 9–14 章）
 
+法治大厦的最后一块砖同时也是它最扎眼的一道裂缝：特权（prerogative）。§160 给出定义——<!-- original:start -->This power to act according to discretion, for the public good, without the prescription of the law, and sometimes even against it, is that which is called prerogative<!-- original:end -->（这种为公共善而依裁量行事、不受法律规定、甚至有时逆法律而行的权力，即所谓特权）。立法机关不常开会、法律又不能预见一切意外，执行者于是保留了一处「法律之外的裁量空间」。§162 用历史解释了它：初民政府近于家长制——<!-- original:start -->It is easy to conceive, that in the infancy of governments, when commonwealths differed little from families in number of people, they differed from them too but little in number of laws: and the governors, being as the fathers of them, watching over them for their good, the government was almost all prerogative<!-- original:end -->（不难设想，在政府的幼年期，共同体在人数上与家庭相差无几，在法条数目上同样与家庭差别不大：统治者如同父亲照看他们，政府几乎全凭特权运行）。历史的方向是：坏君主滥用特权为私利，人民便以明文法律把特权逐条限定——特权史因此是「从几乎全权到明文规制」的收缩史。真正的理论困难在于：洛克拒绝给特权设定事先的程序边界（那将使之不再是特权），只留下两个检验——它是否「为公共善而行」、是否「合于信托」；若人民与执行者就一事是否属特权发生争议，§161 说，由该行使「对人善或恶的倾向」来裁决。这个答案等于把最后的裁判权交还给了人民（第九节将看到它如何转化为解体权）——法治因而在洛克这里不是一个自足的封闭系统，它的例外与它的规则分享同一个目的论根基。
+
 > **思考：** 特权是法治的例外，还是法治的一部分？洛克说，它「为公共善」而存在，甚至「有时逆法律而行」——但「为公共善」由谁认定？若由行使特权者自证，则任何暴政都可自称特权；若由人民事后审定，则特权在行使其时就已经是悬置的。这个结构在当代有一个精确的翻版：紧急状态（state of emergency）。当 AI 驱动的安全系统可以在毫秒内对人群做预测性执法（如信用降权、拦截出行、预先封号），这些「算法特权」事先没有法律授权，事后也几乎无法审查——它们的「公共善」叙事，是洛克式特权的合法子孙，还是对法治原则的彻底背离？
 
 ## 九、征服、篡夺与政府的解体（下篇第 16–19 章）
