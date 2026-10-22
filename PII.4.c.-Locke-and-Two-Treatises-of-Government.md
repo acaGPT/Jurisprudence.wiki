@@ -142,6 +142,31 @@ First, It is not, nor can possibly be absolutely arbitrary over the lives and fo
 
 ## 参考文献
 
+**原典文本**
+
+- Locke, J. (1690) ***《政府论两篇》（[Two Treatises of Government](https://openlibrary.org/works/OL31805824W)）***, London: Awnsham Churchill（匿名）。本章引用以 Project Gutenberg #7370 段落连排本为准（SHA-256 绑定见各段来源账本），另备 #7370 纯文本本。
+- Locke, J. (1821) *Two Treatises of Government*, London: Whitmore and Fenn（Internet Archive 全文 OCR，含序言与上篇；连同排本）。
+- Locke, J., *Of Government: Book I*, in *Works*, vol. 4, London: Rivington, 1824（nlnrac.org/OLL 在线文本）。
+- Filmer, R. (1680) ***《父权制》（[Patriarcha](https://openlibrary.org/works/OL4809894W)）***, London: Richard Chiswell（constitution.org 在线全文）。
+- Hooker, R., *Of the Lawes of Ecclesiasticall Politie*（EEBO 本，牛津文本档案 A03590）——经本章第五节转引。
+
+**百科条目（开放获取）**
+
+- Uzgalis, W., 'John Locke', *Stanford Encyclopedia of Philosophy*。[→ SEP](https://plato.stanford.edu/entries/locke/)
+- Tuckness, A., 'Locke's Political Philosophy', *Stanford Encyclopedia of Philosophy*。[→ SEP](https://plato.stanford.edu/entries/locke-political/)
+- 'Two Treatises of Government', Wikipedia（英文，2026-10-21 抓取版本）。[→ Wikipedia](https://en.wikipedia.org/wiki/Two_Treatises_of_Government)
+- Fowler, T. (1880) *Locke*, London: Macmillan（公版传记）。
+
+**中文文献**
+
+- 洛克（1964）***《政府论》*** 下篇，叶启芳、瞿菊农译，北京：商务印书馆（上篇 1982 年出版）。
+
+**课程已核材料**
+
+- 课程 Wiki：PII.4 近代自然法与社会契约论（当前 master）——中译本事实与译介通史的核验基线。
+
+以上条目即本章实际使用的全部来源；各段的逐字引文与所在章节、段落定位，见对应段落的来源说明。
+
 ---
 
 ## 版权协议（Licence）
