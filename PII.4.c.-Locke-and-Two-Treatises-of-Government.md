@@ -4,6 +4,25 @@
 
 ## 一、引言：一本为排斥危机写的书
 
+1689 年 12 月，伦敦出现一部匿名出版的政论，书名页按当时的印刷惯例题作 1690 年，书商为昂舍姆·丘吉尔（Awnsham Churchill）。书的副题冗长，本身就是一个论证：<!-- original:start -->IN  THE  FORMER 
+
+THE  FALSE    PRINCIPLES   AND 
+
+FOUNDATION  OF 
+
+SIR   ROBERT  FILMER  AND  HIS 
+
+FOLLOWERS    ARE    DETECTED    AND 
+
+OVERTHROWN. 
+
+THE  LATTER 
+IS  AN  ESSAY  CONCERNING  THE 
+TRUE  ORIGINAL  EXTENT  AND  END 
+OF  CIVIL  GOVERNMENT<!-- original:end -->（「前者揭露并推翻罗伯特·菲尔默爵士及其追随者的伪原理与伪基础；后者是一篇论公民政府之真正起源、范围与目的的论文」——1821 年重印本转录）。这就是洛克（John Locke，1632–1704）的《政府论两篇》（Two Treatises of Government）。当时的读者不知道作者是谁——洛克直到临终前不久才正式认下它；今天的读者容易忘记的则是另一件事：这本书写在它所「辩护」的革命之前。据拉斯利特（Peter Laslett）的考证，全书主体成于 1679–1680 年排斥危机（Exclusion Crisis）期间，1683 年洛克流亡荷兰后续有修订，比光荣革命早了将近十年。这个时差是进入全书的锁钥：《政府论两篇》不是为既成事实追认合法性的事后之作，而是在斗争正酣时写就的论战檄文；它问的不是「1688 年发生了什么」，而是「政治权力从何处获得正当性」。
+
+本章的读法是整书细读：先看成书史与两篇的布局（第三节），再分别读「破」与「立」——第一篇逐章驳倒菲尔默（Robert Filmer）的父权制君权论（第四节），第二篇正面展开自然状态、财产权、同意、法律与政府解体的论证链（第五至九节）；最后盘点它的身后命运（第十节）与在中文世界的译介（第十一节）。这里先交代三处分工。其一，本课[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第五节已把本书下篇放入格劳秀斯、霍布斯、卢梭的比较视野，本章是同一文本的单书细读，两章互为深浅两层。其二，洛克的生平与全部作品年表见人物百科页[洛克：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Locke.-Life-and-Works)，本章只取理解成书语境所必需者。其三，本书在二十世纪遭遇的重估（施特劳斯、麦克弗森、罗尔斯）归母章第九节处理，本章第十节只作落点式互指；与霍布斯口径的对照则随时互指[霍布斯与《利维坦》](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.b.-Hobbes-and-Leviathan)一章。
+
 > **思考：** 洛克写作《政府论》时不知道革命会成功，出版它时匿名，认下它时已在遗嘱里。请思考：一部深嵌于其时代的论战檄文，何以能被读作普遍的政治哲学？把这个问题移到当下：当读者越来越多地经由 AI 摘要而非原书进入经典，「写于何时、为何而写」这类处境信息往往在第一轮压缩中就被丢弃——一部作品被剥离处境后仍然「说得通」，是摘要的成功，还是阅读的失败？试以本章任一节的论证检验之：删掉它的 1679 年，论证还剩下什么？
 
 ## 二、概念辨析：《政府论》的术语装置
