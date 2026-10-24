@@ -1,6 +1,6 @@
-# Locke: Life and Works
+# 洛克：生平及其作品（Locke: Life and Works）
 
-> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为洛克（John Locke，1632–1704），面向法学院一年级学生。他的理论——自然状态、财产权、同意与信托、抵抗权——见[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第五节；他与霍布斯的对照见[霍布斯与《利维坦》](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.b.-Hobbes-and-Leviathan)及人物百科页[Hobbes: Life and Works](https://github.com/acaGPT/Jurisprudence/wiki/Hobbes.-Life-and-Works)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为洛克（John Locke，1632–1704），面向法学院一年级学生。他的理论——自然状态、财产权、同意与信托、抵抗权——见[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第五节；他与霍布斯的对照见[霍布斯与《利维坦》](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.b.-Hobbes-and-Leviathan)及人物百科页[霍布斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Hobbes.-Life-and-Works)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 <img src="images/locke.png" alt="约翰·洛克肖像（Godfrey Kneller 绘，公有领域）" width="200">
 
@@ -89,7 +89,7 @@
 
 ## 三、与法理学课程的关系
 
-洛克在本课程中的主落点是[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第五节：精读《政府论》下篇第 2、8–9 章，处理自然状态与战争状态的区分、劳动财产权、结合契约与信托式授权，以及他与霍布斯、卢梭的三人对照；第十节论及《政府论》中译本的特殊体例（下篇 1964 年先于上篇 1982 年译出）。生平事实对阅读这些章节有一项直接的帮助：《政府论》写于排斥危机而发表于革命之后——知道这两个日期，才能理解为什么一部「革命理论」的文本里几乎找不到对革命的号召：它的锋芒收在概念里，因为写成之日作者随时可能被引渡。此外，他 1663–1664 年的《自然法论文集》与 1660 年代初的《政府短论》呈现了从自然法讲义到契约论的早期形态，可与课程[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)一章的经院传统对照阅读；他与普通法传统的关系不如霍布斯直接，霍布斯侧的交锋记录见[Hobbes: Life and Works](https://github.com/acaGPT/Jurisprudence/wiki/Hobbes.-Life-and-Works)。
+洛克在本课程中的主落点是[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第五节：精读《政府论》下篇第 2、8–9 章，处理自然状态与战争状态的区分、劳动财产权、结合契约与信托式授权，以及他与霍布斯、卢梭的三人对照；第十节论及《政府论》中译本的特殊体例（下篇 1964 年先于上篇 1982 年译出）。生平事实对阅读这些章节有一项直接的帮助：《政府论》写于排斥危机而发表于革命之后——知道这两个日期，才能理解为什么一部「革命理论」的文本里几乎找不到对革命的号召：它的锋芒收在概念里，因为写成之日作者随时可能被引渡。此外，他 1663–1664 年的《自然法论文集》与 1660 年代初的《政府短论》呈现了从自然法讲义到契约论的早期形态，可与课程[古典自然法](https://github.com/acaGPT/Jurisprudence/wiki/PII.3.-Classical-Natural-Law)一章的经院传统对照阅读；他与普通法传统的关系不如霍布斯直接，霍布斯侧的交锋记录见[霍布斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Hobbes.-Life-and-Works)。
 
 ## 四、中文语境的译介
 
