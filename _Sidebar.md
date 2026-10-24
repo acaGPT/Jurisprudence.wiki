@@ -25,4 +25,4 @@
 
 本周动态
 
-- [本周 AI 法律动态](Weekly-AI-Law-Brief)
+- [本周 AI+法律动态](Weekly-AI+Law-Brief)
