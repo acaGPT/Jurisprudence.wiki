@@ -4,6 +4,7 @@
 - [PII.3. Classical Natural Law](PII.3.-Classical-Natural-Law)
 - [PII.4. Modern Natural Law and Social Contract Theory](PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)
 - [PII.4.b. Hobbes and Leviathan](PII.4.b.-Hobbes-and-Leviathan)
+- [PII.4.c. Locke and Two Treatises of Government](PII.4.c.-Locke-and-Two-Treatises-of-Government)
 - [PIII.3. Finnis and Neo-Thomism](PIII.3.-Finnis-and-Neo-Thomism)
 - [PIV.2. Classical Positivism](PIV.2.-Classical-Positivism)
 - [PIV.3. Kelsen and the Pure Theory of Law](PIV.3.-Kelsen-and-the-Pure-Theory-of-Law)
@@ -19,5 +20,9 @@
 
 人物百科
 
-- [Hobbes. Life and Works（霍布斯：生平及其作品）](Hobbes.-Life-and-Works)
-- [Locke. Life and Works（洛克：生平及其作品）](Locke.-Life-and-Works)
+- [Hobbes. Life and Works](Hobbes.-Life-and-Works)
+- [Locke. Life and Works](Locke.-Life-and-Works)
+
+本周动态
+
+- [本周 AI 法律动态](Weekly-AI-Law-Brief)
