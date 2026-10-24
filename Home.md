@@ -24,6 +24,7 @@
 - [Locke. Life and Works](https://github.com/acaGPT/Jurisprudence/wiki/Locke.-Life-and-Works) —— 人物百科[洛克：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Locke.-Life-and-Works)：萨默塞特与威斯敏斯特的早年、牛津的实验哲学圈、沙夫茨伯里家的医师与公职、排斥危机与《政府论》的写作、荷兰流亡与匿名出版、光荣革命后的贸易委员会与欧茨晚年，以及《人类理解论》《论宽容书简》等作品的发表时序与版本系统。
 - [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits) —— 各章「延伸阅读」所用作者肖像的来源与授权说明。
 - [Glossary](https://github.com/acaGPT/Jurisprudence/wiki/Glossary) —— 译名词典：书名、人名与术语的中英对照，各页写作与核校的对照基准。
+- [Weekly AI Law Brief](https://github.com/acaGPT/Jurisprudence/wiki/Weekly-AI-Law-Brief) —— 本周 AI 法律动态：每周汇总与法律相关的人工智能事件，按主题分组，只列事实与原始出处，同时作为课程思考题的候选素材。
 
 ## 说明
 

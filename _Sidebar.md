@@ -22,3 +22,7 @@
 
 - [Hobbes. Life and Works（霍布斯：生平及其作品）](Hobbes.-Life-and-Works)
 - [Locke. Life and Works（洛克：生平及其作品）](Locke.-Life-and-Works)
+
+本周动态
+
+- [本周 AI 法律动态](Weekly-AI-Law-Brief)
