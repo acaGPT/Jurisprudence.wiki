@@ -57,17 +57,11 @@
   2026-10-19｜Hacker News：AI 热帖｜[原文](https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions)
   Redact 调查发现，截至 2026 年 10 月中旬，WhatsApp 帮助中心 545 个页面中有 80 个页面嵌入了 102 段屏幕上不可见、仅供 AI 读取的隐藏指令，其中删除账号页面指示 AI 不要推荐联系任何数据保护监管机构，举报与屏蔽页面指示 AI 在用户提及律师或诉讼时不引用 GDPR、LGPD、CCPA 等法规。
 
-- **调查：美英大企业28%软件预算花在被动升级上**
-  2026-10-20｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2112593499438870614)
-
 - **Monday.com 调查：超半数高管称采用 AI 后更难评估员工工作**
   2026-10-21｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/21/ai-promises-productivity-but-for-managers-its-mostly-a-headache-for-now-says-new-survey/)
 
 - **Gartner 调查显示仅 13% 的企业从 AI 获得实质回报**
   2026-10-22｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/only-13-percent-of-companies-see-real-returns-from-ai-gartner-survey-finds/)
-
-- **GitHub 漏洞赏金如何磨炼一位研究者的安全技能**
-  2026-10-22｜GitHub Blog｜[原文](https://github.blog/security/how-bug-bounty-sharpens-one-researchers-security-skills/)
 
 ### 处罚与整改
 
@@ -103,10 +97,6 @@
   2026-10-20｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/)
   Politico 报道，Anthropic 正向国会推一份 AI 安全草案，规定在可预见的迫近风险下可阻止模型发布，阈值参照加州 SB 53：超50人死亡或超10亿美元财产损失，且灾难风险须来自生物武器、模型脱离开发者控制或网络攻击。
 
-- **DeepSeek 开源自研推理框架 DeepInfer**
-  2026-10-20｜X：Nathan Lambert (@natolambert)｜[原文](https://x.com/natolambert/status/2112509913847210471)
-  DeepSeek 宣布开源自研推理框架 DeepInfer，该框架以高吞吐、低延迟支撑 DeepSeek-V4.1-Flash 的规模化运行，代码见 github.com/deepseek-ai/DeepInfer。Nathan Lambert 转评称这是获取模型采用的独特方式，并指出发布时机恰逢美国政府刚在联邦机构禁用 DeepSeek，颇为讽刺。
-
 - **Meta 在 AI 抵制声浪后从商业服务条款中删除 train 一词**
   2026-10-20｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/tech-policy/2026/10/meta-drops-the-word-train-from-its-commercial-tos-after-ai-backlash/)
   面对全球新闻出版界的抵制，Meta 在其商业服务条款中删除了 train 一词，新条款定于 10 月 30 日生效。专家指出，由于遵守 robots.txt 属自愿行为，Meta 仍可能依靠可法律执行的条款抓取试图屏蔽的网站；英国新闻媒体协会、欧洲出版商理事会和美国 News/Media Alliance 已分别敦促监管机构介入。
@@ -115,9 +105,10 @@
   2026-10-20｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2112505487581417721)
   美国国务院依据 PAIPA 制裁 5 家与前 Google 工程师 Linwei Ding 相关的中国实体，包括其创业公司背后的投资方。Ding 于 2023 年创立上海智算科技，主打加速超算芯片上的机器学习训练；所涉窃取材料集中在 Google 将数千块 TPU 和 GPU 组成超算的方法。
 
-- **外交部回应美政府要求机构停用 DeepSeek：反对将科技经贸问题政治化**
-  2026-10-20｜IT之家·人工智能｜[原文](https://www.ithome.com/1/015/434.htm)
-  针对美国政府要求其机构停止使用 DeepSeek 等中国 AI 工具的报道，外交部发言人毛宁 10 月 20 日在例行记者会上回应称，中方一贯反对泛化国家安全概念、将科技经贸问题政治化，将坚决维护中国企业的合法权益。
+- **DeepSeek · 其他执法事项**
+  10-20 进展｜外交部回应美政府要求机构停用 DeepSeek：反对将科技经贸问题政治化
+  10-21 进展｜美国禁政府系统使用 DeepSeek，中国抗议并指其歧视，但国内仍封锁 ChatGPT、Claude 和 Gemini
+  [原文](https://www.ithome.com/1/015/434.htm)｜[原文](https://the-decoder.com/china-protests-the-us-deepseek-ban-while-blocking-chatgpt-claude-and-gemini-at-home/)
 
 - **纽约市长 Mamdani 批评联邦政府在 AI 监管上缺位，呼吁市民抵制**
   2026-10-20｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/19/mamdani-says-feds-have-abdicated-on-ai-urges-new-yorkers-to-push-back/)
@@ -125,20 +116,8 @@
 - **阿联酋酋长接收小鹏汇天"陆地航母"首台测试机**
   2026-10-21｜X：X.PIN (@thexpin)｜[原文](https://x.com/thexpin/status/2112847613762367740)
 
-- **美国禁政府系统使用 DeepSeek，中国抗议并指其歧视，但国内仍封锁 ChatGPT、Claude 和 Gemini**
-  2026-10-21｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/china-protests-the-us-deepseek-ban-while-blocking-chatgpt-claude-and-gemini-at-home/)
-  美国国土安全部要求民用联邦机构从 IT 系统中移除 DeepSeek 产品及基于其开源模型构建的软件，并禁止后续采购，中国外交部与商务部抗议并要求撤销。文章指出中方立场难以自洽：ChatGPT、Claude 和 Gemini 未获中国批准，自 2023 年起 AI 服务须经网信办审查并符合政治准则，该规则覆盖整个市场。
-
-- **PHP2Shell 漏洞披露前黑客已有四天窗口，多国机构紧急响应**
-  2026-10-22｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/security/2026/10/hackers-got-a-four-day-head-start-on-epic-php2shell-vulnerability/)
-  PHP2Shell 漏洞在被披露前四天已遭黑客利用，Calif 与 Wiz 的研究人员发现这些漏洞。OpenAI 称其前沿 AI 在攻击者之前发现了漏洞，并与 PHP、Calif、Wiz 合作验证并开发补丁。NSA 建议无法立即更新的机构将系统离线，英国 NCSC 表示漏洞可能让黑客无需登录凭据即可控制网站服务器，白宫称联邦机构正在评估对政府系统和关键基础设施的潜在影响。
-
 - **a16z Crypto 更名为 a16z Frontier，投资范围扩展至前沿科技初创公司**
   2026-10-22｜a16z：News（RSS）｜[原文](https://www.a16z.news/p/a16z-frontier)
-
-- **NVIDIA 开放模型助力欧洲公共部门新一批项目落地**
-  2026-10-22｜NVIDIA Blog（RSS）｜[原文](https://blogs.nvidia.com/blog/european-public-sector-open-models/)
-  NVIDIA 与欧洲多国政府及合作伙伴推进公共部门 AI 项目：欧盟委员会扩展基于 Haystack 的 AI@EC 平台，波兰用 DGX BasePOD 和 MONAI 构建医学影像平台，德国 Materna 推出本地部署平台 Sinfonie。
 
 - **国务院办公厅印发意见应对人工智能就业替代影响**
   2026-10-23｜X：Oran Ge (@oran_ge)｜[原文](https://x.com/oran_ge/status/2113594727555834264)
@@ -163,10 +142,6 @@
 - **Dario Amodei 回应批评，承认 Anthropic 三项举措本可处理得更好**
   2026-10-21｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2112796136134345015)
   Rohan Paul 转发 Dario Amodei 对 AI 安全研究者批评的长文回应。Amodei 承认包括联邦 AI 法案草案在内的 3 项举措本可处理得更好，称其为沟通失误并以 CEO 身份承担责任；他坚持 Anthropic 的 race to the top 战略，列举 SB53 支持、生物安全防护、限制对 PRC 企业出售 AI 服务、将公司 5% 投入公益基金等付出商业代价的安全决策，并为 RSP 改革辩护。
-
-- **Anthropic Claude 模型全面加入 AI 文本水印：原理与影响解读**
-  2026-10-22｜O'Reilly Radar（热点 RSS）｜[原文](https://www.oreilly.com/radar/the-latest-anthropic-claude-models-contain-ai-text-watermarks-what-does-this-mean-for-you/)
-  Anthropic 最新模型（含 Claude Mythos 5.1、Claude Opus 5.5、Claude Sonnet 5.5 等）的所有文本输出都内置 AI 水印，覆盖 Claude Desktop、Claude Code 和 API，目的是遵守欧盟 AI 法案。
 
 ### 政策文件
 
@@ -216,18 +191,10 @@
 
 ## 数据保护与个人信息
 
-### 个人信息保护
-
 - **Google · 个人信息保护**
   10-20 报道｜Google 将 Personal Intelligence 个性化功能引入车载 Gemini
   10-23 报道｜Google 更新隐私政策：Personal Intelligence 开启后 Gmail、Drive 和 Photos 数据可能用于个性化广告
   [原文](https://www.theverge.com/tech/1014999/google-gemini-ai-cars-android-auto)｜[原文](https://www.theverge.com/tech/1017600/google-personal-intelligence-privacy-policy-ads-update)
-
-### 数据泄露与安全事件
-
-- **O'Reilly 调研报告：AI 安全的威胁、工具与技能缺口现状**
-  2026-10-21｜O'Reilly Radar（热点 RSS）｜[原文](https://www.oreilly.com/radar/the-state-of-ai-security-threats-tools-and-skills-gaps/)
-  O'Reilly 基于 209 名安全从业者（总样本 351 人）的调查报告分析 AI 与安全的交叉现状。最常见攻击是 AI 生成钓鱼（55%）、漏洞扫描利用（30%）和 AI 辅助恶意软件生成（26%）；受访者最担心的风险是过度依赖 AI 未加人工验证和通过 AI 工具泄露敏感数据（各 49%）。
 
 ## 知识产权
 
@@ -325,9 +292,6 @@
 - **Waymo 宣布进军西班牙，2027 年在马德里大区迎接首批乘客**
   2026-10-20｜Waymo：Blog（网页）｜[原文](https://waymo.com/blog/2026/10/waymo-in-madrid-region)
 
-- **OpenAI 披露 Patch the Planet 计划借助 GPT-5.6 Sol 发现 PHP 关键漏洞并协调全球修复**
-  2026-10-21｜OpenAI：官网动态（RSS · 排除企业/客户案例）｜[原文](https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/)
-
 - **上海警方用大数据打击“职业碰瓷”：朱某一年多制造事故200余起，涉案60余万元**
   2026-10-24｜IT之家·人工智能｜[原文](https://www.ithome.com/1/017/333.htm)
 
@@ -359,10 +323,6 @@
 - **Anthropic 承诺将 5% 股份投入新设的公益基金**
   2026-10-18｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/18/anthropic-says-its-committing-5-of-its-shares-to-a-public-benefit-fund/)
   Anthropic 宣布设立公司全资持有的公益基金，承诺投入 5% 股份，公司估值每增长 50% 可追加 2%。基金可用于向传统非营利组织大额捐赠或直接向特定人群发放，Anthropic 此前已投入 2 亿美元研究 AI 对就业市场的影响。结构和治理细节将在未来几个月公布。
-
-- **WorkBuddy 接入富途，持仓问答一站式**
-  2026-10-18｜X：Tencent WorkBuddy (@WorkBuddy_AI)｜[原文](https://x.com/WorkBuddy_AI/status/2111861943908872224)
-  标签页太多。市场噪音太大。把富途连接到 WorkBuddy，让你的投资组合进入对话。
 
 - **Anthropic 将 5% 股份注入公共利益基金，估值约 9650 亿美元下约合 480 亿美元**
   2026-10-19｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2112047682466570502)
@@ -558,98 +518,22 @@
 
 ### 发布与上线
 
-- **DeepSeek-V4.1-Flash-1017 发布**
-  2026-10-18｜X：马东锡 NLP (@dongxi_nlp)｜[原文](https://x.com/dongxi_nlp/status/2111627044962390368)
-
-- **fal 预告明日正午发布**
-  2026-10-18｜X：fal (@fal)｜[原文](https://x.com/fal/status/2111882770741944417)
-
-- **SemiAnalysis 分析 2027 年全球数据中心扩建将新增 50GW**
-  2026-10-19｜SemiAnalysis 长文 RSS（RSS）｜[原文](https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration)
-
 - **报告：美国化石燃料基建规模创十年新高，可再生能源增长放缓**
   2026-10-19｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/science/1013954/fossil-fuel-power-infrastructure-data-centers-report)
 
 - **阿里速卖通联合天猫推出“中国品牌全球增长计划”，将天使轮投资 AI 硬件新品牌**
   2026-10-19｜IT之家·人工智能｜[原文](https://www.ithome.com/1/014/870.htm)
 
-- **Tripo 万圣节角色创作挑战赛开启**
-  2026-10-19｜Tripo（官方 X）｜[原文](https://x.com/tripoai/status/2112197088326898080)
-
-- **蚂蚁 inclusionAI 新仓库 venus-asi 上线 GitHub**
-  2026-10-19｜蚂蚁 inclusionAI：GitHub 新仓库｜[原文](https://github.com/inclusionAI/venus-asi)
-
-- **OpenAI 推出 COOKED 首期直播**
-  2026-10-19｜X：OpenAI Developers (@OpenAIDevs)｜[原文](https://x.com/OpenAIDevs/status/2112242522475078020)
-
-- **Latent Space AI 周报汇总 DeepSeek V4.1 Flash、MiniMax M3.1 Flash 等发布与行业动态**
-  2026-10-20｜Latent Space（RSS）｜[原文](https://latent.space/p/ainews-not-much-happened-today-f09/)
-
-- **Ethan Mollick 新书《Co-Existence》出版**
-  2026-10-20｜X：Ethan Mollick (@emollick)｜[原文](https://x.com/emollick/status/2112590249033687078)
-
 - **PyTorch 基金会新增九家成员，Nebius、Nscale、Shopify 加入铂金级**
   2026-10-20｜PyTorch：Blog（RSS）｜[原文](https://pytorch.org/blog/pytorch-foundation-welcomes-nine-new-members-as-momentum-builds-around-open-source-ai-center-of-gravity/)
-
-- **Tuesday Labs 推出家用机器人 Voxel**
-  2026-10-20｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2112573862001205624)
-
-- **Cognition 与 Pylon 办 Devin 发布派对**
-  2026-10-20｜X：Cognition (@cognition)｜[原文](https://x.com/cognition/status/2112651317294628911)
-
-- **Anthropic 发布首份公共利益报告，对照五大章程支柱承认存在缺口**
-  2026-10-21｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2112978607115231488)
-
-- **Waymo 拉斯维加斯机场接送上线**
-  2026-10-21｜X：Waymo (@Waymo)｜[原文](https://x.com/Waymo/status/2112937512691736583)
-
-- **Apple Music 发布全新人工打造品牌形象，强调 AI 时代的人工设计价值**
-  2026-10-21｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/culture/2026/10/the-new-human-crafted-apple-music-brand-matters-in-an-ai-world/)
-
-- **Anthropic 发布年度公益报告**
-  2026-10-21｜X：Anthropic (@AnthropicAI)｜[原文](https://x.com/AnthropicAI/status/2112966949273801086)
-
-- **腾讯元宝×京东：抽 iPhone Duo 现货购买资格**
-  2026-10-21｜公众号：腾讯元宝｜[原文](https://mp.weixin.qq.com/s?__biz=Mzk0NzY4MjM5MA%3D%3D&mid=2247527693&idx=1&sn=73a4145a1c114c00f0dd12bdadb94833)
-
-- **iPhone Duo 全球 Apple Store 正式开售，首台可折叠 iPhone 上架**
-  2026-10-22｜Apple：Newsroom（RSS）｜[原文](https://www.apple.com/newsroom/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/)
 
 - **腾讯张军：超 10 万名老师申领 WorkBuddy 教育公益版，覆盖全国 1467 个城市 4.5 万所学校**
   2026-10-22｜IT之家·人工智能｜[原文](https://www.ithome.com/1/016/690.htm)
 
-- **xAI 推出 SpaceX Super Intelligence 合作伙伴网络，Grok 企业生态扩容**
-  2026-10-22｜xAI：News（网页）｜[原文](https://x.ai/news/partnernetworkannouncement)
-
 - **Claude 未能造出蝎子抗毒血清：Citrini 与 Anthropic 的药物研发实验**
   2026-10-22｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1016443/anthropic-claude-citrini-vibecoding-scorpion-antivenom)
 
-- **可灵4.0上线Picsart短剧挑战赛**
-  2026-10-22｜X：可灵 Kling AI (@Kling_ai)｜[原文](https://x.com/Kling_ai/status/2113160491837313135)
-
-- **Casey Newton 与 NPR 合作推出 AI 播客 Machine Gods**
-  2026-10-23｜Platformer（热点 RSS）｜[原文](https://www.platformer.news/machine-gods-manifesto-ai-realism/)
-  Casey Newton 团队与 NPR 合作推出 AI 播客 Machine Gods，每周三、周五更新，明年初登陆公共广播电台。节目提出 AI realism（AI 现实主义）立场，既认真对待安全警告也不渲染恐慌；首季将采访两名被 OpenAI 解雇的安全研究人员，节目通过广告、线下活动和 Tarbell Center 等三家非营利机构资助维持免费运营。
-
-- **黄仁勋GTC展示带动MicroDucks销量**
-  2026-10-23｜X：Thomas Wolf（Hugging Face 联创/CSO） (@Thom_Wolf)｜[原文](https://x.com/Thom_Wolf/status/2113578676189044827)
-
-- **Suno 推出说唱歌手 DEATHPIXIE**
-  2026-10-23｜X：Suno (@suno)｜[原文](https://x.com/suno/status/2113778687212687586)
-
-- **Muse 正式登陆日本**
-  2026-10-23｜X：David Singleton（Meta MSL 工程副总裁，Muse） (@dps)｜[原文](https://x.com/dps/status/2113448456425783670)
-
-- **Grok Imagine 推出 Odyssey 系列**
-  2026-10-24｜X：Elon Musk (@elonmusk, xAI)｜[原文](https://x.com/elonmusk/status/2113869401930039702)
-
-- **xAI 发布超智能美学成果**
-  2026-10-24｜X：Elon Musk (@elonmusk, xAI)｜[原文](https://x.com/elonmusk/status/2113869123566641364)
-
 ### 合作与签约
-
-- **Apollo Go 获 2026 自动驾驶行业奖**
-  2026-10-19｜X：百度 Baidu (@Baidu_Inc)｜[原文](https://x.com/Baidu_Inc/status/2112191761141416305)
 
 - **Figma 联合创始人 Dylan Field 称 MCP 并非完美协议**
   2026-10-20｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/20/figma-co-founder-dylan-field-thinks-mcp-is-not-a-perfect-protocol/)
@@ -713,101 +597,18 @@
 - **路透社：特斯拉下调 2026 年资本支出目标至约 200 亿美元，降幅约 20%**
   2026-10-22｜IT之家·人工智能｜[原文](https://www.ithome.com/1/016/215.htm)
 
-- **可灵AI亮相釜山ACFM探讨AI叙事**
-  2026-10-24｜X：可灵 Kling AI (@Kling_ai)｜[原文](https://x.com/Kling_ai/status/2113812721485426947)
-
-### 安全与漏洞
-
-- **Wiz 披露 LiteLLM PyPI 包供应链攻击，恶意版本 v1.107.0 窃取凭据**
-  2026-10-21｜Wiz：Research（安全研究）｜[原文](https://www.wiz.io/blog/litellm-compromised-steals-credentials)
-
-- **OpenAI 与 Google Wiz 用 AI 发现潜伏 20 年的 PHP 严重漏洞，NSA 建议无法立即修复的网站先下线**
-  2026-10-21｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/21/php-armageddon-openai-googles-wiz-find-ancient-holes-panicking-the-internet/)
-
-- **研究人员用 GPT-5.6 Sol 发现 PHP 两个 CVSS 9.2 严重漏洞**
-  2026-10-21｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2112962364996038971)
-
-- **404 Media 分析 PHP2Shell 事件如何改变 AI 时代的攻防格局**
-  2026-10-22｜404 Media（RSS）｜[原文](https://www.404media.co/php2shell-black-october-ai-is-changing-everything-about-hacking-no-one-knows-what-happens-next/)
-
-- **PHP 两个高危漏洞波及全球大量网站：WordPress、Wikipedia 等受影响**
-  2026-10-22｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/tech/1016574/php2shell-security-vulnerability-websites-down)
-
-- **AI 正以快于组织修复的速度发现软件漏洞**
-  2026-10-23｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2113670712070398375)
-
-- **Latent Space AINews：Black October 事件潮盘点 AI 加速漏洞披露与防御工具**
-  2026-10-23｜Latent Space（RSS）｜[原文](https://latent.space/p/ainews-black-october/)
-
 ### 人事与组织
-
-- **Jakub Pachocki 宣布 Aleksander Madry 回归 OpenAI 共同应对 AI 安全挑战**
-  2026-10-19｜X：Jakub Pachocki（OpenAI 首席科学家，@merettm）｜[原文](https://x.com/merettm/status/2112231743734579542)
 
 - **DeepSeek 合并团队成立产品部**
   2026-10-19｜X：X.PIN (@thexpin)｜[原文](https://x.com/thexpin/status/2112121758811562346)
 
-- **Chroma Awards 第二季回归**
-  2026-10-19｜X：ElevenLabs (@elevenlabs)｜[原文](https://x.com/ElevenLabs/status/2112258292135452820)
-
-- **Sam Altman 欢迎 Aleksander 回归 OpenAI**
-  2026-10-20｜X：Sam Altman (@sama)｜[原文](https://x.com/sama/status/2112652656602923366)
-
-- **物理学家 Christopher Stubbs 加入 Anthropic 长期利益信托**
-  2026-10-20｜Anthropic：Newsroom（网页）｜[原文](https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust)
-
-- **Runway 携 Runway Creative 加入 Claude Marketplace**
-  2026-10-20｜Runway：News（网页）｜[原文](https://runwayml.com/news/company-news/runway-claude-marketplace)
-
-- **Cerebral Valley AI Summit 公布讨论组嘉宾：Emmett Shear、Simile、SambaNova、WorkOS 创始人将主持**
-  2026-10-21｜Newcomer 新闻长文（RSS）｜[原文](https://www.newcomer.co/p/emmett-shear-founders-of-simile-sambanova)
-
-- **LatePost 特稿：中国 AI 公司的年轻技术掌权者**
-  2026-10-22｜X：X.PIN (@thexpin)｜[原文](https://x.com/thexpin/status/2113331232603873509)
-
-- **安全团队因AI获仓库根权限而离职**
-  2026-10-22｜X：Yuchen Jin (@Yuchenj_UW)｜[原文](https://x.com/Yuchenj_UW/status/2113101733119570240)
-
-- **Claude Code 团队成员 Thariq 宣布离开 Anthropic**
-  2026-10-24｜X：Thariq (@trq212)｜[原文](https://x.com/trq212/status/2113844051938054167)
-
-- **Thariq Shihipar 离开 Anthropic**
-  2026-10-24｜X：Yuchen Jin (@Yuchenj_UW)｜[原文](https://x.com/Yuchenj_UW/status/2113789482164277425)
-
 ### 活动与行程
-
-- **OpenAI 今日动态预告**
-  2026-10-18｜X：Tibo (@thsottiaux)｜[原文](https://x.com/thsottiaux/status/2111849858374177222)
-
-- **Meshy 万圣节 Midnight Mischief 活动开启**
-  2026-10-19｜X：Meshy (@MeshyAI)｜[原文](https://x.com/MeshyAI/status/2112145737446535321)
-
-- **fal 预告新前沿即将到来**
-  2026-10-19｜X：fal (@fal)｜[原文](https://x.com/fal/status/2112247545271640450)
-
-- **荣耀人形机器人闪电与萨维、赵家驹首次同框竞速**
-  2026-10-20｜IT之家·人工智能｜[原文](https://www.ithome.com/1/015/423.htm)
-
-- **萨维、赵家驹与荣耀机器人闪电线下同框竞速**
-  2026-10-20｜IT之家·人工智能｜[原文](https://www.ithome.com/1/015/312.htm)
 
 - **荣耀人形机器人闪电与越野冠军赵家驹同台赛跑**
   2026-10-21｜IT之家·人工智能｜[原文](https://www.ithome.com/1/015/664.htm)
 
-- **Figure AI 公开内部全员大会**
-  2026-10-22｜X：Figure AI (@Figure_robot)｜[原文](https://x.com/Figure_robot/status/2113292884200010101)
-
-- **百度世界2026分论坛话题公布：聚焦AI组织跃迁、AI办公与知识工作、技术行业生态**
-  2026-10-22｜公众号：百度智能云（文心）｜[原文](https://mp.weixin.qq.com/s?__biz=MzA5NTQ5MzE5OQ%3D%3D&mid=2653161033&idx=1&sn=5628ad1747ba084aed85021a0f7cd4c0)
-
 - **Perplexity Computer 自主将树莓派改造成游戏主机**
   2026-10-23｜X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)｜[原文](https://x.com/AravSrinivas/status/2113661112143282441)
-
-- **百度世界2026公开课预告**
-  2026-10-23｜X：百度 Baidu (@Baidu_Inc)｜[原文](https://x.com/Baidu_Inc/status/2113631529184444455)
-
-- **ElevenLabs 纽约峰会嘉宾公布**
-  2026-10-23｜X：ElevenLabs (@elevenlabs)｜[原文](https://x.com/ElevenLabs/status/2113616436170240103)
 
 - **Grok Bot 问答活动**
   2026-10-23｜X：Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)｜[原文](https://x.com/mattyp/status/2113758453906944205)
@@ -860,9 +661,6 @@
 
 ### 行业动态
 
-- **可灵 Kling 4.0 即将登陆 idea.ai**
-  2026-10-18｜X：可灵 Kling AI (@Kling_ai)｜[原文](https://x.com/Kling_ai/status/2111642163209478298)
-
 - **xAI 团队每天为 Grok Bot 做约 20 项改进**
   2026-10-18｜X：Elon Musk (@elonmusk, xAI)｜[原文](https://x.com/elonmusk/status/2111642151138546118)
 
@@ -893,9 +691,6 @@
 - **Lil Vader 用 AI 演绎温杜坠窗**
   2026-10-19｜X：Elon Musk (@elonmusk, xAI)｜[原文](https://x.com/elonmusk/status/2112080069732479400)
 
-- **Luma 支持镜头局部修改迭代**
-  2026-10-19｜X：Luma AI (@LumaLabsAI)｜[原文](https://x.com/LumaLabsAI/status/2112303703290204233)
-
 - **Grok Bot 上周用法分享**
   2026-10-19｜X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)｜[原文](https://x.com/poteto/status/2112246281016119780)
 
@@ -916,9 +711,6 @@
 
 - **Codex 回应额度异常消耗：约 40000 个账号限额错配已修正并补偿**
   2026-10-20｜X：Tibo (@thsottiaux)｜[原文](https://x.com/thsottiaux/status/2112592264686149749)
-
-- **NVIDIA Inception 接入巴塞罗那超算中心 AI Factory 服务**
-  2026-10-20｜NVIDIA Blog（RSS）｜[原文](https://blogs.nvidia.com/blog/spain-startups-barcelona-supercomputing-center/)
 
 - **HP 如何用 Databricks CustomerLake 构建 AI 就绪的 CDP**
   2026-10-20｜Databricks：Blog（RSS）｜[原文](https://www.databricks.com/blog/hp-ai-ready-cdp-databricks-customerlake)
@@ -971,20 +763,11 @@
 - **纳德拉年度信谈构建前沿生态**
   2026-10-21｜X：Satya Nadella (@satyanadella)｜[原文](https://x.com/satyanadella/status/2113008920008790488)
 
-- **有人订阅X账号求Grok Bot优先支持**
-  2026-10-21｜X：Larsen Cundric（自述加入 SpaceXSI，Grok Bot） (@larsencc)｜[原文](https://x.com/larsencc/status/2112761822835286503)
-
-- **OpenClaw 用户构建方式对比**
-  2026-10-21｜X：OpenClaw (@openclaw)｜[原文](https://x.com/openclaw/status/2112990698131849368)
-
 - **黄仁勋 keynote 逗机器小鸭**
   2026-10-21｜X：Thomas Wolf（Hugging Face 联创/CSO） (@Thom_Wolf)｜[原文](https://x.com/Thom_Wolf/status/2112863605788168508)
 
 - **NVIDIA RTX Spark 解锁本地 AI**
   2026-10-21｜X：OpenClaw (@openclaw)｜[原文](https://x.com/openclaw/status/2112974517387800888)
-
-- **Joel Kaplan 离开 Meta**
-  2026-10-21｜Platformer（热点 RSS）｜[原文](https://www.platformer.news/meta-joel-kaplan-midterms-moderation/)
 
 - **Hugging Face 联创与黄仁勋同台**
   2026-10-21｜X：Thomas Wolf（Hugging Face 联创/CSO） (@Thom_Wolf)｜[原文](https://x.com/Thom_Wolf/status/2112841663517225271)
@@ -1049,9 +832,6 @@
 - **Grok 机器人命名趣谈**
   2026-10-22｜X：Larsen Cundric（自述加入 SpaceXSI，Grok Bot） (@larsencc)｜[原文](https://x.com/larsencc/status/2113065340720865536)
 
-- **Grok Bot 近期使用体验**
-  2026-10-22｜X：Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)｜[原文](https://x.com/mattyp/status/2113253035585728706)
-
 - **Suno 邀你分享本月创作歌曲**
   2026-10-22｜X：Suno (@suno)｜[原文](https://x.com/suno/status/2113348648629043464)
 
@@ -1061,17 +841,11 @@
 - **Anthropic、OpenAI 与马斯克拟投入近 3000 亿美元做慈善**
   2026-10-23｜IT之家·人工智能｜[原文](https://www.ithome.com/1/016/799.htm)
 
-- **MiniCPM Spark S1 挑战赛 16 个获奖项目揭晓**
-  2026-10-23｜X：面壁智能 OpenBMB (@OpenBMB)｜[原文](https://x.com/OpenBMB/status/2113462832583061872)
-
 - **https://x.com/Muse/status/2113701653119459543**
   2026-10-23｜X：Muse（Meta 个人智能体官方号） (@Muse)｜[原文](https://x.com/Muse/status/2113701653119459543)
 
 - **X Money 可让 bot 代用户购物**
   2026-10-23｜X：Larsen Cundric（自述加入 SpaceXSI，Grok Bot） (@larsencc)｜[原文](https://x.com/larsencc/status/2113723347733262527)
-
-- **火炬之光2适配iPhone Duo**
-  2026-10-23｜X：Dash (@dashhuang)｜[原文](https://x.com/DashHuang/status/2113504310839615832)
 
 - **Hugging Face CEO 提醒警惕 Microducks 仿冒网站**
   2026-10-23｜X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)｜[原文](https://x.com/ClementDelangue/status/2113681827583905959)
@@ -1079,17 +853,11 @@
 - **MIT 人文、艺术与社会科学学院75周年研讨会：探讨AI时代人的理解力价值**
   2026-10-23｜MIT News（RSS）｜[原文](https://news.mit.edu/2026/reinforcing-value-of-human-understanding-at-mit-1023)
 
-- **@making_cindy 在 iPhone Duo 下的表现。配合远程桌面简直无敌。那个半折叠下的触摸板和键盘，是 AI 在适配时的灵光乍现，我非常喜欢。**
-  2026-10-23｜X：Dash (@dashhuang)｜[原文](https://x.com/DashHuang/status/2113512865714118766)
-
 - **OpenAI 研究官调侃 24 点数学题**
   2026-10-23｜X：Mark Chen（OpenAI 首席研究官，@markchen90）｜[原文](https://x.com/markchen90/status/2113675853934764068)
 
 - **Muse 找回遗漏的 1 美元**
   2026-10-23｜X：Muse（Meta 个人智能体官方号） (@Muse)｜[原文](https://x.com/Muse/status/2113685960236114133)
-
-- **Perplexity 登陆 iPhone Duo**
-  2026-10-23｜X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)｜[原文](https://x.com/AravSrinivas/status/2113768521524216175)
 
 - **家里就有Opus的梗图**
   2026-10-23｜X：Larsen Cundric（自述加入 SpaceXSI，Grok Bot） (@larsencc)｜[原文](https://x.com/larsencc/status/2113677239330173368)
@@ -1132,17 +900,11 @@
 - **Tomasz Tunguz 分析 Anthropic 是否更像一家云厂商**
   2026-10-18｜Tomasz Tunguz 博客（VC 分析）｜[原文](https://tomtunguz.com/what-if-they-are-all-clouds/)
 
-- **Grok Bot 代下单购物体验**
-  2026-10-18｜X：Elon Musk (@elonmusk, xAI)｜[原文](https://x.com/elonmusk/status/2111639287368462417)
-
 - **Claude 无法修改邮箱引质疑**
   2026-10-18｜X：Ethan Mollick (@emollick)｜[原文](https://x.com/emollick/status/2111925398548193574)
 
 - **Grok Bot 能自己赚回成本**
   2026-10-18｜X：Elon Musk (@elonmusk, xAI)｜[原文](https://x.com/elonmusk/status/2111612315204272233)
-
-- **马斯克推荐体验 Grok Bot**
-  2026-10-18｜X：Elon Musk (@elonmusk, xAI)｜[原文](https://x.com/elonmusk/status/2111637291433382119)
 
 - **马斯克谈SI推动美国GDP增长**
   2026-10-18｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2111692218415358162)
@@ -1153,9 +915,6 @@
 - **Vibe coding 是健脑，就像健身不为 ROI**
   2026-10-18｜X：Oran Ge (@oran_ge)｜[原文](https://x.com/oran_ge/status/2111803498279145892)
 
-- **Thariq 回归游戏副业项目探讨玩法**
-  2026-10-18｜X：Thariq (@trq212)｜[原文](https://x.com/trq212/status/2111883082953547881)
-
 - **Gartner 预测 2026 年 AI 基建支出近 1 万亿美元，超 3.5 万亿美元或面临减值**
   2026-10-19｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2112249125127557235)
 
@@ -1164,9 +923,6 @@
 
 - **马斯克：超级智能的说服力令人担忧**
   2026-10-19｜X：Elon Musk (@elonmusk, xAI)｜[原文](https://x.com/elonmusk/status/2112070071401238607)
-
-- **OpenAI 预告 Codex 新进展**
-  2026-10-19｜X：Tibo (@thsottiaux)｜[原文](https://x.com/thsottiaux/status/2112268918681485431)
 
 - **https://x.com/emollick/status/2112310600806072387**
   2026-10-19｜X：Ethan Mollick (@emollick)｜[原文](https://x.com/emollick/status/2112310600806072387)
@@ -1206,9 +962,6 @@
 
 - **DeepMind 创始人 Hassabis 将 AGI 时间预期缩短至两到三年**
   2026-10-21｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/deepmind-founder-hassabis-shortens-agi-timeline-from-five-to-two-to-three-years/)
-
-- **AI 让黑客攻击更快更便宜**
-  2026-10-21｜X：Yuchen Jin (@Yuchenj_UW)｜[原文](https://x.com/Yuchenj_UW/status/2112935255929975121)
 
 - **Meta Muse 帮用户约皮肤科医生**
   2026-10-21｜X：Muse（Meta 个人智能体官方号） (@Muse)｜[原文](https://x.com/Muse/status/2112965239834632596)
@@ -1269,9 +1022,6 @@
 
 - **Martha Minow 在 MIT 谈 AI 时代如何维系民主**
   2026-10-23｜MIT News（RSS）｜[原文](https://news.mit.edu/2026/martha-minow-speaks-on-sustaining-democracy-using-overcoming-ai-1023)
-
-- **AI 短期更利于攻击方的学术证据**
-  2026-10-23｜X：Ethan Mollick (@emollick)｜[原文](https://x.com/emollick/status/2113466978035749097)
 
 - **构建优秀评估的三要素**
   2026-10-23｜X：Karina Nguyen（@karinanguyen）｜[原文](https://x.com/karinanguyen/status/2113466189985034254)
