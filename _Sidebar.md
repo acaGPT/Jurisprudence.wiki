@@ -20,8 +20,8 @@
 
 人物百科
 
-- [Hobbes. Life and Works（霍布斯：生平及其作品）](Hobbes.-Life-and-Works)
-- [Locke. Life and Works（洛克：生平及其作品）](Locke.-Life-and-Works)
+- [Hobbes. Life and Works](Hobbes.-Life-and-Works)
+- [Locke. Life and Works](Locke.-Life-and-Works)
 
 本周动态
 
