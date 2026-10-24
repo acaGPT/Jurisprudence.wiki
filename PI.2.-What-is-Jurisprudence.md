@@ -68,7 +68,7 @@
 
 与实证主义对立的一极断言：法律与道德之间存在概念上的必然联系。其古典形态是阿奎那（Thomas Aquinas）的「恶法非法」；其二十世纪形态将在本课[自然法的复兴](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)正面展开，这里只先登记两支。富勒在 ***《法律的道德性》（[The Morality of Law](https://openlibrary.org/works/OL10680107W)）***（1964）中提出「法律的内在道德性」：一般性、公开性、不溯及既往、清晰、不矛盾、可遵行、稳定、官方行为与规则一致——八项原则任何一项彻底失败，其结果都不配称为法律；早在 1958 年，《哈佛法律评论》上的哈特—富勒论战（Hart–Fuller debate）已先就此交锋，《法律的道德性》则是这一立场的系统表述。菲尼斯则在 ***《自然法与自然权利》（[Natural Law and Natural Rights](https://openlibrary.org/works/OL2752917W)）***（1980）中重建古典自然法：法律指向人类繁荣（human flourishing）的诸基本善（basic goods），不义之法只是「法律」的边际情形。
 
-> **思考：** 荷兰育儿津贴丑闻（toeslagenaffaire）中，算法化的欺诈识别系统（SyRI）把数以万计的家庭错误推入深渊。富勒要求法律可遵行、官方行为与规则一致；当规则由机器零折扣地执行，被取消的不是遵守规则的可能，而是申诉与纠正的余地。此时富勒的「内在道德性」还剩几项站得住？
+> **思考：** 荷兰育儿津贴丑闻（toeslagenaffaire）中，税务部门以风险评分模型与欺诈信号黑名单（FSV）把数以万计的家庭错误推入深渊。富勒要求法律可遵行、官方行为与规则一致；当规则由机器零折扣地执行，被取消的不是遵守规则的可能，而是申诉与纠正的余地。此时富勒的「内在道德性」还剩几项站得住？
 
 ## 四、学科的自我界定：jurisprudence、legal theory 与 legal philosophy
 
