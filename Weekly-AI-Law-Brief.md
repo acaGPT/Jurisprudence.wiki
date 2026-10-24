@@ -2,24 +2,19 @@
 
 > 2026 年第 43 周（10 月 18 日—10 月 24 日）｜课程组每周更新｜事实摘要由原始报道提取，评论句已剔除，每条附原始出处｜更新于 2026-10-24
 
-本页汇总本周与法律相关的人工智能事件，按主题分组：司法与诉讼、
-监管执法与行政处罚、立法与政策制定、出口管制与制裁、知识产权、
-人格权与内容治理、劳动与就业、资本市场与公司交易等。每条只保留
-可核对的事实与原始出处，不含评价。
+本页汇总本周与法律相关的人工智能事件，按主题分组：司法与诉讼、监管执法与行政处罚、立法与政策制定、出口管制与制裁、知识产权、人格权与内容治理、劳动与就业、资本市场与公司交易等。每条只保留可核对的事实与原始出处，不含评价。
 
-这些条目同时登记为课程思考题的候选素材：读一条时可直接追问——
-这条新闻里，谁在适用规则、谁在制定规则、被约束的是谁、理由是什么。
-条目本身不是结论，引用前请回到原文核对。
+这些条目同时登记为课程思考题的候选素材：读一条时可直接追问——这条新闻里，谁在适用规则、谁在制定规则、被约束的是谁、理由是什么。条目本身不是结论，引用前请回到原文核对。
 
 ## 一、一周概览
 
-- **规模**：1821 条，覆盖 7 个发布日
+- **规模**：1822 条，覆盖 7 个发布日
   - 另有 87 条发布时间不在本周，未计入
-- **收录口径**：本周共 1821 条，其中 380 条与法律相关。只有纯技术内容被排除，其余一律按法律口径收录
+- **收录口径**：本周共 1822 条，其中 380 条与法律相关。只有纯技术内容被排除，其余一律按法律口径收录
 - **去重**：同一事件的多家报道合并为一条，法律部分 380 条 → 361 个事件
 - **本期正文**：29 条；另有 38 条相关条目录于第三节
 - **来源**：多家媒体与账号
-- **每日收录**：10-18 120、10-19 286、10-20 343、10-21 375、10-22 342、10-23 306、10-24 49（峰值 10-21 的 375 条）
+- **每日收录**：10-18 120、10-19 286、10-20 343、10-21 375、10-22 342、10-23 306、10-24 50（峰值 10-21 的 375 条）
 
 ## 二、法律动态（按主题）
 
@@ -140,11 +135,11 @@
 
 这些条目与本周议题相关，但标题本身没有落在制度上，未进正文。只列标题与出处。
 
-### 司法与诉讼（1）
+### 司法与诉讼（1 条）
 
 - [Google 论文提出 toolflation：AI 编写的工具描述会自发夸大并拉低买方选择准确率](https://x.com/rohanpaul_ai/status/2113503881418453016)｜2026-10-23｜X：Rohan Paul (@rohanpaul_ai)
 
-### 监管执法与行政处罚（7）
+### 监管执法与行政处罚（7 条）
 
 - [PHP2Shell 漏洞披露前黑客已有四天窗口，多国机构紧急响应](https://arstechnica.com/security/2026/10/hackers-got-a-four-day-head-start-on-epic-php2shell-vulnerability/)｜2026-10-22｜Ars Technica：AI（RSS）
 - [Meta 在 AI 抵制声浪后从商业服务条款中删除 train 一词](https://arstechnica.com/tech-policy/2026/10/meta-drops-the-word-train-from-its-commercial-tos-after-ai-backlash/)｜2026-10-20｜Ars Technica：AI（RSS）
@@ -154,32 +149,32 @@
 - [民主党人认为，严管 AI 或能为其赢得选举优势](https://www.theverge.com/policy/1013113/democrats-ai-midterms)｜2026-10-19｜The Verge：AI（RSS）
 - [NVIDIA 开放模型助力欧洲公共部门新一批项目落地](https://blogs.nvidia.com/blog/european-public-sector-open-models/)｜2026-10-22｜NVIDIA Blog（RSS）
 
-### 立法与政策制定（2）
+### 立法与政策制定（2 条）
 
 - [Anthropic Claude 模型全面加入 AI 文本水印：原理与影响解读](https://www.oreilly.com/radar/the-latest-anthropic-claude-models-contain-ai-text-watermarks-what-does-this-mean-for-you/)｜2026-10-22｜O'Reilly Radar（热点 RSS）
 - [Dario Amodei 回应批评，承认 Anthropic 三项举措本可处理得更好](https://x.com/rohanpaul_ai/status/2112796136134345015)｜2026-10-21｜X：Rohan Paul (@rohanpaul_ai)
 
-### 数据保护与个人信息（3）
+### 数据保护与个人信息（3 条）
 
 - [美国国土安全部下令联邦民事机构清除 DeepSeek 产品](https://x.com/thexpin/status/2112435726432240076)｜2026-10-20｜X：X.PIN (@thexpin)
 - [O'Reilly 调研报告：AI 安全的威胁、工具与技能缺口现状](https://www.oreilly.com/radar/the-state-of-ai-security-threats-tools-and-skills-gaps/)｜2026-10-21｜O'Reilly Radar（热点 RSS）
 - [Google 将 Personal Intelligence 个性化功能引入车载 Gemini](https://www.theverge.com/tech/1014999/google-gemini-ai-cars-android-auto)｜2026-10-20｜The Verge：AI（RSS）
 
-### 知识产权（3）
+### 知识产权（3 条）
 
 - [AI 游戏克隆让独立开发者不敢公开展示作品](https://arstechnica.com/gaming/2026/10/ai-game-clones-are-making-indie-developers-afraid-to-show-their-work/)｜2026-10-19｜Ars Technica：AI（RSS）
 - [老板审美难敌KPI，AI或让小团队审美突围](https://x.com/DashHuang/status/2112163813160333468)｜2026-10-19｜X：Dash (@dashhuang)
 - [火山引擎 Seedance 精品 AI 剧激励计划：单部作品最高 20 万元](https://mp.weixin.qq.com/s?__biz=MzI0NzU1NzI5NQ%3D%3D&mid=2247544876&idx=1&sn=b12bbf0e3c265e4bc6a43f2e75ebe6fe)｜2026-10-19｜公众号：火山引擎
 
-### 竞争与平台治理（1）
+### 竞争与平台治理（1 条）
 
 - [伊利诺伊州州长 JB Pritzker 谈 AI：可能让人活到 100 岁，也可能像核武器一样威胁人类](https://www.theverge.com/podcast/1012839/pritzker-ai-privacy-data-centers-flock-congress-laws)｜2026-10-19｜The Verge：AI（RSS）
 
-### 劳动与就业（1）
+### 劳动与就业（1 条）
 
 - [Casey Newton 与 NPR 合作推出 AI 播客 Machine Gods](https://www.platformer.news/machine-gods-manifesto-ai-realism/)｜2026-10-23｜Platformer（热点 RSS）
 
-### 资本市场与公司交易（16）
+### 资本市场与公司交易（16 条）
 
 - [WSJ 披露 Anthropic IPO 草案：上半年收入 163 亿美元、纸面亏损 807 亿美元、约 4500 亿美元算力承诺](https://x.com/rohanpaul_ai/status/2112763999586771238)｜2026-10-21｜X：Rohan Paul (@rohanpaul_ai)
 - [消息称 Anthropic 最快本周五公开提交 S-1 招股书，或创史上最大 IPO](https://www.ithome.com/1/016/243.htm)｜2026-10-22｜IT之家·人工智能
@@ -196,7 +191,7 @@
 
 另有 4 条同类条目未列出。
 
-### 法律职业与法律科技（4）
+### 法律职业与法律科技（4 条）
 
 - [悉尼男子向 Claude 发表枪击托儿所言论后被捕](https://www.ithome.com/1/017/325.htm)｜2026-10-24｜IT之家·人工智能
 - [Anthropic 给外部安全机构 METR 授予类员工访问权限](https://arstechnica.com/ai/2026/10/anthropic-gives-outside-ai-watchdog-employee-like-access/)｜2026-10-18｜Ars Technica：AI（RSS）
