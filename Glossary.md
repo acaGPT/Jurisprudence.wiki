@@ -6,16 +6,23 @@
 
 | 中文 | 原文 |
 | --- | --- |
+| 把经济学从经济学家手中救出来 | Saving Economics from the Economists |
+| 贝弗里奇报告 | Beveridge Report |
 | 被引最多的法律评论论文（再探） | The Most-Cited Law Review Articles Revisited |
+| 变革中国：市场经济的中国之路 | How China Became Capitalist |
+| 边际成本之争 | The Marginal Cost Controversy |
 | 波士顿法学院杂志 | Boston Law School Magazine |
 | 法律的道路及其影响：小奥利弗·温德尔·霍姆斯的遗产 | The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr. |
+| 法律研究杂志 | Journal of Legal Studies |
 | 法律之道及其影响 | The Path of the Law and Its Influence |
 | 法律文集 | Collected Legal Papers |
 | 法律之道 | The Path of the Law |
 | 法理学中的定义与理论 | Definition and Theory in Jurisprudence |
 | 法律之道百年之后 | The Path of the Law After One Hundred Years |
 | 法律中的价值：霍姆斯大法官的生平、工作与遗产 | Law Without Values: The Life, Work, and Legacy of Justice Holmes |
+| 法与经济学杂志 | Journal of Law and Economics |
 | 哈佛法律评论 | Harvard Law Review |
+| 哈佛商业评论 | Harvard Business Review |
 | 坏人与好律师 | The Bad Man and the Good Lawyer: A Centennial Essay on Holmes's The Path of the Law |
 | 坏人重探 | Bad Man Revisited |
 | 爱默生与霍姆斯：宁静的怀疑者 | Emerson and Holmes: Serene Skeptics |
@@ -24,14 +31,33 @@
 | 霍姆斯实证主义：简短答辩 | Holmes' Positivism — An Addendum |
 | 霍姆斯—波洛克书信集 | Holmes-Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock |
 | 霍姆斯法学论文集 | Collected Legal Papers |
+| 价格理论 | The Theory of Price |
+| 简明经济学百科 | Concise Encyclopedia of Economics |
 | 讲演集 | Speeches |
+| 经济学 | Economica |
+| 经济学与邻近学科 | Economics and Contiguous Disciplines |
+| 经济学中的灯塔 | The Lighthouse in Economics |
+| 就业、利息和货币通论 | The General Theory of Employment, Interest and Money |
+| 联邦通讯委员会（论文） | The Federal Communications Commission |
+| 论经济学和经济学家 | Essays on Economics and Economists |
+| 罗纳德·科斯 | Ronald H. Coase |
+| 美国经济评论 | American Economic Review |
+| 耐久物品与垄断 | Durability and Monopoly |
 | 普通法 | The Common Law |
 | 法律的概念 | The Concept of Law |
 | 法理学的范围 | The Province of Jurisprudence Determined |
 | 法与国家的一般理论 | General Theory of Law and State |
 | 法律的道德性 | The Morality of Law |
+| 企业的性质 | The Nature of the Firm |
+| 企业的性质：起源、演化与发展 | The Nature of the Firm: Origins, Evolution, and Development |
+| 企业、市场与法律 | The Firm, the Market, and the Law |
 | 上海法治报 | Shanghai Law Journal |
+| 社会成本问题 | The Problem of Social Cost |
+| 生产的制度结构 | The Institutional Structure of Production |
 | 下降的轨迹 | The Descending Trail: Holmes' Path of the Law One Hundred Years Later |
+| 一个不受管束的经济学家的回忆 | Memoirs of an Unregulated Economist |
+| 英国广播：垄断研究 | British Broadcasting: A Study in Monopoly |
+| 真理之火：芝加哥法与经济学的回忆，1932–1970 | The Fire of Truth: A Remembrance of Law and Economics at Chicago, 1932–1970 |
 | 自然法与自然权利 | Natural Law and Natural Rights |
 | 什么是法理学？ | What is Jurisprudence? |
 | 法律哲学 | Legal Philosophies |
@@ -300,6 +326,7 @@
 
 | 中文 | 原文 |
 | --- | --- |
+| 阿尔钦 | Armen Alchian |
 | 阿尔舒勒 | Albert W. Alschuler |
 | 阿奎那 | Thomas Aquinas |
 | 阿拉里克 | Alaric |
@@ -307,6 +334,7 @@
 | 阿列克西 | Robert Alexy |
 | 阿提库斯 | T. Pomponius Atticus |
 | 爱比克泰德 | Epictetus |
+| 艾德礼 | Clement Attlee |
 | 埃伏第乌斯 | Evodius |
 | 埃弗雷特 | Charles Warren Everett |
 | 埃利希 | Eugen Ehrlich |
@@ -330,7 +358,9 @@
 | 保罗森 | Stanley L. Paulson |
 | 贝卡里亚 | Cesare Beccaria |
 | 贝克尔 | Gary Becker |
+| 贝利 | Martin Bailey |
 | 彼得·隆巴德 | Peter Lombard |
+| 庇古 | Arthur Pigou |
 | 比克斯 | Brian Bix |
 | 边沁 | Jeremy Bentham |
 | 宾德赖特 | Uta Bindreiter |
@@ -359,6 +389,7 @@
 | 蒂堡 | Anton Friedrich Justus Thibaut |
 | 蒂尔尼 | Brian Tierney |
 | 狄克逊 | Julie Dickson |
+| 迪雷克托 | Aaron Director |
 | 第欧根尼·拉尔修 | Diogenes Laertius |
 | 杜阿尔特·德阿尔梅达 | Luís Duarte d'Almeida |
 | 多林科 | Mitchell N. Dolinko |
@@ -368,8 +399,11 @@
 | 菲尔默 | Robert Filmer |
 | 菲鲁斯 | L. Furius Philus |
 | 菲尼斯 | John Finnis |
+| 福格尔 | Robert Fogel |
+| 弗格森 | Adam Ferguson |
 | 弗兰克 | Jerome Frank |
 | 富勒 | Lon L. Fuller |
+| 弗里德曼 | Milton Friedman |
 | 弗里曼 | Samuel Freeman |
 | 弗洛伦提努斯 | Florentinus |
 | 弗洛伊德 | Sigmund Freud |
@@ -387,6 +421,7 @@
 | 格林（T. H.） | T. H. Green |
 | 古德哈特 | A. L. Goodhart |
 | 古特雷斯 | António Guterres |
+| 哈伯格 | Arnold Harberger |
 | 哈格斯特伦 | Axel Hägerström |
 | 哈克 | Susan Haack |
 | 哈特 | H. L. A. Hart |
@@ -396,19 +431,23 @@
 | 荷兰德 | Thomas Erskine Holland |
 | 黑格尔 | G. W. F. Hegel |
 | 黑克 | Philipp Heck |
+| 亨德森 | David R. Henderson |
 | 霍布斯 | Thomas Hobbes |
 | 霍菲尔德 | Wesley N. Hohfeld |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
 | 霍维茨 | Morton J. Horwitz |
 | 吉尔松 | Étienne Gilson |
+| 基奇 | Edmund W. Kitch |
 | 加德纳 | John Gardner |
 | 卡尔内阿德斯 | Carneades |
 | 卡尔·伦纳 | Karl Renner |
 | 卡汉 | Daniel M. Kahan |
 | 卡利克勒斯 | Callicles |
 | 卡纳里斯 | Claus-Wilhelm Canaris |
+| 凯恩斯 | John Maynard Keynes |
 | 凯尔森 | Hans Kelsen |
 | 凯利 | J. M. Kelly |
+| 凯塞尔 | Reuben Kessel |
 | 坎贝尔（A. C.） | A. C. Campbell |
 | 坎贝尔（R.） | Robert Campbell |
 | 坎托罗维奇 | Hermann Kantorowicz |
@@ -459,8 +498,10 @@
 | 玛格丽特·邦迪 | Margarete Bondi |
 | 马可·奥勒留 | Marcus Aurelius |
 | 马里旦 | Jacques Maritain |
+| 马龙·露丝·哈通 | Marion Ruth Hartung |
 | 马默 | Andrei Marmor |
 | 马西利乌斯 | Marsilius of Padua |
+| 麦吉 | John McGee |
 | 麦金纳尼 | Ralph McInerny |
 | 麦金太尔 | Alasdair MacIntyre |
 | 麦考莱 | Thomas Babington Macaulay |
@@ -468,9 +509,12 @@
 | 迈克尔·斯科特 | Michael Scott |
 | 麦克弗森 | C. B. Macpherson |
 | 梅因 | Henry Sumner Maine |
+| 蒙代尔 | Robert Mundell |
 | 孟德斯鸠 | Montesquieu |
 | 蒙塔古 | F. C. Montague |
+| 米德玛 | Steven G. Medema |
 | 密尔 | John Stuart Mill |
+| 明茨 | Lloyd Mints |
 | 摩尔 | Michael S. Moore |
 | 莫尔斯 | Robert N. Moles |
 | 墨菲 | Mark C. Murphy |
@@ -483,7 +527,9 @@
 | 纽拉特 | Otto Neurath |
 | 纽曼 | John Henry Newman |
 | 努斯鲍姆 | Martha C. Nussbaum |
+| 诺曼·托马斯 | Norman Thomas |
 | 诺齐克 | Robert Nozick |
+| 诺斯 | Douglass North |
 | 帕特森 | Dennis Patterson |
 | 潘卡尔 | Servais Pinckaers |
 | 庞德 | Roscoe Pound |
@@ -491,6 +537,7 @@
 | 佩里 | Stephen R. Perry |
 | 普芬道夫 | Samuel Pufendorf |
 | 普赫塔 | Georg Friedrich Puchta |
+| 普兰特 | Arnold Plant |
 | 普利斯特里 | Joseph Priestley |
 | 普罗泰戈拉 | Protagoras |
 | 乔治 | Robert P. George |
@@ -499,16 +546,19 @@
 | 若望保禄二世 | John Paul II |
 | 萨尔蒙德 | John Salmond |
 | 萨莱耶 | Raymond Saleilles |
+| 撒切尔 | Margaret Thatcher |
 | 萨维尼 | Friedrich Carl von Savigny |
 | 塞德利 | D. N. Sedley |
 | 塞尔登 | John Selden |
 | 塞涅卡 | Seneca |
+| 桑多 | Richard Sandor |
 | 沙夫茨伯里 | Shaftesbury |
 | 石里克 | Moritz Schlick |
 | 施米特 | Carl Schmitt |
 | 施特劳斯 | Leo Strauss |
 | 施瓦布 | Stewart J. Schwab |
 | 斯宾诺莎 | Baruch de Spinoza |
+| 斯蒂格勒 | George Stigler |
 | 司各脱 | John Duns Scotus |
 | 斯卡利亚 | Antonin Scalia |
 | 斯科菲尔德 | Philip Schofield |
@@ -522,17 +572,20 @@
 | 特雷维斯 | Renato Treves |
 | 图灵 | Alan Turing |
 | 瓦卢乔 | Wilfrid J. Waluchow |
+| 王宁 | Ning Wang |
 | 韦伯 | Max Weber |
 | 维多利亚 | Francisco de Vitoria |
 | 韦尔 | František Weyr |
 | 韦尔斯 | C. P. Wells |
 | 维莱 | Michel Villey |
+| 威廉姆森 | Oliver E. Williamson |
 | 韦奇 | Henry Veatch |
 | 韦斯曼 | Friedrich Waismann |
 | 维特根斯坦 | Ludwig Wittgenstein |
 | 温伯格 | Louise Weinberg |
 | 温德沙伊得 | Bernhard Windscheid |
 | 温克斯 | Lars Vinx |
+| 温特 | Sidney G. Winter |
 | 沃尔德伦 | Jeremy Waldron |
 | 沃尔夫 | Christian Wolff |
 | 乌尔比安 | Ulpian |
@@ -547,6 +600,7 @@
 | 小西庇阿 | P. Cornelius Scipio Aemilianus |
 | 休谟 | David Hume |
 | 雅布隆纳 | Clemens Jabloner |
+| 亚当·斯密 | Adam Smith |
 | 亚历山大 | Alexander the Great |
 | 亚里士多德 | Aristotle |
 | 耶林 | Rudolf von Jhering |
@@ -601,11 +655,22 @@
 
 | 中文 | 原文 |
 | --- | --- |
+| 边缘革命 | marginal revolutions |
+| 大萧条 | Great Depression |
+| 工业法 | Industrial Law |
+| 黑板经济学 | blackboard economics |
 | 价值无涉 | value-free |
+| 交易成本 | transaction costs |
+| 科斯猜想 | Coase conjecture |
+| 科斯定理 | Coase theorem |
 | 路径依赖 | path dependence |
+| 颅相学家 | phrenologist |
 | 命令说 | command theory |
+| 权利的相互性 | the reciprocal nature of the problem |
 | 斯堪的纳维亚现实主义 | Scandinavian legal realism |
+| 酸雨计划 | Acid Rain Program |
 | 替代说 | supersession thesis |
+| 行销成本 | marketing costs |
 | 预测 | prediction |
 | 预测论 | prediction theory |
 | 纯粹法学 | Reine Rechtslehre (pure theory of law) |
@@ -1019,9 +1084,22 @@
 | 中文 | 原文 |
 | --- | --- |
 | 波恩 | Bonn |
+| 布法罗大学 | University of Buffalo |
+| 邓迪经济与商业学院 | Dundee School of Economics and Commerce |
+| 弗吉尼亚大学 | University of Virginia |
 | 汉斯·凯尔森研究所 | Hans Kelsen-Institut |
+| 基尔本文法学校 | Kilburn Grammar School |
+| 科斯—桑多法与经济学研究所 | Coase-Sandor Institute for Law and Economics |
+| 利物浦大学 | University of Liverpool |
+| 联邦通讯委员会 | Federal Communications Commission |
+| 伦敦政治经济学院 | London School of Economics |
+| 罗纳德·科斯研究所 | Ronald Coase Institute |
+| 美国经济学会 | American Economic Association |
 | 日内瓦国际高等研究学院 | Institut universitaire de hautes études internationales |
 | 伦敦大学学院 | University College London |
+| 圣约瑟夫医院 | St. Joseph's Hospital |
+| 斯坦福大学行为科学高级研究中心 | Center for Advanced Study in the Behavioral Sciences |
+| 威尔斯登 | Willesden |
 | 维也纳 | Vienna |
 | 奥尔特哈克纳尔 | Ault Hucknall |
 | 查茨沃斯 | Chatsworth |
@@ -1046,6 +1124,7 @@
 | 五月花号 | Mayflower |
 | 西班牙无敌舰队 | Spanish Armada |
 | 詹姆斯敦 | Jamestown |
+| 芝加哥大学法学院 | University of Chicago Law School |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。

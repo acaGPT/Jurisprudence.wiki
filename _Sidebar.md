@@ -20,6 +20,7 @@
 
 人物百科
 
+- [Coase. Life and Works](Coase.-Life-and-Works)
 - [Hobbes. Life and Works](Hobbes.-Life-and-Works)
 - [Locke. Life and Works](Locke.-Life-and-Works)
 
