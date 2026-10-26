@@ -661,6 +661,7 @@
 | 黑板经济学 | blackboard economics |
 | 价值无涉 | value-free |
 | 交易成本 | transaction costs |
+| 界权成本 | delimitation cost |
 | 科斯猜想 | Coase conjecture |
 | 科斯定理 | Coase theorem |
 | 路径依赖 | path dependence |
