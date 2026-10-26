@@ -24,6 +24,10 @@
 - [Hobbes. Life and Works](Hobbes.-Life-and-Works)
 - [Locke. Life and Works](Locke.-Life-and-Works)
 
+概念百科
+
+- [Coase Theorem. 科斯定理](Coase-Theorem)
+
 本周动态
 
 - [本周 AI+法律动态](Weekly-AI+Law-Brief)
