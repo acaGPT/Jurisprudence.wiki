@@ -63,6 +63,7 @@
 | 勒内·笛卡尔<br>René Descartes | Public domain | After Frans Hals | [Commons](https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg) |
 | 理查德·波斯纳<br>Richard A. Posner | Public domain | （见原始文件页） | [Commons](https://commons.wikimedia.org/wiki/File:Richard-A-Posner.jpg) |
 | 罗伯特·诺齐克<br>Robert Nozick | Public domain | Libertarian Review | [Commons](https://commons.wikimedia.org/wiki/File:Robert_Nozick_1977_Libertarian_Review_cover.jpg) |
+| 罗纳德·科斯<br>Ronald H. Coase | CC BY（署名许可） | University of Chicago Law School（Coase-Sandor Institute for Law and Economics 上传） | [Commons](https://commons.wikimedia.org/wiki/File:Coase_profile_2003.jpg) |
 | 罗纳德·德沃金<br>Ronald Dworkin | CC BY-SA 3.0 | David Shankbone | [Commons](https://commons.wikimedia.org/wiki/File:Ronald_Dworkin_at_the_Brooklyn_Book_Festival.jpg) |
 | 罗斯科·庞德<br>Roscoe Pound | Public domain | American Review of Reviews | [Commons](https://commons.wikimedia.org/wiki/File:Roscoe_Pound_ca_1916.jpg) |
 | 索福克勒斯<br>Sophocles | CC BY-SA 3.0 | user:shakko | [Commons](https://commons.wikimedia.org/wiki/File:Sophocles_pushkin.jpg) |
