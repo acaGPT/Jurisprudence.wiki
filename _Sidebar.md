@@ -21,4 +21,3 @@
 - [Locke. Life and Works](Locke.-Life-and-Works)
 - [Portrait Credits](Portrait-Credits)
 - [Glossary](Glossary)
-- [Weekly AI+Law Brief](Weekly-AI+Law-Brief)
