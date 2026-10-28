@@ -15,6 +15,7 @@
 - [PVI.2. Legal Realism](PVI.2.-Legal-Realism)
 - [PVI.2.c. Holmes and The Path of the Law](PVI.2.c.-Holmes-and-The-Path-of-the-Law)
 - [PVI.2.b. Holmes and Legal Realism](PVI.2.b.-Holmes-and-Legal-Realism)
+- [PVIII.5.b. Coase Theorem. 科斯定理](PVIII.5.b.-Coase-Theorem)
 - [Portrait Credits](Portrait-Credits)
 - [Glossary](Glossary)
 
@@ -23,10 +24,6 @@
 - [Coase. Life and Works](Coase.-Life-and-Works)
 - [Hobbes. Life and Works](Hobbes.-Life-and-Works)
 - [Locke. Life and Works](Locke.-Life-and-Works)
-
-概念百科
-
-- [Coase Theorem. 科斯定理](Coase-Theorem)
 
 本周动态
 
