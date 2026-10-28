@@ -24,6 +24,7 @@
 - [Coase. Life and Works](Coase.-Life-and-Works)
 - [Hobbes. Life and Works](Hobbes.-Life-and-Works)
 - [Locke. Life and Works](Locke.-Life-and-Works)
+- [Marx. Life and Works](Marx.-Life-and-Works)
 
 本周动态
 
