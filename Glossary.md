@@ -322,6 +322,35 @@
 | 霍布斯政治哲学中的理性与修辞 | Reason and Rhetoric in the Philosophy of Hobbes |
 
 
+| 共产党宣言 | The Communist Manifesto |
+| 资本论 | Das Kapital |
+| 德意志意识形态 | The German Ideology |
+| 神圣家族 | Die heilige Familie |
+| 哲学的贫困 | The Poverty of Philosophy |
+| 关于费尔巴哈的提纲 | Theses on Feuerbach |
+| 1844年经济学哲学手稿 | Economic and Philosophic Manuscripts of 1844 |
+| 论犹太人问题 | Zur Judenfrage |
+| 〈黑格尔法哲学批判〉导言 | Introduction to the Critique of Hegel's Philosophy of Right |
+| 1848年至1850年的法兰西阶级斗争 | The Class Struggles in France, 1848 to 1850 |
+| 路易·波拿巴的雾月十八日 | The Eighteenth Brumaire of Louis Bonaparte |
+| 政治经济学批判 | A Contribution to the Critique of Political Economy |
+| 政治经济学批判大纲 | Grundrisse |
+| 福格特先生 | Herr Vogt |
+| 国际工人协会成立宣言 | Inaugural Address of the International Working Men's Association |
+| 法兰西内战 | The Civil War in France |
+| 哥达纲领批判 | Critique of the Gotha Programme |
+| 剩余价值理论 | Theories of Surplus Value |
+| 莱茵报 | Rheinische Zeitung |
+| 新莱茵报 | Neue Rheinische Zeitung |
+| 德法年鉴 | Deutsch-Französische Jahrbücher |
+| 纽约每日论坛报 | New-York Daily Tribune |
+| 新时代 | Die Neue Zeit |
+| 德谟克利特的自然哲学和伊壁鸠鲁的自然哲学的差别 | The Difference Between the Democritean and Epicurean Philosophy of Nature |
+| 路德维希·费尔巴哈和德国古典哲学的终结 | Ludwig Feuerbach and the End of Classical German Philosophy |
+| 马克思传（麦克莱伦） | Karl Marx: His Life and Thought |
+| 马克思传（梅林） | Karl Marx: The Story of His Life |
+| 卡尔·马克思：十九世纪的一生 | Karl Marx: A Nineteenth-Century Life |
+| 斯坦福哲学百科 | Stanford Encyclopedia of Philosophy |
 ## 人名
 
 | 中文 | 原文 |
@@ -651,6 +680,23 @@
 | 沃伦德 | Howard Warrender |
 
 
+| 马克思 | Karl Marx |
+| 恩格斯 | Friedrich Engels |
+| 燕妮·冯·威斯特华伦 | Jenny von Westphalen |
+| 燕妮·龙格 | Jenny Longuet |
+| 亨利希·马克思 | Heinrich Marx |
+| 维滕巴赫 | Hugo Wyttenbach |
+| 鲍威尔 | Bruno Bauer |
+| 费尔巴哈 | Ludwig Feuerbach |
+| 卢格 | Arnold Ruge |
+| 基佐 | François Guizot |
+| 蒲鲁东 | Pierre-Joseph Proudhon |
+| 巴枯宁 | Mikhail Bakunin |
+| 考茨基 | Karl Kautsky |
+| 帕舒卡尼斯 | Evgeny Pashukanis |
+| 麦克莱伦 | David McLellan |
+| 斯珀伯 | Jonathan Sperber |
+| 梅林 | Franz Mehring |
 ## 术语
 
 | 中文 | 原文 |
@@ -1080,6 +1126,12 @@
 | 分解—组合 | analysis and synthesis |
 
 
+| 历史唯物主义 | historical materialism |
+| 剩余价值 | surplus value |
+| 异化劳动 | alienated labour |
+| 一般智力 | general intellect |
+| 青年黑格尔派 | Young Hegelians |
+| 博士俱乐部 | Doctors Club |
 ## 机构与地名
 
 | 中文 | 原文 |
@@ -1126,6 +1178,15 @@
 | 西班牙无敌舰队 | Spanish Armada |
 | 詹姆斯敦 | Jamestown |
 | 芝加哥大学法学院 | University of Chicago Law School |
+| 共产主义者同盟 | Bund der Kommunisten |
+| 国际工人协会 | International Working Men's Association |
+| 特里尔 | Trier |
+| 克罗伊茨纳赫 | Kreuznach |
+| 海格特公墓 | Highgate Cemetery |
+| 圣马丁堂 | St. Martin's Hall |
+| 第恩街 | Dean Street |
+| 索和 | Soho |
+| 雷让斯咖啡馆 | Café de la Régence |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。
