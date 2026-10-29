@@ -1,6 +1,6 @@
 # 马克思：生平及其作品（Marx: Life and Works）
 
-> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为马克思（Karl Marx，1818–1883），面向法学院一年级学生。他的理论——历史唯物主义（historical materialism）、剩余价值（surplus value）与法律的阶级性格——在课程大纲中属第八单元第 1 章[黑格尔对马克思：法律的社会理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与第 3 章[批判法学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；他所倒转的黑格尔法哲学，见第 2 章[黑格尔与辩证社会理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为马克思（Karl Marx，1818–1883），面向法学院一年级学生。他的理论——历史唯物主义（historical materialism）、剩余价值（surplus value）与法律的阶级性格——在课程大纲中属第八单元第 1 章「黑格尔对马克思：法律的社会理论」与第 3 章「批判法学进路」；他所倒转的黑格尔法哲学，见第 2 章「黑格尔与辩证社会理论」。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 <img src="images/marx-portrait.png" alt="卡尔·马克思肖像（约翰·梅奥尔 1875 年摄，公有领域）" width="200">
 
@@ -103,7 +103,7 @@
 
 ## 三、与法理学课程的关系
 
-马克思在本课程中出现于三处。其一，课程大纲第八单元第 1 章[黑格尔对马克思：法律的社会理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)以《共产党宣言》《德意志意识形态》《政治经济学批判》与恩格斯的《家庭、私有制和国家的起源》为经典文献，处理历史唯物主义与法律的阶级性格。其二，第 2 章[黑格尔与辩证社会理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)处理他所倒转的对象——黑格尔的法哲学与辩证法，马克思的《黑格尔法哲学批判》亦在其列。其三，第 3 章[批判法学进路](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)从马克思主义法律理论（帕舒卡尼斯（Evgeny Pashukanis））接到批判法学运动，马克思是这条线的源头。
+马克思在本课程中出现于三处。其一，课程大纲第八单元第 1 章「黑格尔对马克思：法律的社会理论」以《共产党宣言》《德意志意识形态》《政治经济学批判》与恩格斯的《家庭、私有制和国家的起源》为经典文献，处理历史唯物主义与法律的阶级性格。其二，第 2 章「黑格尔与辩证社会理论」处理他所倒转的对象——黑格尔的法哲学与辩证法，马克思的《黑格尔法哲学批判》亦在其列。其三，第 3 章「批判法学进路」从马克思主义法律理论（帕舒卡尼斯（Evgeny Pashukanis））接到批判法学运动，马克思是这条线的源头。
 
 生平事实对阅读这些章节有一项直接的帮助：马克思不是书斋里的体系构造者，而是被四个国家驱逐、三家报纸被封的流亡记者与组织者。「法律与国家是阶级关系的上层建筑」这一命题，出自一个亲历书报检查、陪审法庭与驱逐令的人——这并不证明命题为真，但解释了它为何以如此形态被提出。
 
