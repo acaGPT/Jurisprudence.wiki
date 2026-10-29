@@ -113,10 +113,10 @@
 - Marx, K. & Engels, F. (1848) 《共产党宣言》, London。[→ Project Gutenberg](https://www.gutenberg.org/ebooks/61)
 - Engels, F. (1890) 致约·布洛赫（9 月 21 日）、致康·施密特（10 月 27 日）书信。[→ Marxists Internet Archive](https://www.marxists.org/archive/marx/works/1890/letters/)
 - Pashukanis, E. B. (1924) *Law and Marxism: A General Theory*；英译：B. Einhorn, London: Ink Links, 1978。[→ Marxists Internet Archive](https://www.marxists.org/archive/pashukanis/1924/law/)
-- Renner, K. (1929) *Die Rechtsinstitute des Privatrechts und ihre soziale Funktion*, Tübingen: Mohr（1904 年论文之增订版）；英译 *The Institutions of Private Law and Their Social Functions*, London: Routledge & Kegan Paul, 1949。
-- Cain, M. & Hunt, A. (1979) *Marx and Engels on Law*, London: Academic Press。
-- Collins, H. (1982) *Marxism and Law*, Oxford: Clarendon Press。
-- Thompson, E. P. (1975) *Whigs and Hunters: The Origin of the Black Act*, London: Allen Lane。
+- Renner, K. (1929) *Die Rechtsinstitute des Privatrechts und ihre soziale Funktion*, Tübingen: Mohr（1904 年论文之增订版）；英译 *The Institutions of Private Law and Their Social Functions*, London: Routledge & Kegan Paul, 1949。[→ Open Library](https://openlibrary.org/works/OL841381W)
+- Cain, M. & Hunt, A. (1979) *Marx and Engels on Law*, London: Academic Press。[→ Open Library](https://openlibrary.org/works/OL628686W)
+- Collins, H. (1982) *Marxism and Law*, Oxford: Clarendon Press。[→ Open Library](https://openlibrary.org/works/OL3165917W)
+- Thompson, E. P. (1975) *Whigs and Hunters: The Origin of the Black Act*, London: Allen Lane。[→ Open Library](https://openlibrary.org/works/OL2761518W)
 - Wolff, J. (2025) 'Karl Marx', *Stanford Encyclopedia of Philosophy*。[→ plato.stanford.edu](https://plato.stanford.edu/entries/marx/)
 - 马克思、恩格斯：《马克思恩格斯全集》中文第一版第 23–25 卷（中央编译局译），人民出版社，1972、1974 年；《马克思恩格斯文集》第 5–7 卷，人民出版社，2009 年。
 - 马克思：《资本论》第一至三卷，郭大力、王亚南译，上海读书生活出版社，1938 年；修订本，人民出版社，1953–1954 年、1963–1966 年。
