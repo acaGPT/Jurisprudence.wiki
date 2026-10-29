@@ -358,6 +358,11 @@
 | 私法的制度及其社会功能 | Die Rechtsinstitute des Privatrechts und ihre soziale Funktion (The Institutions of Private Law and Their Social Functions) |
 | 马克思主义与法 | Marxism and Law |
 | 辉格党人与猎人 | Whigs and Hunters: The Origin of the Black Act |
+| 共产党宣言 | Manifest der Kommunistischen Partei (The Communist Manifesto) |
+| 德意志意识形态 | Die deutsche Ideologie (The German Ideology) |
+| 哥达纲领批判 | Kritik des Gothaer Programms (Critique of the Gotha Programme) |
+| 剩余价值理论 | Theorien über den Mehrwert (Theories of Surplus Value) |
+| 1844年经济学哲学手稿 | Economic and Philosophic Manuscripts of 1844 |
 ## 人名
 
 | 中文 | 原文 |
