@@ -351,6 +351,18 @@
 | 马克思传（梅林） | Karl Marx: The Story of His Life |
 | 卡尔·马克思：十九世纪的一生 | Karl Marx: A Nineteenth-Century Life |
 | 斯坦福哲学百科 | Stanford Encyclopedia of Philosophy |
+| 资本论 | Das Kapital |
+| 政治经济学批判大纲 | Grundrisse der Kritik der Politischen Oekonomie |
+| 莱茵报 | Rheinische Zeitung |
+| 法与马克思主义的一般理论 | Law and Marxism: A General Theory |
+| 私法的制度及其社会功能 | Die Rechtsinstitute des Privatrechts und ihre soziale Funktion (The Institutions of Private Law and Their Social Functions) |
+| 马克思主义与法 | Marxism and Law |
+| 辉格党人与猎人 | Whigs and Hunters: The Origin of the Black Act |
+| 共产党宣言 | Manifest der Kommunistischen Partei (The Communist Manifesto) |
+| 德意志意识形态 | Die deutsche Ideologie (The German Ideology) |
+| 哥达纲领批判 | Kritik des Gothaer Programms (Critique of the Gotha Programme) |
+| 剩余价值理论 | Theorien über den Mehrwert (Theories of Surplus Value) |
+| 1844年经济学哲学手稿 | Economic and Philosophic Manuscripts of 1844 |
 ## 人名
 
 | 中文 | 原文 |
@@ -697,6 +709,15 @@
 | 麦克莱伦 | David McLellan |
 | 斯珀伯 | Jonathan Sperber |
 | 梅林 | Franz Mehring |
+| 马克思 | Karl Marx |
+| 恩格斯 | Friedrich Engels |
+| 伦纳 | Karl Renner |
+| 维辛斯基 | Andrey Vyshinsky |
+| 汤普森 | E. P. Thompson |
+| 柯林斯 | Hugh Collins |
+| 凯恩 | Maureen Cain |
+| 亨特 | Alan Hunt |
+| 沃尔夫 | Jonathan Wolff |
 ## 术语
 
 | 中文 | 原文 |
@@ -1132,6 +1153,12 @@
 | 一般智力 | general intellect |
 | 青年黑格尔派 | Young Hegelians |
 | 博士俱乐部 | Doctors Club |
+| 商品形式 | commodity form |
+| 法律形式 | legal form |
+| 经济基础 | economic base |
+| 上层建筑 | superstructure |
+| 劳动力 | labour power |
+| 批判法律研究 | critical legal studies |
 ## 机构与地名
 
 | 中文 | 原文 |

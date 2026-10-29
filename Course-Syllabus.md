@@ -734,6 +734,9 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Hegel's Dialectics (SEP)](https://plato.stanford.edu/entries/hegel-dialectics/)
 - [Hegel: Social and Political Thought (IEP)](https://iep.utm.edu/hegelsoc/)
 
+*课前概览（Pre-class overview）：*
+- [PVIII.2.b. 马克思与《资本论》（Marx and Capital）](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.2.b.-Marx-and-Capital)
+
 **PVIII.3. 批判法学进路** —— 马克思主义法律理论；批判法学运动；女性主义法理学；批判种族理论。
 
 **PVIII.3. Critical Approaches to Law** — Marxist legal theory; the Critical Legal Studies movement; feminist jurisprudence; critical race theory.
