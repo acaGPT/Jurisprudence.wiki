@@ -30,7 +30,7 @@
 | G. A. 科恩<br>G. A. Cohen | 机构官方照片（保留所有权利） | McGill Reporter 讣告照片（原图鸣谢 All Souls College, Oxford） | [McGill Reporter](https://reporter.mcgill.ca/gerald-allan-cohen-1941-2009/) |
 | G. W. F. 黑格尔<br>G. W. F. Hegel | Public domain | Jakob Schlesinger | [Commons](https://commons.wikimedia.org/wiki/File:Jakob_Schlesinger_-_Hegel_1831.jpg) |
 | 吉奥乔·阿甘本<br>Giorgio Agamben | CC BY 3.0 | Et sic in infinitum | [Commons](https://commons.wikimedia.org/wiki/File:Agamben.png) |
-| H. L. A. 哈特<br>H. L. A. Hart | CC BY-SA 4.0 | Robespierre 7 | [Commons](https://commons.wikimedia.org/wiki/File:H.L.A.Hart.jpg) |
+| 哈特<br>H. L. A. Hart | CC BY-SA 4.0 | Robespierre 7 | [Commons](https://commons.wikimedia.org/wiki/File:H.L.A.Hart.jpg) |
 | 汉娜·阿伦特<br>Hannah Arendt | Public domain | Unknown author | [Commons](https://commons.wikimedia.org/wiki/File:Hannah_Arendt_1975_(cropped).jpg) |
 | 汉斯·凯尔森<br>Hans Kelsen | Public domain | Georg Fayer | [Commons](https://commons.wikimedia.org/wiki/File:Hans_Kelsen_close-up_(cropped).jpg) |
 | 汉斯-格奥尔格·伽达默尔<br>Hans-Georg Gadamer | CC BY 3.0 | Leena Ruuskanen | [Commons](https://commons.wikimedia.org/wiki/File:Hans-Georg_Gadamer_(cropped).jpg) |
@@ -43,7 +43,7 @@
 | 让-雅克·卢梭<br>Jean-Jacques Rousseau | Public domain | Maurice Quentin de La Tour | [Commons](https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg) |
 | 杰里米·边沁<br>Jeremy Bentham | Public domain | Henry William Pickersgill | [Commons](https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg) |
 | 杰罗姆·弗兰克<br>Jerome Frank | Public domain | United States Federal Judicial Center | [Commons](https://commons.wikimedia.org/wiki/File:Jerome_Frank.jpg) |
-| 约翰·奥斯丁<br>John Austin | Public domain | Unknown author | [Commons](https://commons.wikimedia.org/wiki/File:John_Austin_(cropped).jpg) |
+| 奥斯丁（John）<br>John Austin | Public domain | Unknown author | [Commons](https://commons.wikimedia.org/wiki/File:John_Austin_(cropped).jpg) |
 | 约翰·菲尼斯<br>John Finnis | GFDL | (c)1987 Open Media Ltd. Uploaded to Wikipedia by AnOpenMedium | [Commons](https://commons.wikimedia.org/wiki/File:John_Finnis_on_After_Dark_26th_June_1987.jpg) |
 | 约翰·洛克<br>John Locke | Public domain | Godfrey Kneller | [Commons](https://commons.wikimedia.org/wiki/File:JohnLocke.png) |
 | 约翰·罗尔斯<br>John Rawls | Public domain | Published by the Belknap Press of Harvard University Press. Photograph taken by Alec Rawls, John's son. The portrait was… | [Commons](https://commons.wikimedia.org/wiki/File:John_Rawls_(1971_photo_portrait).jpg) |

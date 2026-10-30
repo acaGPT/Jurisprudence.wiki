@@ -332,7 +332,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - MacCormick, N. (1981) *H. L. A. Hart*, Stanford, CA: Stanford University Press. [→ Open Library](https://openlibrary.org/works/OL4871894W)
 
 *延伸阅读（Further reading）：*
-- <img src="images/austin.png" alt="约翰·奥斯丁" width="48" height="48"> [John Austin (SEP)](https://plato.stanford.edu/entries/austin-john/)
+- <img src="images/austin.png" alt="奥斯丁（John）" width="48" height="48"> [John Austin (SEP)](https://plato.stanford.edu/entries/austin-john/)
 - [Legal Positivism (IEP)](https://iep.utm.edu/legalpos/)
 
 **PIV.2. 古典实证主义** —— 边沁与奥斯丁；命令理论；主权；法律与道德的分离。
@@ -400,12 +400,12 @@ All components must be attempted to pass the course. Seminar participation devel
 
 *延伸阅读（Further reading）：*
 - [Legal Positivism (SEP)](https://plato.stanford.edu/entries/legal-positivism/)
-- <img src="images/hart.png" alt="H. L. A. 哈特" width="48" height="48"> [H. L. A. Hart (University of Oxford, Bodleian Law Library)](https://libguides.bodleian.ox.ac.uk/c.php?g=423072&p=2888888)
+- <img src="images/hart.png" alt="哈特" width="48" height="48"> [H. L. A. Hart (University of Oxford, Bodleian Law Library)](https://libguides.bodleian.ox.ac.uk/c.php?g=423072&p=2888888)
 
 *课前概览（Pre-class overview）：*
 - [PIV.5. 哈特与《法律的概念》（Hart and *The Concept of Law*）](https://github.com/acaGPT/Jurisprudence/wiki/PIV.5.-Hart-and-The-Concept-of-Law)
 
-**PIV.6. 哈特之后的实证主义** —— 拉兹论权威与排他性理由；包容性实证主义与排他性实证主义；渊源命题。
+**PIV.6. 哈特之后的实证主义** —— 拉兹论权威与排他性理由；包容性法律实证主义与排他性实证主义；渊源命题。
 
 **PIV.6. Post-Hart Positivism** — Raz on authority and exclusionary reasons; inclusive versus exclusive positivism; the sources thesis.
 

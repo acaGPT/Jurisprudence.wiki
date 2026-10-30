@@ -108,7 +108,6 @@
 | 法理学与哲学论文集 | Essays in Jurisprudence and Philosophy |
 | 边沁与普通法传统 | Bentham and the Common Law Tradition |
 | 约翰·奥斯丁的思想 | The Thought of John Austin |
-| 约翰·奥斯丁 | John Austin |
 | 功利与民主 | Utility and Democracy |
 | 法律理论中的定义与规则 | Definition and Rule in Legal Theory |
 | 管控前沿人工智能模型倡议 | A Call for Control of Frontier AI Models* |
@@ -208,7 +207,6 @@
 | 哈特的一生：噩梦与高贵之梦 | A Life of H. L. A. Hart: The Nightmare and the Noble Dream* |
 | 分析法学与描述性社会学重访 | Analytical Jurisprudence versus Descriptive Sociology Revisited* |
 | 法律中的因果关系 | Causation in the Law |
-| H. L. A. 哈特 | H. L. A. Hart |
 | 实践理性与规范 | Practical Reason and Norms |
 | 法律的权威 | The Authority of Law |
 | 自由的道德性 | The Morality of Freedom* |
@@ -306,7 +304,7 @@
 | 美狄亚 | Medea |
 | 名人小传 | Brief Lives |
 | 十日谈（霍布斯） | Decameron Physiologicum |
-| 随笔（培根） | Essays |
+| 随笔（培根） | Essays (Francis Bacon) |
 | 物理对话 | Dialogus Physicus |
 | 异端考 | An Historical Narration concerning Heresy |
 | 一位哲学家与一位英格兰普通法学生的对话 | A Dialogue between a Philosopher and a Student of the Common Laws of England |
@@ -491,7 +489,6 @@
 | 基奇 | Edmund W. Kitch |
 | 加德纳 | John Gardner |
 | 卡尔内阿德斯 | Carneades |
-| 卡尔·伦纳 | Karl Renner |
 | 卡汉 | Daniel M. Kahan |
 | 卡利克勒斯 | Callicles |
 | 卡纳里斯 | Claus-Wilhelm Canaris |
@@ -638,7 +635,7 @@
 | 温克斯 | Lars Vinx |
 | 温特 | Sidney G. Winter |
 | 沃尔德伦 | Jeremy Waldron |
-| 沃尔夫 | Christian Wolff |
+| 沃尔夫（Christian） | Christian Wolff |
 | 乌尔比安 | Ulpian |
 | 希玛 | Kenneth Einar Himma |
 | 西蒙斯 | Henry Simons |
@@ -646,7 +643,7 @@
 | 西普 | David J. Seipp |
 | 西塞罗 | Marcus Tullius Cicero |
 | 希廷格 | Russell Hittinger |
-| 夏皮罗 | Scott J. Shapiro |
+| 夏皮罗（Scott J.） | Scott J. Shapiro |
 | 夏皮罗（Fred R.） | Fred R. Shapiro |
 | 肖尔 | Frederick Schauer |
 | 小西庇阿 | P. Cornelius Scipio Aemilianus |
@@ -676,7 +673,7 @@
 | 赫西 | James Hussey |
 | 荷马 | Homer |
 | 卡文迪许 | Cavendish |
-| 克鲁克 | Andrew Crooke |
+| 克鲁克（A.） | Andrew Crooke |
 | 拉蒂默 | Robert Latimer |
 | 梅森 | Marin Mersenne |
 | 欧里庇得斯 | Euripides |
@@ -738,7 +735,7 @@
 | 柯林斯 | Hugh Collins |
 | 凯恩 | Maureen Cain |
 | 亨特 | Alan Hunt |
-| 沃尔夫 | Jonathan Wolff |
+| 沃尔夫（Jonathan） | Jonathan Wolff |
 ## 术语
 
 | 中文 | 原文 |
@@ -1011,8 +1008,7 @@
 | 宪法法院 | Verfassungsgerichtshof |
 | 维也纳法学派 | Wiener rechtstheoretische Schule (Vienna School of Legal Theory) |
 | 奥地利学派 | Austrian School of Economics |
-| 法律虚构（凯尔森义） | legal fiction |
-| 法律拟制（梅因义） | legal fiction |
+| 法律拟制 | legal fiction |
 | 假设 | hypothesis |
 | 假设性的基础规范 | hypothetical basic norm |
 | 预设 | vorausgesetzt (presupposed) |
@@ -1053,7 +1049,6 @@
 | 造法 | legislation |
 | 模糊性 | vagueness |
 | 偶然事实 | contingent facts |
-| 包容性实证主义 | inclusive legal positivism |
 | 排他性实证主义 | exclusive legal positivism |
 | 语义学之刺 | the semantic sting |
 | 原则 | principles |
@@ -1120,7 +1115,7 @@
 | 知识 | knowledge |
 | 游戏 | play |
 | 审美经验 | aesthetic experience |
-| 社会性（菲尼斯义） | sociability |
+| 可社会性（菲尼斯义） | sociability (Finnis) |
 | 友谊 | friendship |
 | 「宗教」（菲尼斯义） | 'religion' |
 | 处于传递之中的生命 | life-in-its-transmission |
