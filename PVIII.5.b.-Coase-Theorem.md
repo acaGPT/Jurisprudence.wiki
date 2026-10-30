@@ -76,7 +76,7 @@
 
 ### （五）法学界：吸收、改造与规范批评（1972–）
 
-法学界的主流反应不是否定定理，而是把它的反命题当作分析框架。1972 年，卡拉布雷西与梅拉米德发表《财产规则、责任规则与不可让渡性：大教堂的一幅景观》，在交易成本为正的前提下讨论以何种规则保护权利——财产规则、责任规则抑或禁止让渡——规则选择取决于交易成本结构与制度目标的权衡。波斯纳 1973 年《法律的经济分析》则把「模拟市场」确立为普通法的效率解释方法。批评同样存在：批判法学派指出，把效率预设为规范基准，本身已包含关于初始分配的价值选择，科斯框架只是把这层选择藏进了「中立」的技术语言。
+法学界的主流反应不是否定定理，而是把它的反命题当作分析框架。1972 年，卡拉布雷西与梅拉米德发表《财产规则、责任规则与禁易性：大教堂的一幅景观》，在交易成本为正的前提下讨论以何种规则保护权利——财产规则、责任规则抑或禁易性——规则选择取决于交易成本结构与制度目标的权衡。波斯纳 1973 年《法律的经济分析》则把「模拟市场」确立为普通法的效率解释方法。批评同样存在：批判法学派指出，把效率预设为规范基准，本身已包含关于初始分配的价值选择，科斯框架只是把这层选择藏进了「中立」的技术语言。
 
 ### （六）科斯的回应与六十年的总账（1988–2020）
 
@@ -113,7 +113,7 @@
 - Buchanan, J. M., and W. C. Stubblebine (1962) ***《外部性》（Externality）***, *Economica*, n.s. 29 (116): 371–384.
 - Stigler, G. J. (1966) ***《价格理论》（The Theory of Price）***, 3rd ed., New York: Macmillan.（「科斯定理」命名出处）
 - Mishan, E. J. (1971) ***《战后外部性文献述评》（The Postwar Literature on Externalities: An Interpretative Essay）***, *Journal of Economic Literature*, 9 (1): 1–28.
-- Calabresi, G., and A. D. Melamed (1972) ***《财产规则、责任规则与不可让渡性：大教堂的一幅景观》（Property Rules, Liability Rules, and Inalienability: One View of the Cathedral）***, *Harvard Law Review*, 85 (6): 1089–1128. ([DOI](https://doi.org/10.2307/1340059))
+- Calabresi, G., and A. D. Melamed (1972) ***《财产规则、责任规则与禁易性：大教堂的一幅景观》（Property Rules, Liability Rules, and Inalienability: One View of the Cathedral）***, *Harvard Law Review*, 85 (6): 1089–1128. ([DOI](https://doi.org/10.2307/1340059))
 - Regan, D. H. (1972) ***《社会成本问题重访》（The Problem of Social Cost Revisited）***, *Journal of Law and Economics*, 15 (2): 427–437. [→ DOI](https://doi.org/10.1086/466745)
 - Hoffman, E., and M. L. Spitzer (1982) ***《科斯定理：若干实验检验》（The Coase Theorem: Some Experimental Tests）***, *Journal of Law and Economics*, 25 (1): 73–98. [→ DOI](https://doi.org/10.1086/467008)
 - Myerson, R. B., and M. A. Satterthwaite (1983) ***《双边交易的有效机制》（Efficient Mechanisms for Bilateral Trading）***, *Journal of Economic Theory*, 29 (2): 265–281. ([DOI](https://doi.org/10.1016/0022-0531%2883%2990048-0))

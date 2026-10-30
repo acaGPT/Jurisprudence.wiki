@@ -367,7 +367,7 @@
 | 卡拉布雷西 | Guido Calabresi |
 | 康芒斯 | John R. Commons |
 | 考特 | Robert Cooter |
-| 麦乐美 | A. Douglas Melamed |
+| 梅拉米德 | A. Douglas Melamed |
 | 马克思主义与法 | Marxism and Law |
 | 辉格党人与猎人 | Whigs and Hunters: The Origin of the Black Act |
 | 共产党宣言 | Manifest der Kommunistischen Partei (The Communist Manifesto) |
@@ -718,7 +718,7 @@
 | 基佐 | François Guizot |
 | 蒲鲁东 | Pierre-Joseph Proudhon |
 | 巴枯宁 | Mikhail Bakunin |
-| 不可让与 | inalienability |
+| 禁易性 | inalienability |
 | 财产规则 | property rule |
 | 财富最大化 | wealth maximization |
 | 成本最低的避免者 | cheapest cost avoider |
