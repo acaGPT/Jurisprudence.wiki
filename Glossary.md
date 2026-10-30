@@ -12,7 +12,10 @@
 | 变革中国：市场经济的中国之路 | How China Became Capitalist |
 | 边际成本之争 | The Marginal Cost Controversy |
 | 波士顿法学院杂志 | Boston Law School Magazine |
+| 财富是价值吗 | Is Wealth a Value? |
+| 法理学问题 | The Problems of Jurisprudence |
 | 法律的道路及其影响：小奥利弗·温德尔·霍姆斯的遗产 | The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr. |
+| 法律的经济分析 | Economic Analysis of Law |
 | 法律研究杂志 | Journal of Legal Studies |
 | 法律之道及其影响 | The Path of the Law and Its Influence |
 | 法律文集 | Collected Legal Papers |
@@ -20,6 +23,7 @@
 | 法理学中的定义与理论 | Definition and Theory in Jurisprudence |
 | 法律之道百年之后 | The Path of the Law After One Hundred Years |
 | 法律中的价值：霍姆斯大法官的生平、工作与遗产 | Law Without Values: The Life, Work, and Legacy of Justice Holmes |
+| 犯罪与惩罚：经济学方法 | Crime and Punishment: An Economic Approach |
 | 法与经济学杂志 | Journal of Law and Economics |
 | 哈佛法律评论 | Harvard Law Review |
 | 哈佛商业评论 | Harvard Business Review |
@@ -54,9 +58,11 @@
 | 上海法治报 | Shanghai Law Journal |
 | 社会成本问题 | The Problem of Social Cost |
 | 生产的制度结构 | The Institutional Structure of Production |
+| 事故的成本 | The Costs of Accidents |
 | 下降的轨迹 | The Descending Trail: Holmes' Path of the Law One Hundred Years Later |
 | 一个不受管束的经济学家的回忆 | Memoirs of an Unregulated Economist |
 | 英国广播：垄断研究 | British Broadcasting: A Study in Monopoly |
+| 正义的经济学 | The Economics of Justice |
 | 真理之火：芝加哥法与经济学的回忆，1932–1970 | The Fire of Truth: A Remembrance of Law and Economics at Chicago, 1932–1970 |
 | 自然法与自然权利 | Natural Law and Natural Rights |
 | 什么是法理学？ | What is Jurisprudence? |
@@ -174,6 +180,7 @@
 | 论法律与正义 | On Law and Justice |
 | 法律与道德之性质探究 | Inquiries into the Nature of Law and Morals |
 | 法社会学的基础原则 | Grundlegung der Soziologie des Rechts (Fundamental Principles of the Sociology of Law)* |
+| 走向财产权理论 | Toward a Theory of Property Rights |
 | 作为如果的哲学 | Die Philosophie des Als Ob (The Philosophy of 'As If') |
 | 规范性与规范 | Normativity and Norms* |
 | 宪法的守护者 | Der Hüter der Verfassung (The Guardian of the Constitution) |
@@ -356,6 +363,11 @@
 | 莱茵报 | Rheinische Zeitung |
 | 法与马克思主义的一般理论 | Law and Marxism: A General Theory |
 | 私法的制度及其社会功能 | Die Rechtsinstitute des Privatrechts und ihre soziale Funktion (The Institutions of Private Law and Their Social Functions) |
+| 德姆塞茨 | Harold Demsetz |
+| 卡拉布雷西 | Guido Calabresi |
+| 康芒斯 | John R. Commons |
+| 考特 | Robert Cooter |
+| 麦乐美 | A. Douglas Melamed |
 | 马克思主义与法 | Marxism and Law |
 | 辉格党人与猎人 | Whigs and Hunters: The Origin of the Black Act |
 | 共产党宣言 | Manifest der Kommunistischen Partei (The Communist Manifesto) |
@@ -631,6 +643,7 @@
 | 沃尔夫 | Christian Wolff |
 | 乌尔比安 | Ulpian |
 | 希玛 | Kenneth Einar Himma |
+| 西蒙斯 | Henry Simons |
 | 西姆蒙兹 | N. E. Simmonds |
 | 西普 | David J. Seipp |
 | 西塞罗 | Marcus Tullius Cicero |
@@ -646,6 +659,7 @@
 | 亚里士多德 | Aristotle |
 | 耶林 | Rudolf von Jhering |
 | 耶罗米 | Jerome |
+| 尤伦 | Thomas Ulen |
 | 约翰·麦凯勒·斯图尔特 | John McKellar Stewart |
 | 詹姆斯 | William James |
 | 詹姆斯一世 | James I |
@@ -704,14 +718,24 @@
 | 基佐 | François Guizot |
 | 蒲鲁东 | Pierre-Joseph Proudhon |
 | 巴枯宁 | Mikhail Bakunin |
+| 不可让与 | inalienability |
+| 财产规则 | property rule |
+| 财富最大化 | wealth maximization |
+| 成本最低的避免者 | cheapest cost avoider |
+| 规范分析 | normative analysis |
+| 卡尔多—希克斯效率 | Kaldor-Hicks efficiency |
 | 考茨基 | Karl Kautsky |
+| 帕累托效率 | Pareto efficiency |
 | 帕舒卡尼斯 | Evgeny Pashukanis |
 | 麦克莱伦 | David McLellan |
+| 权利作为王牌 | rights as trumps |
+| 实证分析 | positive analysis |
 | 斯珀伯 | Jonathan Sperber |
 | 梅林 | Franz Mehring |
 | 马克思 | Karl Marx |
 | 恩格斯 | Friedrich Engels |
 | 伦纳 | Karl Renner |
+| 外部性 | externality |
 | 维辛斯基 | Andrey Vyshinsky |
 | 汤普森 | E. P. Thompson |
 | 柯林斯 | Hugh Collins |
@@ -738,7 +762,9 @@
 | 斯堪的纳维亚现实主义 | Scandinavian legal realism |
 | 酸雨计划 | Acid Rain Program |
 | 替代说 | supersession thesis |
+| 相互性 | reciprocal nature |
 | 行销成本 | marketing costs |
+| 有效违约 | efficient breach |
 | 预测 | prediction |
 | 预测论 | prediction theory |
 | 纯粹法学 | Reine Rechtslehre (pure theory of law) |
@@ -764,6 +790,8 @@
 | 改变之规则 | rule of change |
 | 裁判之规则 | rule of adjudication |
 | 内在观点 | internal point of view |
+| 责任规则 | liability rule |
+| 支付意愿 | willingness to pay |
 | 最低限度的自然法 | minimum content of natural law |
 | 自明之理 | truisms |
 | 恶法非法 | an unjust law is not a law |

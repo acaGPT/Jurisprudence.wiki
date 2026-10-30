@@ -791,6 +791,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [The Economic Analysis of Law (SEP)](https://plato.stanford.edu/entries/legal-econanalysis/)
 
 *课前概览（Pre-class overview）：*
+- [PVIII.5. 法律经济学（Law and Economics）](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.5.-Law-and-Economics)
 - [PVIII.5.b. 科斯定理（The Coase Theorem）](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.5.b.-Coase-Theorem)
 
 **PVIII.6. 波斯纳对德沃金：效率与权利** —— 波斯纳的财富最大化与法律的经济分析对德沃金以权利为基础的理论；作为法律与经济学枢纽的科斯定理，以及价值问题。

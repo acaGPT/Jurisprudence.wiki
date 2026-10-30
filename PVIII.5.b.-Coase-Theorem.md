@@ -1,6 +1,6 @@
 # 第八单元第 5.b 章　科斯定理（The Coase Theorem）
 
-> **本章目标。** 本文是《法理学》课程第八单元第 5.b 章「科斯定理」的课前概览，面向法学院一年级学生。定理提出者科斯（Ronald H. Coase，1910–2013）的生平与作品年表见人物百科[科斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Coase.-Life-and-Works)；本定理是第八单元第 5 章[法律与经济学](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与第 6 章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的枢纽概念；法理学与经济学的一般关系另见[导论：什么是法理学？](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章目标。** 本文是《法理学》课程第八单元第 5.b 章「科斯定理」的课前概览，面向法学院一年级学生。定理提出者科斯（Ronald H. Coase，1910–2013）的生平与作品年表见人物百科[科斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Coase.-Life-and-Works)；本定理是第八单元第 5 章[法律经济学](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.5.-Law-and-Economics)与第 6 章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的枢纽概念；法理学与经济学的一般关系另见[导论：什么是法理学？](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 科斯定理是二十世纪法学与经济学交叉地带被引用最多、也被误读最多的命题之一。它说的是：在交易成本为零、产权界定清晰的世界里，无论法律把权利初始配置给谁，当事人之间的自愿谈判都会把资源配置推向有效率的结果，法律规则只改变钱在谁手里，不改变资源到哪里去。科斯本人从未把它写成一条「定理」，也从未认为那个零成本的世界是真实的——但正是这个反事实的命题，划出了法律经济学的全部问题域：既然现实中交易成本为正，产权与法律规则的选择就不可回避。本页分三部分：定理的表述与来源、由它派生的推论、以及围绕它六十年未曾停歇的批评。
 
