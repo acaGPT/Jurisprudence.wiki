@@ -1,6 +1,6 @@
 # 科斯：生平及其作品（Coase: Life and Works）
 
-> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为科斯（Ronald H. Coase，1910–2013），面向法学院一年级学生。他的理论——交易成本（transaction costs）与企业的边界、权利的相互性与科斯定理（Coase theorem）——在课程大纲中属第八单元第 5 章[法律经济学](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与第 6 章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；法理学与经济学的一般关系另见[什么是法理学](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为科斯（Ronald H. Coase，1910–2013），面向法学院一年级学生。他的理论——交易成本（transaction costs）与企业的边界、问题的相互性与科斯定理（Coase theorem）——在课程大纲中属第八单元第 5 章[法律经济学](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与第 6 章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；法理学与经济学的一般关系另见[什么是法理学](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 <img src="images/coase.png" alt="罗纳德·科斯肖像（芝加哥大学法学院 2003 年摄，署名许可）" width="200">
 
@@ -83,7 +83,7 @@
 
 **企业理论。** 《企业的性质》（1937）的问题是：既然价格机制可以协调生产，为什么还需要把资源交由命令支配的企业？答案是使用价格机制本身有成本——他最初称之为「行销成本」（marketing costs），即今日的交易成本。企业在内部组织交易的成本低于经由市场完成同一交易时便出现；企业的边界，止于内部组织一笔额外交易的边际成本等于经由市场完成它的边际成本之处。企业是对价格机制的替代，而非市场之外的异物。威廉姆森后来的交易成本经济学由此展开。
 
-**外部性与权利的相互性。** 《社会成本问题》（1960）的起点是庇古（Arthur Pigou）传统的倒置：牛吃了麦，问题不是「牧场主侵害农夫」，而是损害的相互性（the reciprocal nature of the problem）——禁止牛群同样损害牧场主。文章分两步论证。先设交易成本为零：无论权利初始配置给谁，当事人谈判都达成使产值最大的结果，资源配置与权利归属无关（此即后人所谓「科斯定理」）。再回到交易成本为正的真实世界：权利的初始界定决定结果，法律规则因此具有经济后果。亨德森记下的数字例子可以说明这一步：若多养一头牛给牧场主带来二美元收益、给庄稼造成三美元损害，那么无论牧场主是否负法律责任，这头牛都不会养——变的只是钱在谁手里，不变的是结果。
+**外部性与问题的相互性。** 《社会成本问题》（1960）的起点是庇古（Arthur Pigou）传统的倒置：牛吃了麦，问题不是「牧场主侵害农夫」，而是问题的相互性（the reciprocal nature of the problem）——禁止牛群同样损害牧场主。文章分两步论证。先设交易成本为零：无论权利初始配置给谁，当事人谈判都达成使产值最大的结果，资源配置与权利归属无关（此即后人所谓「科斯定理」）。再回到交易成本为正的真实世界：权利的初始界定决定结果，法律规则因此具有经济后果。亨德森记下的数字例子可以说明这一步：若多养一头牛给牧场主带来二美元收益、给庄稼造成三美元损害，那么无论牧场主是否负法律责任，这头牛都不会养——变的只是钱在谁手里，不变的是结果。
 
 **公用事业与频谱。** 《英国广播》（1950）是他公用事业研究的专著成果；《联邦通讯委员会》（1959）把频谱从行政特许的对象改写为可交易的财产权，是后来频谱拍卖的理论前身。桑多（Richard Sandor）在科斯讣告中作证：科斯的产权研究为美国 1990 年代初的酸雨计划（Acid Rain Program）提供了学术基础。
 

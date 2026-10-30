@@ -140,7 +140,7 @@ Shapiro 的《合法性》前两章是「方法驱动理论」的最佳样本：
 
 **解释主义一翼**（interpretivism）。德沃金（Ronald Dworkin）在 ***《法律帝国》（[Law's Empire](https://openlibrary.org/works/OL19364786W)）***（1986）中主张法律是一种解释性实践（interpretive practice）：法官不是发现规则，而是在「整全性」（law as integrity）的约束下对法律实践作建构性解释（constructive interpretation）。这一立场将在[解释主义与裁判](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)详读，此处只需把它登记为方法论地图上的第三极（概念分析、自然化、解释主义）。
 
-德沃金在《法律帝国》中提出法律实践的「解释性」转向：法律命题的真不是被发现（found）的，而是被建构（constructed）的——法官对法律实践作「建构性解释」（constructive interpretation），使其既尽可能符合（fit）既往的立法与判例材料，又在价值上呈现为最佳证立（justification）。他用「连环小说」（chain novel）作喻：每位法官续写前人留下的章节，必须承接既有情节，又要写出自己眼中最好的下文。法律的整体性（law as integrity）由此成为与公平、正义并列的政治美德：它要求国家以融贯一致的原则之声对所有公民说话。这一立场与概念分析、自然化纲领形成方法论的三足鼎立；本课[解释主义与裁判](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)即由此展开。
+德沃金在《法律帝国》中提出法律实践的「解释性」转向：法律命题的真不是被发现（found）的，而是被建构（constructed）的——法官对法律实践作「建构性解释」（constructive interpretation），使其既尽可能符合（fit）既往的立法与判例材料，又在价值上呈现为最佳证立（justification）。他用「连环小说」（chain novel）作喻：每位法官续写前人留下的章节，必须承接既有情节，又要写出自己眼中最好的下文。整全性（law as integrity）由此成为与公平、正义并列的政治美德：它要求国家以融贯一致的原则之声对所有公民说话。这一立场与概念分析、自然化纲领形成方法论的三足鼎立；本课[解释主义与裁判](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)即由此展开。
 
 > **思考：** 德沃金的「连环小说」要求每位法官对整体论证负责，而大模型生成的「融贯」只是统计意义上的自洽——AI 可以模仿建构性解释的外观，但整全性要求的是对原则的持续担当，而算法最缺的正是这一点。
 

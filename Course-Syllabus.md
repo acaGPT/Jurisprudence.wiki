@@ -701,7 +701,7 @@ All components must be attempted to pass the course. Seminar participation devel
 
 ### 第八单元 · 批判性与跨学科进路（Part VIII — Critical and Interdisciplinary Approaches）
 
-**PVIII.1. 黑格尔对马克思：法律的社会理论** —— 黑格尔的法哲学、伦理生活与辩证法对马克思的历史唯物主义与法律的阶级性格；从理性国家到对法律与国家的批判。
+**PVIII.1. 黑格尔对马克思：法律的社会理论** —— 黑格尔的法哲学、伦理实体与辩证法对马克思的历史唯物主义与法律的阶级性格；从理性国家到对法律与国家的批判。
 
 **PVIII.1. Hegel versus Marx: The Social Theory of Law** — Hegel's philosophy of right, ethical life and the dialectical method against Marx's historical materialism and the class character of law; from the rational state to the critique of law and the state.
 
@@ -716,7 +716,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - <img src="images/marx.png" alt="卡尔·马克思" width="48" height="48"> [Karl Marx (SEP)](https://plato.stanford.edu/entries/marx/)
 - [Hegel, Philosophy of Right (1896 edition, Internet Archive)](https://archive.org/details/cihm_50473)
 
-**PVIII.2. 黑格尔与辩证社会理论** —— 黑格尔的《法哲学原理》；伦理生活（*Sittlichkeit*）；辩证法；从黑格尔到马克思。
+**PVIII.2. 黑格尔与辩证社会理论** —— 黑格尔的《法哲学原理》；伦理实体（*Sittlichkeit*）；辩证法；从黑格尔到马克思。
 
 **PVIII.2. Hegel and Dialectical Social Theory** — Hegel's *Philosophy of Right*; ethical life (*Sittlichkeit*); the dialectical method; from Hegel to Marx.
 

@@ -34,7 +34,6 @@
 | 霍姆斯致波洛克通信集 | Holmes–Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock, 1874–1932 |
 | 霍姆斯实证主义：简短答辩 | Holmes' Positivism — An Addendum |
 | 霍姆斯—波洛克书信集 | Holmes-Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock |
-| 霍姆斯法学论文集 | Collected Legal Papers |
 | 价格理论 | The Theory of Price |
 | 简明经济学百科 | Concise Encyclopedia of Economics |
 | 讲演集 | Speeches |
@@ -97,7 +96,6 @@
 | 法典编纂建议书 | Codification Proposal* |
 | 英国法释义 | Commentaries on the Laws of England |
 | 利维坦 | Leviathan |
-| 一位哲学家与一位普通法学者的对话 | A Dialogue between a Philosopher and a Student of the Common Laws of England |
 | 国家六论 | Les Six livres de la République (Six Books of the Commonwealth) |
 | 论犯罪与刑罚 | Dei delitti e delle pene (On Crimes and Punishments) |
 | 道德与政治哲学原理 | The Principles of Moral and Political Philosophy |
@@ -308,7 +306,7 @@
 | 美狄亚 | Medea |
 | 名人小传 | Brief Lives |
 | 十日谈（霍布斯） | Decameron Physiologicum |
-| 随笔（培根） | Essays (Francis Bacon) |
+| 随笔（培根） | Essays |
 | 物理对话 | Dialogus Physicus |
 | 异端考 | An Historical Narration concerning Heresy |
 | 一位哲学家与一位英格兰普通法学生的对话 | A Dialogue between a Philosopher and a Student of the Common Laws of England |
@@ -688,7 +686,6 @@
 | 加斯金 | J. C. A. Gaskin |
 | 克鲁克（W.） | William Crooke |
 | 滕尼斯 | Ferdinand Tönnies |
-| 爱德华·柯克 | Edward Coke |
 | 奥朗则布 | Aurangzeb |
 | 查理一世 | Charles I |
 | 德川家康 | Tokugawa Ieyasu |
@@ -758,7 +755,7 @@
 | 路径依赖 | path dependence |
 | 颅相学家 | phrenologist |
 | 命令说 | command theory |
-| 权利的相互性 | the reciprocal nature of the problem |
+| 问题的相互性 | the reciprocal nature of the problem |
 | 斯堪的纳维亚现实主义 | Scandinavian legal realism |
 | 酸雨计划 | Acid Rain Program |
 | 替代说 | supersession thesis |
@@ -823,7 +820,7 @@
 | 符合 | fit |
 | 证立 | justification |
 | 连环小说 | chain novel |
-| 法律的整体性 | law as integrity |
+| 整全性 | law as integrity |
 | 教义分析 | doctrinal analysis |
 | 自主性 | autonomy |
 | 法律经济学 | law and economics |
@@ -1014,7 +1011,8 @@
 | 宪法法院 | Verfassungsgerichtshof |
 | 维也纳法学派 | Wiener rechtstheoretische Schule (Vienna School of Legal Theory) |
 | 奥地利学派 | Austrian School of Economics |
-| 法律虚构 | legal fiction |
+| 法律虚构（凯尔森义） | legal fiction |
+| 法律拟制（梅因义） | legal fiction |
 | 假设 | hypothesis |
 | 假设性的基础规范 | hypothetical basic norm |
 | 预设 | vorausgesetzt (presupposed) |
@@ -1122,7 +1120,7 @@
 | 知识 | knowledge |
 | 游戏 | play |
 | 审美经验 | aesthetic experience |
-| 社会性（菲尼斯义） | sociability (friendship) |
+| 社会性（菲尼斯义） | sociability |
 | 友谊 | friendship |
 | 「宗教」（菲尼斯义） | 'religion' |
 | 处于传递之中的生命 | life-in-its-transmission |
