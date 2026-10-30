@@ -109,11 +109,11 @@ if you do not keep it--and nothing else.<!-- original:end -->不履行则须赔�
 本章所引文献的版本信息如下。
 - Holmes, O. W. (ed.) (1873) *Commentaries on American Law* (12th edn of James Kent), Boston: Little, Brown.
 - Holmes, O. W. (1881) *The Common Law*, Boston: Little, Brown. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/2449)
-- Holmes, O. W. (1897) 'The Path of the Law', *Harvard Law Review*, vol. 10, no. 8, pp. 457–478.[^oa-7f3ec306da433a25]
-- Holmes, O. W. (1899) 'The Theory of Legal Interpretation', *Harvard Law Review*, vol. 12, no. 6, pp. 417–420.[^oa-e1317d3dd86eea4b]
-- Holmes, O. W. (1899) 'Law in Science and Science in Law', *Harvard Law Review*, vol. 12, no. 7, pp. 443–463.[^oa-bd8a5b93ea5454d4]
+- Holmes, O. W. (1897) 'The Path of the Law', *Harvard Law Review*, vol. 10, no. 8, pp. 457–478. [→ doi.org](https://doi.org/10.2307/1322028)
+- Holmes, O. W. (1899) 'The Theory of Legal Interpretation', *Harvard Law Review*, vol. 12, no. 6, pp. 417–420. [→ doi.org](https://doi.org/10.2307/1321531)
+- Holmes, O. W. (1899) 'Law in Science and Science in Law', *Harvard Law Review*, vol. 12, no. 7, pp. 443–463. [→ doi.org](https://doi.org/10.2307/1321177)
 - Holmes, O. W. (1915) 'Ideals and Doubts', *Illinois Law Review*, vol. 10, pp. 1–4.
-- Holmes, O. W. (1918) 'Natural Law', *Harvard Law Review*, vol. 32, no. 1, pp. 40–44.[^oa-709559d1eac2c0c0]
+- Holmes, O. W. (1918) 'Natural Law', *Harvard Law Review*, vol. 32, no. 1, pp. 40–44. [→ doi.org](https://doi.org/10.2307/1327676)
 - Holmes, O. W. (1920) *Collected Legal Papers*, New York: Harcourt, Brace. [→ archive.org](https://archive.org/details/collectedlegalpa00holm)
 - Lochner v. New York, 198 U.S. 45 (1905) (Holmes, J., dissenting). [→ Wikisource](https://en.wikisource.org/wiki/Lochner_v._New_York)
 - Schenck v. United States, 249 U.S. 47 (1919). [→ Wikisource](https://en.wikisource.org/wiki/Schenck_v._United_States)
@@ -121,18 +121,18 @@ if you do not keep it--and nothing else.<!-- original:end -->不履行则须赔�
 - Pennsylvania Coal Co. v. Mahon, 260 U.S. 393 (1922). [→ Justia](https://supreme.justia.com/cases/federal/us/260/393/)
 - Gitlow v. New York, 268 U.S. 652 (1925) (Holmes, J., dissenting). [→ Wikisource](https://en.wikisource.org/wiki/Gitlow_v._New_York)
 - Holmes, O. W. and Pollock, F. (1941) *Holmes-Pollock Letters: The Correspondence of Mr. Justice Holmes and Sir Frederick Pollock, 1874–1932*, ed. M. D. Howe, 2 vols., Cambridge, MA: Harvard University Press.
-- Holmes, O. W. (1946) *Touched with Fire: Civil War Letters and Diary of Oliver Wendell Holmes, Jr.*, ed. M. D. Howe, Cambridge, MA: Harvard University Press.[^oa-b683f4aab96197d4]
+- Holmes, O. W. (1946) *Touched with Fire: Civil War Letters and Diary of Oliver Wendell Holmes, Jr.*, ed. M. D. Howe, Cambridge, MA: Harvard University Press. [→ doi.org](https://doi.org/10.4159/harvard.9780674430082)
 - Maine, H. S. (1861) *Ancient Law*, London: John Murray. [→ Project Gutenberg](https://www.gutenberg.org/ebooks/22910)
-- Pound, R. (1908) 'Mechanical Jurisprudence', *Columbia Law Review*, vol. 8, no. 8, pp. 605–623.[^oa-4f21fb81c311d6b9]
+- Pound, R. (1908) 'Mechanical Jurisprudence', *Columbia Law Review*, vol. 8, no. 8, pp. 605–623. [→ doi.org](https://doi.org/10.2307/1108954)
 - Pound, R. (1921) *The Spirit of the Common Law*, Boston: Marshall Jones. [→ archive.org](https://archive.org/details/spiritofcommonla00pounuoft)
 - Frank, J. (1930) *Law and the Modern Mind*, New York: Brentano's.
-- Llewellyn, K. N. (1931) 'Some Realism about Realism: Responding to Dean Pound', *Harvard Law Review*, vol. 44, no. 8, pp. 1222–1264.[^oa-9a484f793c2c48a1]
-- Hart, H. L. A. (1959) 'Scandinavian Realism', *Cambridge Law Journal*, vol. 17, no. 2, pp. 233–240.[^oa-e0cc77692eaf4c05]
+- Llewellyn, K. N. (1931) 'Some Realism about Realism: Responding to Dean Pound', *Harvard Law Review*, vol. 44, no. 8, pp. 1222–1264. [→ doi.org](https://doi.org/10.2307/1332182)
+- Hart, H. L. A. (1959) 'Scandinavian Realism', *Cambridge Law Journal*, vol. 17, no. 2, pp. 233–240. [→ doi.org](https://doi.org/10.1017/s0008197300007650)
 - Grey, T. C. (1983) 'Langdell's Orthodoxy', *University of Pittsburgh Law Review*, vol. 45, pp. 1–53.
-- Schauer, F. (1988) 'Formalism', *Yale Law Journal*, vol. 97, no. 4, pp. 509–548.[^oa-d42caaa35241a352]
+- Schauer, F. (1988) 'Formalism', *Yale Law Journal*, vol. 97, no. 4, pp. 509–548. [→ doi.org](https://doi.org/10.2307/796369)
 - Novick, S. M. (1989) *Honorable Justice: The Life of Oliver Wendell Holmes*, Boston: Little, Brown.
 - Posner, R. A. (1990) *The Problems of Jurisprudence*, Cambridge, MA: Harvard University Press.
-- White, G. E. (1993) *Justice Oliver Wendell Holmes: Law and the Inner Self*, New York: Oxford University Press.[^oa-cbba602ad7901a75]
+- White, G. E. (1993) *Justice Oliver Wendell Holmes: Law and the Inner Self*, New York: Oxford University Press. [→ doi.org](https://doi.org/10.1093/oso/9780195081824.001.0001)
 - Alschuler, A. W. (2000) *Law without Values: The Life, Work, and Legacy of Justice Holmes*, Chicago: University of Chicago Press.
 - Leiter, B. (2007) *Naturalizing Jurisprudence: Essays on American Legal Realism and Naturalism in Legal Philosophy*, Oxford: Oxford University Press.
 - 霍姆斯：《普通法》，冉昊、姚中秋译，北京：中国政法大学出版社，2006 年。
@@ -150,23 +150,3 @@ if you do not keep it--and nothing else.<!-- original:end -->不履行则须赔�
 This chapter is authored by iLINGBIN. All rights reserved: without prior written permission, the material may not be reproduced, adapted, compiled, translated, uploaded online, made into derivative teaching materials, or used commercially. Lecturing, projection and photocopying for teaching purposes within the classroom fall within the permitted scope; public publication, online disclosure, commercial training or secondary adaptation require prior written consent. See the [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE) file at the repository root.
 
 © 2026 iLINGBIN. All Rights Reserved.
-
-[^oa-7f3ec306da433a25]: 1897; The Path of the Law [DOI](https://doi.org/10.2307/1322028)
-
-[^oa-e1317d3dd86eea4b]: Oliver Wendell Holmes; 1899; The Theory of Legal Interpretation [DOI](https://doi.org/10.2307/1321531)
-
-[^oa-bd8a5b93ea5454d4]: Oliver Wendell Holmes; 1899; Law in Science and Science in Law [DOI](https://doi.org/10.2307/1321177)
-
-[^oa-709559d1eac2c0c0]: Oliver Wendell Holmes; 1918; Natural Law [DOI](https://doi.org/10.2307/1327676)
-
-[^oa-b683f4aab96197d4]: 1946; Touched with Fire [DOI](https://doi.org/10.4159/harvard.9780674430082)
-
-[^oa-4f21fb81c311d6b9]: Roscoe Pound; 1908; Mechanical Jurisprudence [DOI](https://doi.org/10.2307/1108954)
-
-[^oa-9a484f793c2c48a1]: Karl N. Llewellyn; 1931; Some Realism about Realism: Responding to Dean Pound [DOI](https://doi.org/10.2307/1332182)
-
-[^oa-e0cc77692eaf4c05]: H. L. A. Hart; 1959; Scandinavian Realism [DOI](https://doi.org/10.1017/s0008197300007650)
-
-[^oa-d42caaa35241a352]: Frederick Schauer; 1988; Formalism [DOI](https://doi.org/10.2307/796369)
-
-[^oa-cbba602ad7901a75]: G Edward White; 1993; Justice Oliver Wendell Holmes Law and the Inner Self [DOI](https://doi.org/10.1093/oso/9780195081824.001.0001)

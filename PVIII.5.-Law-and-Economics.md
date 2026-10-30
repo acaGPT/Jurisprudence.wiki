@@ -22,11 +22,11 @@
 
 ## 三、思想源流：从边沁到芝加哥学派
 
-法律经济学的自觉化系于几个具体的人与一所具体的大学，而科斯（Ronald H. Coase）的路径是其中最典型的一条：他一九二九年十月入伦敦政治经济学院，一九三七年发表〈企业的性质〉（The Nature of the Firm）[^oa-721d8ff426098086]，率先提出以交易成本解释企业边界的思路；一九五一年移居美国，先后执教于布法罗大学与弗吉尼亚大学；一九六四年赴芝加哥大学法学院，接任《法与经济学杂志》主编，执掌该刊直至一九八二年。一九八八年，他将《企业的性质》《社会成本问题》等论文结集为《企业、市场与法律》（The Firm, the Market, and the Law），并以一篇导言交代了这些研究的来龙去脉。一九九一年，科斯因「发现并阐明交易成本与财产权对于制度结构与经济运行的意义」获诺贝尔经济学奖。他的生平与全部作品年表，另见人物百科[科斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Coase.-Life-and-Works)。
+法律经济学的自觉化系于几个具体的人与一所具体的大学，而科斯（Ronald H. Coase）的路径是其中最典型的一条：他一九二九年十月入伦敦政治经济学院，一九三七年发表〈企业的性质〉（The Nature of the Firm），率先提出以交易成本解释企业边界的思路；一九五一年移居美国，先后执教于布法罗大学与弗吉尼亚大学；一九六四年赴芝加哥大学法学院，接任《法与经济学杂志》主编，执掌该刊直至一九八二年。一九八八年，他将《企业的性质》《社会成本问题》等论文结集为《企业、市场与法律》（The Firm, the Market, and the Law），并以一篇导言交代了这些研究的来龙去脉。一九九一年，科斯因「发现并阐明交易成本与财产权对于制度结构与经济运行的意义」获诺贝尔经济学奖。他的生平与全部作品年表，另见人物百科[科斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Coase.-Life-and-Works)。
 
 法律经济学并非二十世纪的凭空创造。它的纲领——以后果、而非以教义或直觉评价法律——可以上溯到边沁（Jeremy Bentham）的功利主义：边沁主张以快乐与痛苦的计算衡量法律制度的优劣，立法者的任务是实现「最大多数人的最大幸福」。这一纲领的革命性在于把法律从神圣与传统的庇护下拉到后果的天平上；它的困难则在于衡量工具——快乐与痛苦如何度量、如何在人际之间比较，始终没有可操作的答案（功利主义作为正义理论的展开，见本课程[正义理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)一章）。二十世纪上半叶，美国旧制度经济学派的康芒斯（John R. Commons）等人也曾关注法律与经济秩序的相互构成，但其分析偏于制度描述，缺少统一的理论工具。法律经济学的新颖之处不在于第一次把法律与经济并置，而在于它带来了一套可操作的衡量工具：现代价格理论。
 
-学派的自觉化，则是在芝加哥大学特定的学术土壤中发生的。二十世纪中叶的芝加哥经济学，已由奈特（Frank Knight）与西蒙斯（Henry Simons）等人奠定了一种独特的气质：坚持价格理论的解释力，同时对政府干预保持方法论的怀疑；反垄断、公用事业与政府管制这些处在法学与经济学交界的问题，早已进入芝加哥的研究与课堂。迪雷克托（Aaron Director）正是这一传统伸向法学院的代表人物。一九五八年，他在芝加哥大学法学院创办《法与经济学杂志》（Journal of Law and Economics），为交叉研究立下制度化的园地；刊物早期关注的主要是反垄断与产业管制——这一取向后来被称为「旧」法律经济学。两年后，科斯（Ronald H. Coase）在该刊发表〈社会成本问题〉（The Problem of Social Cost）[^oa-330edc9fd542fbe9]，以交易成本的视角重写了外部性问题的全部提法（第四节详述），分析的疆域随之从特定行业扩展到全部法律领域，「新」法律经济学由此发端。一份刊物、一篇论文，使「法律的经济分析」从零散的先声变为自觉的学派纲领。
+学派的自觉化，则是在芝加哥大学特定的学术土壤中发生的。二十世纪中叶的芝加哥经济学，已由奈特（Frank Knight）与西蒙斯（Henry Simons）等人奠定了一种独特的气质：坚持价格理论的解释力，同时对政府干预保持方法论的怀疑；反垄断、公用事业与政府管制这些处在法学与经济学交界的问题，早已进入芝加哥的研究与课堂。迪雷克托（Aaron Director）正是这一传统伸向法学院的代表人物。一九五八年，他在芝加哥大学法学院创办《法与经济学杂志》（Journal of Law and Economics），为交叉研究立下制度化的园地；刊物早期关注的主要是反垄断与产业管制——这一取向后来被称为「旧」法律经济学。两年后，科斯（Ronald H. Coase）在该刊发表〈社会成本问题〉（The Problem of Social Cost），以交易成本的视角重写了外部性问题的全部提法（第四节详述），分析的疆域随之从特定行业扩展到全部法律领域，「新」法律经济学由此发端。一份刊物、一篇论文，使「法律的经济分析」从零散的先声变为自觉的学派纲领。
 
 > **思考：** 波斯纳把法律经济学追溯为边沁事业的「复活」：如果衡量工具从快乐计算换成支付意愿，这个纲领是更强了还是更危险了？
 
@@ -36,7 +36,7 @@
 
 ## 四、科斯定理与交易成本
 
-〈社会成本问题〉并非为「定理」而作。论文脚注自述，此文源于科斯当时进行的广播政治经济学研究——一九五九年他在《法与经济学杂志》发表的〈联邦通讯委员会〉（The Federal Communications Commission）[^oa-4a396a5ec43c1ca7]已隐含同一论旨，评论者的反应促使他把论证从频谱分配的语境中抽离出来，写成更具一般性的文章。文章刊出后，芝加哥大学的经济学家们起初并不信服；斯蒂格勒（George J. Stigler）亲历了那场争论，也正是他后来把科斯的洞见命名为「科斯定理」（the Coase theorem）——这个科斯本人从未使用过的名称，此后承载了远超原文的解读与误读。
+〈社会成本问题〉并非为「定理」而作。论文脚注自述，此文源于科斯当时进行的广播政治经济学研究——一九五九年他在《法与经济学杂志》发表的〈联邦通讯委员会〉（The Federal Communications Commission）已隐含同一论旨，评论者的反应促使他把论证从频谱分配的语境中抽离出来，写成更具一般性的文章。文章刊出后，芝加哥大学的经济学家们起初并不信服；斯蒂格勒（George J. Stigler）亲历了那场争论，也正是他后来把科斯的洞见命名为「科斯定理」（the Coase theorem）——这个科斯本人从未使用过的名称，此后承载了远超原文的解读与误读。
 
 〈社会成本问题〉开篇即向庇古传统发难。面对工厂烟尘损害居民这类情形，经济学的通行处理是责令厂主赔偿、按烟尘量征税、或将工厂迁出居民区；科斯断言这些方案「并不必然、甚至通常并不合意」，因为传统问法遮蔽了问题的真正结构：<!-- original:start -->The question is commonly thought of as one in which A inflicts harm on B and what has to be decided is: how should we restrain A? But this is wrong. We are dealing with a problem of a reciprocal nature. To avoid the harm to B would inflict harm on A. The real question that has to be decided is: should A be allowed to harm B or should B be allowed to harm A?<!-- original:end -->（问题通常被想成：A 侵害了 B，要决定的是如何约束 A。但这是错的。我们面对的是一个相互性的问题：避免对 B 的损害就会对 A 造成损害。真正要决定的问题是：应当允许 A 损害 B，还是允许 B 损害 A？）「相互性」（reciprocal nature）的论旨由此确立：烟尘之害并非单方向的加害，而是两种互不相容的用途之间的冲突——问题的实质是比较两种损害孰轻孰重，「避免那个更严重的损害」。
 
@@ -50,13 +50,13 @@
 
 卡拉布雷西（Guido Calabresi）一九三二年生于意大利米兰，一九三九年随家移居美国，一九五九年起执教耶鲁法学院，一九八五至一九九四年任院长，一九九四年出任联邦第二巡回上诉法院法官。
 
-科斯定理提供的是方法论，它的解释力要在各部门法中兑现。首先是财产法。德姆塞茨（Harold Demsetz）一九六七年的论文〈走向财产权理论〉（Toward a Theory of Property Rights）为财产权的发生提供了一个经济学解释：财产权的首要功能，在于引导激励以实现外部性更大的内部化——<!-- original:start -->"Internalizing" such effects refers to a process, usually a change in property rights, that enables these effects to bear (in greater degree) on all interacting persons. A primary function of property rights is that of guiding incentives to achieve a greater internalization of externalities.<!-- original:end -->（「内部化」这类效果，指的是一个过程——通常是财产权的变更——使这些效果在更大程度上落到全部相互作用的当事人身上。财产权的一项首要功能，就是引导激励以实现外部性更大的内部化。）他的著名例证是拉布拉多半岛印第安人的猎场制度：皮毛贸易兴起使海狸的商业价值陡增，过度捕猎的外部成本随之放大，而森林动物领地范围有限、圈定与守护的成本相对低廉，私有猎场于是在这一带自发形成——财产权不是被发明的，而是在内部化的收益超过其设立与维护成本的地方长出来的。与这一发生学互补，卡拉布雷西与麦乐美（Guido Calabresi & A. Douglas Melamed）一九七二年的论文[^oa-99f24d9f8c151b74]提供了一套规则分类的框架术语：受法律保护的法益，可以由「财产规则」（property rule，非经自愿交易不得移转）、「责任规则」（liability rule，可以强制移转但须补偿）保护，或属于「不可让与」（inalienability）之物；这套术语为「以何种方式保护权利」提供了精确的问法，其规范层面的展开则属下一章。
+科斯定理提供的是方法论，它的解释力要在各部门法中兑现。首先是财产法。德姆塞茨（Harold Demsetz）一九六七年的论文〈走向财产权理论〉（Toward a Theory of Property Rights）为财产权的发生提供了一个经济学解释：财产权的首要功能，在于引导激励以实现外部性更大的内部化——<!-- original:start -->"Internalizing" such effects refers to a process, usually a change in property rights, that enables these effects to bear (in greater degree) on all interacting persons. A primary function of property rights is that of guiding incentives to achieve a greater internalization of externalities.<!-- original:end -->（「内部化」这类效果，指的是一个过程——通常是财产权的变更——使这些效果在更大程度上落到全部相互作用的当事人身上。财产权的一项首要功能，就是引导激励以实现外部性更大的内部化。）他的著名例证是拉布拉多半岛印第安人的猎场制度：皮毛贸易兴起使海狸的商业价值陡增，过度捕猎的外部成本随之放大，而森林动物领地范围有限、圈定与守护的成本相对低廉，私有猎场于是在这一带自发形成——财产权不是被发明的，而是在内部化的收益超过其设立与维护成本的地方长出来的。与这一发生学互补，卡拉布雷西与麦乐美（Guido Calabresi & A. Douglas Melamed）一九七二年的论文提供了一套规则分类的框架术语：受法律保护的法益，可以由「财产规则」（property rule，非经自愿交易不得移转）、「责任规则」（liability rule，可以强制移转但须补偿）保护，或属于「不可让与」（inalienability）之物；这套术语为「以何种方式保护权利」提供了精确的问法，其规范层面的展开则属下一章。
 
 合同法的情形最为直观：自愿交易本身就是把资源移向估价更高者的机制，合同法的任务因而是降低交易的成本与不确定性，而非干预交易的内容。由此出发，违约救济获得了系统的效率解释：约定损害赔偿条款可以理解为当事人对风险的预先分配；而「有效违约」（efficient breach）的命题——当履行的成本超过履行对守约方的价值时，以损害赔偿替代实际履行对双方都更好——则把违约从纯粹的「不法」改写为一种可以比较成本的备选方案。这一读法在教义上极具争议，但它显示了经济分析的改造力：连「合同必须信守」这样的道德直觉，也被追问其成本结构。
 
-侵权法的枢纽文本是卡拉布雷西一九七〇年的 ***《事故的成本》（[The Costs of Accidents](https://openlibrary.org/works/OL485898W)）***。早在一九六一年〈风险分配与侵权法的若干思考〉[^oa-60ff24abe7a05ddb]中，他已提出把侵权法的目标理解为事故成本的最小化；在《事故的成本》中，这一纲领被展开为完整的框架：事故造成的总社会成本包括事故损失本身、预防事故的注意成本与分散损失的管理成本，良善的侵权规则应当使三者之和最小。由此派生出他著名的配置原则：责任应当落在「成本最低的避免者」（cheapest cost avoider）身上——即能够以最低成本预防事故或分散损失的那一方。注意这一原则与科斯定理的亲缘关系：它正是「模拟市场」方法在侵权法中的具体形态——在交易不可行的地方，由法院把责任配置给假如交易可行时市场会选中的角色。
+侵权法的枢纽文本是卡拉布雷西一九七〇年的 ***《事故的成本》（[The Costs of Accidents](https://openlibrary.org/works/OL485898W)）***。早在一九六一年〈风险分配与侵权法的若干思考〉中，他已提出把侵权法的目标理解为事故成本的最小化；在《事故的成本》中，这一纲领被展开为完整的框架：事故造成的总社会成本包括事故损失本身、预防事故的注意成本与分散损失的管理成本，良善的侵权规则应当使三者之和最小。由此派生出他著名的配置原则：责任应当落在「成本最低的避免者」（cheapest cost avoider）身上——即能够以最低成本预防事故或分散损失的那一方。注意这一原则与科斯定理的亲缘关系：它正是「模拟市场」方法在侵权法中的具体形态——在交易不可行的地方，由法院把责任配置给假如交易可行时市场会选中的角色。
 
-刑法也许是经济分析最出人意料的领地。贝克尔一九六八年的论文〈犯罪与惩罚：经济学方法〉（Crime and Punishment: An Economic Approach）[^oa-02f2aabb4ddd7b3d]把潜在违法者建模为比较预期成本与预期收益的理性行动者：犯罪行为取决于被查获的概率、惩罚的严厉程度与违法的所得，刑罚因此可以被理解为对罪行的「定价」。由此推出的最优执法理论区分了两类政策变量：提高查获概率需要实际的警力与司法开支，而提高法定罚金则几乎无成本——模型因此偏好「低概率、高罚金」的组合，并为罚金相对于监禁的优先性提供了论证。这一模型把刑事政策的全部要素转写为威慑的算术，其解释力与局限同样醒目：它对财产犯罪的刻画相当成功，对激情犯罪与规范内化的行为则明显单薄——模型暴露的边界，本身也是本章思考题的主题。
+刑法也许是经济分析最出人意料的领地。贝克尔一九六八年的论文〈犯罪与惩罚：经济学方法〉（Crime and Punishment: An Economic Approach）把潜在违法者建模为比较预期成本与预期收益的理性行动者：犯罪行为取决于被查获的概率、惩罚的严厉程度与违法的所得，刑罚因此可以被理解为对罪行的「定价」。由此推出的最优执法理论区分了两类政策变量：提高查获概率需要实际的警力与司法开支，而提高法定罚金则几乎无成本——模型因此偏好「低概率、高罚金」的组合，并为罚金相对于监禁的优先性提供了论证。这一模型把刑事政策的全部要素转写为威慑的算术，其解释力与局限同样醒目：它对财产犯罪的刻画相当成功，对激情犯罪与规范内化的行为则明显单薄——模型暴露的边界，本身也是本章思考题的主题。
 
 纵观四节，部门法经济分析展示了同一套工具的统一性：财产权、合同救济、侵权责任与刑罚，被逐一转写为交易成本、外部性与激励的语言，并给出可检验的推论。这是实证分析一翼的成就；至于这些解释能否以及在何种意义上支持「法律应当追求效率」的规范结论，则是下一节的问题。
 
@@ -70,7 +70,7 @@
 
 与规范主张配套的还有一个实证假说：普通法的实际演变呈现出效率倾向——法官们的判例积累，仿佛在无形中模拟着市场会达成的结果。这一「普通法效率假说」把实证与规范两翼接合起来：如果普通法本来就趋向效率，那么以效率指导裁判不过是挑明既有的逻辑。但正是在这一接合处，问题开始堆积。
 
-问题可以分三层提出（其系统论证属下一章，此处只划出问题域）。第一层是衡量：支付意愿以既有财富为前提，同一份损害对穷人与富人折算出不同的货币值，「总财富最大」因此无法与分配问题切割。第二层是价值论：德沃金（Ronald Dworkin）一九八〇年发表〈财富是价值吗？〉（Is Wealth a Value?）[^oa-e807277b086ec3c9]，直接追问财富最大化究竟是不是一个值得追求的目标——财富之为物，是目的本身，还是实现其他价值的工具？如果是工具，那么以它最大化作为裁判标准，就是把手段误当作了目的。第三层是权利：以社会总财富为名的计算，能否压倒个人持有的权利？「权利作为王牌」（rights as trumps）的论旨——见本课程[权利理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)一章——正是对此类总量推理的一般限制。科尔曼（Jules Coleman）在《市场、道德与法律》（Markets, Morals and the Law，1988）中给出的平衡视角可作本节的收束：经济分析是理解法律的强有力工具，但市场逻辑有其边界，法律中有些承诺——例如对权利的尊重——不能还原为成本收益的核算。波斯纳与德沃金之间关于效率与权利的正面交锋，是下一章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的主体。
+问题可以分三层提出（其系统论证属下一章，此处只划出问题域）。第一层是衡量：支付意愿以既有财富为前提，同一份损害对穷人与富人折算出不同的货币值，「总财富最大」因此无法与分配问题切割。第二层是价值论：德沃金（Ronald Dworkin）一九八〇年发表〈财富是价值吗？〉（Is Wealth a Value?），直接追问财富最大化究竟是不是一个值得追求的目标——财富之为物，是目的本身，还是实现其他价值的工具？如果是工具，那么以它最大化作为裁判标准，就是把手段误当作了目的。第三层是权利：以社会总财富为名的计算，能否压倒个人持有的权利？「权利作为王牌」（rights as trumps）的论旨——见本课程[权利理论](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)一章——正是对此类总量推理的一般限制。科尔曼（Jules Coleman）在《市场、道德与法律》（Markets, Morals and the Law，1988）中给出的平衡视角可作本节的收束：经济分析是理解法律的强有力工具，但市场逻辑有其边界，法律中有些承诺——例如对权利的尊重——不能还原为成本收益的核算。波斯纳与德沃金之间关于效率与权利的正面交锋，是下一章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)的主体。
 
 > **思考：** 波斯纳说财富最大化比功利主义更尊重个人：支付意愿以既有财富为前提，这个「前提」会不会恰好吞掉了他要回避的分配问题？
 
@@ -100,10 +100,10 @@
 - Coleman, J. L. (1988) Markets, Morals and the Law, Cambridge: Cambridge University Press. [→ Open Library](https://openlibrary.org/works/OL4114255W)
 
 *本章补充文献：*
-- Coase, R. H. (1937) 'The Nature of the Firm', Economica, n.s., vol. 4, no. 16, pp. 386-405.
-- Coase, R. H. (1959) 'The Federal Communications Commission', Journal of Law and Economics, vol. 2, pp. 1-40.
+- Coase, R. H. (1937) 'The Nature of the Firm', Economica, n.s., vol. 4, no. 16, pp. 386-405. [→ doi.org](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x)
+- Coase, R. H. (1959) 'The Federal Communications Commission', Journal of Law and Economics, vol. 2, pp. 1-40. [→ doi.org](https://doi.org/10.1086/466549)
 - Coase, R. H. (1988) The Firm, the Market, and the Law, Chicago: University of Chicago Press.
-- Calabresi, G. (1961) 'Some Thoughts on Risk Distribution and the Law of Torts', Yale Law Journal, vol. 70, pp. 499-553.
+- Calabresi, G. (1961) 'Some Thoughts on Risk Distribution and the Law of Torts', Yale Law Journal, vol. 70, pp. 499-553. [→ doi.org](https://doi.org/10.2307/794261)
 - Calabresi, G. & Melamed, A. D. (1972) 'Property Rules, Liability Rules, and Inalienability: One View of the Cathedral', Harvard Law Review, vol. 85, pp. 1089-1128. [→ doi.org](https://doi.org/10.2307/1340059)
 - Demsetz, H. (1967) 'Toward a Theory of Property Rights', American Economic Review, vol. 57, no. 2, pp. 347-359. [→ JSTOR](https://www.jstor.org/stable/1821637)
 - Becker, G. S. (1957) The Economics of Discrimination, Chicago: University of Chicago Press.
@@ -135,19 +135,3 @@
 This chapter is authored by iLINGBIN. All rights reserved: without prior written permission, the material may not be reproduced, adapted, compiled, translated, uploaded online, made into derivative teaching materials, or used commercially. Lecturing, projection and photocopying for teaching purposes within the classroom fall within the permitted scope; public publication, online disclosure, commercial training or secondary adaptation require prior written consent. See the [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE) file at the repository root.
 
 © 2026 iLINGBIN. All Rights Reserved.
-
-## 引证注释
-
-[^oa-330edc9fd542fbe9]: R. H. Coase; 1960; The Problem of Social Cost [DOI](https://doi.org/10.1086/466560)
-
-[^oa-721d8ff426098086]: Ronald H. Coase; 1937; The Nature of the Firm [DOI](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x)
-
-[^oa-4a396a5ec43c1ca7]: R. H. Coase; 1959; The Federal Communications Commission [DOI](https://doi.org/10.1086/466549)
-
-[^oa-60ff24abe7a05ddb]: Guido Calabresi; 1961; Some Thoughts on Risk Distribution and the Law of Torts [DOI](https://doi.org/10.2307/794261)
-
-[^oa-02f2aabb4ddd7b3d]: Gary S. Becker; 1968; Crime and Punishment: An Economic Approach [DOI](https://doi.org/10.1086/259394)
-
-[^oa-99f24d9f8c151b74]: Guido Calabresi, A. Douglas Melamed; 1972; Property Rules, Liability Rules, and Inalienability: One View of the Cathedral [DOI](https://doi.org/10.2307/1340059)
-
-[^oa-e807277b086ec3c9]: Ronald M. Dworkin; 1980; Is Wealth a Value? [DOI](https://doi.org/10.1086/467636)
