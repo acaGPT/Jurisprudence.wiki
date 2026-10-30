@@ -1,6 +1,6 @@
 # 第八单元第 5 章　法律经济学（Law and Economics）
 
-> **本章目标。** 本文是《法理学》课程第八单元第 5 章「法律经济学」（大纲章名「法律与经济学」，亦称法经济学）的课前概览，面向无法理学、哲学、宪法学与法律史先修课程的法学院一年级学生。全文围绕一个总问题展开——法律规则能否、以及应否以效率作为评价准绳？为回答这一问题，本章依次考察法律经济学的思想源流、核心分析工具、部门法应用与规范主张，并交代主要批评的去向。科斯定理的机制细节已有专页[科斯定理](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.5.b.-Coase-Theorem)，本章只讲到枢纽层面；定理提出者科斯的生平与作品年表见人物百科[科斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Coase.-Life-and-Works)。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章目标。** 本文是《法理学》课程第八单元第 5 章「法律经济学」（亦称法经济学）的课前概览，面向无法理学、哲学、宪法学与法律史先修课程的法学院一年级学生。全文围绕一个总问题展开——法律规则能否、以及应否以效率作为评价准绳？为回答这一问题，本章依次考察法律经济学的思想源流、核心分析工具、部门法应用与规范主张，并交代主要批评的去向。科斯定理的机制细节已有专页[科斯定理](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.5.b.-Coase-Theorem)，本章只讲到枢纽层面；定理提出者科斯的生平与作品年表见人物百科[科斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Coase.-Life-and-Works)。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：效率如何成为法律问题
 
