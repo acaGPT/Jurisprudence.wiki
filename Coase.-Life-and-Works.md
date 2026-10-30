@@ -1,6 +1,6 @@
 # 科斯：生平及其作品（Coase: Life and Works）
 
-> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为科斯（Ronald H. Coase，1910–2013），面向法学院一年级学生。他的理论——交易成本（transaction costs）与企业的边界、权利的相互性与科斯定理（Coase theorem）——在课程大纲中属第八单元第 5 章[法律与经济学](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与第 6 章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；法理学与经济学的一般关系另见[什么是法理学](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为科斯（Ronald H. Coase，1910–2013），面向法学院一年级学生。他的理论——交易成本（transaction costs）与企业的边界、权利的相互性与科斯定理（Coase theorem）——在课程大纲中属第八单元第 5 章[法律经济学](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)与第 6 章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)；法理学与经济学的一般关系另见[什么是法理学](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 <img src="images/coase.png" alt="罗纳德·科斯肖像（芝加哥大学法学院 2003 年摄，署名许可）" width="200">
 
@@ -34,9 +34,9 @@
 
 到美国后，科斯先后任教于布法罗大学（University of Buffalo，1951–1958）与弗吉尼亚大学（University of Virginia，1959–1964），中间一年（1958–1959）在斯坦福大学行为科学高级研究中心。在弗吉尼亚期间，他研究了联邦通讯委员会（Federal Communications Commission）——美国广播业的管制机构，包括无线电频谱的分配。1959 年发表的 ***《联邦通讯委员会》（The Federal Communications Commission）*** 一文批评行政配给频谱的程序，主张频谱的使用权应由价格机制配置、给出价最高者，并由此申论产权制度的理据：权利的界定是市场交易的先决条件。
 
-芝加哥大学的经济学家们认为这篇文章有一处错误。文章本已由迪雷克托（Aaron Director）新创刊的 ***《法与经济学杂志》（Journal of Law and Economics）*** 相中，迪雷克托请他到芝加哥当面辩明。1960 年春的一个晚上，辩论在迪雷克托家中进行，在座的有弗里德曼（Milton Friedman）、斯蒂格勒（George Stigler）、哈伯格（Arnold Harberger）、贝利（Martin Bailey）、凯塞尔（Reuben Kessel）、刘易斯（Gregg Lewis）、麦吉（John McGee）与明茨（Lloyd Mints）。斯蒂格勒后来记下了那晚的票数变化：<!-- original:start -->In the course of two hours of argument the vote went from twenty against and one for Coase to twenty-one for Coase.<!-- original:end -->（在两小时的辩论中，票数从二十票反对、一票支持科斯，变成了二十一票支持科斯。）科斯应约把论证写成文章，即 ***《社会成本问题》（[The Problem of Social Cost](https://www.law.uchicago.edu/sites/default/files/file/coase-problem.pdf)）***（1960），发表于《法与经济学杂志》第 3 卷——卷期作 1960 年 10 月，实际印行迟至 1961 年初。他在诺贝尔奖自述中说，若不是芝加哥诸君认定他有错，这篇文章多半不会被写出来。
+芝加哥大学的经济学家们认为这篇文章有一处错误。文章本已由迪雷克托（Aaron Director）新创刊的 ***《法律经济学杂志》（Journal of Law and Economics）*** 相中，迪雷克托请他到芝加哥当面辩明。1960 年春的一个晚上，辩论在迪雷克托家中进行，在座的有弗里德曼（Milton Friedman）、斯蒂格勒（George Stigler）、哈伯格（Arnold Harberger）、贝利（Martin Bailey）、凯塞尔（Reuben Kessel）、刘易斯（Gregg Lewis）、麦吉（John McGee）与明茨（Lloyd Mints）。斯蒂格勒后来记下了那晚的票数变化：<!-- original:start -->In the course of two hours of argument the vote went from twenty against and one for Coase to twenty-one for Coase.<!-- original:end -->（在两小时的辩论中，票数从二十票反对、一票支持科斯，变成了二十一票支持科斯。）科斯应约把论证写成文章，即 ***《社会成本问题》（[The Problem of Social Cost](https://www.law.uchicago.edu/sites/default/files/file/coase-problem.pdf)）***（1960），发表于《法律经济学杂志》第 3 卷——卷期作 1960 年 10 月，实际印行迟至 1961 年初。他在诺贝尔奖自述中说，若不是芝加哥诸君认定他有错，这篇文章多半不会被写出来。
 
-1964 年，科斯转任芝加哥大学法学院经济学教授，并接任《法与经济学杂志》主编，直至 1982 年。贝克尔（Gary Becker）说，据他所知这是第一所延聘专职经济学教授的法学院。科斯把主编职务当作建学科的工具：他鼓励经济学家与法律人写真实市场的运作、写政府实际怎样管制；2012 年回顾这段任期时他说：<!-- original:start -->I wanted to use the journal to create a subject, and I did.<!-- original:end -->（我想用这份杂志创造一门学科，而我做到了。）这一时期的论文包括 ***《耐久物品与垄断》（[Durability and Monopoly](https://doi.org/10.1086/466731)）***（1972）与 ***《经济学中的灯塔》（[The Lighthouse in Economics](https://doi.org/10.1086/466796)）***（1974）。1979 年，他获授美国经济学会杰出会员（Distinguished Fellow）称号。1982 年退休，任芝加哥大学法学院克利夫顿·R·慕瑟经济学荣誉教授（Clifton R. Musser Professor Emeritus of Economics）兼法律与经济学高级研究员。
+1964 年，科斯转任芝加哥大学法学院经济学教授，并接任《法律经济学杂志》主编，直至 1982 年。贝克尔（Gary Becker）说，据他所知这是第一所延聘专职经济学教授的法学院。科斯把主编职务当作建学科的工具：他鼓励经济学家与法律人写真实市场的运作、写政府实际怎样管制；2012 年回顾这段任期时他说：<!-- original:start -->I wanted to use the journal to create a subject, and I did.<!-- original:end -->（我想用这份杂志创造一门学科，而我做到了。）这一时期的论文包括 ***《耐久物品与垄断》（[Durability and Monopoly](https://doi.org/10.1086/466731)）***（1972）与 ***《经济学中的灯塔》（[The Lighthouse in Economics](https://doi.org/10.1086/466796)）***（1974）。1979 年，他获授美国经济学会杰出会员（Distinguished Fellow）称号。1982 年退休，任芝加哥大学法学院克利夫顿·R·慕瑟经济学荣誉教授（Clifton R. Musser Professor Emeritus of Economics）兼法律经济学高级研究员。
 
 他主编杂志的十八年，恰好覆盖了两种截然相反的制度实验的年代：中国经历了文化大革命（1966–1976）；英国则在 1976 年英镑危机后向国际货币基金组织举债、凯恩斯主义政策暂停，1979 年撒切尔（Margaret Thatcher）上台、战后共识终结。科斯自己极少评论时事，但他主编的杂志所建立的学科，恰是评价这两种实验的共同语言：产权如何界定，交易成本由谁承担。
 
@@ -46,7 +46,7 @@
 
 晚年他的注意力越来越多地投向中国。2000 年，九十岁的他参与创立罗纳德·科斯研究所（Ronald Coase Institute），扶持青年学者研究制度问题。2008 年 7 月，改革开放三十周年之际，他以九十八岁之龄在芝加哥大学倡议并主持召开中国经济制度变革研讨会，诺斯（Douglass North）、福格尔（Robert Fogel）、贝克尔、蒙代尔（Robert Mundell）等出席（据当时报道，费用由他自己承担）。2012 年，一百零一岁的他与学生王宁（Ning Wang）合著的 ***《变革中国：市场经济的中国之路》（How China Became Capitalist）*** 出版：中国市场的转型并非出自顶层的设计，而是出自「边缘革命」（marginal revolutions）——包产到户、乡镇企业、个体经济、经济特区，这些体制边缘地带的试验把中国带向了市场。书中写道：<!-- original:start -->China became capitalist while it was trying to modernize socialism.<!-- original:end -->（中国是在试图现代化社会主义的过程中变成资本主义的。）
 
-2013 年 9 月 2 日，科斯在芝加哥圣约瑟夫医院（St. Joseph's Hospital）去世，享年一百零二岁，是在世最年长的诺贝尔经济学奖得主。芝加哥大学法学院今设科斯—桑多法与经济学研究所（Coase-Sandor Institute for Law and Economics）与年度科斯讲座。
+2013 年 9 月 2 日，科斯在芝加哥圣约瑟夫医院（St. Joseph's Hospital）去世，享年一百零二岁，是在世最年长的诺贝尔经济学奖得主。芝加哥大学法学院今设科斯—桑多法律经济学研究所（Coase-Sandor Institute for Law and Economics）与年度科斯讲座。
 
 他获诺贝尔奖的 1991 年，苏联解体——以中央计划立国的那个大实验结束的年份，恰是「为什么会存在企业」这一问获奖的年份。他去世的 2013 年，中国已是世界第二大经济体；他研究企业、频谱、灯塔的那套方法，正在他从未到过的国度被大规模地引用与检验。
 
@@ -61,10 +61,10 @@
 | 1937 | 《企业的性质》（The Nature of the Firm） | 《经济学》新辑第 4 卷第 16 期（1937 年 11 月），页 386–405；1988 年收入《企业、市场与法律》；中译收入《财产权利与制度变迁》（1991）及《企业、市场与法律》中译本 |
 | 1946 | 《边际成本之争》（The Marginal Cost Controversy） | 《经济学》新辑第 13 卷第 51 期，页 169–182；收入 1988 年结集 |
 | 1950 | 《英国广播：垄断研究》（British Broadcasting: A Study in Monopoly） | 伦敦 Longmans, Green 出版；源自 1948 年洛克菲勒研究员经费访美研究 |
-| 1959 | 《联邦通讯委员会》（The Federal Communications Commission） | 《法与经济学杂志》第 2 卷（1959 年 10 月），页 1–40；1960 年家宴辩论的由头；收入 1988 年结集 |
-| 1960 | 《社会成本问题》（The Problem of Social Cost） | 《法与经济学杂志》第 3 卷，页 1–44；卷期作 1960 年 10 月，实际印行迟至 1961 年初；收入 1988 年结集 |
-| 1972 | 《耐久物品与垄断》（Durability and Monopoly） | 《法与经济学杂志》第 15 卷第 1 期，页 143–149 |
-| 1974 | 《经济学中的灯塔》（The Lighthouse in Economics） | 《法与经济学杂志》第 17 卷第 2 期，页 357–376；收入 1988 年结集 |
+| 1959 | 《联邦通讯委员会》（The Federal Communications Commission） | 《法律经济学杂志》第 2 卷（1959 年 10 月），页 1–40；1960 年家宴辩论的由头；收入 1988 年结集 |
+| 1960 | 《社会成本问题》（The Problem of Social Cost） | 《法律经济学杂志》第 3 卷，页 1–44；卷期作 1960 年 10 月，实际印行迟至 1961 年初；收入 1988 年结集 |
+| 1972 | 《耐久物品与垄断》（Durability and Monopoly） | 《法律经济学杂志》第 15 卷第 1 期，页 143–149 |
+| 1974 | 《经济学中的灯塔》（The Lighthouse in Economics） | 《法律经济学杂志》第 17 卷第 2 期，页 357–376；收入 1988 年结集 |
 | 1978 | 《经济学与邻近学科》（Economics and Contiguous Disciplines） | 《法律研究杂志》（Journal of Legal Studies）第 7 卷第 2 期，页 201–211 |
 | 1988 | 《企业、市场与法律》（The Firm, the Market, and the Law） | 芝加哥大学出版社；论文结集，附自述性长导论；中译本上海三联书店 1990 年初版、格致出版社 2009 年修订版 |
 | 1992 | 《生产的制度结构》（The Institutional Structure of Production） | 《美国经济评论》第 82 卷第 4 期，页 713–719；1991 年诺贝尔演讲的刊行本 |
@@ -75,7 +75,7 @@
 
 **《企业的性质》的迟到。** 思想成形于 1932 年夏、陈述于同年 10 月的邓迪演讲，发表却迟至 1937 年——科斯自述其原因，一是不愿仓促发表，二是教学与其他研究缠身。发表之后它又沉睡了近三十年：据亨德森（David R. Henderson）所记，1966 至 1980 年间它被学术期刊引用 169 次，而《社会成本问题》同期被引 661 次。1987 年耶鲁大学为它举行发表五十周年研讨会，结集为威廉姆森（Oliver E. Williamson）与温特（Sidney G. Winter）合编的 ***《企业的性质：起源、演化与发展》（The Nature of the Firm: Origins, Evolution, and Development）***（1991），科斯自撰「起源」「含义」「影响」三篇回顾。2009 年百岁致辞时他说，此文被引用之多令他意外——它「不过是一篇本科生习作」<!-- original:start -->little more than an undergraduate essay<!-- original:end -->。
 
-**《社会成本问题》的卷期与印行。** 该文载《法与经济学杂志》第 3 卷页 1–44，卷期作 1960 年 10 月；但科斯在诺贝尔奖自述中明言它<!-- original:start -->appeared early in 1961<!-- original:end -->（实际出现在 1961 年初）。引用一律按卷期年 1960；写作缘起（1960 年春迪雷克托家宴）与印行年的出入，是著录这篇文献时需要注意的地方。
+**《社会成本问题》的卷期与印行。** 该文载《法律经济学杂志》第 3 卷页 1–44，卷期作 1960 年 10 月；但科斯在诺贝尔奖自述中明言它<!-- original:start -->appeared early in 1961<!-- original:end -->（实际出现在 1961 年初）。引用一律按卷期年 1960；写作缘起（1960 年春迪雷克托家宴）与印行年的出入，是著录这篇文献时需要注意的地方。
 
 **「科斯定理」的命名。** 科斯本人从未使用这个名称。1966 年，斯蒂格勒在 ***《价格理论》（The Theory of Price）*** 第三版中把科斯 1959、1960 两文的思想概括为「在完全竞争条件下，私人成本与社会成本相等」，并首次称之为「科斯定理」。科斯对这一教科书化表述始终不满；他在收入 1988 年结集的回顾文字中称其说为「声名狼藉的科斯定理」<!-- original:start -->the infamous Coase theorem<!-- original:end -->。
 
@@ -95,7 +95,7 @@
 
 ## 三、与法理学课程的关系
 
-科斯在本课程中出现于三处。其一，[什么是法理学](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)以他与波斯纳（Richard Posner）、贝克尔共同推动的法律经济学为「经济学进路」的范例：法学与经济学共享激励与效率的规范框架。其二，课程大纲第八单元第 5 章[法律与经济学](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)以《社会成本问题》为核心文献，处理效率与财富最大化。其三，第八单元第 6 章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)以科斯定理为枢纽，展开效率与权利之争。
+科斯在本课程中出现于三处。其一，[什么是法理学](https://github.com/acaGPT/Jurisprudence/wiki/PI.2.-What-is-Jurisprudence)以他与波斯纳（Richard Posner）、贝克尔共同推动的法律经济学为「经济学进路」的范例：法学与经济学共享激励与效率的规范框架。其二，课程大纲第八单元第 5 章[法律经济学](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)以《社会成本问题》为核心文献，处理效率与财富最大化。其三，第八单元第 6 章[波斯纳对德沃金：效率与权利](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)以科斯定理为枢纽，展开效率与权利之争。
 
 生平事实对阅读这些章节有一项直接的帮助：科斯一生只有十余篇重要论文，几乎不用数学，两篇获奖论文之间隔了二十三年。理解这一点，才能理解法律经济学在起点处的形态——它不是模型驱动的学科，而是从「制度如何运作」的追问中生长出来的。
 
@@ -111,7 +111,7 @@
 
 - **入门**：先读《简明经济学百科》（Concise Encyclopedia of Economics）中亨德森所撰的「[Ronald H. Coase](https://www.econlib.org/library/Enc/bios/Coase.html)」条（开放获取），再读诺贝尔官网的[传主自述](https://www.nobelprize.org/prizes/economic-sciences/1991/coase/biographical/)；两者均为可靠的现代概述，可用来核对本页的时间节点。
 - **原典**：《社会成本问题》英文原文用[芝加哥大学法学院开放 PDF](https://www.law.uchicago.edu/sites/default/files/file/coase-problem.pdf)；《企业的性质》经 [DOI 入口](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x)获取；中译用《企业、市场与法律》2009 年修订版对读。
-- **传记与语境**：米德玛的《罗纳德·科斯传》（中译本）是现代标准学术传记；基奇（Edmund W. Kitch）主编的圆桌回忆《真理之火》（The Fire of Truth，1983）是 1960 年家宴与芝加哥法经济学早期的口述史料；王宁的〈罗纳德·科斯：一位偶成的经济学家〉提供了合著者视角的中文叙述。
+- **传记与语境**：米德玛的《罗纳德·科斯传》（中译本）是现代标准学术传记；基奇（Edmund W. Kitch）主编的圆桌回忆《真理之火》（The Fire of Truth，1983）是 1960 年家宴与芝加哥法律经济学早期的口述史料；王宁的〈罗纳德·科斯：一位偶成的经济学家〉提供了合著者视角的中文叙述。
 
 ## 参考文献
 
@@ -137,7 +137,7 @@
 - Coase, R. H., and N. Wang (2012) ***《变革中国：市场经济的中国之路》（How China Became Capitalist）***, Basingstoke: Palgrave Macmillan.
 
 **二手文献**
-- Kitch, E. W., ed. (1983) ***《真理之火：芝加哥法与经济学的回忆，1932–1970》（The Fire of Truth: A Remembrance of Law and Economics at Chicago, 1932–1970）***, *Journal of Law and Economics*, 26 (1): 163–234.
+- Kitch, E. W., ed. (1983) ***《真理之火：芝加哥法律经济学的回忆，1932–1970》（The Fire of Truth: A Remembrance of Law and Economics at Chicago, 1932–1970）***, *Journal of Law and Economics*, 26 (1): 163–234.
 - Stigler, G. J. (1966) ***《价格理论》（The Theory of Price）***, 3rd ed., New York: Macmillan.（「科斯定理」命名出处）
 - Stigler, G. J. (1988) ***《一个不受管束的经济学家的回忆》（Memoirs of an Unregulated Economist）***, New York: Basic Books.（家宴票数回忆见第 76 页）
 - Medema, S. G. (1994) ***《罗纳德·科斯》（Ronald H. Coase）***, Basingstoke: Macmillan；中译《罗纳德·科斯传》，杭州：浙江大学出版社。
@@ -154,7 +154,7 @@
 
 ## 版权协议（Licence）
 
-本页由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。页面肖像由芝加哥大学法学院（科斯—桑多法与经济学研究所）以署名许可释出（详见 [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits)）；其他授权条款详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。
+本页由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。页面肖像由芝加哥大学法学院（科斯—桑多法律经济学研究所）以署名许可释出（详见 [Portrait Credits](https://github.com/acaGPT/Jurisprudence/wiki/Portrait-Credits)）；其他授权条款详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。
 
 © 2026 iLINGBIN. 保留所有权利。
 

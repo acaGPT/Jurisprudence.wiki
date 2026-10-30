@@ -24,7 +24,7 @@
 | 法律之道百年之后 | The Path of the Law After One Hundred Years |
 | 法律中的价值：霍姆斯大法官的生平、工作与遗产 | Law Without Values: The Life, Work, and Legacy of Justice Holmes |
 | 犯罪与惩罚：经济学方法 | Crime and Punishment: An Economic Approach |
-| 法与经济学杂志 | Journal of Law and Economics |
+| 法律经济学杂志 | Journal of Law and Economics |
 | 哈佛法律评论 | Harvard Law Review |
 | 哈佛商业评论 | Harvard Business Review |
 | 坏人与好律师 | The Bad Man and the Good Lawyer: A Centennial Essay on Holmes's The Path of the Law |
@@ -63,7 +63,7 @@
 | 一个不受管束的经济学家的回忆 | Memoirs of an Unregulated Economist |
 | 英国广播：垄断研究 | British Broadcasting: A Study in Monopoly |
 | 正义的经济学 | The Economics of Justice |
-| 真理之火：芝加哥法与经济学的回忆，1932–1970 | The Fire of Truth: A Remembrance of Law and Economics at Chicago, 1932–1970 |
+| 真理之火：芝加哥法律经济学的回忆，1932–1970 | The Fire of Truth: A Remembrance of Law and Economics at Chicago, 1932–1970 |
 | 自然法与自然权利 | Natural Law and Natural Rights |
 | 什么是法理学？ | What is Jurisprudence? |
 | 法律哲学 | Legal Philosophies |
@@ -1197,7 +1197,7 @@
 | 弗吉尼亚大学 | University of Virginia |
 | 汉斯·凯尔森研究所 | Hans Kelsen-Institut |
 | 基尔本文法学校 | Kilburn Grammar School |
-| 科斯—桑多法与经济学研究所 | Coase-Sandor Institute for Law and Economics |
+| 科斯—桑多法律经济学研究所 | Coase-Sandor Institute for Law and Economics |
 | 利物浦大学 | University of Liverpool |
 | 联邦通讯委员会 | Federal Communications Commission |
 | 伦敦政治经济学院 | London School of Economics |
