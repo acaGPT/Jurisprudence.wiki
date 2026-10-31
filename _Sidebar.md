@@ -18,7 +18,6 @@
 - [PVIII.2.b. Marx and Capital](PVIII.2.b.-Marx-and-Capital)
 - [PVIII.5. Law and Economics](PVIII.5.-Law-and-Economics)
 - [PVIII.5.b. Coase Theorem](PVIII.5.b.-Coase-Theorem)
-- [PVIII.5.c. Calabresi-Melamed Framework](PVIII.5.c.-Calabresi-Melamed-Framework)
 - [Calabresi. Life and Works](Calabresi.-Life-and-Works)
 - [Coase. Life and Works](Coase.-Life-and-Works)
 - [Hobbes. Life and Works](Hobbes.-Life-and-Works)
