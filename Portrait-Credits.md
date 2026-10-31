@@ -52,6 +52,7 @@
 | 朱迪斯·巴特勒<br>Judith Butler | CC0 | University of California, Berkeley | [Commons](https://commons.wikimedia.org/wiki/File:JudithButler2013.jpg) |
 | 卡尔·马克思<br>Karl Marx | Public domain | John Jabez Edwin Mayall | [Commons](https://commons.wikimedia.org/wiki/File:Karl_Marx_001_restored.jpg) |
 | 卡尔·卢埃林<br>Karl N. Llewellyn | Public domain | ACME Newspictures | [Commons](https://commons.wikimedia.org/wiki/File:Karl_Llewellyn.JPG) |
+| 圭多·卡拉布雷西<br>Guido Calabresi | 机构官方照片（保留所有权利） | Yale Law School 教师页官方照片（摄影：Harold Shapiro） | [Yale Law School](https://law.yale.edu/guido-calabresi) |
 | 朗·富勒<br>Lon L. Fuller | 机构官方照片（保留所有权利） | Harvard Law School 历史教师页官方照片 | [Harvard Law School](https://hls.harvard.edu/historical-faculty/lon-luvois-fuller-1902-1978/) |
 | 宾汉勋爵<br>Lord Bingham | OGL v1.0 | Foreign and Commonwealth Office | [Commons](https://commons.wikimedia.org/wiki/File:Lord_Bingham_of_Cornhill_(3704847298).jpg) |
 | 玛莎·努斯鲍姆<br>Martha C. Nussbaum | CC BY-SA 3.0 | Robin Holland (website) | [Commons](https://commons.wikimedia.org/wiki/File:Martha_Nussbaum_wikipedia_10-10.jpg) |
