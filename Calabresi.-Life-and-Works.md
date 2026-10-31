@@ -22,7 +22,7 @@
 
 1958–1959 年，卡拉布雷西赴华盛顿任联邦最高法院布莱克（Hugo Black）大法官的法律书记员。1959 年书记员任满，他回到耶鲁法学院任教，从助理教授做起；1961 年升副教授，1962 年二十九岁升任正教授——据耶鲁校刊与佐治亚大学的讲座介绍，这是当时耶鲁法学院史上最年轻的正教授任命。1961 年 5 月 20 日，他与安妮·戈登·奥杜邦·泰勒（Anne Gordon Audubon Tyler，拉德克利夫学院 1956 届，社会人类学家、自由撰稿人）在耶鲁圣托马斯·莫尔堂（Chapel of St. Thomas More）结婚，两人育有三名子女。
 
-学术上，这两年是他的破题期。1961 年，他在《耶鲁法律杂志》发表 ***《风险分配与侵权法的若干思考》（Some Thoughts on Risk Distribution and the Law of Torts）***，首次把侵权法的目标表述为事故成本的最小化——这篇文章与科斯 1960 年的《社会成本问题》一道，属最早把经济分析系统用于法学研究的论文。1965 年，他又在《哈佛法律评论》发表 ***《事故的决定：非过错成本分配的一种进路》（The Decision for Accidents: An Approach to Nonfault Allocation of Costs）***，把这一纲领展开为不以过错为归责前提的成本分配理论。那正是美国民权运动与校园动荡的 1960 年代；而在中国，大跃进之后的困难时期刚刚过去。
+学术上，这两年是他的破题期。1961 年，他在《耶鲁法律杂志》发表 ***《风险分配与侵权法的若干思考》（Some Thoughts on Risk Distribution and the Law of Torts）***，首次把侵权法的目标表述为事故成本的最小化——这篇文章与科斯 1960 年的《社会成本问题》一道，属最早把经济分析系统用于法学研究的论文。1965 年，他又在《哈佛法律评论》发表 ***《事故的决定：非过错成本分配的一种进路》（The Decision for Accidents: An Approach to Nonfault Allocation of Costs）***，把这一纲领展开为不以过错为归责前提的成本分配理论。那正是美国民权运动与校园动荡的 1960 年代。
 
 ### （四）《事故的成本》年代（1965–1985）
 
@@ -30,7 +30,7 @@
 
 1972 年是他最高产的一年：与梅拉米德（A. Douglas Melamed）合著的 ***《财产规则、责任规则与禁易性：大教堂的一幅景观》（[Property Rules, Liability Rules, and Inalienability: One View of the Cathedral](https://doi.org/10.2307/1340059)）*** 在《哈佛法律评论》发表，与赫肖夫（Jon T. Hirschoff）合著的严格责任论文在《耶鲁法律杂志》发表；同年他当选美国艺术与科学院（American Academy of Arts and Sciences）院士。1978 年，他受任耶鲁斯特林法学讲席教授（Sterling Professor of Law），并与伯比特（Philip Bobbitt）合著出版 ***《悲剧性选择》（Tragic Choices）***。1982 年出版 ***《制定法时代的普通法》（A Common Law for the Age of Statutes）***；1985 年出版 ***《理想、信念、态度与法律》（Ideals, Beliefs, Attitudes, and the Law）***——次年获美国律师协会银法槌奖（Silver Gavel Award）。1985 年，他还获得圣母大学授予的拉埃塔尔奖章（Laetare Medal）——美国天主教徒的最高荣誉；里根（Ronald Reagan）总统任命他为美国宪法二百周年委员会委员。
 
-这二十年，正是中国社会经历文化大革命又转向改革开放的年代；而在美国，侵权法与法律经济学都在他参与塑造的轨道上展开。
+这二十年，侵权法与法律经济学都在他参与塑造的轨道上展开。
 
 ### （五）院长九年（1985–1994）
 
