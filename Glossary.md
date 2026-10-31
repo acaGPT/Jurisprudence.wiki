@@ -8,14 +8,17 @@
 | --- | --- |
 | 把经济学从经济学家手中救出来 | Saving Economics from the Economists |
 | 贝弗里奇报告 | Beveridge Report |
+| 悲剧性选择 | Tragic Choices |
 | 被引最多的法律评论论文（再探） | The Most-Cited Law Review Articles Revisited |
 | 变革中国：市场经济的中国之路 | How China Became Capitalist |
 | 边际成本之争 | The Marginal Cost Controversy |
 | 波士顿法学院杂志 | Boston Law School Magazine |
+| 财产规则、责任规则与禁易性：大教堂的一幅景观 | Property Rules, Liability Rules, and Inalienability: One View of the Cathedral |
 | 财富是价值吗 | Is Wealth a Value? |
 | 法理学问题 | The Problems of Jurisprudence |
 | 法律的道路及其影响：小奥利弗·温德尔·霍姆斯的遗产 | The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr. |
 | 法律的经济分析 | Economic Analysis of Law |
+| 法律经济学的未来：改革与回顾文集 | The Future of Law and Economics: Essays in Reform and Recollection |
 | 法律研究杂志 | Journal of Legal Studies |
 | 法律之道及其影响 | The Path of the Law and Its Influence |
 | 法律文集 | Collected Legal Papers |
@@ -25,6 +28,8 @@
 | 法律中的价值：霍姆斯大法官的生平、工作与遗产 | Law Without Values: The Life, Work, and Legacy of Justice Holmes |
 | 犯罪与惩罚：经济学方法 | Crime and Punishment: An Economic Approach |
 | 法律经济学杂志 | Journal of Law and Economics |
+| 芬齐—孔蒂尼花园 | Il giardino dei Finzi-Contini (The Garden of the Finzi-Continis) |
+| 风险分配与侵权法的若干思考 | Some Thoughts on Risk Distribution and the Law of Torts |
 | 哈佛法律评论 | Harvard Law Review |
 | 哈佛商业评论 | Harvard Business Review |
 | 坏人与好律师 | The Bad Man and the Good Lawyer: A Centennial Essay on Holmes's The Path of the Law |
@@ -37,13 +42,16 @@
 | 价格理论 | The Theory of Price |
 | 简明经济学百科 | Concise Encyclopedia of Economics |
 | 讲演集 | Speeches |
+| 交易成本、资源配置与责任规则——一个评论 | Transaction Costs, Resource Allocation and Liability Rules: A Comment |
 | 经济学 | Economica |
 | 经济学与邻近学科 | Economics and Contiguous Disciplines |
 | 经济学中的灯塔 | The Lighthouse in Economics |
 | 就业、利息和货币通论 | The General Theory of Employment, Interest and Money |
+| 理想、信念、态度与法律 | Ideals, Beliefs, Attitudes, and the Law |
 | 联邦通讯委员会（论文） | The Federal Communications Commission |
 | 论经济学和经济学家 | Essays on Economics and Economists |
 | 罗纳德·科斯 | Ronald H. Coase |
+| 迈向侵权严格责任的一种检验 | Toward a Test for Strict Liability in Torts |
 | 美国经济评论 | American Economic Review |
 | 耐久物品与垄断 | Durability and Monopoly |
 | 普通法 | The Common Law |
@@ -58,11 +66,14 @@
 | 社会成本问题 | The Problem of Social Cost |
 | 生产的制度结构 | The Institutional Structure of Production |
 | 事故的成本 | The Costs of Accidents |
+| 事故的决定：非过错成本分配的一种进路 | The Decision for Accidents: An Approach to Nonfault Allocation of Costs |
 | 下降的轨迹 | The Descending Trail: Holmes' Path of the Law One Hundred Years Later |
+| 耶鲁法律杂志 | Yale Law Journal |
 | 一个不受管束的经济学家的回忆 | Memoirs of an Unregulated Economist |
 | 英国广播：垄断研究 | British Broadcasting: A Study in Monopoly |
 | 正义的经济学 | The Economics of Justice |
 | 真理之火：芝加哥法律经济学的回忆，1932–1970 | The Fire of Truth: A Remembrance of Law and Economics at Chicago, 1932–1970 |
+| 制定法时代的普通法 | A Common Law for the Age of Statutes |
 | 自然法与自然权利 | Natural Law and Natural Rights |
 | 什么是法理学？ | What is Jurisprudence? |
 | 法律哲学 | Legal Philosophies |
@@ -323,11 +334,9 @@
 | 威斯特伐利亚和约 | Peace of Westphalia (1648) |
 | 霍布斯政治哲学 | The Political Philosophy of Hobbes: His Theory of Obligation |
 | 霍布斯政治哲学中的理性与修辞 | Reason and Rhetoric in the Philosophy of Hobbes |
-
-
-| 共产党宣言 | The Communist Manifesto |
+| 共产党宣言 | Manifest der Kommunistischen Partei (The Communist Manifesto) |
 | 资本论 | Das Kapital |
-| 德意志意识形态 | The German Ideology |
+| 德意志意识形态 | Die deutsche Ideologie (The German Ideology) |
 | 神圣家族 | Die heilige Familie |
 | 哲学的贫困 | The Poverty of Philosophy |
 | 关于费尔巴哈的提纲 | Theses on Feuerbach |
@@ -337,12 +346,12 @@
 | 1848年至1850年的法兰西阶级斗争 | The Class Struggles in France, 1848 to 1850 |
 | 路易·波拿巴的雾月十八日 | The Eighteenth Brumaire of Louis Bonaparte |
 | 政治经济学批判 | A Contribution to the Critique of Political Economy |
-| 政治经济学批判大纲 | Grundrisse |
+| 政治经济学批判大纲 | Grundrisse der Kritik der Politischen Oekonomie |
 | 福格特先生 | Herr Vogt |
 | 国际工人协会成立宣言 | Inaugural Address of the International Working Men's Association |
 | 法兰西内战 | The Civil War in France |
-| 哥达纲领批判 | Critique of the Gotha Programme |
-| 剩余价值理论 | Theories of Surplus Value |
+| 哥达纲领批判 | Kritik des Gothaer Programms (Critique of the Gotha Programme) |
+| 剩余价值理论 | Theorien über den Mehrwert (Theories of Surplus Value) |
 | 莱茵报 | Rheinische Zeitung |
 | 新莱茵报 | Neue Rheinische Zeitung |
 | 德法年鉴 | Deutsch-Französische Jahrbücher |
@@ -354,9 +363,6 @@
 | 马克思传（梅林） | Karl Marx: The Story of His Life |
 | 卡尔·马克思：十九世纪的一生 | Karl Marx: A Nineteenth-Century Life |
 | 斯坦福哲学百科 | Stanford Encyclopedia of Philosophy |
-| 资本论 | Das Kapital |
-| 政治经济学批判大纲 | Grundrisse der Kritik der Politischen Oekonomie |
-| 莱茵报 | Rheinische Zeitung |
 | 法与马克思主义的一般理论 | Law and Marxism: A General Theory |
 | 私法的制度及其社会功能 | Die Rechtsinstitute des Privatrechts und ihre soziale Funktion (The Institutions of Private Law and Their Social Functions) |
 | 德姆塞茨 | Harold Demsetz |
@@ -366,11 +372,6 @@
 | 梅拉米德 | A. Douglas Melamed |
 | 马克思主义与法 | Marxism and Law |
 | 辉格党人与猎人 | Whigs and Hunters: The Origin of the Black Act |
-| 共产党宣言 | Manifest der Kommunistischen Partei (The Communist Manifesto) |
-| 德意志意识形态 | Die deutsche Ideologie (The German Ideology) |
-| 哥达纲领批判 | Kritik des Gothaer Programms (Critique of the Gotha Programme) |
-| 剩余价值理论 | Theorien über den Mehrwert (Theories of Surplus Value) |
-| 1844年经济学哲学手稿 | Economic and Philosophic Manuscripts of 1844 |
 ## 人名
 
 | 中文 | 原文 |
@@ -391,11 +392,15 @@
 | 埃塞尔 | Josef Esser |
 | 埃因格 | Karl Engisch |
 | 安布罗斯 | Ambrose |
+| 安妮·戈登·奥杜邦·泰勒 | Anne Gordon Audubon Tyler |
 | 安斯康姆 | G. E. M. Anscombe |
 | 安提丰 | Antiphon |
+| 奥布里 | John Aubrey |
 | 奥古斯丁 | Augustine |
 | 奥卡姆的威廉 | William of Ockham |
+| 奥克肖特 | Michael Oakeshott |
 | 奥莱霍夫斯基 | Thomas Olechowski |
+| 奥朗则布 | Aurangzeb |
 | 奥利维克罗纳 | Karl Olivecrona |
 | 奥诺尔 | Tony Honoré |
 | 奥斯蒂恩西斯 | Hostiensis |
@@ -403,48 +408,68 @@
 | 奥斯丁（John） | John Austin |
 | 奥斯丁（Sarah） | Sarah Austin |
 | 巴尔金 | Jack M. Balkin |
+| 巴枯宁 | Mikhail Bakunin |
+| 巴萨尼 | Giorgio Bassani |
 | 鲍林 | John Bowring |
 | 保罗森 | Stanley L. Paulson |
+| 保罗·卡拉布雷西 | Paul Calabresi |
+| 鲍威尔 | Bruno Bauer |
 | 贝卡里亚 | Cesare Beccaria |
 | 贝克尔 | Gary Becker |
 | 贝利 | Martin Bailey |
+| 比安卡·玛丽亚·芬齐—孔蒂尼 | Bianca Maria Finzi-Contini |
 | 彼得·隆巴德 | Peter Lombard |
 | 庇古 | Arthur Pigou |
 | 比克斯 | Brian Bix |
 | 边沁 | Jeremy Bentham |
 | 宾德赖特 | Uta Bindreiter |
+| 伯比特 | Philip Bobbitt |
 | 博丹 | Jean Bodin |
 | 博登海默 | Edgar Bodenheimer |
 | 伯顿 | Steven J. Burton |
 | 伯恩斯 | J. H. Burns |
 | 伯克 | Vernon Bourke |
+| 博克 | Robert Bork |
 | 波洛克 | Frederick Pollock |
+| 波瑟 | Abraham Bosse |
 | 波斯纳 | Richard A. Posner |
 | 波斯特玛 | Gerald J. Postema |
 | 波塔利斯 | Jean-Étienne-Marie Portalis |
 | 波特 | Jean Porter |
 | 博伊尔 | Joseph Boyle |
+| 波义耳 | Robert Boyle |
 | 布克斯鲍姆 | Richard Buxbaum |
 | 布拉特曼 | Michael Bratman |
+| 布莱克 | Hugo Black |
 | 布莱克斯通 | William Blackstone |
+| 布兰霍尔 | John Bramhall |
 | 布鲁尔 | Scott Brewer |
 | 布伦南 | William J. Brennan Jr. |
 | 布伦特 | Anthony Blunt |
 | 布罗德 | C. D. Broad |
 | 布洛克 | Penelope A. Bulloch |
+| 财产规则 | property rule |
+| 财富最大化 | wealth maximization |
+| 查理二世 | Charles II |
+| 查理一世 | Charles I |
+| 成本最低的避免者 | cheapest cost avoider |
+| 德川家康 | Tokugawa Ieyasu |
 | 德弗林 | Patrick Devlin |
 | 德沃金 | Ronald Dworkin |
 | 登特列夫 | A. P. d'Entrèves |
 | 蒂堡 | Anton Friedrich Justus Thibaut |
 | 蒂尔尼 | Brian Tierney |
+| 笛卡尔 | René Descartes |
 | 狄克逊 | Julie Dickson |
 | 迪雷克托 | Aaron Director |
 | 第欧根尼·拉尔修 | Diogenes Laertius |
 | 杜阿尔特·德阿尔梅达 | Luís Duarte d'Almeida |
 | 多林科 | Mitchell N. Dolinko |
 | 恩迪科特 | T. A. O. Endicott |
+| 恩格斯 | Friedrich Engels |
 | 法伊欣格 | Hans Vaihinger |
 | 菲德罗斯 | Alfred Verdross |
+| 费尔巴哈 | Ludwig Feuerbach |
 | 菲尔默 | Robert Filmer |
 | 菲鲁斯 | L. Furius Philus |
 | 菲尼斯 | John Finnis |
@@ -457,11 +482,14 @@
 | 弗洛伦提努斯 | Florentinus |
 | 弗洛伊德 | Sigmund Freud |
 | 富特 | Philippa Foot |
+| 伽桑狄 | Pierre Gassendi |
 | 盖尤斯 | Gaius |
 | 格奥尔格·耶利内克 | Georg Jellinek |
 | 戈德堡 | J. C. P. Goldberg |
 | 戈德利 | James Gordley |
 | 戈登 | Robert W. Gordon |
+| 戈多尔芬（F.） | Francis Godolphin |
+| 戈多尔芬（S.） | Sidney Godolphin |
 | 格拉提安 | Gratian (Gratianus) |
 | 格劳秀斯 | Hugo Grotius |
 | 格雷 | Thomas C. Grey |
@@ -469,29 +497,46 @@
 | 格林（Leslie） | Leslie Green |
 | 格林（T. H.） | T. H. Green |
 | 古德哈特 | A. L. Goodhart |
+| 古斯塔夫二世·阿道夫 | Gustav II Adolf |
 | 古特雷斯 | António Guterres |
+| 规范分析 | normative analysis |
 | 哈伯格 | Arnold Harberger |
 | 哈格斯特伦 | Axel Hägerström |
 | 哈克 | Susan Haack |
 | 哈特 | H. L. A. Hart |
+| 哈维 | William Harvey |
+| 汉普顿 | Jean Hampton |
 | 汉普希尔 | Stuart Hampshire |
 | 豪 | Mark DeWolfe Howe |
 | 赫尔姆霍兹 | R. H. Helmholz |
 | 荷兰德 | Thomas Erskine Holland |
+| 荷马 | Homer |
+| 赫西 | James Hussey |
+| 赫肖夫 | Jon T. Hirschoff |
 | 黑格尔 | G. W. F. Hegel |
 | 黑克 | Philipp Heck |
 | 亨德森 | David R. Henderson |
+| 亨利希·马克思 | Heinrich Marx |
+| 亨特 | Alan Hunt |
 | 霍布斯 | Thomas Hobbes |
 | 霍菲尔德 | Wesley N. Hohfeld |
 | 霍姆斯 | Oliver Wendell Holmes Jr. |
 | 霍维茨 | Morton J. Horwitz |
 | 吉尔松 | Étienne Gilson |
 | 基奇 | Edmund W. Kitch |
+| 基佐 | François Guizot |
 | 加德纳 | John Gardner |
+| 伽利略 | Galileo Galilei |
+| 加斯金 | J. C. A. Gaskin |
+| 禁易性 | inalienability |
+| 卡尔多—希克斯效率 | Kaldor-Hicks efficiency |
 | 卡尔内阿德斯 | Carneades |
 | 卡汉 | Daniel M. Kahan |
 | 卡利克勒斯 | Callicles |
 | 卡纳里斯 | Claus-Wilhelm Canaris |
+| 卡文迪什（Margaret） | Margaret Cavendish |
+| 卡文迪许 | Cavendish |
+| 凯恩 | Maureen Cain |
 | 凯恩斯 | John Maynard Keynes |
 | 凯尔森 | Hans Kelsen |
 | 凯利 | J. M. Kelly |
@@ -500,7 +545,9 @@
 | 坎贝尔（R.） | Robert Campbell |
 | 坎托罗维奇 | Hermann Kantorowicz |
 | 康德 | Immanuel Kant |
+| 考茨基 | Karl Kautsky |
 | 考夫曼 | Felix Kaufmann |
+| 科尔宾 | Arthur Corbin |
 | 科尔曼 | Jules L. Coleman |
 | 柯克 | Edward Coke |
 | 克拉克 | Samuel Clarke |
@@ -508,14 +555,21 @@
 | 克劳斯 | J. S. Kraus |
 | 克勒安忒斯 | Cleanthes |
 | 克里尔 | James E. Krier |
+| 克林顿 | William J. Clinton |
+| 柯林斯 | Hugh Collins |
 | 克卢格 | Ulrich Klug |
+| 克鲁克（A.） | Andrew Crooke |
+| 克鲁克（W.） | William Crooke |
+| 克伦威尔（O.） | Oliver Cromwell |
 | 克罗 | Michael Bertram Crowe |
 | 克律西波斯 | Chrysippus |
 | 科斯 | Ronald Coase |
 | 孔茨 | Josef L. Kunz |
 | 孔德 | Auguste Comte |
+| 库德沃斯 | Ralph Cudworth |
 | 奎因 | W. V. O. Quine |
 | 拉德布鲁赫 | Gustav Radbruch |
+| 拉蒂默 | Robert Latimer |
 | 拉克坦提乌斯 | Lactantius |
 | 拉伦茨 | Karl Larenz |
 | 拉斯基 | Harold J. Laski |
@@ -530,13 +584,18 @@
 | 朗 | A. A. Long |
 | 朗尼根 | Bernard Lonergan |
 | 勒纳 | Sanford Levinson |
+| 理查·克伦威尔 | Richard Cromwell |
+| 里根 | Ronald Reagan |
 | 利斯卡 | Anthony J. Lisska |
 | 良十三世 | Leo XIII |
 | 刘易斯 | David Lewis |
 | 卢埃林 | Karl N. Llewellyn |
 | 卢班 | David Luban |
 | 鲁菲努斯 | Rufinus |
+| 卢格 | Arnold Ruge |
 | 卢梭 | Jean-Jacques Rousseau |
+| 路易十四 | Louis XIV |
+| 伦纳 | Karl Renner |
 | 罗伯特·塔克 | Robert W. Tucker |
 | 罗尔斯 | John Rawls |
 | 洛克 | John Locke |
@@ -544,11 +603,13 @@
 | 罗米利 | Samuel Romilly |
 | 罗斯 | Alf Ross |
 | 玛格丽特·邦迪 | Margarete Bondi |
+| 马克思 | Karl Marx |
 | 马可·奥勒留 | Marcus Aurelius |
 | 马里旦 | Jacques Maritain |
 | 马龙·露丝·哈通 | Marion Ruth Hartung |
 | 马默 | Andrei Marmor |
 | 马西利乌斯 | Marsilius of Padua |
+| 马西莫·卡拉布雷西 | Massimo Calabresi |
 | 麦吉 | John McGee |
 | 麦金纳尼 | Ralph McInerny |
 | 麦金太尔 | Alasdair MacIntyre |
@@ -556,6 +617,9 @@
 | 麦考密克 | Neil MacCormick |
 | 迈克尔·斯科特 | Michael Scott |
 | 麦克弗森 | C. B. Macpherson |
+| 麦克莱伦 | David McLellan |
+| 梅林 | Franz Mehring |
+| 梅森 | Marin Mersenne |
 | 梅因 | Henry Sumner Maine |
 | 蒙代尔 | Robert Mundell |
 | 孟德斯鸠 | Montesquieu |
@@ -565,10 +629,12 @@
 | 明茨 | Lloyd Mints |
 | 摩尔 | Michael S. Moore |
 | 莫尔斯 | Robert N. Moles |
+| 莫尔（Henry） | Henry More |
 | 墨菲 | Mark C. Murphy |
 | 默克尔 | Adolf Julius Merkl |
 | 莫里森 | W. L. Morison |
 | 莫里斯·菲尼斯 | Maurice Stericker Finnis |
+| 墨索里尼 | Benito Mussolini |
 | 纳根 | W. P. Nagan |
 | 奈特 | Max Knight |
 | 涅尔 | W. B. Kneale |
@@ -578,17 +644,23 @@
 | 诺曼·托马斯 | Norman Thomas |
 | 诺齐克 | Robert Nozick |
 | 诺斯 | Douglass North |
+| 欧里庇得斯 | Euripides |
+| 帕累托效率 | Pareto efficiency |
+| 帕舒卡尼斯 | Evgeny Pashukanis |
 | 帕特森 | Dennis Patterson |
 | 潘卡尔 | Servais Pinckaers |
 | 庞德 | Roscoe Pound |
+| 培根 | Francis Bacon |
 | 佩利 | William Paley |
 | 佩里 | Stephen R. Perry |
 | 普芬道夫 | Samuel Pufendorf |
 | 普赫塔 | Georg Friedrich Puchta |
 | 普兰特 | Arnold Plant |
 | 普利斯特里 | Joseph Priestley |
+| 蒲鲁东 | Pierre-Joseph Proudhon |
 | 普罗泰戈拉 | Protagoras |
 | 乔治 | Robert P. George |
+| 权利作为王牌 | rights as trumps |
 | 热尔松 | Jean Gerson |
 | 热尼 | François Gény |
 | 若望保禄二世 | John Paul II |
@@ -601,15 +673,19 @@
 | 塞涅卡 | Seneca |
 | 桑多 | Richard Sandor |
 | 沙夫茨伯里 | Shaftesbury |
+| 史蒂文·卡拉布雷西 | Steven G. Calabresi |
 | 石里克 | Moritz Schlick |
 | 施米特 | Carl Schmitt |
 | 施特劳斯 | Leo Strauss |
 | 施瓦布 | Stewart J. Schwab |
+| 实证分析 | positive analysis |
 | 斯宾诺莎 | Baruch de Spinoza |
 | 斯蒂格勒 | George Stigler |
 | 司各脱 | John Duns Scotus |
+| 斯金纳 | Quentin Skinner |
 | 斯卡利亚 | Antonin Scalia |
 | 斯科菲尔德 | Philip Schofield |
+| 斯珀伯 | Jonathan Sperber |
 | 斯特劳森 | Peter Strawson |
 | 斯特勒 | Jonas Gahr Støre |
 | 斯通 | Julius Stone |
@@ -617,9 +693,12 @@
 | 苏亚雷斯 | Francisco Suárez |
 | 索珀 | Philip Soper |
 | 塔克 | Richard Tuck |
+| 汤普森 | E. P. Thompson |
 | 特雷维斯 | Renato Treves |
+| 滕尼斯 | Ferdinand Tönnies |
 | 图灵 | Alan Turing |
 | 瓦卢乔 | Wilfrid J. Waluchow |
+| 外部性 | externality |
 | 王宁 | Ning Wang |
 | 韦伯 | Max Weber |
 | 维多利亚 | Francisco de Vitoria |
@@ -630,28 +709,37 @@
 | 韦奇 | Henry Veatch |
 | 韦斯曼 | Friedrich Waismann |
 | 维特根斯坦 | Ludwig Wittgenstein |
+| 维滕巴赫 | Hugo Wyttenbach |
+| 维辛斯基 | Andrey Vyshinsky |
 | 温伯格 | Louise Weinberg |
 | 温德沙伊得 | Bernhard Windscheid |
 | 温克斯 | Lars Vinx |
 | 温特 | Sidney G. Winter |
 | 沃尔德伦 | Jeremy Waldron |
 | 沃尔夫（Christian） | Christian Wolff |
+| 沃尔夫（Jonathan） | Jonathan Wolff |
+| 沃利斯 | John Wallis |
+| 沃伦德 | Howard Warrender |
 | 乌尔比安 | Ulpian |
+| 西尔伯 | Norman I. Silber |
 | 希玛 | Kenneth Einar Himma |
 | 西蒙斯 | Henry Simons |
 | 西姆蒙兹 | N. E. Simmonds |
 | 西普 | David J. Seipp |
 | 西塞罗 | Marcus Tullius Cicero |
 | 希廷格 | Russell Hittinger |
-| 夏皮罗（Scott J.） | Scott J. Shapiro |
 | 夏皮罗（Fred R.） | Fred R. Shapiro |
+| 夏皮罗（Scott J.） | Scott J. Shapiro |
 | 肖尔 | Frederick Schauer |
 | 小西庇阿 | P. Cornelius Scipio Aemilianus |
 | 休谟 | David Hume |
+| 修昔底德 | Thucydides |
 | 雅布隆纳 | Clemens Jabloner |
 | 亚当·斯密 | Adam Smith |
 | 亚历山大 | Alexander the Great |
 | 亚里士多德 | Aristotle |
+| 燕妮·冯·威斯特华伦 | Jenny von Westphalen |
+| 燕妮·龙格 | Jenny Longuet |
 | 耶林 | Rudolf von Jhering |
 | 耶罗米 | Jerome |
 | 尤伦 | Thomas Ulen |
@@ -660,82 +748,6 @@
 | 詹姆斯一世 | James I |
 | 珍妮弗 | Jenifer Hart |
 | 芝诺 | Zeno of Citium |
-| 奥布里 | John Aubrey |
-| 布兰霍尔 | John Bramhall |
-| 波义耳 | Robert Boyle |
-| 查理二世 | Charles II |
-| 笛卡尔 | René Descartes |
-| 伽利略 | Galileo Galilei |
-| 伽桑狄 | Pierre Gassendi |
-| 戈多尔芬（F.） | Francis Godolphin |
-| 戈多尔芬（S.） | Sidney Godolphin |
-| 哈维 | William Harvey |
-| 赫西 | James Hussey |
-| 荷马 | Homer |
-| 卡文迪许 | Cavendish |
-| 克鲁克（A.） | Andrew Crooke |
-| 拉蒂默 | Robert Latimer |
-| 梅森 | Marin Mersenne |
-| 欧里庇得斯 | Euripides |
-| 培根 | Francis Bacon |
-| 沃利斯 | John Wallis |
-| 修昔底德 | Thucydides |
-| 加斯金 | J. C. A. Gaskin |
-| 克鲁克（W.） | William Crooke |
-| 滕尼斯 | Ferdinand Tönnies |
-| 奥朗则布 | Aurangzeb |
-| 查理一世 | Charles I |
-| 德川家康 | Tokugawa Ieyasu |
-| 古斯塔夫二世·阿道夫 | Gustav II Adolf |
-| 克伦威尔（O.） | Oliver Cromwell |
-| 理查·克伦威尔 | Richard Cromwell |
-| 路易十四 | Louis XIV |
-| 奥克肖特 | Michael Oakeshott |
-| 波瑟 | Abraham Bosse |
-| 汉普顿 | Jean Hampton |
-| 卡文迪什（Margaret） | Margaret Cavendish |
-| 库德沃斯 | Ralph Cudworth |
-| 莫尔（Henry） | Henry More |
-| 斯金纳 | Quentin Skinner |
-| 沃伦德 | Howard Warrender |
-
-
-| 马克思 | Karl Marx |
-| 恩格斯 | Friedrich Engels |
-| 燕妮·冯·威斯特华伦 | Jenny von Westphalen |
-| 燕妮·龙格 | Jenny Longuet |
-| 亨利希·马克思 | Heinrich Marx |
-| 维滕巴赫 | Hugo Wyttenbach |
-| 鲍威尔 | Bruno Bauer |
-| 费尔巴哈 | Ludwig Feuerbach |
-| 卢格 | Arnold Ruge |
-| 基佐 | François Guizot |
-| 蒲鲁东 | Pierre-Joseph Proudhon |
-| 巴枯宁 | Mikhail Bakunin |
-| 禁易性 | inalienability |
-| 财产规则 | property rule |
-| 财富最大化 | wealth maximization |
-| 成本最低的避免者 | cheapest cost avoider |
-| 规范分析 | normative analysis |
-| 卡尔多—希克斯效率 | Kaldor-Hicks efficiency |
-| 考茨基 | Karl Kautsky |
-| 帕累托效率 | Pareto efficiency |
-| 帕舒卡尼斯 | Evgeny Pashukanis |
-| 麦克莱伦 | David McLellan |
-| 权利作为王牌 | rights as trumps |
-| 实证分析 | positive analysis |
-| 斯珀伯 | Jonathan Sperber |
-| 梅林 | Franz Mehring |
-| 马克思 | Karl Marx |
-| 恩格斯 | Friedrich Engels |
-| 伦纳 | Karl Renner |
-| 外部性 | externality |
-| 维辛斯基 | Andrey Vyshinsky |
-| 汤普森 | E. P. Thompson |
-| 柯林斯 | Hugh Collins |
-| 凯恩 | Maureen Cain |
-| 亨特 | Alan Hunt |
-| 沃尔夫（Jonathan） | Jonathan Wolff |
 ## 术语
 
 | 中文 | 原文 |
@@ -1166,8 +1178,6 @@
 | 国法 | civil law |
 | 法律的沉默 | liberty in the silence of the law |
 | 分解—组合 | analysis and synthesis |
-
-
 | 历史唯物主义 | historical materialism |
 | 剩余价值 | surplus value |
 | 异化劳动 | alienated labour |
@@ -1180,6 +1190,18 @@
 | 上层建筑 | superstructure |
 | 劳动力 | labour power |
 | 批判法律研究 | critical legal studies |
+| 事故成本 | accident costs |
+| 制定法过时 | statutory obsolescence |
+| 镇政委员 | town selectman |
+| 资深法官 | senior status |
+| 银法槌奖 | Silver Gavel Award |
+| 拉埃塔尔奖章 | Laetare Medal |
+| 德文讲座 | DeVane Lectures |
+| 罗德奖学金 | Rhodes Scholarship |
+| 斯特林法学讲席教授 | Sterling Professor of Law |
+| 卡拉布雷西法学讲席教授 | Guido Calabresi Professorship of Law |
+| 共和国功绩勋章指挥官级 | Commendatore |
+| 约翰·托马斯·史密斯法学讲席教授 | John Thomas Smith Professor of Law |
 ## 机构与地名
 
 | 中文 | 原文 |
@@ -1235,6 +1257,18 @@
 | 第恩街 | Dean Street |
 | 索和 | Soho |
 | 雷让斯咖啡馆 | Café de la Régence |
+| 联邦司法中心 | Federal Judicial Center |
+| 纽黑文 | New Haven |
+| 莫德林学院 | Magdalen College |
+| 富特学校 | Foote School |
+| 霍普金斯学校 | Hopkins School |
+| 斐陶斐荣誉学会 | Phi Beta Kappa |
+| Coif 勋章会 | Order of the Coif |
+| 圣托马斯·莫尔堂 | Chapel of St. Thomas More |
+| 伍德布里奇 | Woodbridge |
+| 美国艺术与科学院 | American Academy of Arts and Sciences |
+| 林琴科学院 | Accademia Nazionale dei Lincei |
+| 联邦党人学会 | Federalist Society |
 ## 版权协议（Licence）
 
 本页由 iLINGBIN 编写，版权依「保留所有权利」原则处理：未获书面许可，不得以复制、改写、汇编、翻译、上传网络、制作衍生讲义、商业性使用等方式利用。课堂内为教学目的之讲授、投影、复印，属许可范围内之使用；公开出版、网络公开发布、商业培训或二次改编须先行取得书面同意。详见仓库根目录 [LICENSE](https://github.com/acaGPT/Jurisprudence/blob/main/LICENSE)。
