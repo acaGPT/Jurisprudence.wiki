@@ -1,6 +1,6 @@
 # 卡拉布雷西—梅拉米德框架（The Calabresi–Melamed Framework）
 
-> **本页说明。** 本文是《法理学》课程 Wiki 的课前概览，属第八单元第 5 章[法律经济学](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.5.-Law-and-Economics)的配套章节，面向法学院一年级学生。它解释卡拉布雷西（Guido Calabresi，1932– ）与梅拉米德（A. Douglas Melamed，1945– ）1972 年论文提出的规则类型学：财产规则、责任规则与禁易性，以及长期被遗漏的第四规则。科斯定理的条件与版本之争见第 5.b 章[科斯定理](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.5.b.-Coase-Theorem)；效率与权利的规范评价见第 6 章[波斯纳对德沃金](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.6.-Posner-versus-Dworkin-Efficiency-Rights)；两位作者的生平与作品时序见人物百科[卡拉布雷西：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Calabresi.-Life-and-Works)。文中文献的完整信息见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **本页说明。** 本文是《法理学》课程 Wiki 的课前概览，属第八单元第 5 章[法律经济学](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.5.-Law-and-Economics)的配套章节，面向法学院一年级学生。它解释卡拉布雷西（Guido Calabresi，1932– ）与梅拉米德（A. Douglas Melamed，1945– ）1972 年论文提出的规则类型学：财产规则、责任规则与禁易性，以及长期被遗漏的第四规则。科斯定理的条件与版本之争见第 5.b 章[科斯定理](https://github.com/acaGPT/Jurisprudence/wiki/PVIII.5.b.-Coase-Theorem)；效率与权利的规范评价见第八单元第 6 章波斯纳对德沃金：效率与权利；两位作者的生平与作品时序见人物百科[卡拉布雷西：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Calabresi.-Life-and-Works)。文中文献的完整信息见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 ## 一、同一桩纠纷，四种判法
 
