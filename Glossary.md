@@ -14,6 +14,8 @@
 | 边际成本之争 | The Marginal Cost Controversy |
 | 波士顿法学院杂志 | Boston Law School Magazine |
 | 财产规则、责任规则与禁易性：大教堂的一幅景观 | Property Rules, Liability Rules, and Inalienability: One View of the Cathedral |
+| 美国法律思想正典 | The Canon of American Legal Thought |
+| 期权法：法律权益的结构 | Optional Law: The Structure of Legal Entitlements |
 | 财富是价值吗 | Is Wealth a Value? |
 | 法理学问题 | The Problems of Jurisprudence |
 | 法律的道路及其影响：小奥利弗·温德尔·霍姆斯的遗产 | The Path of the Law and Its Influence: The Legacy of Oliver Wendell Holmes, Jr. |
@@ -385,10 +387,13 @@
 | 阿提库斯 | T. Pomponius Atticus |
 | 爱比克泰德 | Epictetus |
 | 艾德礼 | Clement Attlee |
+| 艾尔斯 | Ian Ayres |
 | 埃伏第乌斯 | Evodius |
 | 埃弗雷特 | Charles Warren Everett |
+| 埃利克森 | Robert C. Ellickson |
 | 埃利希 | Eugen Ehrlich |
 | 爱默生 | Ralph Waldo Emerson |
+| 爱泼斯坦 | Richard A. Epstein |
 | 埃塞尔 | Josef Esser |
 | 埃因格 | Karl Engisch |
 | 安布罗斯 | Ambrose |
@@ -414,6 +419,7 @@
 | 保罗森 | Stanley L. Paulson |
 | 保罗·卡拉布雷西 | Paul Calabresi |
 | 鲍威尔 | Bruno Bauer |
+| 贝布查克 | Lucian Arye Bebchuk |
 | 贝卡里亚 | Cesare Beccaria |
 | 贝克尔 | Gary Becker |
 | 贝利 | Martin Bailey |
@@ -430,6 +436,7 @@
 | 伯恩斯 | J. H. Burns |
 | 伯克 | Vernon Bourke |
 | 博克 | Robert Bork |
+| 波林斯基 | A. Mitchell Polinsky |
 | 波洛克 | Frederick Pollock |
 | 波瑟 | Abraham Bosse |
 | 波斯纳 | Richard A. Posner |
@@ -473,6 +480,7 @@
 | 菲尔默 | Robert Filmer |
 | 菲鲁斯 | L. Furius Philus |
 | 菲尼斯 | John Finnis |
+| 费希尔 | William Fisher |
 | 福格尔 | Robert Fogel |
 | 弗格森 | Adam Ferguson |
 | 弗兰克 | Jerome Frank |
@@ -485,6 +493,7 @@
 | 伽桑狄 | Pierre Gassendi |
 | 盖尤斯 | Gaius |
 | 格奥尔格·耶利内克 | Georg Jellinek |
+| 戈德巴特 | Paul M. Goldbart |
 | 戈德堡 | J. C. P. Goldberg |
 | 戈德利 | James Gordley |
 | 戈登 | Robert W. Gordon |
@@ -505,6 +514,7 @@
 | 哈克 | Susan Haack |
 | 哈特 | H. L. A. Hart |
 | 哈维 | William Harvey |
+| 汉密尔顿 | G. Hamilton |
 | 汉普顿 | Jean Hampton |
 | 汉普希尔 | Stuart Hampshire |
 | 豪 | Mark DeWolfe Howe |
@@ -534,6 +544,7 @@
 | 卡汉 | Daniel M. Kahan |
 | 卡利克勒斯 | Callicles |
 | 卡纳里斯 | Claus-Wilhelm Canaris |
+| 卡普洛 | Louis Kaplow |
 | 卡文迪什（Margaret） | Margaret Cavendish |
 | 卡文迪许 | Cavendish |
 | 凯恩 | Maureen Cain |
@@ -552,6 +563,7 @@
 | 柯克 | Edward Coke |
 | 克拉克 | Samuel Clarke |
 | 克莱默 | Matthew H. Kramer |
+| 克莱因 | Lawrence Klein |
 | 克劳斯 | J. S. Kraus |
 | 克勒安忒斯 | Cleanthes |
 | 克里尔 | James E. Krier |
@@ -570,12 +582,14 @@
 | 奎因 | W. V. O. Quine |
 | 拉德布鲁赫 | Gustav Radbruch |
 | 拉蒂默 | Robert Latimer |
+| 拉丁 | Margaret Jane Radin |
 | 拉克坦提乌斯 | Lactantius |
 | 拉伦茨 | Karl Larenz |
 | 拉斯基 | Harold J. Laski |
 | 拉兹 | Joseph Raz |
 | 莱昂斯 | David Lyons |
 | 赖尔 | Gilbert Ryle |
+| 莱夫莫尔 | Saul Levmore |
 | 莱利乌斯 | Gaius Laelius |
 | 莱特 | Brian Leiter |
 | 莱西 | Nicola Lacey |
@@ -602,6 +616,7 @@
 | 罗门 | Heinrich Rommen |
 | 罗米利 | Samuel Romilly |
 | 罗斯 | Alf Ross |
+| 罗斯—阿克曼 | Susan Rose-Ackerman |
 | 玛格丽特·邦迪 | Margarete Bondi |
 | 马克思 | Karl Marx |
 | 马可·奥勒留 | Marcus Aurelius |
@@ -618,6 +633,7 @@
 | 迈克尔·斯科特 | Michael Scott |
 | 麦克弗森 | C. B. Macpherson |
 | 麦克莱伦 | David McLellan |
+| 梅里尔 | Charles M. Merrill |
 | 梅林 | Franz Mehring |
 | 梅森 | Marin Mersenne |
 | 梅因 | Henry Sumner Maine |
@@ -626,6 +642,7 @@
 | 蒙塔古 | F. C. Montague |
 | 米德玛 | Steven G. Medema |
 | 密尔 | John Stuart Mill |
+| 米歇尔曼 | Frank I. Michelman |
 | 明茨 | Lloyd Mints |
 | 摩尔 | Michael S. Moore |
 | 莫尔斯 | Robert N. Moles |
@@ -673,6 +690,7 @@
 | 塞涅卡 | Seneca |
 | 桑多 | Richard Sandor |
 | 沙夫茨伯里 | Shaftesbury |
+| 沙维尔 | Steven Shavell |
 | 史蒂文·卡拉布雷西 | Steven G. Calabresi |
 | 石里克 | Moritz Schlick |
 | 施米特 | Carl Schmitt |
@@ -693,6 +711,7 @@
 | 苏亚雷斯 | Francisco Suárez |
 | 索珀 | Philip Soper |
 | 塔克 | Richard Tuck |
+| 塔利 | Eric Talley |
 | 汤普森 | E. P. Thompson |
 | 特雷维斯 | Renato Treves |
 | 滕尼斯 | Ferdinand Tönnies |
@@ -706,6 +725,7 @@
 | 韦尔斯 | C. P. Wells |
 | 维莱 | Michel Villey |
 | 威廉姆森 | Oliver E. Williamson |
+| 威灵顿 | Harry Wellington |
 | 韦奇 | Henry Veatch |
 | 韦斯曼 | Friedrich Waismann |
 | 维特根斯坦 | Ludwig Wittgenstein |
@@ -722,6 +742,7 @@
 | 沃伦德 | Howard Warrender |
 | 乌尔比安 | Ulpian |
 | 西尔伯 | Norman I. Silber |
+| 希克斯 | John Hicks |
 | 希玛 | Kenneth Einar Himma |
 | 西蒙斯 | Henry Simons |
 | 西姆蒙兹 | N. E. Simmonds |
@@ -1200,6 +1221,20 @@
 | 罗德奖学金 | Rhodes Scholarship |
 | 斯特林法学讲席教授 | Sterling Professor of Law |
 | 卡拉布雷西法学讲席教授 | Guido Calabresi Professorship of Law |
+| 卡梅框架 | C&M framework |
+| 法益 | legal entitlement |
+| 禁易规则 | inalienability rule |
+| 管制规则 | regulation rule |
+| 无为规则 | inactivity rule |
+| 基准价格 | benchmark price |
+| 顶层价格 | ceiling price |
+| 自我家长主义 | self paternalism |
+| 真正家长主义 | true paternalism |
+| 不可定义的加码 | indefinable kicker |
+| 道德主义外部性 | moralisms |
+| 信息强制 | information forcing |
+| 打完再付 | punch and pay |
+| 惊异规则 | startling rules |
 | 共和国功绩勋章指挥官级 | Commendatore |
 | 约翰·托马斯·史密斯法学讲席教授 | John Thomas Smith Professor of Law |
 ## 机构与地名
@@ -1222,6 +1257,8 @@
 | 伦敦大学学院 | University College London |
 | 圣约瑟夫医院 | St. Joseph's Hospital |
 | 斯坦福大学行为科学高级研究中心 | Center for Advanced Study in the Behavioral Sciences |
+| 威尔默·卡特勒与皮克林 | Wilmer, Cutler & Pickering |
+| 威尔默黑尔 | WilmerHale |
 | 威尔斯登 | Willesden |
 | 维也纳 | Vienna |
 | 奥尔特哈克纳尔 | Ault Hucknall |
