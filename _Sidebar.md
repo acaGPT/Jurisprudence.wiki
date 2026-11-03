@@ -25,6 +25,7 @@
 - [Hobbes. Life and Works](Hobbes.-Life-and-Works)
 - [Locke. Life and Works](Locke.-Life-and-Works)
 - [Marx. Life and Works](Marx.-Life-and-Works)
+- [Rousseau. Life and Works](Rousseau.-Life-and-Works)
 - [Weber. Life and Works](Weber.-Life-and-Works)
 - [Portrait Credits](Portrait-Credits)
 - [Glossary](Glossary)
