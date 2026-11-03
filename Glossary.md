@@ -947,7 +947,7 @@
 | 市民社会 | civil society (political society) |
 | 结合契约 | pactum unionis (pact of union) |
 | 统治契约 | pactum subjectionis (pact of subjection) |
-| 总意志 | volonté générale (general will) |
+| 公意 | volonté générale (general will) |
 | 全体意志 | volonté de tous (will of all) |
 | 世俗化 | secularisation |
 | 万国法 | ius gentium (law of nations) |

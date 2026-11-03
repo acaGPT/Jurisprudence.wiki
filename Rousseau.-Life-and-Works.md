@@ -1,6 +1,6 @@
 # 卢梭：生平及其作品（Rousseau: Life and Works）
 
-> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为让-雅克·卢梭（Jean-Jacques Rousseau，1712–1778），面向法学院一年级学生。他的理论（自然状态与推测史、总意志与人民主权、公民宗教）见[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第六节；霍布斯与洛克的契约论构造，见同章第四节与第五节以及[霍布斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Hobbes.-Life-and-Works)、[洛克：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Locke.-Life-and-Works)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
+> **本页说明。** 本文是《法理学》课程 Wiki 的人物百科页，传主为让-雅克·卢梭（Jean-Jacques Rousseau，1712–1778），面向法学院一年级学生。他的理论（自然状态与推测史、公意与人民主权、公民宗教）见[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第六节；霍布斯与洛克的契约论构造，见同章第四节与第五节以及[霍布斯：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Hobbes.-Life-and-Works)、[洛克：生平及其作品](https://github.com/acaGPT/Jurisprudence/wiki/Locke.-Life-and-Works)。文中提及文献的完整引注见文末「参考文献」。返回 [Home](https://github.com/acaGPT/Jurisprudence/wiki)。
 
 <img src="images/rousseau.png" alt="让-雅克·卢梭肖像（莫里斯·康坦·德·拉图尔绘，公有领域）" width="200">
 
@@ -98,7 +98,7 @@
 
 **《论人类不平等的起源和基础》（1755）。** 全书以「撇开事实」的推测史开篇：自然状态中的人孤独、健康、自足，只有自爱（amour de soi）与怜悯（pitié）两种先于理性的情感；随着交往、比较与技艺的发展，自尊（amour-propre）出现，人开始在意他人的评价；私有制的确立将事实上的占有变成权利上的所有，不平等由此制度化，最终走到专制——而专制之下人人平等，这个「平等的极点」又将催生新的平等。全书最著名的一句评语来自恩格斯：它与狄德罗的《拉摩的侄儿》同是十八世纪辩证法的杰作。
 
-**《社会契约论》（1762）。** 全书四卷。第一卷从「人是生而自由的，却无处不处在枷锁之中」起，逐层剥除家庭、强力与奴隶制对服从的辩护，落到社会公约：<!-- original:start -->l'aliénation totale de chaque associé avec tous ses droits à toute la communauté<!-- original:end -->（每个结合者连同其一切权利全部转让给整个共同体）。第二卷论主权与法律：主权不可转让、不可分割、不能代表；总意志（volonté générale）指向共同利益，全体意志（volonté de tous）只是私人意志的总和，二者往往相去甚远；法律的对象永远是一般的。这一卷的困难也在其中：<!-- original:start -->on le forcera d'être libre<!-- original:end -->（全体就要迫使他自由）与 <!-- original:start -->l'obéissance à la loi qu'on s'est prescrite est liberté<!-- original:end -->（服从我们为自己所立的法律，就是自由）是同一论证的两面。第三卷论政府的形式与衰败，第四卷论选举、罗马的公民大会与公民宗教。
+**《社会契约论》（1762）。** 全书四卷。第一卷从「人是生而自由的，却无处不处在枷锁之中」起，逐层剥除家庭、强力与奴隶制对服从的辩护，落到社会公约：<!-- original:start -->l'aliénation totale de chaque associé avec tous ses droits à toute la communauté<!-- original:end -->（每个结合者连同其一切权利全部转让给整个共同体）。第二卷论主权与法律：主权不可转让、不可分割、不能代表；公意（volonté générale）指向共同利益，全体意志（volonté de tous）只是私人意志的总和，二者往往相去甚远；法律的对象永远是一般的。这一卷的困难也在其中：<!-- original:start -->on le forcera d'être libre<!-- original:end -->（全体就要迫使他自由）与 <!-- original:start -->l'obéissance à la loi qu'on s'est prescrite est liberté<!-- original:end -->（服从我们为自己所立的法律，就是自由）是同一论证的两面。第三卷论政府的形式与衰败，第四卷论选举、罗马的公民大会与公民宗教。
 
 **《爱弥儿》（1762）。** 五卷，按照成长阶段分述一个虚构学生的教育。开篇即定调：<!-- original:start -->Tout est bien sortant des mains de l'Auteur des choses, tout dégénère entre les mains de l'homme.<!-- original:end -->（出自造物主之手的东西都是好的，一到了人的手里就全都变坏）。由此提出「消极教育」：十二岁以前不读书、不灌输道德，只使身体与感官在自然中受磨练；十五岁以后才引入知识，并且必须由他自己发现；成年后引入社会与情感，先使他看见苦难，再教他怜悯。第四卷插入「萨伏依副主教的信仰告白」，主张以内心之光而非启示确立宗教，这是全书遭禁的直接原因。
 
@@ -110,7 +110,7 @@
 
 ## 三、与法理学课程的关系
 
-卢梭在本课程中出现于一处：[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第六节以《社会契约论》第一、二卷为文本，处理总意志、主权与法律的一般性。同章第四节与第五节分别处理霍布斯与洛克，三者构成契约论的三种构造：霍布斯将结合与统治压缩为一次授权，故抵抗权没有位置；洛克保留信托结构，故人民可以撤回授权；卢梭将结合与统治合一于总意志，权利由此从「被法律限制的自由域」变为「主权者身份的构成要素」。
+卢梭在本课程中出现于一处：[近代自然法与社会契约论](https://github.com/acaGPT/Jurisprudence/wiki/PII.4.-Modern-Natural-Law-and-Social-Contract-Theory)第六节以《社会契约论》第一、二卷为文本，处理公意、主权与法律的一般性。同章第四节与第五节分别处理霍布斯与洛克，三者构成契约论的三种构造：霍布斯将结合与统治压缩为一次授权，故抵抗权没有位置；洛克保留信托结构，故人民可以撤回授权；卢梭将结合与统治合一于公意，权利由此从「被法律限制的自由域」变为「主权者身份的构成要素」。
 
 生平事实对阅读这一节有两项直接帮助。其一，卢梭不是学院中人：他做过学徒、仆役、家庭教师、使馆秘书与抄谱人，他的「人民」不是抽象概念，而是他自幼相处的日内瓦工匠与巴黎的洗衣女工。其二，他对「依附」的敏感有具体来源：从在华伦夫人家中的寄居，到在巴黎沙龙中被当作奇人展览，再到被两个国家通缉，他一生都在体验「依赖他人意见而活」的处境——《论不平等》中自尊（amour-propre）的分析，与这种处境是同一件事的两面。
 
@@ -122,7 +122,7 @@
 
 系统译介始于一九四九年以后，而真正的通行本出自商务印书馆。一九五八年，李常山译、东林校的《论人类不平等的起源和基础》由法律出版社出版，据巴黎社会出版社一九五四年的勒赛克尔评注本译出；此书后由商务印书馆印行，通行本作一九六二年版。一九六三年，何兆武译《社会契约论》与《论科学与艺术》先后由商务印书馆出版——《社会契约论》后经修订，通行引用多作一九八〇年修订第 2 版。一九七八年，李平沤译《爱弥儿：论教育》出版；一九八〇年，黎星译《忏悔录》由人民文学出版社出版；一九八六年，徐继曾译《漫步遐想录》同社出版。二〇〇七年，李平沤另以《论人与人之间不平等的起因和基础》为题重译第二论，收入商务印书馆同一丛书。
 
-译名层面有几处需要分辨。Du contrat social 早期译作《民约论》，今通译《社会契约论》；Discours sur l'inégalité 有《论人类不平等的起源和基础》与《论人与人之间不平等的起因和基础》两种译名，后者更贴近原文题名中的「parmi les hommes」；volonté générale 通译「公意」或者「总意志」，与 volonté de tous（「众意」或者「全体意志」）相对，两个译名常被混用，读时必须核对原文。至于《山中来信》《科西嘉宪法草案》《波兰政府论》三书，至今无通行全译，相关讨论多依赖外文文献。
+译名层面有几处需要分辨。Du contrat social 早期译作《民约论》，今通译《社会契约论》；Discours sur l'inégalité 有《论人类不平等的起源和基础》与《论人与人之间不平等的起因和基础》两种译名，后者更贴近原文题名中的「parmi les hommes」；volonté générale 今通译「公意」，旧译「总意志」，它与 volonté de tous（「众意」或者「全体意志」）相对，两组译名常被混用，读时必须核对原文。至于《山中来信》《科西嘉宪法草案》《波兰政府论》三书，至今无通行全译，相关讨论多依赖外文文献。
 
 > **思考：** 「公意」与「众意」在中文中只差一个字，在法文中却是两个不同的构造：一个是共同利益，一个是偏好的加总。这一字之差，在译本中靠译名固定下来，又在无数次引用中被重复。今天这类固定更多由机器完成：模型将 volonté générale 统一译作「公意」，在成千上万份文档中保持一致。请思考：一致性是翻译的美德，还是理解的替代？当一个术语的译法由语料频率决定，而非由译者对文本的判断决定，读者失去的是什么——是选择，还是知道曾有选择的机会？
 
