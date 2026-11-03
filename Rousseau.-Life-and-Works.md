@@ -163,6 +163,10 @@
 - Riley, Patrick, ed. ***The Cambridge Companion to Rousseau***. Cambridge: Cambridge University Press, 2001 ([DOI](https://doi.org/10.1017/ccol9780521572651)).
 - 日内瓦国家档案馆，小议会登记簿 1762 年 6 月 19 日条（查禁《爱弥儿》与《社会契约论》的决议节录）。
 
+**德语研究**
+
+- Krause, Skadi Siiri, Hrsg. ***Rousseau-Handbuch: Leben – Werk – Wirkung***. Berlin: J.B. Metzler, 2025 ([DOI](https://doi.org/10.1007/978-3-662-70734-0)).
+
 **中文文献**
 
 - 卢梭（1958/1962）《论人类不平等的起源和基础》，李常山译，东林校，北京：商务印书馆（法律出版社 1958 年初版）。
