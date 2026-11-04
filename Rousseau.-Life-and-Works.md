@@ -161,11 +161,8 @@
 - Cranston, Maurice. ***Jean-Jacques: The Early Life and Work, 1712–1754***; ***The Noble Savage, 1754–1762***; ***The Solitary Self, 1762–1778***. London: Allen Lane, 1982–1997.
 - Starobinski, Jean. ***Jean-Jacques Rousseau: la transparence et l'obstacle***. Paris: Plon, 1957；英译 Chicago: University of Chicago Press, 1988.
 - Riley, Patrick, ed. ***The Cambridge Companion to Rousseau***. Cambridge: Cambridge University Press, 2001 ([DOI](https://doi.org/10.1017/ccol9780521572651)).
-- 日内瓦国家档案馆，小议会登记簿 1762 年 6 月 19 日条（查禁《爱弥儿》与《社会契约论》的决议节录）。
-
-**德语研究**
-
 - Krause, Skadi Siiri, Hrsg. ***Rousseau-Handbuch: Leben – Werk – Wirkung***. Berlin: J.B. Metzler, 2025 ([DOI](https://doi.org/10.1007/978-3-662-70734-0)).
+- 日内瓦国家档案馆，小议会登记簿 1762 年 6 月 19 日条（查禁《爱弥儿》与《社会契约论》的决议节录）。
 
 **中文文献**
 
