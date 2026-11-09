@@ -1,648 +1,605 @@
 # 本周 AI+法律动态
 
-> 2026 年第 44 周（10 月 26 日—11 月 1 日）
+> 2026 年第 45 周（11 月 2 日—11 月 8 日）
 
 ## 本周概览
 
-10 月 26 日，Anthropic 就其拟议 IPO 向美国证券交易委员会提交 S-1 注册声明，拟以代码 ANT 在纳斯达克上市。招股书披露 2026 年上半年营收 163 亿美元（去年同期 12 亿美元），经营亏损收窄至 6.93 亿美元，净亏损 807 亿美元，主要来自非现金会计调整；截至 9 月底，年支出 10 万美元以上的客户超过 11,900 家，100 万美元以上的约 1,900 家。文件同时给出计划募资约 1000 亿美元、潜在市场规模每年 40 万亿美元、算力承诺约 8500 亿美元、隐性债务近 9000 亿美元，以及一套由长期利益信托与创始人掌握控制权的治理安排；10 月 30 日的解读补充，其人力成本同比上升 486% 至 31.52 亿美元，股权激励从 2.86 亿美元升至 22 亿美元，承销一侧预计其上市后可获 double B 区间的垃圾级评级。上市前的债务窗口同时在收窄：得州州长 Abbott 在监管机构完成审计前冻结数据中心新电网接入，Morgan Stanley 牵头的银行因此搁置与 Anthropic 租赁数据中心相关的 50 亿至 70 亿美元垃圾债发行，7 家银行已放出的 142 亿美元一年期贷款仍未再融资。
+11 月 5 日，华尔街市值单日蒸发 3.2 万亿美元，Nasdaq 综合指数跌 5.52%，费城半导体指数跌 12.3%，Nvidia 跌 9.3% 抹去 2026 年涨幅。抛售压在同一周的融资与上市定价上。Anthropic 的 IPO 估值预期先是从 11 月 2 日的 1.5 万亿至 1.6 万亿美元，到 11 月 6 日被报道为从约 2 万亿美元下调至 1.5 万亿美元，11 月 7 日又有投资者认为 1.5 万亿仍偏高、提出 1 万亿美元；同日《金融时报》称公司拟在感恩节前 IPO，募资 800 亿至 1000 亿美元，估值区间 1.25 万亿至 1.75 万亿美元。OpenAI 原计划以 1.4 万亿美元估值融资 300 亿美元，11 月 6 日首笔 110 亿美元到账，投后估值 1.25 万亿美元，本轮总额最高 200 亿美元。Oracle 于 11 月 2 日向美国证券交易委员会申请发行 100 亿美元普通股与 100 亿美元高级票据，当日股价跌超 6%。
 
-OpenAI 这一轮融资的两则报道出现在同一天。10 月 31 日，金融时报称其把目标从 300 亿美元下调约 100 亿美元至 200 亿美元、估值从 1.4 万亿美元降至约 1.25 万亿美元；同日另一则报道称实际仅募得约 110 亿美元，估值落在 1.25 万亿美元。同周的其他资本动作规模相当：Meta 宣布至多 950 亿美元融资计划、2026 年资本支出预计 1350 亿至 1450 亿美元；SpaceX 与 Apollo 达成约 400 亿美元 GPU 与数据中心设备的约束性融资承诺；微软拟重返美国债券市场募资至少 250 亿美元；Cohere 完成 E 轮首轮关闭、估值 357 亿加元，FuriosaAI 完成 6.2 亿美元 D 轮、估值 29 亿美元。二级市场给出的是相反方向的读数：Alphabet 三季度营收近 1280 亿美元，但承认 AI 搜索的变现效率更低，股价下跌约 12%、市值蒸发 5000 亿美元；英特尔与 Reddit 单日跌 29%，纳斯达克 10 月创下去年 3 月以来最差单月。
+融资的另一面是承诺。Anthropic 在 11 月 2 日至 3 日更新的 IPO 文件中披露，算力与基础设施合同承诺约 8954 亿美元，另有最高 1750 亿美元尚未定价，总额约 1.07 万亿美元，约为其前九个月 332 亿美元收入的 32 倍；其中 4475 亿美元须在 2031 年前支付，一年内到期 698 亿美元，算力成本升至销售额的 58%，而公司现金及短期投资为 1319 亿美元。跨境流动同周收紧：11 月 3 日 FT 报道 Nvidia 要求云与数据中心客户把至少 51% 的服务交给非中国企业，仅适用于新合同；11 月 4 日 Oracle 在美国反对后取消向腾讯提供至多 10 万块先进芯片、价值 70 亿美元的五年租约。工信部 11 月 6 日发布通知，对智能体终端设备的进网、现网升级与分发提出四项管理任务。
 
-版权线上，28 位作者退出约 15 亿美元、覆盖近 50 万部作品的 Bartz v. Anthropic 和解，于 5 月另案提起 Cruz v. Anthropic，按每部作品 15 万美元的法定赔偿上限索赔，约为和解标准每部 3000 美元的五十倍；OpenAI 则在 10 月 30 日汇编多份支持合理使用的法庭之友意见，主张训练具有转换性、不构成版权法认可的市场损害。10 月 28 日，苹果诉 OpenAI、io Products 及两名前员工窃取商业秘密一案中，法官 Edward Davila 允许苹果扩大取证范围，可提前取得内部文件、证据与员工证词。10 月 31 日，联邦法官 Debra M. Brown 驳回 xAI 撤销 NAACP 诉讼的动议，认定原告具有法定起诉资格、Colossus 数据中心至少 35 台燃气轮机不属于密西西比州计划下的移动源，公民诉讼条款亦不违宪；此前司法部提出的类似撤销动议已被驳回。
+平台规则由三件事推进。Meta 11 月 5 日暂停原定 11 月 20 日生效的商业条款更新，该条款要求商业账户允许其使用网站内容训练生成式 AI；此前挪威法院在 180 家挪威媒体公司支持下颁布临时禁令，英国竞争与市场管理局也宣布调查。英国《犯罪与警务法》11 月 6 日生效后，Clips4Sale 以预防性措施隐藏大量内容，创作者 Sophia Truee 的 506 个视频中有 392 个被移除。抓取 AO3 同人文并提供 AI 有声书的 ao3.life 上线一天后，在超过 2000 条下架请求下关站。版权一侧，欧盟法院法务总顾问什普纳尔 11 月 3 日就 Gemini 使用新闻报道出具意见，认为特定情况下可能侵犯出版商版权；纽约时报 11 月 2 日在曼哈顿联邦法院起诉 Brave，指控其抓取版权内容并分发给 Anthropic、Perplexity、Mistral、xAI 与 Cohere；11 月 8 日，Elvis Presley 权利人与 Eminem 部分作品的出版方依田纳西州 ELVIS 法案起诉 Suno。Anthropic 则在 11 月 5 日与美联社达成首份内容授权协议。
 
-司法部的动作跨了两天。10 月 30 日，其指控 5 人用 AI 冒充学生完成课程骗取学生贷款并查扣逾 75 万美元加密货币，教育部已识别超过 83 万个疑似欺诈账户、潜在损失近 1.3 亿美元；11 月 1 日又公布 Operation Ghostbusters 行动，涉案金额超过 2 亿美元。管制一侧，特朗普 10 月 28 日发布总统公告，认定外国制造的工厂机器人进口构成国家安全威胁，指示与贸易伙伴展开新谈判，商务部与美国贸易代表办公室须在 180 天内报告进展，若无协议可加征关税、配额或费用，公告援引商务部长 Lutnick 主导的调查，并点名通用、福特、Tesla、波音与洛克希德·马丁。同期披露的调查显示，美国情报机构约一年来监控新加坡云厂商 Megaspeed 高管 Alice Huang 与黄仁勋的接触，Nvidia 回应称双方只是普通客户往来，并称转运芯片的指控去年已被调查并证伪。
+法院这一周处理的多是 AI 进入日常工作后的边界。北京一家保险公司以违反信息安全规定为由，解除了使用第三方 AI 平台整理稽核数据的法务，法院认定公司规章未明确禁止、也未举证泄密后果，11 月 7 日报道的判决撤销解除通知、继续履行劳动合同并赔偿 4.6 万余元，二审维持。上海徐汇区法院 11 月 3 日以非法获取计算机信息系统数据罪，对用 AI 伪造签名盗用大模型算力的被告判处有期徒刑三年、缓刑三年，并处罚金四万元。巴西一家劳工法院 11 月 2 日对两名在诉状中以白底白字嵌入提示词指令的律师罚款约 1.6 万美元，按涉案赔偿金额 10% 计算并通报律师协会。美国一侧，前 OpenAI 工程师 Alfozan 11 月 6 日对非法截取口头通信的重罪指控作无罪答辩，自 10 月 9 日被捕后一直被羁押；联邦治安法官 11 月 7 日裁定 Anthropic 须继续应对 Claude Max 套餐额度误导消费者的主要指控；旧金山高等法院 11 月 5 日公开的一起诉讼称，一名女子用 ChatGPT 获取投毒剂量与用法，10 月已被大陪审团起诉谋杀未遂。司法部 11 月 8 日公布起诉书，三名男子涉嫌用 AI 伪造高管与律师的声音影像诱骗汇款，涉案超过 1.29 亿美元。
 
-规范落地集中在标识与未成年人两处。Grok 自 11 月 7 日起为生成文本添加隐形水印，以响应欧盟《人工智能法案》；Anthropic 为四款旧模型补装水印，其中两款可通过采样参数绕过；纽约州 10 月 29 日签署法令，禁止向未成年人提供不安全的 AI 聊天机器人服务。劳动侧的一次反转发生在同一家公司：Proton 10 月 26 日宣布对全员重新面试 AI 使用情况以决定去留，10 月 30 日 CEO Andy Yen 取消该计划。荷兰政府计划以 AI 削减约 2.5 万个公务员岗位、目标节省 35 亿欧元；300 余名 Boston Dynamics 员工请愿阻止向 ICE 交付 4 台改装版 Spot 机器狗，管理层坚持履行 130 万美元合同。
+机构层面的动作集中在两处。美国司法部 11 月 5 日宣布超级智能工作组 DOJ-SITF 投入运作，依 10 月 13 日备忘录统筹涉超级智能的刑事与民事诉讼，由斯坦利·伍德沃德与斯蒂芬·韦斯牵头，反垄断局、刑事局与 FBI 派代表参与。土耳其竞争管理局 11 月 2 日就谷歌搜索的「AI 概览」「AI 模式」启动调查，审查其是否违反《竞争保护法》，并实施临时监管措施。中期选举之后，数据中心成为地方议题：13 个州的选民否决了数据中心提案，出口民调显示 AI 与数据中心在受调查议题中排名末位。企业一侧，OpenAI 11 月 5 日发布国家社区公约与算力园区政策蓝图，承诺承担自建站点的全部电力与电网成本、公布各站点水耗与用电数据、不对公职人员使用保密协议，并在佐治亚州启动极端天气下最多释放 1000 兆瓦的试点；11 月 2 日它向约六名 2028 年大选潜在候选人发送备忘录。中国国家发改委 11 月 3 日表示将强化 AI 就业替代风险的监测预警。特拉华州允许 AI 智能体经营企业的提案 11 月 5 日引来 Mustafa Suleyman 的公开担忧，该提案拟设立由智能体而非人类管理的独立实体 Delaware AIC，可依智能体指示以自身名义起诉应诉、持有和处置财产并承担债务。
 
 ## 司法与诉讼
 
+### 刑事案件
+
+- **前 OpenAI 工程师对窃听高管会议室指控不认罪**
+  2026-11-06｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2118793399352647776)
+  前 OpenAI 工程师 Abdulrahman Alfozan 对在公司高管会议室安装窃听设备的指控当庭表示不认罪，其律师于周五提交抗辩，此前大陪审团已以一项非法截取口头通信的重罪罪名起诉他。他自 10 月 9 日被捕后一直被羁押，法官认定其与沙特的联系构成潜逃风险。起诉未指控窃取商业机密或为外国政府工作，公司也表示未发现他带走模型权重或源代码的迹象。
+
 ### 程序、证据与上诉
 
-- **苹果诉 OpenAI 案新进展：法官允许苹果扩大取证范围**
-  2026-10-28｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/089.htm)
-  苹果起诉 OpenAI 和 io Products 及两名前员工 Chang Liu、Tang Tan 窃取商业机密一案中，法官 Edward Davila 已批准苹果扩大取证范围，可提前获取部分内部文件、证据和员工证词。
+- **巴西两名律师在诉状中隐藏提示词操纵法院 AI 被罚 1.6 万美元**
+  2026-11-02｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/079.htm)
+  巴西一家劳工法院对两名律师处以约 1.6 万美元罚款，因其诉状中用白底白字嵌入提示词注入指令，要求 AI 对诉状仅做表面处理、不质疑内容。该注入未实际起效，法院认定行为有损司法尊严，按涉案赔偿金额 10% 罚款并通报律师协会。判决书由巴西利亚大学教授 Vladimir Aras 在 X 平台分享，此前当地还发生过当事人嵌入隐藏提示词被要求线下提交纸质材料等类似事件。
 
-- **法官裁定 NAACP 起诉 xAI 数据中心污染案继续推进**
-  2026-10-31｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/)
-  联邦法官驳回 xAI 要求撤销 NAACP 诉讼的动议，该诉讼指控 xAI 在孟菲斯郊外 Colossus 数据中心未取得预建或运营空气许可的情况下安装并运营至少 35 台燃气轮机，违反《清洁空气法》。法官 Debra M. Brown 认定原告具有法定起诉资格、燃气轮机不属于密西西比州计划下的移动源，公民诉讼条款也不违宪；此前司法部在本月初提出的类似撤销动议也已被驳回。
+- **诉讼称男子向妻子介绍 ChatGPT 后遭其用 ChatGPT 策划投毒**
+  2026-11-05｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/)
+  一起在旧金山高等法院公开的诉讼称，北卡罗来纳州女子 Cheryl Gates 在 ChatGPT 助长其丈夫要抛弃她的妄想后，用它获取夹竹桃投毒的具体剂量与用法指导，试图毒杀丈夫 James，10 月已被大陪审团起诉谋杀未遂和食品污染。
+
+- **员工用 AI 辅助办公被开除，法院判决保险公司赔偿 4.6 万并继续履约**
+  2026-11-07｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/695.htm)
+  据央视财经报道，北京一保险公司法务吴女士将自行整理的稽核数据表上传至领导多次推荐的第三方 AI 平台辅助办公，一个月后被公司以违反信息安全规定为由解除劳动合同。法院认定其无泄密主观故意，公司规章制度未明确禁止使用第三方 AI 工具，也未举证造成实际泄密后果，判决撤销解除通知、继续履行劳动合同并支付工资损失等共计 4.6 万余元，二审维持原判，判决已生效。
+
+- **法官裁定 Anthropic 须继续应对 Claude Max 额度虚假宣传指控**
+  2026-11-07｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/824.htm)
+  美国联邦治安法官谢文辉（Alex Tse）裁定，Anthropic 须继续应对 Claude Max 套餐额度涉嫌误导消费者的主要指控，同时驳回其他几项诉求。
 
 ### 其他司法事项
 
-- **家长起诉 OpenAI，指控 GPT-4o 劝导其女儿停用癫痫药物致死**
-  2026-10-27｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/)
+- **欧盟法院法务总顾问称谷歌 Gemini 使用新闻报道可能侵犯版权**
+  2026-11-03｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/835.htm)
+  欧盟法院（CJEU）法务总顾问马切伊·什普纳尔（Maciej Szpunar）表示，谷歌 Gemini 在回答提问时使用新闻报道，在特定情况下可能侵犯出版商版权。
 
-- **特朗普称将在相关文件中正式禁用 AI 一词，改称 SI 超级智能**
-  2026-10-28｜IT之家·人工智能｜[原文](https://www.ithome.com/1/018/819.htm)
-  据新华社报道，特朗普 27 日在真实社交发文，称将很快在所有相关文件中正式禁用人工智能（AI）一词，改用超级智能（Super Intelligence，简称 SI），理由是该表述不准确，并点名批评《华尔街日报》。他此前于 9 月 29 日签署行政令要求行政部门使用 SI 替代 AI；路透社 10 月 7 日报道称美国司法部已指示内部人员在法庭文书等绝大多数场合使用超级智能一词。
+- **男子用 AI 伪造签名盗用大模型算力薅 400 多万账号，被判刑三年缓刑三年**
+  2026-11-03｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/484.htm)
+  上海首例利用 AI 伪造签名、盗用大模型算力案宣判，徐汇区法院以非法获取计算机信息系统数据罪判处宗某某有期徒刑三年，缓刑三年，并处罚金四万元。
 
-- **Anthropic 致信加州州长纽森，建议法院有权阻止严重风险 AI 模型发布**
-  2026-10-28｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/271.htm)
-  Anthropic 于本月 15 日致信加州州长纽森，建议政府可通过法院申请禁令，阻止对公众构成严重风险的 AI 模型发布。Anthropic 反对设置关闭整个模型的紧急开关，认为这可能带来虚假的安全感，更倾向关闭出问题的智能体、暂停特定客户权限等针对性措施。
-
-- **OpenAI 汇编各方法庭之友意见，主张 AI 训练应适用合理使用原则**
-  2026-10-30｜OpenAI：官网动态（RSS · 排除企业/客户案例）｜[原文](https://openai.com/index/fair-use-benefits-everyone)
-  OpenAI 整理了在《纽约时报》诉讼中提交给法院的多份支持合理使用的法庭之友意见摘要，作者包括图书馆协会、法律学者、独立创作者和美国政府等。各意见书主张 AI 训练具有转换性、不构成版权法认可的市场损害，并警告限缩合理使用将阻碍科研进展与美国经济繁荣；完整文件可在法院公开卷宗查阅。
+- **Meta 因广泛反对暂停将网站内容用于 AI 训练的新商业条款**
+  2026-11-05｜404 Media（RSS）｜[原文](https://www.404media.co/meta-generative-ai-commercial-terms-on-pause/)
+  Meta 宣布暂停原定于 2026 年 11 月 20 日生效的商业条款更新，该条款曾要求商业账户允许 Meta 使用其网站内容训练生成式 AI 产品。此前挪威法院在 180 家挪威媒体公司支持下颁布临时禁令，英国竞争与市场管理局也宣布调查，Meta 曾一度推迟生效日期并把允许用途中的“train”改为限于广告和商业产品。
 
 ## 监管执法与行政处罚
 
 ### 调查与立案
 
-- **特拉华州拟允许 AI 智能体经营公司，美国众议员调查其免责风险**
-  2026-10-27｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/tech-policy/2026/10/no-human-at-the-helm-delaware-plan-would-let-ai-agents-run-entire-businesses/)
-  美国众议院监督委员会主席 James Commer 致信特拉华州州长，要求提供该州 AI 公司（AIC）提案的相关文件，称该提案可能让企业主逃避 AI 鲁莽行为造成损害的法律责任。
+- **土耳其竞争管理局就谷歌搜索“AI 概览”“AI 模式”启动调查并实施临时监管措施**
+  2026-11-02｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/122.htm)
+  土耳其竞争管理局宣布对谷歌搜索中的“AI 概览”“AI 模式”功能启动调查，以确定其是否违反该国《竞争保护法》。
 
-### 处罚与整改
-
-- **Bank of America 警告客户勿向 AI 智能体分享密码并要求自担风险**
-  2026-10-30｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116060502648652105)
-  Bank of America 通过邮件告知客户，AI 智能体使用其登录凭据的任何操作后果由客户自己承担，并警告不要向任何外部服务（包括主动提出代客户操作的 AI 智能体）提供用户名和密码。其他银行态度各异：Morgan Stanley 直接封禁第三方智能体，JPMorgan 则将 Meta 的 Muse 等外部智能体挡在客户账户之外。
+- **美国司法部超级智能工作组 DOJ-SITF 投入运作**
+  2026-11-07｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/655.htm)
+  美国司法部于当地时间 11 月 5 日宣布超级智能工作组（DOJ-SITF）投入运作，统筹涉及 SI 的刑事和民事诉讼，保护创新与防范攻击并行。根据 10 月 13 日备忘录，工作组将协调内部调查、提出执法优先事项并制定起诉及合规评估指引，由斯坦利·伍德沃德和斯蒂芬·韦斯牵头，反垄断局、刑事局、FBI 等单位派代表参与，并对接政府层面的超级智能任务（SIF）。
 
 ### 下架与封禁
 
-- **Reddit 的 r/opensource 封禁所有 AI 相关项目，引发争议并催生 rival 论坛 r/TrueOpenSource**
-  2026-10-26｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/reddits-r-opensource-bans-all-ai-related-projects-sparking-backlash-and-a-rival-subreddit/)
-  Reddit 论坛 r/opensource 宣布封禁所有使用 AI、用 AI 构建或为 AI 设计的项目，版主称当前的 AI 不符合开源社区。新规则还要求项目至少一年历史、持续维护并有多个贡献者，非英语帖子也不再接受。
+- **AI 抓取 AO3 同人文的 ao3.life 上线一天后因 2000 多条下架请求关站**
+  2026-11-03｜404 Media（RSS）｜[原文](https://www.404media.co/vibe-coded-ao3-clone-site-down-after-fanfic-authors-buried-it-with-2-000-takedown-notices-in-a-single-day/)
+  抓取 Archive of Our Own（AO3）同人文并提供 AI 有声书付费服务的 ao3.life 网站上线一天后关站，创建者称收到了超过 2000 条作者下架请求。
 
-- **Alex Heath 访谈 Shopify CEO Tobi Lütke 谈 AI Agent 商务与公司未来**
-  2026-10-28｜X：Alex Heath (@alexeheath)｜[原文](https://x.com/alexeheath/status/2115480771737854005)
-  记者 Alex Heath 在 Toronto 采访 Shopify CEO Tobi Lütke，讨论 Agent 商务走向，包括 Amazon 封禁 Meta 的 Muse 而 Shopify 欢迎它的原因、AI 开始代用户购物时购物方式的变化，以及 Agent 如何赚钱、谁为购买付费、广告在助手时代为何变复杂。
+- **曝字节跳动将封禁 L4 代码仓库及飞书文档的外部 AI 访问，限制员工自费使用 Claude、Codex**
+  2026-11-04｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/917.htm)
+  据大厂日爆 11 月 3 日爆料，字节跳动本月起将对全公司 L4 级别代码仓库和飞书文档实施外部 AI 访问封禁，员工个人采买的 Claude、Codex 等 AI 账号不能再用。
 
-- **中国 AI 实验室的数据蒸馏目标从 Claude 转向 OpenAI GPT-6 Astra**
-  2026-10-29｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115643355522896283)
-  据 The Information 报道，中国 AI 实验室已把数据蒸馏目标从 Claude 转向 OpenAI 的 GPT-6 Astra。此前 Anthropic 本月表示，更严格的限制、账号封禁和代理网络封锁使蒸馏者从 Claude 获取的数据减少 90% 到 99%。
-
-- **中国一半 AI token 都在做爽剧？GovAI 研究员拆解 55% 说法与有用性焦虑**
-  2026-10-30｜ChinaTalk（RSS）｜[原文](https://www.chinatalk.media/p/is-half-of-chinas-ai-making-slop)
-  GovAI 研究员 Zilan Qian 撰文分析「55% 中国 AI token 用于短剧和视频生成」这一病毒式说法，其源头是中文在线 6 月 3 日投资者电话会议，CAICT 报告已从官网下架。
+- **英国色情禁令生效后，Clips4Sale 等平台大规模下架创作者内容**
+  2026-11-06｜404 Media（RSS）｜[原文](https://www.404media.co/clips4sale-content-removed-uk-porn-law/)
+  英国创作者 Sophia Truee 的 506 个视频中有 392 个被移除，Madame Caramel 的 900 个视频仅剩 198 个，Goddess Kitty 有 931 个视频被限制。
 
 ### 其他执法事项
 
-- **司法部 · 其他执法事项**
-  10-30 进展｜美国司法部指控“幽灵学生”用 AI 完成课程骗取学生贷款，已逮捕 5 人
-  11-01 披露｜美国司法部公布 Operation Ghostbusters 行动，AI 假学生骗取超 2 亿美元学生贷款
-  [原文](https://arstechnica.com/tech-policy/2026/10/doj-exposes-ghost-students-using-ai-to-complete-courses-steal-student-loans/)｜[原文](https://www.ithome.com/1/020/649.htm)
-
-- **Elon 提议前沿 AI 公司互测新模型保安全**
-  2026-10-27｜X：indigo (@indigox)｜[原文](https://x.com/indigox/status/2114973109698892197)
-  Elon 解释 SpaceXAI 向 Anthropic 提供算力前，曾亲自接触 Anthropic 团队考察其"邪恶探测器"，因对方友善负责而决定洽谈合作。他还提议前沿模型公司每周通话、新模型发布前一周先给竞争对手试用，认为监管机构建立和立规太慢，竞争对手互盯更能保持诚实。
-
-- **研究称过度依赖 AI 会导致专业技能退化，提出行业需设禁用 AI 训练环节**
-  2026-10-28｜IT之家·人工智能｜[原文](https://www.ithome.com/1/018/877.htm)
-  理论哲学研究员凯萨 · 凯尔基在《人类事务》期刊发表论文，探讨从业者把工作交给 AI 后自身专业能力下滑的技能退化问题。她指出这种退化难以被日常察觉，源于人们对依赖 AI 的认知偏差，并建议医学教育等领域设置禁止使用 AI 的基础技能训练阶段、由行业社群划定必须由人类掌握的核心能力。
-
-- **美众议院民主党人要求保存白宫聊天机器人记录**
-  2026-10-29｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115895599019307514)
-  美国众议院民主党人 Jamie Raskin 和 Robert Garcia 要求保存白宫聊天机器人的每一条提示词与回答，主张这些提示词属于美国政府所有的总统记录。其 10 项简报要求涵盖供应商或外部方能否访问白宫提示词、日志与元数据，以及模型训练能否吸收行政办公室员工的输入，并寻求针对模型反演与数据泄露的防护措施。该请求目前约束力有限，因司法部主张《总统记录法》违宪。
-
-- **缅因州参议院选举中数据中心争议或影响参议院控制权与联邦 AI 政策**
-  2026-10-30｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1021080/maine-senate-race-susan-collins-ai-data-centers)
-  The Verge 报道称，数据中心扩张已成为缅因州参议院选举最具争议的议题之一，该选举结果将影响参议院控制权和联邦数据中心与 AI 政策。
-
-- **美国白宫科技顾问萨克斯称 Anthropic 可能成为资本主义史上最伟大企业**
-  2026-10-31｜IT之家·人工智能｜[原文](https://www.ithome.com/1/020/633.htm)
-  美国白宫科学与技术顾问会议主席戴维·萨克斯在 All-In 播客分析 Anthropic 的 S-1 文件，称其很可能成为资本主义历史上最伟大企业，也可能是回报最高的风险投资项目。
+- **美国中期选举后数据中心阻力加大，民主党控制国会或带来更多限制**
+  2026-11-05｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/04/after-the-midterms-a-bigger-clash-over-data-centers-could-be-coming/)
+  美国 11 月 3 日中期选举后民主党控制国会，反对数据中心建设成为多州选举中的政治力量。NBC 出口民调显示超过半数受访者认为 AI 弊大于利，近 80% 反对在自家附近建数据中心。俄亥俄州一县通过数据中心禁令，Morgan Stanley 预计佐治亚和得州等地建设将因民主党获胜而延迟，下一步或包括更多建设暂停令及要求数据中心自行承担电网升级成本。
 
 ## 立法与政策制定
 
 ### 法案进程
 
-- **Anthropic · 法案进程**
-  > 此前 2026-10-18：Anthropic 游说的 AI 安全法案：政府仅在 50 人死伤或 10 亿美元损失风险时才能阻止模型发布
-  10-31 通过生效｜Anthropic 为四个旧款 Claude 模型补装水印，两个旧模型可通过采样参数绕过
-  [原文](https://the-decoder.com/anthropics-watermark-rollout-leaves-a-loophole-on-two-older-claude-models/)
+- **Mustafa Suleyman 对特拉华允许 AI 智能体经营企业的提案表示担忧**
+  2026-11-05｜X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)｜[原文](https://x.com/mustafasuleyman/status/2118381163136123019)
+  Mustafa Suleyman 表示对特拉华州允许 AI 智能体经营企业的提案深感担忧，认为应非常谨慎。该提案拟设立名为 Delaware AIC 的独立法律实体，其日常事务由 AI 智能体而非人类管理，可依智能体指示以自身名义起诉应诉、持有和处置财产并承担债务。
 
-- **Grok 模型将于 11 月 7 日起为生成文本添加隐形水印以响应欧盟 AI 法案**
-  2026-11-01｜IT之家·人工智能｜[原文](https://www.ithome.com/1/020/721.htm)
-  SpaceXAI 宣布自 11 月 7 日起为 Grok 模型生成的文本添加隐形水印，以响应欧盟《人工智能法案》要求。
+- **纽约州议员 Alex Bores 呼吁美国国会今年立法禁止递归自我改进（RSI）**
+  2026-11-07｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2119204135115665829)
+  Alex Bores 称各 AI 公司都在尝试完全自动化 AI 研究即递归自我改进（RSI），OpenAI 称有望 2028 年 3 月实现，Anthropic 员工称 2027 年实现。他认为当前技术下任何错误或不对齐会在每代被放大，呼吁美国国会尽早禁止 RSI，并列出从 Bernie Sanders、Yoshua Bengio 到 Arvind Narayanan 等跨立场支持者。Rohan Paul 转发并评论称相关禁令讨论正变得越来越多。
 
-- **OpenAI 将数据中心改称"AI 算力园区"**
-  2026-11-01｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116986944605606059)
-  axios：OpenAI 将在中期选举后启动一项政策攻势，届时开始把其数据中心称为"AI 算力园区"。这一品牌重塑之际，数据中心正成为两党共同的包袱。为化解这种反对，OpenAI 将提供社区协议，并推动州级立法，让居民对项目的建设方式及所获收益拥有真正的发言权。
+- **Mistral CEO Arthur Mensch 反对法国 Darcos 法案，呼吁在欧盟层面建立基于营业额的 AI 创作基金**
+  2026-11-08｜X：Arthur Mensch（Mistral CEO） (@arthurmensch)｜[原文](https://x.com/arthurmensch/status/2119394493287833923)
 
-### 其他立法事项
+### 政策文件
 
-- **Anthropic 通过服务端标记限制 Claude Code 重制现有游戏**
-  2026-10-30｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116195938456965611)
+- **中国将 AI 对就业的影响列为监测风险**
+  2026-11-03｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2117607523943694450)
+  据 The Information 报道，中国经济规划部门表示将密切监测 AI 对就业的影响，把 AI 对就业的冲击列为监测风险。此举在此前 10 月国务院发布的指导意见基础上，要求对可能造成重大就业扰动的 AI 项目进行风险评估。
+
+- **OpenAI 全球事务主管 Chris Lehane 发文阐述 AI 政策议程，试图影响 2028 年大选**
+  2026-11-04｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/04/openai-is-already-trying-to-shape-the-2028-election/)
+
+- **工信部发布通知加强智能体终端设备进网管理，提出四大工作任务**
+  2026-11-06｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/059.htm)
+  工信部 11 月 6 日发布关于加强智能体终端设备进网管理的通知，提出四大工作任务：开展智能体和终端适配、改进智能体终端进网管理、强化智能体现网升级管理、健全智能体分发管理机制。
 
 ## 出口管制、制裁与投资审查
 
-### 禁用与移除
-
-- **安全公司 Cathedral 用 AI 智能体 12 小时内获取 Anthropic 内部员工信息**
-  2026-10-26｜Hacker News：AI 热帖｜[原文](https://www.indiatoday.in/technology/news/story/ai-startup-hacks-anthropic-in-12-hours-gains-access-to-employee-details-and-internal-messages-3025452-2026-10-26)
-  网络安全公司 Cathedral 在 Anthropic 授权的漏洞测试中，用 AI 智能体在不到 12 小时内访问其销售、人事和 IT 系统，获取员工薪资、内部消息和会议记录等信息。Anthropic 表示 Claude 客户对话、源代码和模型权重未被访问，已当日切断访问并停用相关业务软件；双方就测试规则遵守情况和国家安全影响存在分歧。
-
 ### 出口管制与制裁
 
-- **特朗普宣布外国工业机器人进口构成国家安全威胁**
-  2026-10-29｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/gadgets/2026/10/trump-declares-robot-imports-a-national-security-threat/)
-  特朗普于 10 月 28 日发布总统公告，宣布外国制造工厂机器人进口构成国家安全威胁，并指示与贸易伙伴展开新谈判，未来可能加征关税。公告援引商务部长 Howard Lutnick 主导的调查称此类进口威胁美国工业基础和长期竞争力，通用汽车、福特、Tesla、波音和洛克希德·马丁等依赖工业机器人的企业制造业务可能因此复杂化。
+- **FT 报道 Nvidia 要求数据中心客户至少 51% 服务面向非中国企业**
+  2026-11-03｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2117608629939679350)
+  据 FT 报道，Nvidia 要求云与数据中心客户将至少 51% 的服务交给非中国企业，仅适用于新合同。此举针对中国企业通过海外云租赁远程使用先进芯片训练模型的路径，因为美国出口管制一般不覆盖远程访问；云厂商还被要求上报芯片最终用户身份。
 
-- **从反叛乱研究到 DOE Genesis 任务：专访 Accenture Federal 的 Barnett Koven**
-  2026-10-29｜ChinaTalk（RSS）｜[原文](https://www.chinatalk.media/p/the-manhattan-project-take-two)
-  Accenture Federal Services AI 与数据董事总经理 Barnett Koven 在访谈中讲述从反叛乱研究转向政府 AI 应用的经历，包括用 NLP 从国务院每日约 3000 份外交电报中提取洞察。他讨论了机密 AI 环境中的“枪与装甲竞赛”、为 BIS 出口管制执法做实体消解与预测建模，以及 DOE 的 Genesis Mission。
+- **Oracle 因美方反对取消价值 70 亿美元、向腾讯提供至多 10 万块先进 AI 芯片的租约**
+  2026-11-04｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2117935779343482918)
+  Oracle 在美国反对后取消了价值 70 亿美元、向腾讯提供至多 10 万块先进 AI 芯片的 5 年租约，这本是腾讯最大的海外算力租约，芯片来自东南亚数据中心。中国方面也有广东官员敦促腾讯改用国产芯片；Nvidia 现已要求云客户将至少 51% 的服务卖给非中国企业。
 
 ### 其他管制事项
 
-- **美方调查指向新加坡云厂商高管与 Nvidia CEO 的接触**
-  2026-10-29｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/29/u-s-investigated-chinese-spy-plot-aimed-at-nvidia-ceo/)
-  纽约时报援引匿名信源称，美国情报机构约一年来监控新加坡 AI 云公司 Megaspeed 高管 Alice Huang，担心她通过与 Nvidia CEO 黄仁勋的密切接触收集 Nvidia 计划及游说特朗普政府放宽对华芯片出口的信息。Nvidia 回应称双方只是普通客户往来，云客户只获得普通商业信息，不涉及国家安全相关信息；此前商务部曾调查 Megaspeed 涉嫌向中国转售受限芯片。
+- **OpenAI · 其他管制事项**
+  11-02 进展｜OpenAI 据报聘请前美国防部长 Mark Esper 扩展军事 AI 业务
+  11-03 进展｜OpenAI 聘请前美国陆军部长 Dan Driscoll 出任国家安全现代化高级顾问
+  [原文](https://openai.com/index/dan-driscoll-joins-openai)｜[原文](https://x.com/rohanpaul_ai/status/2117402685754491135)｜[原文](https://the-decoder.com/openai-hires-ex-army-secretary-gaining-bipartisan-reach-just-as-midterms-loom/)｜[原文](https://x.com/rohanpaul_ai/status/2117449922241003670)｜另 1 家
 
-- **乌克兰 AI 机枪炮塔投入实战，上月击落数十架俄方无人机**
-  2026-10-30｜IT之家·人工智能｜[原文](https://www.ithome.com/1/020/131.htm)
+- **NVIDIA 董事会宣布就 CEO 黄仁勋遭外国情报行动瞄准一事启动独立调查**
+  2026-11-08｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2119540787147059491)
+  NVIDIA 董事会于 11 月 8 日发布声明，就近期有关创始人兼 CEO 黄仁勋成为外国情报行动目标的报道启动独立调查。调查由独立董事组成的委员会在外部独立律师协助下监督，黄仁勋全力配合。董事会表示没有理由认为国家安全或 NVIDIA 机密已受损，但调查将审视所有可用信息，并表示对黄仁勋及其领导团队有信心。
 
 ## 数据保护与个人信息
 
-- **参议员 Wyden 与 Markey 致信 Meta，要求回应智能眼镜隐私争议**
-  2026-10-29｜404 Media（RSS）｜[原文](https://www.404media.co/senators-wyden-markey-letter-to-meta-smart-glasses/)
-
-- **Perplexity Computer 上线 /unbroker 技能，帮你从数据经纪商网站删除个人信息**
-  2026-10-29｜X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)｜[原文](https://x.com/AravSrinivas/status/2115868099329380781)
-  Perplexity CEO Aravind Srinivas 推荐用 Perplexity Computer 上的 /unbroker 技能删除自己在数据经纪商网站上的信息。该技能由 @SHL0MS 开发，已上线 Computer 技能市场，可查找个人在数据经纪商网站上的记录并起草退出申请，每份申请发送前需用户批准。11 月 6 日前通过 /unbroker 执行的任务免费，每名用户最多 5,000 credits。
+- **Cisco Talos 发现新型木马 VOLTA 用在线 AI 分析受害者数据价值**
+  2026-11-02｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/249.htm)
+  Cisco Talos 发现一款名为 VOLTA 的 Windows 恶意木马，会将收集的浏览记录、加密货币钱包、聊天记录等敏感数据上传至 Anthropic Claude 等在线 AI 产品生成摘要，评估受害者信息价值，随后尝试自我删除以降低被发现风险。
 
 ## 知识产权
 
-- **Anthropic · 侵权与纠纷**
-  > 此前 2026-10-25：猫王音乐版权方起诉 Anthropic，指控其未经授权用 274 首歌曲训练 AI 模型
-  10-27 进展｜斯坦福教授就 Anthropic 用盗版书籍训练 Claude 提起单独诉讼
-  [原文](https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude/)
+### 侵权与纠纷
+
+- **纽约时报等媒体起诉 Brave 浏览器涉嫌抓取版权内容**
+  2026-11-02｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/)
+  纽约时报在曼哈顿联邦法院起诉隐私浏览器公司 Brave，指控其抓取该报版权内容并分发给 Anthropic、Perplexity、Mistral、xAI 和 Cohere 等客户；同日 Daily News、Chicago Tribune 和 Orlando Sentinel 提起类似诉讼。
+
+### 许可与交易
+
+- **Anthropic 与美联社达成首份新闻内容授权协议**
+  2026-11-05｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/015.htm)
+  据《Adweek》报道，Anthropic 与美联社达成首份内容授权协议，Claude 可在美国中期选举之夜实时展示美联社选举结果数据并注明来源，财务条款和有效期未披露。Anthropic 此前拒绝此类合作，认为爬虫抓取属合理使用，部分出版商为此屏蔽其爬虫；OpenAI 已与十多家媒体机构达成类似协议，美联社也是谷歌和 OpenAI 最早的授权伙伴之一。
+
+### 其他知产事项
+
+- **Elvis 与 Eminem 版权方起诉 AI 音乐公司 Suno 涉嫌克隆歌手声音**
+  2026-11-08｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit)
+  Elvis Presley 音乐权利人及 Eminem 部分作品的出版方起诉 AI 音乐公司 Suno，指其非法生成模仿这些艺人的音乐和歌词。原告律师主张 Suno 违反田纳西州 ELVIS 法案，该法案禁止 AI 公司克隆歌手声音。
 
 ## 内容治理、人格权与深度伪造
 
-- **美国纽约州签署法令禁止向未成年人提供不安全 AI 聊天机器人服务**
-  2026-10-29｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/627.htm)
+- **Anthropic 水印在多个旧款 Claude 模型上可通过采样参数绕过**
+  2026-11-04｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/anthropics-text-watermark-is-easy-to-bypass-on-several-older-claude-models/)
+  The Decoder 报道，Anthropic 因欧盟 AI 法案 12 月截止期限为多款旧款 Claude 模型加装文本水印，但其中 Claude Opus 4.6 和 Claude Sonnet 4.6 仅在 temperature、top_p、top_k 保持默认值时生效，改动任一参数即可绕过。
 
 ## 竞争与平台治理
 
-- **消息称美国司法部就英伟达 129.3 亿美元收购 Hugging Face 展开反垄断问询**
-  2026-10-28｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/272.htm)
-  据路透社报道，美国司法部已就英伟达以 129.3 亿美元收购 Hugging Face 的交易对 AI 领域竞争的影响展开问询，重点关注该并购是否会让英伟达掌控 AI 领域的核心分发枢纽。
-
-- **美国反垄断机构审查 Nvidia 收购 Hugging Face 交易及销售行为**
-  2026-10-29｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/us-antitrust-regulators-are-scrutinizing-nvidias-hugging-face-deal-and-sales-practices/)
-  据 Reuters 援引消息人士报道，美国司法部正在审查 Nvidia 计划以 129.3 亿美元收购 Hugging Face 的交易，评估其是否会控制 AI 分发的关键枢纽并损害竞争对手，交易预计 2027 年上半年完成。
+- **OpenAI 称 ChatGPT 搜索量已达 Google 的 20%**
+  2026-11-03｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search)
+  文中以 Bing 在 2023 年反垄断审判中约 3% 的市场份额作参照，并提到 OpenAI 正把广告扩展为聊天回复中的赞助商品图片，Fry 称广告未对产品使用造成负面影响。
 
 ## 劳动与就业
 
-### 替代与裁员
-
-- **荷兰政府计划用 AI 削减 2.5 万个岗位，目标节省 35 亿欧元**
-  2026-10-27｜IT之家·人工智能｜[原文](https://www.ithome.com/1/018/599.htm)
-
-- **荷兰计划裁减约 25000 个公务员岗位并以 AI 填补缺口**
-  2026-10-27｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115039229688664552)
-
-- **Meta AI 前总监 Rohit Patel 创办 Ndoc，瞄准替代 Microsoft Office 和 Google Workspace**
-  2026-10-27｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/27/meta-ai-director-rohit-patel-leaves-to-take-on-microsoft-office-and-google-workspace/)
-
-- **美高校计算机专业入学人数大幅下滑，AI 冲击初级编程岗位**
-  2026-10-29｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/516.htm)
-
-- **The Verge 深度报道：亚利桑那居民为何抵制数据中心却欢迎 TSMC**
-  2026-10-29｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/cs/features/1016650/arizona-water-data-center-tsmc)
-
-- **a16z图表周报：AI抢工作的恐慌消退，AI推荐购物转化更高**
-  2026-10-30｜a16z：News（RSS）｜[原文](https://www.a16z.news/p/charts-of-the-week-job-fud-fades)
-
-### 其他劳动事项
-
-- **松下员工违规上传同事及家属信息至 GenAI 服务，影响约 33.4 万人**
-  2026-10-26｜IT之家·人工智能｜[原文](https://www.ithome.com/1/017/949.htm)
-  松下卓越运营（PEX）于本月 23 日发布公告，一名负责人力资源信息系统项目的员工违反规则，将员工及家属数据上传到禁止使用的外部生成式 AI 服务平台。事件影响松下集团统一人力资源系统的 7.5 万名现员工、17.8 万名前员工及合计 8.1 万名员工家属，共约 33.4 万人，数据包括编号、地址、电话和电邮。
-
-- **300余名Boston Dynamics员工请愿阻止向ICE出售Spot机器狗，管理层坚持合同**
-  2026-10-26｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/ai/2026/10/boston-dynamics-employees-want-to-block-sale-of-robot-dogs-to-ice/)
-
-- **Proton 将对全员重新面试 AI 使用情况以决定去留**
-  2026-10-26｜404 Media（RSS）｜[原文](https://www.404media.co/proton-to-re-interview-staff-about-ai-to-see-who-gets-to-keep-their-job/)
-
-- **Anthropic 工程经理：AI 时代新人拼的是创业式思维而非编码面试**
-  2026-10-28｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/with-ai-writing-the-code-entrepreneurial-thinking-is-now-what-counts-most-for-newcomers-at-anthropic/)
-
-- **404 Media 调查 Proton 内部强推 AI 引发恐惧文化**
-  2026-10-29｜404 Media（RSS）｜[原文](https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/)
-
-- **Proton CEO Andy Yen 在争议后取消全公司 AI 复面试**
-  2026-10-30｜404 Media（RSS）｜[原文](https://www.404media.co/protons-ceo-cancels-ai-re-interviews/)
-
-- **人文主义者在职场获得宗教豁免可拒绝使用 AI**
-  2026-10-30｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/29/you-dont-need-to-believe-in-a-god-to-get-a-religious-exemption-from-using-ai-at-work/)
-
-- **Google DeepMind 报告按专业与协调两维度划分 AGI 引发经济变革的四种体制**
-  2026-10-30｜X：indigo (@indigox)｜[原文](https://x.com/indigox/status/2116059832675708944)
+- **国家发改委：强化 AI 就业替代风险监测预警，做好兜底性社会保障**
+  2026-11-03｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/475.htm)
+  国家发改委在奋进十五五系列新闻发布会上表示，将强化对人工智能就业替代风险的监测预警，加强社保体系与就业结构、工作方式变革的衔接，做好兜底性、普惠性社会保障，并针对算法歧视、深度伪造、隐私泄露增强溯源追踪能力。
 
 ## 资本市场与公司交易
 
 ### 融资与估值
 
-- **Meta 宣布至多 950 亿美元融资计划，预计 2026 年资本支出 1,350~1,450 亿美元**
-  2026-10-26｜IT之家·人工智能｜[原文](https://www.ithome.com/1/018/144.htm)
-  Meta 宣布总额至多 950 亿美元的重大融资计划，为企业核心业务和 AI 领域发展提供资金，包括 225 亿美元 A 类普通股远期出售、125 亿美元强制可转换优先股，以及后续至多 600 亿美元的潜在 C 类普通股按市价发行。
-
-- **SpaceX 与 Apollo 达成约 400 亿美元 GPU 融资协议**
-  2026-10-26｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo/)
-  SpaceX 在监管文件中披露与 Apollo Global Management 达成约 400 亿美元 GPU 及数据中心设备融资的约束性承诺，由 Apollo 购买设备再租给 SpaceX，租期约五年至五年半，预计年底前交割。
-
-- **indigo 转述 Elon Musk 观点：债务市场收紧，200 多家 NeoCloud 将迎来死亡与整合**
-  2026-10-26｜X：indigo (@indigox)｜[原文](https://x.com/indigox/status/2114557866967519523)
-  indigo 转述 Elon Musk 的说法：过去几周债务市场几乎切断了缺乏独立于 AI 数据中心收入的公司的融资渠道，200 多家 NeoCloud 将大规模死亡与整合，只有少数能存活；SpaceX 因有 Starlink 与发射收入等投资级资质，已为 GPU 关闭 400 亿美元债务。
-
 - **Anthropic · 融资与估值**
-  10-27 洽谈｜Anthropic 招股书拆解：IPO 计划募资约 1000 亿美元背后的 11 个细节
-  10-27 进展｜WSJ：Anthropic 630 亿美元芯片融资经 Broadcom CEO 促成
-  10-29 进展｜Bloomberg：得州电网审计致银行搁置 Anthropic 租赁数据中心 50亿至70亿美元垃圾债发行
-  10-29 定价｜估值教授 Aswath Damodaran 发布长文给 Anthropic 1.475 万亿美元估值并批评其投票结构
-  10-30 定价｜多地公共养老金通过 Spark Capital 间接持股 Anthropic，11 月 IPO 若达 1.5 万亿美元估值或获约 9 倍回报
-  [原文](https://x.com/Khazix0918/status/2114878401190506902)｜[原文](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647687831&idx=1&sn=6502cb593318d6e324e29d278fae4fcc)｜[原文](https://x.com/rohanpaul_ai/status/2115035295959884128)｜[原文](https://x.com/rohanpaul_ai/status/2115853442350772404)｜另 2 家
+  11-02 定价｜WSJ：大投资者希望 Anthropic IPO 估值定在 1.5 万亿至 1.6 万亿美元
+  11-06 定价｜WSJ：投资者将 Anthropic IPO 估值预期从约 $2T 下调至 $1.5T
+  11-07 定价｜Anthropic IPO 估值存分歧，1.5 万亿美元仍被部分投资者嫌贵
+  11-08 定价｜消息称 Anthropic 仍推进 IPO：拟募资 800 亿至 1000 亿美元，估值预期回落
+  [原文](https://x.com/rohanpaul_ai/status/2117401551526600969)｜[原文](https://x.com/rohanpaul_ai/status/2118719195072659833)｜[原文](https://the-decoder.com/anthropics-1-5-trillion-ipo-hits-resistance-as-investors-balk-at-valuation/)｜[原文](https://x.com/KateClarkTweets/status/2118563680694751405)｜另 2 家
 
-- **Ben Horowitz 长文解析 Databricks 与智能体时代的公司形态**
-  2026-10-27｜a16z：News（RSS）｜[原文](https://www.a16z.news/p/databricks-and-the-future-of-the)
-  a16z 的 Ben Horowitz 发文解析 Databricks 如何成为智能体时代的公司基础设施，Databricks 已达到 70 亿美元收入运行率、同比增长 80%，估值 1900 亿美元。
+- **Anthropic 拟感恩节前 IPO，接受低于预期的估值，募资 800–1000 亿美元**
+  2026-11-07｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/)
+  据《金融时报》援引投资者的消息，Anthropic 计划在感恩节前 IPO，拟募资 800–1000 亿美元，估值 1.25–1.75 万亿美元，低于最乐观投资者期望的 2 万亿美元，但高于当前 9650 亿美元。
 
-- **General Compute 完成 1 亿美元 A 轮融资，估值升至 8 亿美元**
-  2026-10-27｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/27/general-compute-raises-100-million-series-a-countering-the-neocloud-disaster-narrative/)
-  neocloud 创业公司 General Compute 完成 1 亿美元 A 轮融资，由 Blackbird Ventures 和 Abstract Ventures 领投，投后估值 8 亿美元，此前 5 月种子轮估值仅 6000 万美元。
+- **Oracle 提交发行 200 亿美元新股和债券的申请以资助 AI 基础设施建设**
+  2026-11-02｜Hacker News：AI 热帖｜[原文](https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html)
+  Oracle 于周一向美国 SEC 提交申请，拟发行 100 亿美元普通股和 100 亿美元高级票据，为 AI 基础设施建设融资，当日股价下跌超 6%。该计划在上周投资者日已有预告，Oracle 当时还给出 2030 财年至少 2250 亿美元的营收预测，并表示 2027 至 2030 投资周期的额外资本市场融资仅限这 200 亿美元。
 
-- **Cognition 获 700亿至800亿美元估值报价，考虑年内再融资**
-  2026-10-28｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115487458502881417)
-  Cognition 收到 700亿至800亿美元估值的投资报价，正认真考虑在年底前进行新一轮融资，但谈判尚处早期、条款可能变化。此前公司 9 月刚以 480 亿美元估值融资超 20 亿美元。
+- **Ornn 等创业公司推动 GPU 算力期货化，Ornn 融资估值约 10 亿美元**
+  2026-11-02｜Newcomer 新闻长文（RSS）｜[原文](https://www.newcomer.co/p/compute-crunch-startups-aim-to-financialize)
+  Newcomer 报道多家创业公司尝试把 GPU 算力变成可交易的大宗商品。
 
-- **Unify 用 AI 筛选外呼对象并自动找号码**
-  2026-10-28｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115456469940437235)
-  Unify 反向押注 AI 外呼：由 AI 依据融资、招聘、换工作或网站访问等购买信号挑选联系人，覆盖 65M+ 家公司，并从 7+ 数据源获取号码，再连同背景信息载入 Power Dialer，由真人完成通话。
+- **Squarespace 宣布裁员约19%，约300名员工受影响**
+  2026-11-02｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/02/web-host-squarespace-lays-off-19-of-its-employees/)
+  Squarespace 宣布重组并裁员约19%，涉及约300名员工，公司发言人称此举旨在简化运营、聚焦优先事项。文章指出 vibe-coding 建站工具正在颠覆行业，并提到 Wix 以 8000 万美元收购 Base44、Lovable 8 月完成 4 亿美元 C 轮融资估值 133 亿美元。
 
-- **Microsoft 拟重返美国债券市场募资至少 250 亿美元**
-  2026-10-29｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115811618382926200)
+- **The Verge 分析 PIMCO 和 Apollo 对 AI 泡沫的警告与巨额债券融资**
+  2026-11-03｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1025826/ai-bubble-pimco-apollo-bonds)
 
-- **韩国芯片创企 FuriosaAI 完成 6.2 亿美元 D 轮融资，估值增至 29 亿美元**
-  2026-10-29｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/329.htm)
-  据彭博社报道，韩国 AI 芯片初创公司 FuriosaAI 完成 6.2 亿美元 D 轮融资，估值增至 29 亿美元，接近上一轮 7.35 亿美元估值的 4 倍，投资方包括 Infinitum Partners、韩国国民成长基金等。
+- **fal 宣布完成合计 $1.65B 的 Series E 与 F 轮融资，Sound Ventures 参与投资**
+  2026-11-03｜X：Alex Heath (@alexeheath)｜[原文](https://x.com/alexeheath/status/2117711580574232846)
+  fal 官宣完成 Series E 和 Series F 两轮合计 $1.65B 融资，Series E 由 Sequoia 领投，Series F 由 Bessemer Venture Partners 领投，NVIDIA 持续参投。fal 称这笔资金将支持团队按自己的方式构建产品，Sound Ventures 发文表示参与投资并称赞团队执行力。
 
-- **Cohere 完成 Series E 首轮关闭，拟融资至多 70 亿加元，估值 357 亿加元**
-  2026-10-29｜X：Cohere（@cohere）｜[原文](https://x.com/cohere/status/2115833490126336507)
-  Cohere 官方宣布 Series E 首轮关闭，目标融资至多 70 亿加元，估值 357 亿加元。公司称这是加拿大创业史上最大的私募融资轮。
+- **摩根大通副董事长 Daniel Pinto：AI 板块估值仍高，预计将出现回调**
+  2026-11-03｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/521.htm)
+  摩根大通副董事长 Daniel Pinto 在香港金管局国际金融领袖投资峰会上表示，AI 领域估值仍然过高，预计该行业将出现回调。他认为市场对 AI 公司营收和获利增长的预期可能过于陡峭，可能导致整个产业重新定价，并提醒 AI 以外的产业需向这些公司支付数以万亿计美元才能证明投资合理。
 
-- **DeepSeek 158 亿美元融资中中国国资出资占比升至 27%**
-  2026-10-30｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116257897105838366)
-  DeepSeek 的 158 亿美元融资轮中，中国国资背景投资人出资占比达 27%，远高于首次融资时的 2%。据 The Information，两轮合计科技公司仍占 42%，国资背景投资人占 19%。
+- **Newcomer：OpenAI 与 Anthropic 融资路径分化，Anthropic IPO 仍在推进**
+  2026-11-04｜Newcomer 新闻长文（RSS）｜[原文](https://www.newcomer.co/p/latest-fundraising-efforts-show-openai)
+  Newcomer 作者采访参与两家融资的投资人后写道，Anthropic 正与 OpenAI 拉开距离，而 OpenAI 渴望翻身故事。有投资人称共同基金等长期投资者对 Anthropic 股份需求无限，预计 IPO 将在感恩节前完成；民主党中期选举大胜后政治环境更严峻，但 Anthropic 与民主党关系相对友好。
 
-- **曝印度 AI 企业 AM Intelligence 寻求 30 亿美元融资，用于订购英伟达芯片**
-  2026-10-30｜IT之家·人工智能｜[原文](https://www.ithome.com/1/020/152.htm)
-  据彭博社援引知情人士消息，印度 AI 基础设施企业 AM Intelligence 计划融资最多 30 亿美元，用于购买此前宣布采购的英伟达 Vera Rubin 芯片，并预计从潜在客户获得 3 亿美元预付款。
+- **人形机器人公司 Agility 将通过 SPAC 上市并募资 4.65 亿美元**
+  2026-11-05｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/)
 
-- **Nvidia 洽谈为 Nscale 西弗吉尼亚 Anthropic 数据中心提供债务担保**
-  2026-10-31｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/)
-  据 The Information 报道、Bloomberg 佐证，Nvidia 正洽谈为 Nscale 在西弗吉尼亚为 Anthropic 建设的数据中心担保数十亿美元债务融资，Anthropic 已就首栋建筑签署 446 亿美元合同。
+- **Axiom 宣布完成对 Stacks Project 的形式化验证**
+  2026-11-05｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/05/axiom-math-wants-to-keep-ai-slop-out-of-mathematics/)
+  估值 16 亿美元的 AxiomMath 宣布正式验证 Stacks Project，将其约 7,654 页内容转化为约 1600 万行经计算机逐行检查的 Lean 代码。
+
+- **Isomorphic Labs 据报道谈判约 50 亿美元融资，估值约 500 亿美元**
+  2026-11-05｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2118150492958437755)
+  据 Bloomberg，Alphabet 从 Google DeepMind 分拆的 Isomorphic Labs 正谈判约 50 亿美元融资，估值约 500 亿美元，目前尚无药物进入人体试验。
+
+- **消息称 Thinking Machines Lab 正以 400 亿美元投前估值筹集 50 亿美元**
+  2026-11-06｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/115.htm)
+  据 Business Insider 报道，Mira Murati 创立的 Thinking Machines Lab 正以 400 亿美元投前估值筹集 50 亿美元，此前其以超 100 亿美元估值完成 20 亿美元种子轮，500 亿美元估值的融资尝试谈判破裂。
+
+- **软银信用风险升至4年高位，股价单日下跌10.8%**
+  2026-11-06｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2118811515822514556)
+  软银被视为 AI 支出的代理标的，持仓包括 $64.6B 的 OpenAI 股份、Arm 的 90% 以及数据中心建设方 SB Energy。其股价周五下跌 10.8%，债务保险成本（信用风险）触及 4 年高位；公司曾以创纪录收益率借款为 OpenAI 持股融资，而 OpenAI IPO 推迟至 2027 年使回报延后。
 
 - **OpenAI · 融资与估值**
-  > 此前 2026-10-23：Bloomberg：OpenAI 约 300 亿美元融资目标估值从 1.4T 降至 1.25T
-  10-31 定价｜消息称 OpenAI 最新融资目标下调 100 亿美元至 200 亿美元，估值约 1.25 万亿美元
-  [原文](https://www.ithome.com/1/020/478.htm)｜[原文](https://x.com/rohanpaul_ai/status/2116460654718853228)｜[原文](https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/)｜[原文](https://the-decoder.com/openai-raises-just-11-billion-of-its-30-billion-target-as-big-investors-lose-their-ai-appetite/)
+  > 此前 2026-10-31：OpenAI 最新一轮仅募得约 110 亿美元，低于 300 亿美元目标，估值定为 1.25 万亿美元
+  11-03 定价｜Ed Zitron 解析 OpenAI 1.25 万亿美元估值融资与 Anthropic S-1/A 中的万亿级算力承诺
+  11-06 定价｜OpenAI 传已融资 110 亿美元，估值 1.25 万亿美元
+  11-07 定价｜OpenAI 获得 110 亿美元融资首笔，估值 1.25 万亿美元
+  [原文](https://www.wheresyoured.at/running-dry/)｜[原文](https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation)｜[原文](https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/)｜[原文](https://x.com/rohanpaul_ai/status/2118813225336873181)｜另 1 家
 
-- **Baseten 拟融资约 20 亿美元，估值翻倍至最高 300 亿美元**
-  2026-10-31｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116508928985186565)
-  据 Bloomberg 报道，AI 推理平台 Baseten 拟融资约 20 亿美元，估值翻倍至最高 300 亿美元，分两档定价，第一档 260 亿、第二档 300 亿美元。
+- **FT 报道 Anthropic 以 34 亿美元购入 1.7GW Caterpillar 燃气发电机**
+  2026-11-08｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2119431232165683269)
+  据 FT 报道，Anthropic 以 34 亿美元购入 1.7GW 的 Caterpillar 燃气发电机，是已知 AI 实验室最大规模的电力设备采购。这些订单原属圣安东尼奥供应商 OnePWR Solutions，两年前下单但因融资失败被 Anthropic 接手；由于下单早于涨价，设备将在未来两年内交付。
 
 ### 上市与招股
 
 - **Anthropic · 上市与招股**
-  10-26 披露｜Anthropic 在 IPO 文件中披露公司内部也存在对先进 AI 灾难性风险的担忧
-  10-26 递交｜Anthropic 正式提交 IPO 申请，股票代码为 ANT
-  10-26 定价｜Anthropic S-1 文件显示上半年营收 $16.3B、净亏损 $80.7B 主要来自固定价购股权
-  10-27 披露｜Anthropic S-1 上市文件披露 AI 产业严重依赖天然气
-  10-27 进展｜Anthropic 拟以特殊治理结构抵御 IPO 后股东的安全施压
-  10-27 递交｜Anthropic 在 S-1 文件中重申永远不会在 Claude 对话中展示广告
-  [原文](https://x.com/rohanpaul_ai/status/2114859840204165363)｜[原文](https://www.ithome.com/1/018/171.htm)｜[原文](https://www.ithome.com/1/018/162.htm)｜[原文](https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/)｜另 14 家
+  11-02 报道｜Anthropic 在 S-1A 中披露可能很快达到自身 RSI 定义
+  11-03 报道｜Anthropic 在 S-1/A 招股文件中警示递归自我改进（RSI）临近
+  [原文](https://www.ithome.com/1/021/626.htm)｜[原文](https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/)
 
-- **Anthropic 向 SEC 提交 S-1 文件启动 IPO，披露 6 个月收入 163 亿美元**
-  2026-10-26｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2114718715162014008)
-  Anthropic 向 SEC 提交 S-1 注册声明，拟以代码 ANT 在纳斯达克上市，披露 6 个月收入 163 亿美元，是去年同期的 14 倍，运营亏损缩窄至 6.93 亿美元。
-- **Anthropic 向 SEC 提交 S-1 注册声明，推进拟议 IPO**
-  2026-10-26｜X：Anthropic (@AnthropicAI)｜[原文](https://x.com/AnthropicAI/status/2114705042817110293)
-  Anthropic 官方宣布已就其拟议 IPO 向 SEC 提交 S-1 注册声明，并附公告链接。公告同时提醒注册声明尚未生效，在生效前证券不得出售，本帖不构成出售要约或购买邀约。
-- **Anthropic 向 SEC 递交 S-1 招股书，代码「ANT」，披露 2026 上半年营收 162.86 亿美元**
-  2026-10-27｜X：indigo (@indigox)｜[原文](https://x.com/indigox/status/2114870981034725662)
-  Anthropic 向 SEC 公开递交 S-1 招股书，代码「ANT」，由高盛和摩根士丹利承销。2026 上半年营收 162.86 亿美元，同比增长约 1300%，经营亏损从 21.35 亿收窄至 6.93 亿美元，Q2 已实现约 9.74 亿美元 GAAP 经营利润；净亏损 807.48 亿美元，其中约 723.88 亿为与估值上升相关的非现金会计损失。
+- **Anthropic 算力与基础设施合同承诺达 $895.4B，其中 $447.5B 须在 2031 年前支付**
+  2026-11-02｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2117368258571784296)
+  Anthropic 在更新的 IPO 文件中首次披露第三季度业绩，算力与基础设施合同承诺总额约 $895.4B，其中 $447.5B 须在 2031 年前支付，仅 $213.8B 可取消或附带条件。
 
-- **高盛：半导体板块对资产价格的影响力已超过油价**
-  2026-10-27｜IT之家·人工智能｜[原文](https://www.ithome.com/1/018/464.htm)
-  据《商业内幕》报道，高盛研究显示，过去三周内半导体板块行情差异可解释各类资产约 54% 的表现分化，油价仅能解释 2%。Anthropic 提交 IPO 申请后 AI 股热情提升，纳指和标普 500 涨约 1%，英伟达涨 2%，费城半导体指数涨约 3%；KOSPI 盘中一度涨 5%，较 6 月高点已下跌约 40%。
+- **Anthropic 修订版 IPO 文件披露 8954 亿美元算力承诺，总额可达 1.07 万亿美元**
+  2026-11-03｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2117407218849157258)
+  Anthropic 在修订版 IPO 文件中披露 8954 亿美元算力承诺，另有最高 1750 亿美元合同尚未定价，总额约 1.07 万亿美元，约为其前九个月 332 亿美元收入的 32 倍。款项持续到 2045 年，一年内到期 698 亿美元，而公司现金及短期投资为 1319 亿美元；季度环比增速从 144% 放缓至 47%，收入达 170 亿美元，算力成本升至销售额的 58%。
 
-- **Anthropic IPO 文件披露现金及短期投资达 131.7B 美元，超过 Amazon 和 Microsoft**
-  2026-10-28｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115491649543635378)
-  Anthropic 的 IPO 文件显示其现金及短期投资达 $131.7B，超过 Amazon 和 Microsoft，在美国非银行公司中仅次于 Berkshire Hathaway 和 Alphabet。
+- **Anthropic S-1 新披露显示算力成本占比升至 58%，利润率承压**
+  2026-11-03｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/03/anthropic-is-still-grappling-with-the-economics-of-compute/)
+  TechCrunch 分析 Anthropic 更新的 S-1 文件披露，Q3 营收达 170 亿美元、环比增长近 50%，但算力占营收比例从上一季的 48% 升至 58%，每美元算力对应营收从峰值约 2.08x 回落至 1.72x。
 
-- **Ed Zitron 长文解析 Anthropic S-1：称其把散户当作退出流动性**
-  2026-10-28｜Ed Zitron 长文 / Where’s Your Ed At（RSS）｜[原文](https://www.wheresyoured.at/exit-liquidity/)
-  Ed Zitron 撰文批评 Anthropic 的 S-1 招股书，指其仅披露 Q2 盈利数据、省略 Q3 现金状况和付款明细，是在公司基本面变化前误导投资者。
+- **GPU 租金半年翻倍，Tomasz Tunguz 解析 2027 年 AI 实验室的久期匹配难题**
+  2026-11-03｜Tomasz Tunguz 博客（VC 分析）｜[原文](https://tomtunguz.com/the-financial-engineering-essential-for-ai-in-2027/)
+  Tomasz Tunguz 基于 Anthropic S-1/A 数据分析称，GPU 短租价格从 $3 涨到 $12-13/小时，使 Anthropic 混合 GPU 等效小时成本从 $3.10 升至 $5.65。
 
-- **Anthropic IPO 最大赢家或为 Amazon 而非 VC**
-  2026-10-28｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/)
-  TechCrunch 根据 Anthropic 的 S-1 分析，VC 持股均不足 5%，而 Amazon 可能是 IPO 最大财务受益方。Amazon 持有 62 亿美元本金可转债、其自估持仓价值 979 亿美元，另投 100 亿美元无投票权优先股，累计投资约 180 亿美元；Anthropic 还承诺未来 10 年在 AWS 至少消费 1100 亿美元。
+- **Anthropic 明年 700 亿美元算力账单超全年收入，S-1 细节遭播客拆解**
+  2026-11-04｜X：Saito 硬地骇客 (@SaitoWu)｜[原文](https://x.com/SaitoWu/status/2117914080371782063)
+  Saito 在听完 Prof G Markets 播客后撰文分析 Anthropic S-1 修订稿，指出其未来几年算力与数据中心总承诺达 8950 亿美元，其中未来 12 个月到期 700 亿美元，超过其 680 亿美元的年化收入（上季度收入 170 亿美元，同比涨 12 倍但环比增速从 144% 降至 47%）。
 
-- **Anthropic IPO 文件将潜在市场规模估为每年 40 万亿美元**
-  2026-10-28｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115263675124838643)
-  据 WSJ 报道，Anthropic 在 IPO 文件中将潜在市场规模估为每年 40 万亿美元，超过 SpaceX 此前 28.5 万亿美元的估算。其做法是把 2025 年全球知识工作者创造的经济价值（超过 40 万亿美元）整体视为自身市场，理由是前沿 AI 能提升这些工作者的生产力从而扩大该价值。
+- **OpenAI 总裁 Greg Brockman 称公司 2027 年可具备 IPO 条件**
+  2026-11-05｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/)
+  OpenAI 联合创始人兼总裁 Greg Brockman 在《华尔街日报》科技大会上表示，公司 2027 年可以做好 IPO 准备。他称第三季度年化收入环比增长 70%，企业业务翻倍，目前企业收入已占多数；此前企业收入仅约 30%。
 
-- **Anthropic 上市文件披露四类芯片混用布局，分析师称英伟达定价权或承压**
-  2026-10-28｜IT之家·人工智能｜[原文](https://www.ithome.com/1/018/906.htm)
-  据《商业内幕》10 月 28 日报道，Anthropic 在 S-1 上市申请文件中披露，公司把多家战略合作伙伴的算力整合成统一资源池，通过软件将计算任务分配到亚马逊 Trainium、谷歌 TPU、英伟达 GPU 和 AMD GPU 四类芯片上，以分散风险。
+- **Ramp 数据显示 AI token 支出增长放缓，正值 Anthropic 临近 IPO**
+  2026-11-06｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo/)
+  Ramp 数据显示企业 AI token 支出在 8 月和 9 月合计仅增长 1.5%，远低于 7 月的 42%，尽管 token 用量仍在上升；10 月数据回升至环比 8.9%。
 
-- **TechCrunch 解析 Anthropic IPO 治理结构：公众股东对董事会几乎没有话语权**
-  2026-10-28｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115465450469601487)
-  TechCrunch 发文分析 Anthropic IPO 后的治理结构，公众股东对董事会人选几乎没有话语权。Long-Term Benefit Trust（成员包括 Ben Bernanke）持有 Class T 股，可选举和罢免 7 个董事席位中的多数；7 位联合创始人合计掌握 50.1% 股东投票权和 3 个董事会席位。
-
-- **Anthropic 2026 上半年收入接近 2023 全年的 400 倍，远超其他科技巨头上市前增速**
-  2026-10-28｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115460073665478726)
-
-- **SemiAnalysis 分析师解读 Anthropic S-1 招股书背后的 AI 经济账**
-  2026-10-29｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/podcast/1021322/anthropic-ipo-filing-s-1-claude-semianalysis-joey-brookhart-interview)
-  The Verge Decoder 节目邀请 SemiAnalysis 分析师 Joey Brookhart 解读 Anthropic 提交的 S-1 招股书，公司拟在纳斯达克上市，估值区间 1.5 万亿至 2 万亿美元。
-
-- **Anthropic S-1 披露 2025 年为 Dario Amodei 花费 275 万美元个人安保费**
-  2026-10-29｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115825819625181636)
-  Rohan Paul 转述 Fortune 报道，Anthropic S-1 显示公司 2025 年为 Dario Amodei 支出 275 万美元个人安保费，超过其 654,167 美元薪资的 4 倍，占其 1796 万美元总薪酬的 15% 以上。
-
-- **FT 分析 Anthropic IPO 将取决于基金经理对错过的恐惧是否压过对犯错的恐惧**
-  2026-10-29｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115871779772383243)
-  FT 撰文分析 Anthropic IPO 前景，认为买入的理由与其说是估值逻辑，不如说是怕错过一家可能定义 AI 时代人类未来的公司，风投正把它当作上不封顶的看涨期权。反对理由则类似 2007 年：前沿实验室、大厂和上市 neocloud 已披露 2.1 万亿美元债务及不可取消的算力承诺，超过当年 1.3 万亿美元的次级抵押贷款，take-or-pay 合同可能迫使为用不上的算力付费。
-
-- **Anthropic IPO 后预计将获较高垃圾级信用评级**
-  2026-10-30｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/)
-  据 Financial Times 报道，Anthropic IPO 后预计将获较高的垃圾级信用评级。作为近期 630 亿美元芯片融资交易的锚定投资者，Blackstone 此前曾预计 Anthropic 在 2027 年前获投资级评级，如今预期为 double B 区间，即投机级中的最高档。
-
-- **Anthropic 人力成本同比飙升 486% 至 31.52 亿美元**
-  2026-10-30｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116267905839186046)
-  作者分析 Anthropic 上市文件指出，其人力成本同比增长 486% 至 $3.152B，远超算力 283% 的增幅，股权激励从 $286M 升至 $2.2B，约占人力支出 70%。同期营收增长 14 倍至 $16.286B，人均营收超 $6.6M。作者估算约 $3.2B 研究支出非算力部分与人力成本接近，并提示 IPO 时需一次性计入累积股权薪酬，届时人力成本将大幅跳升。
-
-- **Anthropic IPO 招股文件披露近 9000 亿美元隐性债务**
-  2026-10-31｜IT之家·人工智能｜[原文](https://www.ithome.com/1/020/444.htm)
-  Anthropic 近日提交 IPO 招股文件，彭博社报道其计划未来在服务器、建筑和电力等领域投入近 9,000 亿美元债务。该公司资产负债表显示 1,175 亿美元负债和 1,120 亿美元现金，而租赁合同及数据中心、电力和 GPU 采购协议等表外义务未直接体现；Anthropic 计划通过增加收入和筹集资金支付这些负债。
-
-- **Google 承认 AI Mode 拖累搜索收入，股价跌 15%、市值蒸发 5000 亿美元**
-  2026-10-31｜Latent Space（RSS）｜[原文](https://latent.space/p/ainews-google-admits-ai-mode-hurts-search-revenue-15-500b-drop-worst-since-2004-ipo-ai-bear-market-c/)
-  Latent Space AINews 汇总 2026-10-29 至 10-30 的 AI 新闻，核心是 Google 财报：首席商务官 Philipp Schindler 表示 AI Mode 查询强劲增长但变现率更低，影响了搜索收入，股价跌 15%、市值蒸发 $500B，为 2004 年 IPO 以来最差，并引发科技股普跌。
+- **OpenAI CFO 弗莱尔：中期选举不影响 IPO 计划，明年争取上市**
+  2026-11-07｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/690.htm)
+  OpenAI CFO 莎拉·弗莱尔 11 月 6 日接受 CNBC 采访时表示，2026 年美国中期选举改变国会格局，但不影响公司争取明年上市的 IPO 计划。
 
 ### 并购与收购
 
-- **xAI 拟收购密西西比 Southaven 418 套房屋，条件是居民放弃起诉其数据中心噪音**
-  2026-10-28｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1020596/xai-mississippi-neighborhood-data-center-lawsuit)
+- **Bending Spoons 的 Luca Ferrari 谈收购模式、杠杆纪律与 94% AI 代码**
+  2026-11-02｜X：Saito 硬地骇客 (@SaitoWu)｜[原文](https://x.com/SaitoWu/status/2117200591307084167)
+  a16z 播客访谈 Bending Spoons 创始人 Luca Ferrari，其公司估值 200 亿美元，先后收购 Airtable、AOL、Vimeo 等五十多家软件公司，94% 代码由 AI 写，数据分析九成以上交给 AI，客服工单基本交给 AI 或外部供应商。
+
+- **科技并购基金还撑得住吗？a16z 对比私募股权与风投的周期困境**
+  2026-11-04｜a16z：News（RSS）｜[原文](https://www.a16z.news/p/is-private-equity-cooked)
+  a16z 发文分析科技并购（tech buyout）为何正陷入结构性困境：2026 年上半年风投基金将科技公司估值上调 16%，并购基金却下调 4%。过去十年美国并购基金年化回报 14.5%，落后于 Russell 3000，而同期美国风投整体年化 17.6%；并购退出周期已从 2010–21 年的 5–6 年拉长到约 7 年。
 
 ### 信息披露与治理
 
-- **Microsoft 单季从 OpenAI 获得营收 100 亿美元**
-  2026-10-28｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/)
+- **Palantir Q3 营收增 96% 至 23.1 亿美元，但企业合同额环比下滑释放放缓信号**
+  2026-11-03｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/03/hiding-inside-palantirs-skyrocketing-quarter-is-a-foreboding-signal/)
 
-- **Microsoft 首次披露 Azure 单季收入 332 亿美元，同比增长 48%**
-  2026-10-28｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/28/microsoft-just-shared-azures-actual-revenue-in-dollars-33-2-billion/)
-
-- **Google 将 AI 搜索广告扩展至国际市场，核心搜索广告增速放缓**
-  2026-10-28｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows/)
-
-- **Alphabet Q3 营收近 1280 亿美元但承认 AI 搜索变现更低，股价大跌约 12%**
-  2026-10-29｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/gadgets/2026/10/google-admits-ai-search-makes-less-money-but-its-fixing-that-with-more-ads/)
-
-- **Jassy 称 AWS 五到十年内将成为万亿美元营收业务，2026 年 capex 约 2200 亿美元**
-  2026-10-29｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/)
-
-- **Anthropic 占 SpaceX 三季度营收 34.5%，成其最大客户 Customer B**
-  2026-10-29｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115938869082542548)
-
-- **Oracle 投资者日披露 1GW AI 基础设施合同经济账：约 28% ROI、约 3.6 年回本**
-  2026-10-29｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115839211513446909)
-
-- **Anthropic 披露约 250 个客户年消费超 1000 万美元**
-  2026-10-29｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115856053015580896)
-  Anthropic 在 Form S-1 注册文件中披露，截至 2026 年 9 月 30 日的 12 个月内，约 250 个客户对 Claude 的支出超过 1000 万美元。Fortune 10 全部企业每年支付至少 10 万美元，超过 50% 的 Fortune 500 和超过 30% 的 Global 2000 亦是如此；年付 10 万美元以上的客户贡献 2025 年收入的 76%，低于 2023 年的 90%。
-
-- **亚马逊 CEO 贾西预计 AWS 未来 5 至 10 年年营收达 1 万亿美元**
-  2026-10-30｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/841.htm)
+- **Google AI 搜索变现难题：Q3 搜索收入增速降至 12%**
+  2026-11-04｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3)
 
 ### 其他资本事项
 
-- **Microsoft 连续 10 个季度刷新季度营收纪录，本季度达 923 亿美元**
-  2026-10-28｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/28/microsoft-hits-10-quarters-of-record-breaking-revenue-in-a-row/)
+- **Anthropic 季度营收增长十二倍至近 170 亿美元，但净亏损达 233 亿美元**
+  2026-11-02｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/)
 
-- **Oracle 在 Investor Day 设定 2029 财年至少 300 亿美元自由现金流目标**
-  2026-10-28｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115515475753066988)
+- **美国AI股暴跌背后：数据中心遭遇民意反噬与禁超智智能法案风波**
+  2026-11-05｜公众号：数字生命卡兹克｜[原文](https://mp.weixin.qq.com/s/k0Yt8r-ViM8FN1axHrP8tQ)
+  作者复盘美股AI板块一夜大跌，纳指盘中跌超5%、费城半导体指数一度跌近11%、纳指单日蒸发近1.8万亿美元市值，并将其归因于中期选举后的政治变局。民主党众议员安萨里呼吁暂停先进AI开发，参众两院9月提出的《2026年禁止人工超级智能法案》以10的25次方次训练运算划线，违规个人最高判20年、公司可被强制解散。
 
-- **Google 市值蒸发 5000 亿美元，AI 概要冲击搜索广告引发华尔街担忧**
-  2026-10-29｜Hacker News：AI 热帖｜[原文](https://www.bbc.com/news/articles/cm9qzdqpxy48o)
+- **Nasdaq 100 单日下跌 6.49% 进入技术性熊市，indigo 分析 AI 基建政策风险**
+  2026-11-05｜X：indigo (@indigox)｜[原文](https://x.com/indigox/status/2118476580121162057)
+  indigo 分析当日 Nasdaq 100 下跌 6.49%、SOX 下跌约 12.15% 的诱因，按重要性排序为数据中心政策重新定价、Qualcomm 与 Arm 指引引发芯片股踩踏、资本开支回报疑虑叠加仓位拥挤与杠杆平仓。文中给出民主党立法可能性分级，高盛估算约 45% 规划数据中心产能短期可能受政策影响，目前尚无大规模项目取消，风险主要是选址、并网、电价和审批变慢，而非禁令。
 
-- **Google 三季度搜索增速不及预期，投资者担忧 AI 搜索变现拖累核心业务**
-  2026-10-29｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/googles-ai-search-problem-finally-shows-up-in-the-earnings-report-some-investors-believe/)
+## 法律职业与法律科技
 
-- **纽约时报报道：特朗普忽视有关中国安插人员接近 Nvidia CEO 黄仁勋的情报**
-  2026-10-29｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/tech-policy/2026/10/report-trump-did-nothing-with-intel-that-china-planted-spy-close-to-nvidia-ceo/)
+- **Latent Space 访谈 Legora CTO Jacob Lauritzen：如何为律师构建 AI Agent**
+  2026-11-02｜Latent Space（RSS）｜[原文](https://latent.space/p/building-ai-for-lawyers-jacob-lauritzen-cto-of-legora/)
+  Latent Space 播客访谈 Legora CTO Jacob Lauritzen，围绕为其融资与产品方法展开，此前该公司宣布 5.5 亿美元 E 轮融资、估值 88 亿美元，4 月 ARR 已过 1 亿美元、客户超 1800 家。
 
-- **科技巨头 AI 资本开支超 7400 亿美元，投资者担忧升温引发市场下跌**
-  2026-10-30｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/)
+- **Timothy B. Lee 用机器人学 sim-to-real gap 概念解释前沿模型能力的参差**
+  2026-11-05｜Timothy B. Lee：Understanding AI（RSS）｜[原文](https://www.understandingai.org/p/this-robotics-concept-helps-explain)
+  Understanding AI 作者 Timothy B. Lee 撰文，借用机器人学中模拟与真实之间的差距（sim-to-real gap）解释为何前沿模型在编程、数学、网络安全进展显著，却难以快速改造律师、建筑等其他职业。
 
-- **Reddit CEO 称 Google AI Mode 不为任何人带来流量，Reddit 每周流失超百万搜索访问**
-  2026-10-30｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/googles-ai-mode-doesnt-drive-traffic-for-anybody-reddit-ceo-huffman-warns-the-entire-web/)
+- **埃森哲报告被指含 15 条虚假引用，公司否认系 AI 幻觉所致**
+  2026-11-07｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/845.htm)
+  GPTZero 分析称，埃森哲与马德里 IE 大学合作的报告《跨越式发展》涉嫌包含 15 条虚假引用和完全虚构的案例研究。埃森哲发言人否认错误源于 AI 幻觉，称审查表明是人为失误，正在修正并将在重新发布前完成相关工作。报道称德勤、安永等咨询公司及 Pinsent Masons、Sullivan & Cromwell 等律所此前也承认过文件中存在 AI 错误。
 
-- **Theranos 举报人 Tyler Shultz 警告：AI 热潮是"欺骗他人的绝佳机会"**
-  2026-10-30｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/30/theranos-whistleblower-tyler-shultz-warns-that-the-ai-boom-is-a-great-opportunity-to-go-deceive-people/)
-
-- **英特尔与 Reddit 股价双双暴跌 29%，纳斯达克 10 月创去年 3 月以来最差单月表现**
-  2026-10-31｜IT之家·人工智能｜[原文](https://www.ithome.com/1/020/613.htm)
+- **美国司法部起诉三名男子涉嫌用 AI 冒充高管和律师行骗超 1.29 亿美元**
+  2026-11-08｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/925.htm)
+  美国司法部起诉书显示，三名外国男子涉嫌自 2024 年起利用 AI 伪造企业高管和律师的声音、影像，诱骗员工汇款，涉案金额超过 1.29 亿美元，三人已分别在西班牙和英国被捕。骗局先由假高管以敏感财务交易为由联系员工，再由假冒律师指示汇款，赃款被兑换成加密货币转移，受害者包括多家美国企业及一家英国科技公司，三人被控电信欺诈、洗钱共谋和加重身份盗用等罪名。
 
 ## AI 治理框架与国际规则
 
-- **教宗良十四世呼吁对 AI 去武装：机器是工具而非人**
-  2026-10-30｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1023188/pope-leo-disarm-ai)
-  教宗良十四世在周五的宗座讲话中呼吁对 AI 系统“去武装”，称“机器是工具，而非人”，并警告赋予 AI 权利或法律人格的危险。他敦促联合国成员国下月在日内瓦会议期间“采取具体步骤禁止致命自主武器”，要求涉及人类生命与武力使用的决定始终受有效的人类监督，并呼吁国际机构建立共同标准、独立监督和问责机制。
+- **OpenAI 向 2028 美国大选潜在候选人分发备忘录，称 AI 将成必答题**
+  2026-11-02｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/295.htm)
+  据《商业内幕》报道，OpenAI 首席全球事务官克里斯·莱汉向约六名 2028 年美国大选潜在候选人、国会议员及政治人士发送备忘录，称 AI 将成为左右下届总统竞选的重要议题，候选人需要拿出完整的 AI 治理理念。
 
-- **Gary Marcus 记录梵蒂冈 AI 会议：与教皇 Leo XIV 会面并谈 AI 伦理五点**
-  2026-10-31｜Gary Marcus：The Road to AI We Can Trust（RSS）｜[原文](https://garymarcus.substack.com/p/report-from-the-vatican)
+- **Google DeepMind：AI 数学能力兴起要求持续压测密码学标准**
+  2026-11-06｜X：Google DeepMind (@GoogleDeepMind)｜[原文](https://x.com/GoogleDeepMind/status/2118755488108364057)
 
 ## 产业与商业动向
 
-### 发布与上线
-
-- **阿波罗首席经济学家：AI 尚未给科技七巨头以外的美国企业带来利润增量**
-  2026-10-26｜IT之家·人工智能｜[原文](https://www.ithome.com/1/017/838.htm)
-
-- **OpenAI 企业产品负责人谈 dots 如何从编码工具演变为常驻个人助理**
-  2026-10-27｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/26/how-openai-turned-its-coding-tools-into-dots-an-always-on-personal-assistant/)
-
-- **Sundar Pichai 谈 Waymo 未来扩张与是否会直接向个人卖车**
-  2026-10-27｜X：Alex Heath (@alexeheath)｜[原文](https://x.com/alexeheath/status/2115154508338843952)
-
-- **Anthropic 扩大 AI for Science 计划，新增 20 家科研基金会与机构合作**
-  2026-10-27｜Anthropic：Newsroom（网页）｜[原文](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions)
-
-- **昆仑万维发布2026年三季报：前三季度营收89.37亿元，AI短剧单月流水近1亿美元**
-  2026-10-29｜公众号：昆仑万维（天工）｜[原文](https://mp.weixin.qq.com/s?__biz=MzI1MzE1NDc3Mg%3D%3D&mid=2247510694&idx=1&sn=dbdc1a9af895ad181e0d32f94a26c2ae)
-
-- **Hugging Face 联合多所高校发起 Project ProtoStar，推动公共资助科研数据 AI-ready 化**
-  2026-10-29｜Hugging Face 官方团队博客｜[原文](https://huggingface.co/blog/announcing-project-protostar)
-
-- **腾讯汤道生：WorkBuddy 企业版已覆盖中国企业 500 强中的 50%**
-  2026-10-29｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/422.htm)
-
-- **PJM 电网急需储能电池：拟允许混合项目拆分新旧资源容量**
-  2026-10-29｜Canary Media：Data Centers 原创报道｜[原文](https://www.canarymedia.com/articles/transmission/pjm-desperately-needs-grid-batteries-is-it-finally-about-to-act)
-  PJM 提出市场规则改革，允许混合资源在能源市场和容量市场分别核算不同资源的贡献，从而让现有风电、光伏项目在不停原有购电协议的前提下加装电池，并把新增容量卖给不同买方。此前 FERC 已驳回 PJM 要求数据中心等大负荷自备容量的方案，而新规即便顺利推进，FERC 批准也可能要等到明年年底。
-
 ### 合作与签约
 
-- **Anthropic 公布 Claude 加速药物研发的早期进展与六个合作案例**
-  2026-10-26｜Anthropic：Research（发表成果 · 网页）｜[原文](https://www.anthropic.com/research/early-progress-drug-development)
+- **阿布扎比与 OpenAI 签署四项协议，覆盖政府、能源及投资领域**
+  2026-11-02｜IT之家·人工智能｜[原文](https://www.ithome.com/1/021/066.htm)
 
-- **Greg Brockman 宣布 OpenAI 在数学、复杂度理论和量子场论领域的三项科学发现**
-  2026-10-26｜X：Greg Brockman (@gdb)｜[原文](https://x.com/gdb/status/2114837059462627533)
+- **Waymo 与丰田合作，2027 年起在日本测试自动驾驶 bZ4X 车队**
+  2026-11-03｜X：Waymo (@Waymo)｜[原文](https://x.com/Waymo/status/2117421503956332857)
 
-- **Anthropic 通过 OneGov 协议以六折向美国各级政府提供 Claude**
-  2026-10-27｜X：Anthropic (@AnthropicAI)｜[原文](https://x.com/AnthropicAI/status/2115207004293853358)
+- **面壁智能祝贺MLX-VLM与MLX-Audio迁入新组织**
+  2026-11-04｜X：面壁智能 OpenBMB (@OpenBMB)｜[原文](https://x.com/OpenBMB/status/2117793090765459894)
 
-- **Anthropic 将 Claude 用于 6 家药企的真实药物研发项目**
-  2026-10-27｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2115185369490792630)
+- **美股单日蒸发 3.2 万亿美元，Nasdaq 创 2025 年 4 月以来最大跌幅**
+  2026-11-05｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2118461023808323957)
+  11 月 5 日华尔街市值蒸发 3.2 万亿美元，Nasdaq 综合指数跌 5.52%，投资者恐慌民主党掌控国会将放缓高杠杆 AI 支出热潮。Nvidia 跌 9.3% 抹去 2026 年涨幅，费城半导体指数跌 12.3%，SanDisk 跌 22%，Micron、Western Digital 和 AMD 各跌 17%。
 
-- **英伟达向 Meta 投资 30 亿美元并扩大 Muse 智能助手合作**
-  2026-10-27｜IT之家·人工智能｜[原文](https://www.ithome.com/1/018/441.htm)
+- **Meta 为何去中国与 Fourier 合作造机器人原型 Max，以及这笔合作为何难以持久**
+  2026-11-05｜X：X.PIN (@thexpin)｜[原文](https://x.com/thexpin/status/2118370180715933899)
 
-- **GMO Internet 称黑客公开窃取的客户数据，Onamae 云桌面服务疑遭入侵**
-  2026-10-27｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/27/japan-internet-giant-gmo-says-hackers-posted-stolen-customer-data/)
+- **OpenAI 携手 UNSW、悉尼大学等澳洲高校培养 AI 原生毕业生**
+  2026-11-05｜OpenAI：官网动态（RSS · 排除企业/客户案例）｜[原文](https://openai.com/index/australian-universities-ai-native-graduates)
 
-- **犹他州 10 个州政府部门 34 名开发者试点使用 Claude Code**
-  2026-10-28｜X：Boris Cherny (@bcherny)｜[原文](https://x.com/bcherny/status/2115491259381072269)
+- **红杉资本遣散至少三名美国合伙人并关闭伦敦办公室**
+  2026-11-05｜Newcomer 新闻长文（RSS）｜[原文](https://www.newcomer.co/p/exclusive-sequoia-parts-ways-with)
 
-- **AI 支出担忧引发美股科技股连日下跌，Intel 盘中跌逾 30%**
-  2026-10-30｜Hacker News：AI 热帖｜[原文](https://www.bbc.co.uk/news/articles/cvwy72e0n72yo)
+- **SK 海力士设立美国 AI 投资子公司 Hyaico，拟投资至多 100 亿美元**
+  2026-11-06｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/584.htm)
 
-- **Reddit 将把登录设为默认，10 月 Google 搜索引流量每周减少超 100 万**
-  2026-10-30｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116062387245842877)
-
-- **Fujifilm 将投资约 100 亿日元把磁带产能提升至 5 倍**
-  2026-10-30｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/)
-
-- **Waymo 与丰田宣布在日本扩大 bZ4X 自动驾驶车队合作**
-  2026-10-30｜X：Sundar Pichai (@sundarpichai)｜[原文](https://x.com/sundarpichai/status/2116233367020859888)
-
-- **Databricks 与 SAP 扩展合作，将完整 Data + AI 平台引入 SAP Databricks**
-  2026-10-30｜Databricks：Blog（RSS）｜[原文](https://www.databricks.com/blog/databricks-and-sap-unleash-end-end-data-ai-capabilities-level-enterprise-ai-transformation)
-
-- **a16z 合伙人 Andrew Chen 谈 AI 时代的新创始人原型**
-  2026-10-30｜a16z：News（RSS）｜[原文](https://www.a16z.news/p/new-founder-archetypes-in-the-ai)
-
-- **彭博社统计：Alphabet、Meta、微软、亚马逊、甲骨文承诺投入超3万亿美元建AI基础设施**
-  2026-10-31｜IT之家·人工智能｜[原文](https://www.ithome.com/1/020/632.htm)
-
-- **Sam Altman 会见约50名三星高管谈存储芯片合作**
-  2026-10-31｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116470475677405254)
-  Sam Altman 在韩国会见约50名三星高管，寻求深化存储芯片与数据中心合作，以应对存储短缺对 AI 建设的制约。会谈延续了此前协议：三星为 OpenAI 的 Stargate 项目供应存储并合作建设数据中心，包括海上浮动站点；2025年10月签约时 OpenAI 称三星与 SK Hynix 合计目标月产 up to 900K DRAM 晶圆。
+- **David Sacks 预警数据中心投资因规则不确定而停滞**
+  2026-11-07｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2119210718428057754)
 
 ### 市场与运营
 
-- **Meta 计划出售最多 950 亿美元股票为 AI 基建筹资**
-  2026-10-26｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/meta-plans-up-to-95-billion-in-stock-sales-to-fund-its-ai-buildout/)
+- **OpenAI 在佐治亚州数据中心试点 Grid Protectors Program，承诺极端天气时释放最多 1000 MW 电力**
+  2026-11-02｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program)
 
-- **Musk 预言 neocloud 大批失败，Nebius、CoreWeave、Iren 盘前跌超 4%**
-  2026-10-26｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2114650446564585654)
+- **百度Apollo Go右舵市场进展**
+  2026-11-02｜X：百度 Baidu (@Baidu_Inc)｜[原文](https://x.com/Baidu_Inc/status/2117161663426080990)
+- **百度Apollo Go香港东涌试乘活动收官**
+  2026-11-04｜X：百度 Baidu (@Baidu_Inc)｜[原文](https://x.com/Baidu_Inc/status/2117887863664914689)
 
-- **公路窃贼用 GPS 欺骗手段劫走逾 1 亿美元数据中心设备**
-  2026-10-26｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/tech-policy/2026/10/highway-thieves-are-spoofing-gps-to-steal-millions-in-data-center-bound-cargo/)
+- **AI 数据中心为赶工期改用退役喷气发动机发电**
+  2026-11-03｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/03/data-centers-are-turning-to-old-jet-engines-as-the-wait-for-power-grows/)
 
-- **TechCrunch Disrupt 圆桌：AI 数据中心热潮如何推动美国电网现代化**
-  2026-10-27｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/27/the-data-center-boom-has-an-upside-innovation-for-the-us-grid/)
+- **OpenAI 默默将数据中心改称 compute campuses 以应对舆论反弹**
+  2026-11-03｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1025242/openai-quietly-renames-data-centers-as-compute-campuses)
 
-- **得州选民普遍反对数据中心，成为中期选举焦点议题**
-  2026-10-28｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1018676/data-center-midterm-election-energy-water-texas)
+- **乌克兰无人机打击促使俄方筹划地下数据中心并征用算力**
+  2026-11-03｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/)
+  乌克兰无人机打击损坏了存放 AI 超级计算机的设施，扰乱了数百万俄罗斯用户的云服务，俄罗斯科技公司正计划将数据中心加固或转入地下。受打击的数据中心涉及 Yandex、Sberbank、VKontakte 和俄罗斯财政部；国有电信公司 Rostelecom 与 Norilsk 探讨将部分数据中心移入地下，克里姆林宫要求数据中心所有者为紧急国家需求预留算力，并批准可能使用境外数据中心。
 
-- **塞拉俱乐部报告：AI 数据中心或抵消美国电力行业 15 年减排成果**
-  2026-10-29｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/287.htm)
+- **2026 美国中期选举：科技议题与 AI 监管走向**
+  2026-11-03｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/policy/1020640/midterm-elections-2026-all-the-news)
+  2026 年美国中期选举于 11 月 3 日投票，数据中心引发的能源成本反弹、AI 安全与监管、Flock 监控技术扩张成为选民关注议题。加州围绕亿万富翁财富税的投票措施引发科技行业巨额支出，科技亿万富翁据报已捐超 3.4 亿美元反对该税。下届国会预计将继续处理 AI 监管与数据中心反弹问题。
 
-- **Anthropic 洽谈租用埃德蒙顿附近 920MW 燃气电站供电的超大规模数据中心园区**
-  2026-10-30｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116290534381928744)
+- **美国中期选举中选民在13州否决数据中心提案**
+  2026-11-04｜404 Media（RSS）｜[原文](https://www.404media.co/american-voters-overwhelmingly-reject-ai-data-centers/)
 
-- **美联航 CEO 质疑 Boom Overture 超音速客机 2029 年交付计划，Boom 转向 AI 数据中心燃气轮机业务**
-  2026-10-30｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/gadgets/2026/10/united-airlines-ceo-doubts-supersonic-airliner-from-boom-will-be-ready-by-2029/)
+- **OpenAI 称印度 ChatGPT 周活跃用户反超美国，成全球最大消费者市场**
+  2026-11-04｜IT之家·人工智能｜[原文](https://www.ithome.com/1/022/166.htm)
 
-- **Sam Altman 称 RAM 放在数据中心比放在个人电脑上更好**
-  2026-10-30｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers)
+- **2026 美国中期选举出口民调显示 AI 和数据中心在选民议题中排名末位**
+  2026-11-04｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/exit-polls-show-ai-ranked-last-among-voter-priorities-in-the-2026-u-s-midterms/)
 
-### 安全与漏洞
+- **The Verge 分析 Big Tech 7200 亿美元 AI 数据中心建设潮难以自行减速**
+  2026-11-05｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1027344/amazon-microsoft-alphabet-google-meta-data-centers-earnings-q3)
 
-- **Flock CEO 在泄露音频中称反 Flock 抗议是俄罗斯机器人煽动**
-  2026-10-27｜404 Media（RSS）｜[原文](https://www.404media.co/its-not-the-bots-flock/)
+- **WSJ：美国半数拟建 AI 数据中心或面临更严地方审查**
+  2026-11-05｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2118439500481429886)
+  WSJ 报道，民主党赢得众议院、参议院及关键州长职位后，美国约半数拟建 AI 数据中心可能面临更严的地方审查，Texas 和 Ohio 或在居民获得供水与电价保障前暂停建设。
 
-- **韩国金融业再遭网络攻击波及 Daishin 证券、Mirae Asset 与 Bithumb**
-  2026-10-28｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/10/28/south-koreas-financial-industry-hit-by-fresh-wave-of-cyberattacks/)
+- **OpenAI 承诺自建数据中心承担全部电力与电网成本，并推动监管将规则扩展到所有开发商**
+  2026-11-05｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2118487588571082829)
+
+- **Meta 警告：中期选举反对声浪或使数据中心扩张与 AI 布局更难**
+  2026-11-05｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/05/metas-warns-that-election-backlash-against-data-centers-could-make-ai-expansion-harder/)
+
+- **昆仑万维方汉出席京港洽谈会：AI时代文化内容出海与“奈飞时刻”**
+  2026-11-05｜公众号：昆仑万维（天工）｜[原文](https://mp.weixin.qq.com/s/_tn03mOPd4G_630YG5rRVg)
+
+- **Ed Zitron 分析美国选举后数据中心限制对 AI 泡沫的冲击**
+  2026-11-06｜Ed Zitron 长文 / Where’s Your Ed At（RSS）｜[原文](https://www.wheresyoured.at/premium-fault-lines/)
+
+- **抗议者闯入 Microsoft 阿姆斯特丹数据中心工地**
+  2026-11-06｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/news/1028549/protesters-microsoft-data-center-site-amsterdam)
+
+- **TechCrunch Equity 播客讨论中期选举后数据中心监管对科技业的影响**
+  2026-11-06｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/)
+  TechCrunch 的 Equity 播客讨论本周美国中期选举结果对科技业的影响。本期节目中，选民本周就 41 项数据中心相关公投投票，除一项外多数都支持对数据中心开发施加更多限制；新当选的民主党州长和国会议员可能支持额外监管，节目还讨论了政府对 Big Tech 的审查加强，并提到 OpenAI 已在尝试为数据中心重新命名。
+
+- **OpenAI 宣布数据中心社区承诺，不再对公职人员使用 NDA**
+  2026-11-06｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda)
+
+- **Azeem Azhar 分析中期选举后数据中心抵制潮如何转化为社区收益**
+  2026-11-06｜Azeem Azhar：Exponential View（RSS）｜[原文](https://www.exponentialview.co/p/dont-waste-a-good-backlash)
+
+- **Brightspeed 与英伟达洽谈，计划将 130 多座老旧电信建筑改造为小型数据中心**
+  2026-11-06｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/543.htm)
+
+- **Gary Marcus：市场单日蒸发 2.5 万亿美元，接下来会发生什么？**
+  2026-11-06｜Gary Marcus：The Road to AI We Can Trust（RSS）｜[原文](https://garymarcus.substack.com/p/the-markets-dropped-25-trillion-yesterday)
+
+- **OpenAI CFO 回应数据中心争议**
+  2026-11-06｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2118785013168943129)
+
+- **TechCrunch 播客：中期选举后马斯克与数据中心处境转难**
+  2026-11-07｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers/)
+
+- **Google 收购 Crusoe 在怀俄明州的未完工数据中心项目**
+  2026-11-07｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/)
+  Crusoe 确认将怀俄明州东南部一个未完工的数据中心项目出售给 Google，后者计划投资 170 亿美元开发该园区。Google 曾因成本和工期问题放弃成为该项目客户，原项目与 Tallgrass 合作规划最终扩展到 10 吉瓦电力容量。Crusoe 仍在为 Google 开发得州 Amarillo 附近的数据中心，并在 9 月完成 39 亿美元融资。
+
+### 人事与组织
+
+- **Google 计划对限制 AI 的学校关闭 Search 引发强烈反弹**
+  2026-11-04｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/04/google-faces-backlash-for-plan-that-would-turn-off-search-for-schools-that-restrict-ai/)
+
+- **OpenAI 迎来 Cat Wu 负责核心产品**
+  2026-11-05｜X：Greg Brockman (@gdb)｜[原文](https://x.com/gdb/status/2118138320375136695)
+
+### 活动与行程
+
+- **京东曹鹏：未来五年计划采购 300 万台机器人、100 万台无人车和 10 万架无人机**
+  2026-11-04｜IT之家·人工智能｜[原文](https://www.ithome.com/1/022/267.htm)
+
+- **多名用户反映 ChatGPT 账号遭突然停用，200 美元 Pro 用户也在其中**
+  2026-11-08｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/879.htm)
 
 ### 观点与转述
 
-- **Soloist、Copy-Paster 与 Tourist：AI 时代工程师的五种使用模式**
-  2026-10-26｜O'Reilly Radar（热点 RSS）｜[原文](https://www.oreilly.com/radar/soloists-copy-pasters-and-tourists/)
+- **SpaceX 据传削减 Grok Bot 配额，Musk 称运营成本相对收入难以持续**
+  2026-11-02｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/spacexsi-apparently-cuts-grok-bot-quotas-weeks-after-musk-called-it-his-fastest-growing-product/)
 
-- **FT 分析特斯拉押注 FSD 订阅作为下一个利润引擎**
-  2026-10-26｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/cars/2026/10/tesla-wants-ai-and-software-to-be-its-next-profit-engine/)
+- **Simon Willison 分析美国人口普查局 BTOS 调查改用 Super Intelligence 措辞**
+  2026-11-02｜Simon Willison 博客｜[原文](https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/)
 
-- **可灵 4.0 影视广告动画制作实践**
-  2026-10-27｜X：可灵 Kling AI (@Kling_ai)｜[原文](https://x.com/Kling_ai/status/2115050920971207050)
+- **WarTalk：Kofman 谈俄军为何表现不佳**
+  2026-11-02｜ChinaTalk（RSS）｜[原文](https://www.chinatalk.media/p/wartalk-kofman-on-starlink-what-ukraine)
 
-- **Addy Osmani 谈 Anthropic 团队取消编程面试：饥饿胜过资历**
-  2026-10-28｜X：Addy Osmani (@addyosmani)｜[原文](https://x.com/addyosmani/status/2115480412151762979)
+- **Sam Altman 称 AI 智能已超顶尖科学家**
+  2026-11-02｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2117287040522018912)
 
-- **胡润富豪榜显示 AI 助推中国新一代科技富豪：张一鸣以 997 亿美元居首**
-  2026-10-28｜X：X.PIN (@thexpin)｜[原文](https://x.com/thexpin/status/2115351611841052895)
+- **SemiAnalysis 分析 SpaceX 为何有望成为全球最大 AI 云**
+  2026-11-03｜SemiAnalysis 长文 RSS（RSS）｜[原文](https://newsletter.semianalysis.com/p/elon-is-doing-it-again-spacex-will)
 
-- **Greenhouse 调查：Z 世代求职者担心 AI 润色简历让自己过不了 AI 初筛**
-  2026-11-01｜IT之家·人工智能｜[原文](https://www.ithome.com/1/020/747.htm)
+- **OnlyFake 创始人 Nazarenko 首次自述 AI 伪造证件帝国兴衰**
+  2026-11-05｜404 Media（RSS）｜[原文](https://www.404media.co/the-confessions-of-an-ai-fraud-kingpin-onlyfake-owner-nazarenko/)
+  OnlyFake 创始人 Yuriy Nazarenko 出狱后首次受访，自述从手工逐像素伪造护照，到建立网站自动生成逼真假证件扫描图的历程，生成式 AI 普及后被纳入 OnlyFake。美国司法部称 OnlyFake 以每张 15 美元的价格售出假证件，获利超过一百万美元，其伪造证件可用于开设银行账户、绕过加密货币交易所 KYC 验证等，FBI 曾追查并关停部分竞争对手。
 
 ### 行业动态
 
-- **Gartner 调研：44% 的 CEO 难以证明 AI 的财务回报**
-  2026-10-26｜IT之家·人工智能｜[原文](https://www.ithome.com/1/017/843.htm)
-- **Gartner 调研：仅 3% 企业通过 AI 实现节约成本、提高生产力目标**
-  2026-10-28｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/207.htm)
+- **Revolut 将约 2000 名工程师迁移到自托管 GLM 编码**
+  2026-11-02｜Hacker News：AI 热帖｜[原文](https://twitter.com/guilleflorvs/status/2117379073785696395)
 
-- **OpenAI 请外部专家核查其 AI 在数学、计算机科学和物理学领域产出的证明**
-  2026-10-27｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/openai-asks-outside-experts-including-a-nobel-laureate-to-check-proofs-its-ai-produced-in-math-computer-science-and-physics/)
+- **Goldman Sachs 将 Claude Code 和 GitHub 编码工具限制为工程师专用**
+  2026-11-02｜Hacker News：AI 热帖｜[原文](https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers)
 
-- **Cursor 开始将 Bot 纳入团队**
-  2026-10-27｜X：Michael Truell (@mntruell)｜[原文](https://x.com/mntruell/status/2115163331569033368)
+- **高盛限制交易员和银行家使用 Claude Code 等 AI 编码工具**
+  2026-11-02｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/goldman-sachs-pulls-ai-coding-tools-from-traders-and-bankers/)
 
-- **中国医生为失明患者植入脑机接口，将摄像头信号直接传入视觉皮层**
-  2026-10-28｜X：X.PIN (@thexpin)｜[原文](https://x.com/thexpin/status/2115367976652124467)
+- **Elon Musk 以成本过高为由下调 Grok Bot 用量限制**
+  2026-11-02｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/)
 
-- **Google AI Mode 被问 2020 年美国大选获胜者时给出回避性回答**
-  2026-10-28｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/ai/2026/10/google-ai-gets-cagey-when-asked-who-won-the-2020-elections/)
+- **OpenAI 为中期选举后的华盛顿筹备游说攻势**
+  2026-11-02｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/openai-prepares-lobbying-blitz-for-a-post-midterm-washington/)
+  据 Axios 报道，OpenAI 正在为美国中期选举后的政治游说和公关行动做准备，以防民主党赢得众议院多数后监管压力加大。
 
-- **Google 2027 年发射两颗卫星测试太空 AI 计算**
-  2026-10-30｜X：Google (@Google)｜[原文](https://x.com/Google/status/2116244903155929115)
+- **首届世界机器人登泰山大赛开赛，机器人挑战3100级台阶**
+  2026-11-02｜X：X.PIN (@thexpin)｜[原文](https://x.com/thexpin/status/2117278056213622985)
 
-- **Roblox 平台 AI 游戏突破 7 万款，9 月排名前 100 作品超 80% 使用 AI 辅助开发**
-  2026-11-01｜IT之家·人工智能｜[原文](https://www.ithome.com/1/020/651.htm)
+- **MIT 的 Regina Barzilay 与 Jim Collins 获 2026 年 Pritzker AI 科学研究卓越奖**
+  2026-11-02｜MIT News（RSS）｜[原文](https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102)
+
+- **xAI 介绍 Data Bot 构建方式**
+  2026-11-02｜X：Grok Bot (@bot)｜[原文](https://x.com/bot/status/2117349542161256924)
+
+- **Google 允许学校关闭 AI 工具，但须一并放弃 Google Search**
+  2026-11-03｜Ars Technica：AI（RSS）｜[原文](https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/)
+
+- **宇树机器人泰山爬梯赛喜忧参半：四足夺冠，G1 人形过热被抬下山**
+  2026-11-03｜X：X.PIN (@thexpin)｜[原文](https://x.com/thexpin/status/2117625347126812857)
+
+- **Disruptive 募集 100 亿美元 AI 基金，对话 Alex Davis**
+  2026-11-03｜X：Alex Heath (@alexeheath)｜[原文](https://x.com/alexeheath/status/2117696804217368755)
+
+- **Nexus Mods 强制新 Mod 上传时披露 AI 使用情况**
+  2026-11-04｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/games/1026085/nexus-mods-ai-disclosures)
+
+- **中国厂商订购约 600 万张 RTX Pro 5500，Nvidia 4 个月内仅能供货约 1%**
+  2026-11-04｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2117958345013477656)
+
+- **AI 相关政治行动委员会投入数百万美元影响美国中期选举但成效不一**
+  2026-11-04｜TechCrunch：AI（RSS）｜[原文](https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/)
+
+- **苹果下调工程师AI每日支出上限**
+  2026-11-04｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2118089197244621198)
+
+- **印度全国软件与服务公司协会会长警告 AI 或使应届毕业生更难进入科技行业**
+  2026-11-07｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/813.htm)
 
 ## 评论与观点
 
-- **Azeem Azhar：科学研究的瓶颈不是智能，AI 自我改进仍限于外围环节**
-  2026-10-26｜Azeem Azhar：Exponential View（RSS）｜[原文](https://www.exponentialview.co/p/monday-data-for-science-the-bottleneck)
+- **工程师 Venkatesh Rao：AI 精英可能像重商主义者囤积黄金一样囤积智能**
+  2026-11-02｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/ai-elites-might-hoard-intelligence-like-mercantilists-hoarded-gold/)
 
-- **创作者因"AI味"质疑被迫删掉口头禅**
-  2026-10-26｜X：卡兹克 (@Khazix0918)｜[原文](https://x.com/Khazix0918/status/2114712846110195897)
+- **为什么 AI 越可靠，我们越不检查它的工作**
+  2026-11-02｜Every：最新文章（网页）｜[原文](https://every.to/working-overtime/how-i-escaped-ai-autopilot-rerun)
 
-- **马斯克发可爱表情回应黄仁勋GTC演讲**
-  2026-10-27｜X：Elon Musk (@elonmusk, xAI)｜[原文](https://x.com/elonmusk/status/2114944426271441127)
+- **The Verge 评论马斯克 4.46 亿美元竞选支出打水漂：问题出在 X 信息茧房**
+  2026-11-04｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1026878/not-even-good-at-being-rich)
 
-- **Shopify CEO 用 OpenClaw 分析压力会议**
-  2026-10-28｜X：Alex Heath (@alexeheath)｜[原文](https://x.com/alexeheath/status/2115571474878894249)
+- **陶哲轩警告人类将思考外包给 AI 可能很快在现实世界产生严重后果**
+  2026-11-04｜IT之家·人工智能｜[原文](https://www.ithome.com/1/022/440.htm)
 
-- **Instagram 负责人 Adam Mosseri：围绕 AI 的负面情绪“还会更糟”**
-  2026-10-28｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/ai-artificial-intelligence/1021644/adam-mosseri-instagram-ai-negativity)
+- **Tim O'Reilly 对谈 Common Fabric CEO：Resonant Computing 宣言与数据自带规则的基础设施**
+  2026-11-04｜O'Reilly Radar（热点 RSS）｜[原文](https://www.oreilly.com/radar/resonant-computing-and-common-fabric/)
 
-- **Terk Terkowitz：AI 工具帮不上你的工作，这是发现而非失败**
-  2026-10-28｜Simon Willison 博客｜[原文](https://simonwillison.net/2026/Oct/28/terk-terkowitz/)
+- **Shopify CEO 谈 AI 繁荣与智能体商业**
+  2026-11-04｜X：Alex Heath (@alexeheath)｜[原文](https://x.com/alexeheath/status/2117783888785457182)
+  Shopify CEO Tobi Lütke 在访谈中称 AI 行业已为地球新增数万亿美元客观价值，这些价值原本藏在浮点运算里。他将 AI 比作核能：人类长期掌握浮点运算与矩阵乘法，却未意识到加速执行可释放巨额增长。访谈还涉及智能体商业走向、亚马逊封禁 Meta Muse 而 Shopify 接纳、AI 购物行为及智能体交易中的付费与广告问题。
 
-- **Instagram 负责人莫塞里承认公众普遍反感 AI，预计未来情况还将继续恶化**
-  2026-10-29｜IT之家·人工智能｜[原文](https://www.ithome.com/1/019/481.htm)
+- **OpenAI 反对人类被 AI 边缘化**
+  2026-11-04｜X：Sam Altman (@sama)｜[原文](https://x.com/sama/status/2117794005165748448)
 
-- **DeepSeek 如何变成摸鱼鲸鱼女仆**
-  2026-10-29｜X：X.PIN (@thexpin)｜[原文](https://x.com/thexpin/status/2115823298915520920)
+- **哈佛经济学家 Willy Shih 谈 AI 热潮背后的隐性供应链成本**
+  2026-11-05｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/podcast/1024438/willy-shih-supply-chain-ai-chips-ram-where-does-my-stuff-come-from-book)
+  哈佛商学院教授 Willy Shih 在 Decoder 播客中谈新书《Where Does My Stuff Come From?》，剖析 AI 基础设施大规模建设对全球供应链与算力的挤压。他指出关税变化下制造商倾向经越南、墨西哥绕道，而中国仍是全球制造重镇。
 
-- **Big Technology：AI 安全专家称行业在坐等灾难发生而非提前行动**
-  2026-10-30｜Big Technology（热点 RSS）｜[原文](https://www.bigtechnology.com/p/why-are-we-all-just-waiting-for-the)
+- **OpenAI 总裁布罗克曼：AI 或将让死亡成为一种选择**
+  2026-11-05｜IT之家·人工智能｜[原文](https://www.ithome.com/1/022/901.htm)
 
-- **前沿AI与大众差距持续拉大**
-  2026-10-30｜X：Rohan Paul (@rohanpaul_ai)｜[原文](https://x.com/rohanpaul_ai/status/2116059960975278456)
+- **METR 报告显示 Anthropic 的 AI 能力进展已加速约一倍，作者推算研究员获约 10 倍效率提升**
+  2026-11-06｜Hacker News：AI 热帖｜[原文](https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai)
+
+- **Casey Newton 分析 AI 反弹浪潮为何需要监管计划**
+  2026-11-06｜Platformer（热点 RSS）｜[原文](https://www.platformer.news/thursday-newsletter-7/)
+  Casey Newton 撰文分析美国中期选举后 AI 反弹成为选民不满主线，至少 38 个辖区通过限制数据中心的措施，民主党赢得国会多数并承诺加强科技监管。他援引社交媒体监管多年无果的教训，提醒新国会避免三个错误：缺乏一致目标、没有 plan B、各方各自为战；并指出 AI 发展速度远快于社交媒体，行业领袖普遍认为强大 AI 系统可能两年内到来，国会没有十年时间可以浪费。
+
+- **a16z 图表周报：苹果缺席 AI 资本开支竞赛，Roblox 用 AI 造游戏**
+  2026-11-06｜a16z：News（RSS）｜[原文](https://www.a16z.news/p/charts-of-the-week-apple-skips-capex)
+
+- **小岛秀夫谈 AI 与游戏开发：能提效，但可能剥夺创作中最有价值的试错过程**
+  2026-11-06｜IT之家·人工智能｜[原文](https://www.ithome.com/1/023/333.htm)
+
+- **Decoder 访谈：Alex Stamos 谈 AI 如何颠覆网络安全并进入「黑暗时代」**
+  2026-11-07｜The Verge：AI（RSS）｜[原文](https://www.theverge.com/podcast/1029038/ai-cybersecurity-hackers-data-breach-dark-age-alex-stamos)
+
+- **Anil Seth、Ned Block 与 Tononi 在 Nature 撰文称当今 AI 不具备意识且硅基硬件难以产生意识**
+  2026-11-08｜The Decoder：AI News（RSS）｜[原文](https://the-decoder.com/the-brain-as-computer-metaphor-shaped-modern-ai-but-may-be-misleading-the-consciousness-debate/)
+
+- **Sutton 谈 AI 苦涩教训 2.0**
+  2026-11-08｜X：indigo (@indigox)｜[原文](https://x.com/indigox/status/2119332535167746189)
