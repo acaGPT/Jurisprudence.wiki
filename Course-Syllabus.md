@@ -550,6 +550,11 @@ All components must be attempted to pass the course. Seminar participation devel
 - [Solidarity in Social and Political Philosophy (SEP)](https://plato.stanford.edu/entries/solidarity/)
 - <img src="images/durkheim.png" alt="埃米尔·涂尔干" width="48" height="48"> [Durkheim, Emile (IEP)](https://iep.utm.edu/durkheim/)
 
+*课前概览（Pre-class overview）：*
+- [PVI.3.a. 韦伯与法律社会学（Weber and the Sociology of Law）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.a.-Weber-and-the-Sociology-of-Law)
+- [PVI.3.b. 韦伯与《新教伦理》（Weber and The Protestant Ethic）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.b.-Weber-and-The-Protestant-Ethic)
+- [PVI.3.c. 新教伦理与现代法律（The Protestant Ethic and Modern Law）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.c.-The-Protestant-Ethic-and-Modern-Law)
+
 **PVI.4. 卢埃林与庞德：形式主义对现实主义** —— 卢埃林的现实主义对庞德的社会学法条主义；“书本上的法律与行动中的法律”；规则怀疑论与对法院实际作为的关注。
 
 **PVI.4. Llewellyn and Pound: Formalism versus Realism** — Llewellyn's realism against Pound's socio-legal formalism; 'law in books and law in action'; rule-scepticism and the focus on what courts actually do.
