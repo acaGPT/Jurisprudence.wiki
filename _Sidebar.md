@@ -17,6 +17,7 @@
 - [PVI.2.b. Holmes and Legal Realism](PVI.2.b.-Holmes-and-Legal-Realism)
 - [PVI.3.a. Weber and the Sociology of Law](PVI.3.a.-Weber-and-the-Sociology-of-Law)
 - [PVI.3.b. Weber and The Protestant Ethic](PVI.3.b.-Weber-and-The-Protestant-Ethic)
+- [PVI.3.c. The Protestant Ethic and Modern Law](PVI.3.c.-The-Protestant-Ethic-and-Modern-Law)
 - [PVIII.2.b. Marx and Capital](PVIII.2.b.-Marx-and-Capital)
 - [PVIII.5. Law and Economics](PVIII.5.-Law-and-Economics)
 - [PVIII.5.b. Coase Theorem](PVIII.5.b.-Coase-Theorem)
