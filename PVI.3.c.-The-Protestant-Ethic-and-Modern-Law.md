@@ -1,6 +1,6 @@
 # 第六单元第 3.c 章　新教伦理与现代法律（The Protestant Ethic and Modern Law）
 
-> **本章目标。** 本文是《法理学》课程第六单元第 3.c 章「新教伦理与现代法律」的课前概览，面向法学院高年级本科生与研究生。第 3 章的三篇各有分工：[a 篇](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.a.-Weber-and-the-Sociology-of-Law)处理韦伯的法律社会学，[b 篇](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.b.-Weber-and-the-Protestant-Ethic)处理《新教伦理与资本主义精神》的文本本身，本篇则回到写这本书的人：他从什么样的宗教处境出发，如何将宗教做成一个比较研究的对象，以及这一整套概念如何落到法律上。全文围绕三个子问题推进：韦伯及其家庭处在怎样的宗教张力之中（第一节）；他的宗教社会学是一个什么样的布局（第二节）；这一布局中的概念与法律社会学的基本概念如何对应，又如何解释现代法律的形成（第三至六节）。须先说明一点：韦伯没有写过以「新教伦理与法律」为题的著作，本篇的许多连接属于重构，凡属重构之处，文中标明。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
+> **本章目标。** 本文是《法理学》课程第六单元第 3.c 章「新教伦理与现代法律」的课前概览，面向法学院高年级本科生与研究生。第 3 章的三篇各有分工：[a 篇](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.a.-Weber-and-the-Sociology-of-Law)处理韦伯的法律社会学，[b 篇](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.b.-Weber-and-the-Protestant-Ethic)处理《新教伦理与资本主义精神》的文本本身，本篇则回到写这本书的人：他从什么样的宗教处境出发，如何将宗教做成一个比较研究的对象，以及这一整套概念如何落到法律上。全文围绕三个子问题推进：韦伯及其家庭处在怎样的宗教张力之中（第一节）；他的宗教社会学是一个什么样的布局（第二节）；这一布局中的概念与法律社会学的基本概念如何对应，又如何解释现代法律的形成（第三至六节）。文中提及文献的完整引注见文末「参考文献」。返回 [课程大纲](https://github.com/acaGPT/Jurisprudence/wiki/Course-Syllabus)。
 
 ## 一、引言：一本书与一个人的宗教
 
