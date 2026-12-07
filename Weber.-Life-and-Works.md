@@ -56,7 +56,7 @@
 
 ### （一）系年
 
-韦伯的著述横跨法律史、国民经济学、宗教社会学与政治论著，但生前以单行本成书的并不多。他习惯把研究写成论文，投给期刊或大型集体纲要，等到需要结集时才回头整理；《经济与社会》《城市》《一般经济史》这三部今天最常被引用的书，都是身后才成书的。下面按写作或首次发表的时序列出其主要作品，每条注明版本与流传；修订、结集与译本随原始版著录，不另占一行。
+韦伯的著述横跨法律史、国民经济学、宗教社会学与政治论著，但生前以单行本成书的并不多。他习惯把研究写成论文，投给期刊或大型集体纲要，等到需要结集时才回头整理；《经济与社会》《城市》《一般经济史》这三部今天最常被引用的书，都是身后才成书的。他生前亲自编定的文集是《宗教社会学论文集》（Gesammelte Aufsätze zur Religionssoziologie），三卷，1920 至 1921 年由莫尔（Paul Siebeck）在图宾根刊行。下面按写作或首次发表的时序列出其主要作品，每条注明版本与流传；修订、结集与译本随原始版著录，不另占一行。
 
 - **1889**　《中世纪商业合伙史——以南欧文献为据》（Zur Geschichte der Handelsgesellschaften im Mittelalter），法学博士论文；同年以此获博士学位。
 - **1891**　《罗马农业史及其对公法和私法的意义》（Die römische Agrargeschichte in ihrer Bedeutung für das Staats- und Privatrecht），教授资格论文；同年取得授课资格。
@@ -183,6 +183,7 @@
 - **原典**：《新教伦理与资本主义精神》用 [Marxists Internet Archive 所载帕森斯译本](https://www.marxists.org/reference/archive/weber/protestant-ethic/index.htm)（开放获取）；《经济与社会》用课程大纲所列 1978 年 Roth 与 Wittich 英译本（[Open Library 著录](https://openlibrary.org/works/OL20157300W)），法律社会学部分用莱因斯坦与希尔斯编译的选编本（[Open Library 著录](https://openlibrary.org/works/OL38442319W)）；中译用张乃根译《论经济与社会中的法律》对读，章次以德文版为准。
 - **理论展开**：读完本页第四节，接读第六单元第 3 章 a「[韦伯与法律社会学](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.a.-Weber-and-the-Sociology-of-Law)」，那里处理四种法律思想类型的逐项展开与法律理性化的承担者。
 - **传记与语境**：玛丽安妮·韦伯《马克斯·韦伯：一幅生平写照》（1926）出自整理其遗稿者之手，带家属视角，读时须与书信材料对照；苏国勋〈韦伯思想在中国〉（2021）梳理了中文世界的接受史。
+- **延伸研究**：Lepsius〈利益与观念：韦伯的归因问题〉（[*Trivium* 23（2012）](https://doi.org/10.4000/trivium.5340)，法文，开放获取）重述韦伯的「利益—观念」关联；Gessner〈韦伯式与多元主义的法律力量〉（[*Oñati Socio-Legal Series* 3(4)](https://opo.iisj.net/index.php/osls/article/view/205)，英文，开放获取）以全球商事治理的经验材料检验法律理性化命题。
 
 ## 参考文献
 
