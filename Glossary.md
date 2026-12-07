@@ -943,6 +943,8 @@
 | 系统提示词 | system prompt |
 | 功利主义 | utilitarianism |
 | 自然法 | lex naturalis (natural law) |
+| 形式自然法 | formales Naturrecht |
+| 实质自然法 | materielles Naturrecht |
 | 自然状态 | state of nature |
 | 战争状态 | state of war |
 | 市民社会 | civil society (political society) |
@@ -1028,6 +1030,11 @@
 | 因果 | Kausalität (causality) |
 | 法律秩序的统合性 | unity of the legal order |
 | 阶梯结构 | Stufenbau |
+| 达人宗教 | Virtuosenreligion |
+| 大众宗教 | Massenreligion |
+| 业报 | Karman |
+| 贱民民族 | pariah people |
+| 扳道夫（比喻） | switchman |
 | 动态体系 | dynamic system |
 | 静态体系 | static system |
 | 一元论 | monism |
@@ -1053,6 +1060,7 @@
 | 初级规则与次级规则的结合 | the union of primary and secondary rules |
 | 描述性法理学 | descriptive jurisprudence |
 | 日常语言哲学 | ordinary language philosophy |
+| 日常化 | Veralltäglichung |
 | 开放结构 | open texture |
 | 法律的开放结构 | the open texture of law |
 | 概念的孔隙 | die Porosität der Begriffe |
