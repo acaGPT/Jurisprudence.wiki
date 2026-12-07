@@ -554,6 +554,7 @@ All components must be attempted to pass the course. Seminar participation devel
 - [PVI.3.a. 韦伯与法律社会学（Weber and the Sociology of Law）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.a.-Weber-and-the-Sociology-of-Law)
 - [PVI.3.b. 韦伯与《新教伦理》（Weber and The Protestant Ethic）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.b.-Weber-and-The-Protestant-Ethic)
 - [PVI.3.c. 新教伦理与现代法律（The Protestant Ethic and Modern Law）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.c.-The-Protestant-Ethic-and-Modern-Law)
+- [PVI.3.d. 韦伯与法律职业研究（Weber and the Study of the Legal Profession）](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.d.-Weber-and-the-Study-of-the-Legal-Profession)
 
 **PVI.4. 卢埃林与庞德：形式主义对现实主义** —— 卢埃林的现实主义对庞德的社会学法条主义；“书本上的法律与行动中的法律”；规则怀疑论与对法院实际作为的关注。
 
