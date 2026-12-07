@@ -801,6 +801,7 @@
 | 实证道德性 | positive morality* |
 | 实证私法 | droit privé positif |
 | 神法 | lex divina (divine law) |
+| 圣约神学 | covenant theology |
 | 严格意义上的法律 | law properly so called |
 | 授予权力的规则 | power-conferring rules |
 | 坏人 | the bad man |
