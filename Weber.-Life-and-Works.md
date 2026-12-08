@@ -183,6 +183,9 @@
 - **原典**：《新教伦理与资本主义精神》用 [Marxists Internet Archive 所载帕森斯译本](https://www.marxists.org/reference/archive/weber/protestant-ethic/index.htm)（开放获取）；《经济与社会》用课程大纲所列 1978 年 Roth 与 Wittich 英译本（[Open Library 著录](https://openlibrary.org/works/OL20157300W)），法律社会学部分用莱因斯坦与希尔斯编译的选编本（[Open Library 著录](https://openlibrary.org/works/OL38442319W)）；中译用张乃根译《论经济与社会中的法律》对读，章次以德文版为准。
 - **理论展开**：读完本页第四节，接读第六单元第 3 章 a「[韦伯与法律社会学](https://github.com/acaGPT/Jurisprudence/wiki/PVI.3.a.-Weber-and-the-Sociology-of-Law)」，那里处理四种法律思想类型的逐项展开与法律理性化的承担者。
 - **传记与语境**：玛丽安妮·韦伯《马克斯·韦伯：一幅生平写照》（1926）出自整理其遗稿者之手，带家属视角，读时须与书信材料对照；苏国勋〈韦伯思想在中国〉（2021）梳理了中文世界的接受史。
+- **研究文献：法学界如何重述**：Kronman《Max Weber》（Stanford University Press，1983）是英语法学界较早的整本解读；Trubek 于 1985 年在《斯坦福法律评论》发表〈[Reconstructing Max Weber's Sociology of Law](https://doi.org/10.2307/1228718)〉（37 卷 3 期，919 起，共 18 页）评述此书，两篇合看，可见「法律理性化」命题进入英美法学时被如何处理。
+- **研究文献：文本的来路**：Dilcher〈[From the History of Law to Sociology: Max Weber's Engagement with the Historical School of Law](https://doi.org/10.1353/max.2008.a808859)〉（*Max Weber Studies* 8 卷 2 期，2008，页 163–186）追韦伯从法律史家转向社会学家的路径；Treiber〈[Max Weber and Eugen Ehrlich: On the Janus-headed Construction of Weber's Ideal Type in the Sociology of Law](https://doi.org/10.1353/max.2008.a808851)〉（同卷同期，页 225–246）以韦伯与埃利希的对照解析其法律社会学理想类型的构造。
+- **研究文献：版本学**：Chazel〈[Max Webers „Rechtssoziologie" im Lichte der Max Weber Gesamtausgabe](https://doi.org/10.1515/zfrs-2013-0109)〉（*Zeitschrift für Rechtssoziologie* 33 卷 1 期，2013，页 151–174，德文）评述全集 I/22-3 卷（2010 年出版，Gephart 与 Hermes 编）的编纂；这一卷把「法律社会学」从《经济与社会》的一章变为独立文本，读它之前先看这篇评述最省力。以上五种均非开放获取，期刊论文的摘要可公开查阅，全文须经图书馆或机构订阅取得；Kronman 一书按普通专著借阅。
 - **延伸研究**：Lepsius〈利益与观念：韦伯的归因问题〉（[*Trivium* 23（2012）](https://doi.org/10.4000/trivium.5340)，法文，开放获取）重述韦伯的「利益—观念」关联；Gessner〈韦伯式与多元主义的法律力量〉（[*Oñati Socio-Legal Series* 3(4)](https://opo.iisj.net/index.php/osls/article/view/205)，英文，开放获取）以全球商事治理的经验材料检验法律理性化命题。
 
 ## 参考文献
@@ -219,6 +222,15 @@
 - 《斯坦福哲学百科》"[Max Weber](https://plato.stanford.edu/entries/weber/)"条（2007 年初刊，2022-09-21 实质修订）。
 - Weber, M. (1926) ***《马克斯·韦伯：一幅生平写照》（Max Weber: Ein Lebensbild）***；英译 *Max Weber: A Biography*，H. Zohn 译，1988。
 - ***《马克斯·韦伯全集》（Max Weber-Gesamtausgabe）***，巴伐利亚科学院编，Tübingen: J. C. B. Mohr (Paul Siebeck)，1984–2020，四十五卷（另二卷索引）。
+
+**研究文献（韦伯法律社会学）**
+
+- Kronman, A. T. (1983) ***Max Weber***. Stanford: Stanford University Press. ISBN 978-0-8047-1140-1.
+- Trubek, D. M. (1985) 〈Reconstructing Max Weber's Sociology of Law〉，*Stanford Law Review* 37(3)，919 起（共 18 页），[DOI](https://doi.org/10.2307/1228718)。书评文章，评 Kronman 1983 年所著《Max Weber》。
+- Dilcher, G. (2008) 〈From the History of Law to Sociology: Max Weber's Engagement with the Historical School of Law〉，*Max Weber Studies* 8(2)，163–186，[DOI](https://doi.org/10.1353/max.2008.a808859)。
+- Treiber, H. (2008) 〈Max Weber and Eugen Ehrlich: On the Janus-headed Construction of Weber's Ideal Type in the Sociology of Law〉，*Max Weber Studies* 8(2)，225–246，[DOI](https://doi.org/10.1353/max.2008.a808851)。
+- Chazel, F. (2013) 〈Max Webers „Rechtssoziologie" im Lichte der Max Weber Gesamtausgabe〉，*Zeitschrift für Rechtssoziologie* 33(1)，151–174，[DOI](https://doi.org/10.1515/zfrs-2013-0109)。德文。
+
 - 苏国勋（1988）***《理性化及其限制——韦伯思想引论》***。
 - 苏国勋（2021）〈韦伯思想在中国〉。
 - 版本与章次核对另参维基百科德文版「Wirtschaft und Gesellschaft」条的版次表（页 386–512 / 387–513 之差异，及各版章名）；该条仅用于核对版次，不作学术论断的依据。
