@@ -1246,6 +1246,9 @@
 | 惊异规则 | startling rules |
 | 共和国功绩勋章指挥官级 | Commendatore |
 | 约翰·托马斯·史密斯法学讲席教授 | John Thomas Smith Professor of Law |
+| 纯粹类型 | reiner Typus (pure type) |
+| 理想类型 | Idealtypus (ideal type) |
+
 ## 机构与地名
 
 | 中文 | 原文 |
